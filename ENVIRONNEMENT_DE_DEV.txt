@@ -1,0 +1,344 @@
+# ═══════════════════════════════════════════════════════════════
+# 🔧 ENVIRONNEMENT DE DEV - IPPOO FASHION
+# ═══════════════════════════════════════════════════════════════
+#
+# ⚠️ IMPORTANT: Configuration pour DÉVELOPPEMENT LOCAL uniquement
+#
+# 📋 INSTRUCTIONS D'UTILISATION:
+# 1. Copier tout le contenu ci-dessous
+# 2. Créer un fichier nommé différemment (ex: config.dev.txt, env.dev.local)
+#    ⚠️ NE PAS nommer ".env" car Figma Make supprime automatiquement ces fichiers
+# 3. Remplir les valeurs des clés API
+# 4. Utiliser ces variables dans votre application
+#
+# 💡 ASTUCE: Sur Figma Make, renommer en "config.local.txt" ou similaire
+#
+
+# ───────────────────────────────────────────────────────────────
+# 🚀 Application (DEV)
+# ───────────────────────────────────────────────────────────────
+VITE_APP_NAME="IPPOO FASHION"
+VITE_APP_ENV=development
+VITE_APP_URL=http://localhost:5173
+VITE_API_URL=http://localhost:5173/api
+VITE_DEBUG_MODE=true
+
+# ───────────────────────────────────────────────────────────────
+# 🗄️ SUPABASE - Base de données PostgreSQL
+# ───────────────────────────────────────────────────────────────
+# 📍 Comment obtenir ces clés:
+# 1. Créer compte gratuit sur https://supabase.com
+# 2. Créer nouveau projet (attendre ~2 min)
+# 3. Aller dans Settings > API
+# 4. Copier "Project URL" et "anon public" key
+
+VITE_SUPABASE_URL=https://your-project.supabase.co
+VITE_SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.your-anon-key-here
+
+# ⚠️ SERVICE_KEY uniquement pour admin/backend (optionnel en dev)
+# VITE_SUPABASE_SERVICE_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.your-service-key
+
+# ───────────────────────────────────────────────────────────────
+# 🔐 Authentification (DEV - localStorage)
+# ───────────────────────────────────────────────────────────────
+# Mode DEV: localStorage (pas besoin de Supabase Auth pour tester)
+# Mode PROD: supabase (authentification complète)
+
+VITE_AUTH_SERVICE=localStorage
+VITE_JWT_SECRET=dev-secret-key-change-in-production-min-32-chars-xxxxxxxxxx
+VITE_SESSION_DURATION=30
+
+# OAuth Providers (optionnel en dev)
+# VITE_GOOGLE_CLIENT_ID=your-google-client-id.apps.googleusercontent.com
+# VITE_FACEBOOK_APP_ID=your-facebook-app-id
+
+# ───────────────────────────────────────────────────────────────
+# 💳 PAIEMENTS MOBILE MONEY - AFRIQUE DE L'OUEST
+# ───────────────────────────────────────────────────────────────
+
+# ─── OPTION 1: FEDAPAY (Recommandé) ───────────────────────────
+# 🌍 FedaPay = Agrégateur multi-opérateurs (Orange, Moov, MTN, Wave)
+# 📍 Comment obtenir ces clés:
+# 1. Créer compte sur https://fedapay.com
+# 2. Aller dans Dashboard > Développeurs > Clés API
+# 3. Mode SANDBOX pour tests (gratuit, illimité)
+# 4. Copier Public Key et Secret Key
+
+# Mode SANDBOX pour développement (utiliser clés de test)
+VITE_FEDAPAY_PUBLIC_KEY=pk_sandbox_xxxxxxxxxxxxxxxxxx
+VITE_FEDAPAY_SECRET_KEY=sk_sandbox_xxxxxxxxxxxxxxxxxx
+VITE_FEDAPAY_MODE=sandbox
+
+# URLs de callback (localhost pour dev)
+VITE_FEDAPAY_WEBHOOK_URL=http://localhost:5173/api/webhooks/fedapay
+VITE_PAYMENT_SUCCESS_URL=http://localhost:5173/payment/success
+VITE_PAYMENT_CANCEL_URL=http://localhost:5173/payment/cancel
+VITE_PAYMENT_CALLBACK_URL=http://localhost:5173/api/payment/callback
+
+# 💡 Numéros de test FedaPay (mode SANDBOX):
+# Orange Money: +22997000001 (succès)
+# Moov Money: +22996000001 (succès)
+# MTN Money: +22995000001 (échec - pour tester erreurs)
+# Wave: +22177000001 (succès)
+
+# ─── OPTION 2: CELTIS (Sénégal) ───────────────────────────────
+# 🇸🇳 Celtis = Solution de paiement sénégalaise (Orange Money, Wave, Banques)
+# 📍 Comment obtenir ces clés:
+# 1. Créer compte marchand sur https://www.celtis.sn ou contact commercial
+# 2. Demander accès API
+# 3. Récupérer Merchant ID et API Key
+
+VITE_CELTIS_MERCHANT_ID=your-merchant-id
+VITE_CELTIS_API_KEY=your-celtis-api-key
+VITE_CELTIS_API_SECRET=your-celtis-api-secret
+VITE_CELTIS_MODE=sandbox
+VITE_CELTIS_WEBHOOK_URL=http://localhost:5173/api/webhooks/celtis
+
+# Méthodes supportées par Celtis:
+# - Orange Money Sénégal
+# - Wave Sénégal
+# - Cartes bancaires locales
+# - Virements bancaires
+
+# ─── OPTION 3: Stripe (Cartes internationales) ────────────────
+# 💳 Pour cartes Visa/Mastercard internationales
+# VITE_STRIPE_PUBLIC_KEY=pk_test_xxxxxxxxxxxxxxxxxx
+# VITE_STRIPE_SECRET_KEY=sk_test_xxxxxxxxxxxxxxxxxx
+
+# ───────────────────────────────────────────────────────────────
+# 📧 SENDGRID - Emails Transactionnels
+# ───────────────────────────────────────────────────────────────
+# 📍 Comment obtenir ces clés:
+# 1. Créer compte sur https://sendgrid.com (100 emails/jour GRATUIT)
+# 2. Settings > API Keys > Create API Key
+# 3. Full Access → Create & View
+# 4. ⚠️ COPIER IMMÉDIATEMENT (ne sera plus affiché)
+# 5. Settings > Sender Authentication > Verify a Single Sender
+
+VITE_SENDGRID_API_KEY=SG.xxxxxxxxxxxxxxxxxx.xxxxxxxxxxxxxxxxxxxxxxxxxxx
+VITE_SENDGRID_FROM_EMAIL=noreply@ippoo.fashion
+VITE_SENDGRID_FROM_NAME="IPPOO FASHION - DEV"
+
+# 📧 Templates SendGrid (créer dans Email API > Dynamic Templates)
+# Après création, copier les "Template ID" (format: d-xxxxx...)
+VITE_EMAIL_TEMPLATE_ORDER_CONFIRMATION=d-xxxxxxxxxxxxxxxxxxxxxxxx
+VITE_EMAIL_TEMPLATE_SHIPPING_CONFIRMATION=d-xxxxxxxxxxxxxxxxxxxxxxxx
+VITE_EMAIL_TEMPLATE_PASSWORD_RESET=d-xxxxxxxxxxxxxxxxxxxxxxxx
+VITE_EMAIL_TEMPLATE_WELCOME=d-xxxxxxxxxxxxxxxxxxxxxxxx
+VITE_EMAIL_TEMPLATE_ORDER_STATUS=d-xxxxxxxxxxxxxxxxxxxxxxxx
+
+# Alternative: Mailgun
+# VITE_MAILGUN_API_KEY=key-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+# VITE_MAILGUN_DOMAIN=mg.ippoo.fashion
+
+# ───────────────────────────────────────────────────────────────
+# 📱 TWILIO - SMS et 2FA
+# ───────────────────────────────────────────────────────────────
+# 📍 Comment obtenir ces clés:
+# 1. Créer compte sur https://www.twilio.com/try-twilio (crédit gratuit ~15€)
+# 2. Console Dashboard
+# 3. Copier "Account SID" et "Auth Token"
+# 4. Phone Numbers > Buy a number (ou utiliser numéro test gratuit)
+
+VITE_TWILIO_ACCOUNT_SID=ACxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+VITE_TWILIO_AUTH_TOKEN=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+# 💡 Numéro TEST Twilio (gratuit, fonctionne uniquement avec numéros vérifiés):
+VITE_TWILIO_PHONE_NUMBER=+15005550006
+
+# Pour production: acheter numéro (~1€/mois)
+# VITE_TWILIO_PHONE_NUMBER=+221771234567
+
+# Alternative pour Afrique: AfricasTalking
+# VITE_AFRICAS_TALKING_API_KEY=atsk_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+# VITE_AFRICAS_TALKING_USERNAME=sandbox
+
+# ───────────────────────────────────────────────────────────────
+# 🖼️ CLOUDINARY - CDN pour Images Produits
+# ───────────────────────────────────────────────────────────────
+# 📍 Comment obtenir ces clés:
+# 1. Créer compte sur https://cloudinary.com (GRATUIT: 25 crédits/mois)
+# 2. Dashboard > Account Details
+# 3. Copier "Cloud name", "API Key", "API Secret"
+# 4. Settings > Upload > Upload Presets > Add upload preset
+#    - Preset name: ippoo_dev_unsigned
+#    - Signing Mode: Unsigned ⚠️ (important pour upload depuis navigateur)
+#    - Folder: ippoo/products
+#    - Save
+
+VITE_CLOUDINARY_CLOUD_NAME=ippoo-fashion-dev
+VITE_CLOUDINARY_API_KEY=123456789012345
+VITE_CLOUDINARY_API_SECRET=xxxxxxxxxxxxxxxxxxxxxxxxx
+VITE_CLOUDINARY_UPLOAD_PRESET=ippoo_dev_unsigned
+
+# 💡 Créer preset "unsigned" pour permettre upload depuis navigateur
+# Sans preset unsigned, l'upload échouera avec erreur 401
+
+# Alternative: Supabase Storage
+# VITE_SUPABASE_STORAGE_BUCKET=products
+# VITE_SUPABASE_STORAGE_URL=https://your-project.supabase.co/storage/v1
+
+# ───────────────────────────────────────────────────────────────
+# 📊 Analytics & Monitoring (Optionnel en DEV)
+# ───────────────────────────────────────────────────────────────
+
+# Google Analytics 4 (désactivé en dev pour éviter polluer stats)
+# VITE_GA_MEASUREMENT_ID=G-XXXXXXXXXX
+
+# Sentry Error Tracking (désactivé en dev)
+# VITE_SENTRY_DSN=https://xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx@xxxxxxx.ingest.sentry.io/xxxxxxx
+# VITE_SENTRY_ENVIRONMENT=development
+# VITE_SENTRY_TRACES_SAMPLE_RATE=0.1
+
+# Meta Pixel Facebook (désactivé en dev)
+# VITE_FB_PIXEL_ID=123456789012345
+
+# ───────────────────────────────────────────────────────────────
+# 🚩 Feature Flags (Activer/Désactiver fonctionnalités)
+# ───────────────────────────────────────────────────────────────
+VITE_ENABLE_RENCONTRE=true
+VITE_ENABLE_FRIPERIE=true
+VITE_ENABLE_MARKETPLACE=true
+VITE_ENABLE_BLOG=true
+VITE_ENABLE_PODCAST=true
+VITE_ENABLE_HOROSCOPE=true
+VITE_ENABLE_LUNETTES=true
+VITE_ENABLE_PWA=false
+
+# ───────────────────────────────────────────────────────────────
+# 🔧 Development Only
+# ───────────────────────────────────────────────────────────────
+VITE_MOCK_API=false
+VITE_DISABLE_AUTH=false
+VITE_SHOW_DEV_TOOLS=true
+
+# ───────────────────────────────────────────────────────────────
+# 🌐 Social Media (Optionnel)
+# ───────────────────────────────────────────────────────────────
+# VITE_WHATSAPP_NUMBER=+221771234567
+# VITE_WHATSAPP_TOKEN=your-whatsapp-business-token
+# VITE_INSTAGRAM_ACCESS_TOKEN=your-instagram-token
+# VITE_INSTAGRAM_BUSINESS_ACCOUNT_ID=123456789
+
+# ───────────────────────────────────────────────────────────────
+# ⚡ Performance & Optimization
+# ───────────────────────────────────────────────────────────────
+VITE_CACHE_DURATION=300
+VITE_IMAGE_QUALITY=75
+VITE_IMAGE_MAX_WIDTH=1920
+
+# ═══════════════════════════════════════════════════════════════
+# 📝 GUIDE DE CONFIGURATION RAPIDE
+# ═══════════════════════════════════════════════════════════════
+
+# ÉTAPE 1: SUPABASE (15 minutes) 🔴 REQUIS
+# ─────────────────────────────────────────
+# 1. https://supabase.com → Sign Up → New Project
+# 2. Nom: ippoo-fashion-dev
+# 3. Région: Frankfurt (ou plus proche)
+# 4. Attendre 2 minutes (création DB)
+# 5. Settings > API → Copier URL + anon key
+# 6. SQL Editor → Exécuter migrations (database/migrations/*.sql)
+#
+# ✅ Test rapide:
+#    - Ouvrir console navigateur
+#    - Vérifier connexion Supabase
+#    - Voir tables créées
+
+# ÉTAPE 2: FEDAPAY (10 minutes) 🟠 IMPORTANT
+# ──────────────────────────────────────────
+# 1. https://fedapay.com → Créer compte
+# 2. Dashboard > Développeurs > Clés API
+# 3. Mode: SANDBOX (gratuit pour tests)
+# 4. Copier Public Key + Secret Key
+# 5. Tester avec numéros test (+22997000001)
+#
+# ✅ Test rapide:
+#    - Créer transaction test
+#    - Utiliser numéro +22997000001
+#    - Vérifier callback reçu
+
+# ÉTAPE 3: SENDGRID (20 minutes) 🟠 IMPORTANT
+# ───────────────────────────────────────────
+# 1. https://sendgrid.com → Sign Up (Free: 100 emails/jour)
+# 2. Settings > Sender Authentication > Verify Single Sender
+#    Email: noreply@ippoo.fashion (ou votre email)
+# 3. Settings > API Keys → Create API Key (Full Access)
+# 4. ⚠️ COPIER IMMÉDIATEMENT (format: SG.xxx.xxx)
+# 5. Email API > Dynamic Templates → Créer 5 templates:
+#    - Order Confirmation
+#    - Shipping Confirmation
+#    - Password Reset
+#    - Welcome
+#    - Order Status
+# 6. Copier Template IDs (format: d-xxxxx)
+#
+# ✅ Test rapide:
+#    - Envoyer email test avec curl
+#    - Vérifier réception
+
+# ÉTAPE 4: TWILIO (15 minutes) 🟡 OPTIONNEL
+# ─────────────────────────────────────────
+# 1. https://www.twilio.com/try-twilio → Sign Up (crédit gratuit)
+# 2. Console → Copier Account SID + Auth Token
+# 3. Phone Numbers → Verified Caller IDs
+#    Ajouter votre numéro pour tests
+# 4. Utiliser +15005550006 comme FROM (numéro test)
+#
+# ✅ Test rapide:
+#    - Envoyer SMS test
+#    - Vérifier réception
+
+# ÉTAPE 5: CLOUDINARY (10 minutes) 🟠 IMPORTANT
+# ─────────────────────────────────────────────
+# 1. https://cloudinary.com → Sign Up (Free: 25 crédits/mois)
+# 2. Dashboard → Copier Cloud name + API Key + API Secret
+# 3. Settings > Upload > Upload Presets → Add upload preset
+#    ⚠️ IMPORTANT:
+#    - Name: ippoo_dev_unsigned
+#    - Signing Mode: UNSIGNED (crucial!)
+#    - Folder: ippoo/products
+#    - Save
+# 4. Copier preset name
+#
+# ✅ Test rapide:
+#    - Upload image test
+#    - Vérifier URL retournée
+
+# ÉTAPE 6: DÉMARRER L'APPLICATION
+# ───────────────────────────────
+# pnpm install
+# pnpm dev
+# → http://localhost:5173
+
+# ═══════════════════════════════════════════════════════════════
+# 🆘 AIDE & SUPPORT
+# ═══════════════════════════════════════════════════════════════
+
+# 📚 Documentation complète: SERVICES_CONFIG.md
+# 🔧 Migrations DB: database/README.md
+# ✅ Tests: TEST_RESULTS.md
+# 🚀 Déploiement: DEPLOYMENT_READY.md
+
+# 💬 Support:
+# - Supabase: https://discord.supabase.com
+# - FedaPay: contact@fedapay.com
+# - SendGrid: https://support.sendgrid.com
+# - Twilio: https://support.twilio.com
+# - Cloudinary: support@cloudinary.com
+
+# ═══════════════════════════════════════════════════════════════
+# ⚠️ RAPPEL IMPORTANT
+# ═══════════════════════════════════════════════════════════════
+#
+# ❌ NE PAS créer de fichier nommé ".env" sur Figma Make
+# ❌ Figma supprime automatiquement ces fichiers
+#
+# ✅ Utiliser ce fichier ENVIRONNEMENT_DE_DEV.txt comme référence
+# ✅ Ou renommer en: config.local.txt, env.dev.txt, etc.
+#
+# ═══════════════════════════════════════════════════════════════
+
+# Dernière mise à jour: 30 Mai 2026
+# Version: 1.0
+# Status: ✅ READY FOR CONFIGURATION

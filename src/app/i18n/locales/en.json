@@ -1,0 +1,71 @@
+{
+  "nav": {
+    "home": "Home",
+    "marketplace": "Marketplace",
+    "friperie": "Thrift",
+    "boutiques": "Shops",
+    "promotions": "Deals",
+    "blog": "Blog",
+    "account": "My account",
+    "cart": "Cart",
+    "login": "Sign in",
+    "register": "Sign up",
+    "logout": "Sign out"
+  },
+  "common": {
+    "loading": "Loading...",
+    "search": "Search",
+    "add_to_cart": "Add to cart",
+    "buy_now": "Buy now",
+    "view_details": "View details",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "yes": "Yes",
+    "no": "No",
+    "from": "From",
+    "currency": "FCFA"
+  },
+  "auth": {
+    "email": "Email address",
+    "password": "Password",
+    "confirm_password": "Confirm password",
+    "full_name": "Full name",
+    "phone": "Phone",
+    "remember_me": "Remember me",
+    "forgot_password": "Forgot password?",
+    "no_account": "Don't have an account?",
+    "have_account": "Already have an account?",
+    "sign_in": "Sign in",
+    "sign_up": "Sign up",
+    "or_continue_with": "Or continue with",
+    "accept_terms": "I accept the terms of service"
+  },
+  "cart": {
+    "title": "Cart",
+    "empty": "Your cart is empty",
+    "total": "Total",
+    "checkout": "Checkout",
+    "clear": "Clear cart",
+    "remove": "Remove",
+    "quantity": "Quantity",
+    "items_count_one": "{{count}} item",
+    "items_count_other": "{{count}} items"
+  },
+  "errors": {
+    "generic": "An error occurred",
+    "network": "Connection issue",
+    "not_found": "Page not found",
+    "try_again": "Try again"
+  },
+  "validation": {
+    "required": "Field required",
+    "email_invalid": "Invalid email",
+    "password_short": "Password: 8 characters minimum",
+    "passwords_mismatch": "Passwords don't match"
+  }
+}

@@ -1,0 +1,65 @@
+/* Animations de performance pour IPPOO FASHION */
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes pageLoadProgress {
+  0% {
+    transform: translateX(-100%);
+  }
+  50% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Optimisation du rendu */
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Améliore les performances de scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Optimise le rendu des images */
+img {
+  content-visibility: auto;
+}
+
+/* Améliore les performances des transitions */
+.transition-gpu {
+  transform: translateZ(0);
+  will-change: transform;
+}
+
+.blur-sm {
+  filter: blur(4px);
+}

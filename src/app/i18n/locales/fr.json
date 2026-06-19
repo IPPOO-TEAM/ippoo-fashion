@@ -1,0 +1,71 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "marketplace": "Marketplace",
+    "friperie": "Friperie",
+    "boutiques": "Boutiques",
+    "promotions": "Promotions",
+    "blog": "Blog",
+    "account": "Mon compte",
+    "cart": "Panier",
+    "login": "Connexion",
+    "register": "Inscription",
+    "logout": "Déconnexion"
+  },
+  "common": {
+    "loading": "Chargement...",
+    "search": "Rechercher",
+    "add_to_cart": "Ajouter au panier",
+    "buy_now": "Acheter maintenant",
+    "view_details": "Voir les détails",
+    "back": "Retour",
+    "next": "Suivant",
+    "previous": "Précédent",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "yes": "Oui",
+    "no": "Non",
+    "from": "À partir de",
+    "currency": "FCFA"
+  },
+  "auth": {
+    "email": "Adresse email",
+    "password": "Mot de passe",
+    "confirm_password": "Confirmer le mot de passe",
+    "full_name": "Nom complet",
+    "phone": "Téléphone",
+    "remember_me": "Se souvenir de moi",
+    "forgot_password": "Mot de passe oublié ?",
+    "no_account": "Pas encore de compte ?",
+    "have_account": "Déjà un compte ?",
+    "sign_in": "Se connecter",
+    "sign_up": "S'inscrire",
+    "or_continue_with": "Ou continuer avec",
+    "accept_terms": "J'accepte les conditions d'utilisation"
+  },
+  "cart": {
+    "title": "Panier",
+    "empty": "Votre panier est vide",
+    "total": "Total",
+    "checkout": "Commander",
+    "clear": "Vider le panier",
+    "remove": "Retirer",
+    "quantity": "Quantité",
+    "items_count_one": "{{count}} article",
+    "items_count_other": "{{count}} articles"
+  },
+  "errors": {
+    "generic": "Une erreur est survenue",
+    "network": "Problème de connexion",
+    "not_found": "Page introuvable",
+    "try_again": "Réessayer"
+  },
+  "validation": {
+    "required": "Champ requis",
+    "email_invalid": "Email invalide",
+    "password_short": "Mot de passe : 8 caractères minimum",
+    "passwords_mismatch": "Les mots de passe ne correspondent pas"
+  }
+}
