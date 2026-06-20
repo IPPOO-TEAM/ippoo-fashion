@@ -17,13 +17,13 @@ const plans = [
       "Recherche simple",
       "Messagerie de base",
       "1 Super Like par semaine",
-      "Acc&egrave;s aux &eacute;v&eacute;nements publics",
+      "Accès aux événements publics",
     ],
     disabledFeatures: [
-      "Likes illimit&eacute;s",
-      "Voir qui vous a lik&eacute;",
+      "Likes illimités",
+      "Voir qui vous a liké",
       "Mode incognito",
-      "Appels vid&eacute;o",
+      "Appels vidéo",
     ],
   },
   {
@@ -33,14 +33,14 @@ const plans = [
     color: accent,
     popular: true,
     features: [
-      "Likes illimit&eacute;s",
-      "Voir qui vous a lik&eacute;",
+      "Likes illimités",
+      "Voir qui vous a liké",
       "5 Super Likes par jour",
-      "Recherche avanc&eacute;e",
-      "Messagerie illimit&eacute;e",
+      "Recherche avancée",
+      "Messagerie illimitée",
       "1 Boost par mois",
-      "Priorit&eacute; dans les r&eacute;sultats",
-      "Appels vid&eacute;o",
+      "Priorité dans les résultats",
+      "Appels vidéo",
     ],
     disabledFeatures: [
       "Mode incognito",
@@ -55,27 +55,27 @@ const plans = [
     popular: false,
     features: [
       "Tout Premium inclus",
-      "Super Likes illimit&eacute;s",
+      "Super Likes illimités",
       "Mode incognito",
       "5 Boosts par mois",
-      "Coaching VIP personnalis&eacute;",
-      "&Eacute;v&eacute;nements exclusifs VIP",
+      "Coaching VIP personnalisé",
+      "Événements exclusifs VIP",
       "Badge VIP sur le profil",
       "Support prioritaire 24h/24",
-      "Appels vid&eacute;o HD illimit&eacute;s",
-      "Statistiques avanc&eacute;es",
+      "Appels vidéo HD illimités",
+      "Statistiques avancées",
     ],
     disabledFeatures: [],
   },
 ];
 
 const perks = [
-  { icon: Heart, title: "Likes illimit&eacute;s", desc: "Aimez autant de profils que vous voulez, sans limite quotidienne.", color: accent },
-  { icon: Eye, title: "Voir vos admirateurs", desc: "D&eacute;couvrez qui vous a lik&eacute; avant m&ecirc;me de matcher.", color: gold },
-  { icon: Zap, title: "Boost de visibilit&eacute;", desc: "Votre profil appara&icirc;t en priorit&eacute; pendant 30 minutes.", color: "#3B82F6" },
-  { icon: Shield, title: "Mode incognito", desc: "Naviguez en toute discr&eacute;tion, seuls vos matchs vous voient.", color: "#22C55E" },
-  { icon: Video, title: "Appels vid&eacute;o", desc: "Passez du chat &agrave; la vid&eacute;o pour des &eacute;changes plus intimes.", color: "#7C3AED" },
-  { icon: Sparkles, title: "Coaching VIP", desc: "Un coach d&eacute;di&eacute; pour optimiser votre profil et vos approches.", color: gold },
+  { icon: Heart, title: "Likes illimités", desc: "Aimez autant de profils que vous voulez, sans limite quotidienne.", color: accent },
+  { icon: Eye, title: "Voir vos admirateurs", desc: "Découvrez qui vous a liké avant même de matcher.", color: gold },
+  { icon: Zap, title: "Boost de visibilité", desc: "Votre profil apparaît en priorité pendant 30 minutes.", color: "#3B82F6" },
+  { icon: Shield, title: "Mode incognito", desc: "Naviguez en toute discrétion, seuls vos matchs vous voient.", color: "#22C55E" },
+  { icon: Video, title: "Appels vidéo", desc: "Passez du chat à la vidéo pour des échanges plus intimes.", color: "#7C3AED" },
+  { icon: Sparkles, title: "Coaching VIP", desc: "Un coach dédié pour optimiser votre profil et vos approches.", color: gold },
 ];
 
 export function RencontrePremium() {
@@ -94,7 +94,7 @@ export function RencontrePremium() {
           </button>
           <Crown size={36} color={gold} className="mx-auto mb-3" />
           
-          <p style={{ fontSize: "13px", color: "rgba(255,255,255,0.6)", lineHeight: 1.6 }} dangerouslySetInnerHTML={{ __html: "Acc&eacute;dez &agrave; toutes les fonctionnalit&eacute;s pour maximiser vos chances de rencontre." }} />
+          <p style={{ fontSize: "13px", color: "rgba(255,255,255,0.6)", lineHeight: 1.6 }} dangerouslySetInnerHTML={{ __html: "Accédez à toutes les fonctionnalités pour maximiser vos chances de rencontre." }} />
         </div>
       </div>
       <div className="w-full" style={{ height: "3px", backgroundImage: kenteStripe, backgroundSize: "12px 3px" }} />

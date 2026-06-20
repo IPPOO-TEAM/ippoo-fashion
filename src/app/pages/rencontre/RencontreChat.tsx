@@ -12,7 +12,7 @@ export function RencontreChat() {
   const convo = mockConversations.find(c => c.profileId === profileId);
 
   const [messages, setMessages] = React.useState(convo?.messages || [
-    { from: "them" as const, text: `Salut ! Ravie de te conna&icirc;tre ici.`, time: "10:00" },
+    { from: "them" as const, text: `Salut ! Ravie de te connaître ici.`, time: "10:00" },
   ]);
   const [input, setInput] = React.useState("");
   const messagesEndRef = React.useRef<HTMLDivElement>(null);
@@ -30,10 +30,10 @@ export function RencontreChat() {
     // Simulate reply
     setTimeout(() => {
       const replies = [
-        "C'est vraiment int&eacute;ressant !",
+        "C'est vraiment intéressant !",
         "J'aimerais en savoir plus sur toi.",
         "On a beaucoup de points communs !",
-        "Tu connais le march&eacute; artisanal pr&egrave;s de chez moi ?",
+        "Tu connais le marché artisanal près de chez moi ?",
         "Je suis disponible ce weekend si tu veux.",
       ];
       const reply = replies[Math.floor(Math.random() * replies.length)];

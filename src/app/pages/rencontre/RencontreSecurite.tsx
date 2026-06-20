@@ -5,12 +5,12 @@ import { ArrowLeft, Shield, Lock, Eye, AlertTriangle, BadgeCheck, UserX, Flag, C
 import { accent, gold, kenteStripe } from "./rencontreData";
 
 const engagements = [
-  { icon: BadgeCheck, title: "V&eacute;rification des profils", desc: "Chaque membre peut soumettre une v&eacute;rification d'identit&eacute; pour obtenir un badge de confiance. Les photos sont mod&eacute;r&eacute;es manuellement.", color: "#22C55E" },
-  { icon: Lock, title: "Donn&eacute;es chiffr&eacute;es", desc: "Toutes vos donn&eacute;es personnelles et vos conversations sont chiffr&eacute;es de bout en bout. Aucun acc&egrave;s non autoris&eacute;.", color: "#3B82F6" },
-  { icon: Eye, title: "Mod&eacute;ration 24/7", desc: "Notre &eacute;quipe surveille la plateforme en permanence pour d&eacute;tecter et supprimer les comportements inappropri&eacute;s.", color: "#7C3AED" },
-  { icon: UserX, title: "Blocage & signalement", desc: "Bloquez instantan&eacute;ment tout profil ind&eacute;sirable. Signalez un comportement et notre &eacute;quipe intervient sous 24h.", color: accent },
-  { icon: Key, title: "Double authentification", desc: "Activez la double authentification pour prot&eacute;ger votre compte contre les acc&egrave;s non autoris&eacute;s.", color: gold },
-  { icon: Smartphone, title: "Alertes de connexion", desc: "Recevez une notification imm&eacute;diate en cas de connexion inhabituelle ou suspecte &agrave; votre compte.", color: "#EC4899" },
+  { icon: BadgeCheck, title: "Vérification des profils", desc: "Chaque membre peut soumettre une vérification d'identité pour obtenir un badge de confiance. Les photos sont modérées manuellement.", color: "#22C55E" },
+  { icon: Lock, title: "Données chiffrées", desc: "Toutes vos données personnelles et vos conversations sont chiffrées de bout en bout. Aucun accès non autorisé.", color: "#3B82F6" },
+  { icon: Eye, title: "Modération 24/7", desc: "Notre équipe surveille la plateforme en permanence pour détecter et supprimer les comportements inappropriés.", color: "#7C3AED" },
+  { icon: UserX, title: "Blocage & signalement", desc: "Bloquez instantanément tout profil indésirable. Signalez un comportement et notre équipe intervient sous 24h.", color: accent },
+  { icon: Key, title: "Double authentification", desc: "Activez la double authentification pour protéger votre compte contre les accès non autorisés.", color: gold },
+  { icon: Smartphone, title: "Alertes de connexion", desc: "Recevez une notification immédiate en cas de connexion inhabituelle ou suspecte à votre compte.", color: "#EC4899" },
 ];
 
 const guidelines = [
@@ -18,8 +18,8 @@ const guidelines = [
   "Signalez tout comportement suspect ou irrespecteux",
   "Prenez votre temps avant de partager des informations personnelles",
   "Pour un premier rendez-vous, choisissez un lieu public",
-  "Pr&eacute;venez un proche de vos d&eacute;placements",
-  "Faites confiance &agrave; votre instinct",
+  "Prévenez un proche de vos déplacements",
+  "Faites confiance à votre instinct",
 ];
 
 export function RencontreSecurite() {
@@ -32,8 +32,8 @@ export function RencontreSecurite() {
       <div className="px-4 pt-4 pb-3 flex items-center gap-3">
         <button onClick={() => navigate(-1)}><ArrowLeft size={20} color="#1A1A1A" /></button>
         <div>
-          <h2 style={{ fontSize: "18px", color: "#1A1A1A", fontFamily: "'Playfair Display', serif" }} dangerouslySetInnerHTML={{ __html: "S&eacute;curit&eacute; & Confidentialit&eacute;" }} />
-          <p style={{ fontSize: "10px", color: "#9B9285" }} dangerouslySetInnerHTML={{ __html: "Votre protection, notre priorit&eacute;" }} />
+          <h2 style={{ fontSize: "18px", color: "#1A1A1A", fontFamily: "'Playfair Display', serif" }} dangerouslySetInnerHTML={{ __html: "Sécurité & Confidentialité" }} />
+          <p style={{ fontSize: "10px", color: "#9B9285" }} dangerouslySetInnerHTML={{ __html: "Votre protection, notre priorité" }} />
         </div>
       </div>
 
@@ -43,8 +43,8 @@ export function RencontreSecurite() {
       <div className="px-4 py-5">
         <div className="rounded-2xl p-5 text-center" style={{ backgroundColor: "#22C55E08", border: "1px solid #22C55E15" }}>
           <Shield size={32} color="#22C55E" className="mx-auto mb-2" />
-          <h3 style={{ fontSize: "16px", color: "#1A1A1A", fontFamily: "'Playfair Display', serif", marginBottom: "6px" }} dangerouslySetInnerHTML={{ __html: "Un espace s&ucirc;r et respectueux" }} />
-          <p style={{ fontSize: "11px", color: "#6B6355", lineHeight: 1.6 }} dangerouslySetInnerHTML={{ __html: "IPPOO accorde une grande importance &agrave; la s&eacute;curit&eacute; et &agrave; la mod&eacute;ration. Vous disposez d'outils de signalement, de protection du profil, de gestion de confidentialit&eacute; et de contr&ocirc;le de vos interactions." }} />
+          <h3 style={{ fontSize: "16px", color: "#1A1A1A", fontFamily: "'Playfair Display', serif", marginBottom: "6px" }} dangerouslySetInnerHTML={{ __html: "Un espace sûr et respectueux" }} />
+          <p style={{ fontSize: "11px", color: "#6B6355", lineHeight: 1.6 }} dangerouslySetInnerHTML={{ __html: "IPPOO accorde une grande importance à la sécurité et à la modération. Vous disposez d'outils de signalement, de protection du profil, de gestion de confidentialité et de contrôle de vos interactions." }} />
         </div>
       </div>
 
@@ -69,12 +69,12 @@ export function RencontreSecurite() {
 
       {/* Security settings */}
       <div className="px-4 pb-5">
-        <h3 className="mb-3" style={{ fontSize: "15px", color: "#1A1A1A", fontFamily: "'Playfair Display', serif" }} dangerouslySetInnerHTML={{ __html: "R&eacute;glages de s&eacute;curit&eacute;" }} />
+        <h3 className="mb-3" style={{ fontSize: "15px", color: "#1A1A1A", fontFamily: "'Playfair Display', serif" }} dangerouslySetInnerHTML={{ __html: "Réglages de sécurité" }} />
         <div className="rounded-2xl p-4 space-y-1" style={{ backgroundColor: "#FFF", border: "1px solid #E8E2D8" }}>
           <div className="flex items-center justify-between py-2.5" style={{ borderBottom: "1px solid #F0EBE4" }}>
             <div>
               <span style={{ fontSize: "12px", color: "#1A1A1A", fontWeight: 600 }}>Double authentification</span>
-              <p style={{ fontSize: "9px", color: "#9B9285" }} dangerouslySetInnerHTML={{ __html: "Prot&eacute;gez votre compte avec un code SMS" }} />
+              <p style={{ fontSize: "9px", color: "#9B9285" }} dangerouslySetInnerHTML={{ __html: "Protégez votre compte avec un code SMS" }} />
             </div>
             <button onClick={() => setTwoFA(!twoFA)} className="rounded-full relative" style={{ width: "38px", height: "22px", backgroundColor: twoFA ? "#22C55E" : "#E8E2D8" }}>
               <div className="absolute top-[2px] rounded-full bg-white transition-all" style={{ width: "18px", height: "18px", left: twoFA ? "18px" : "2px" }} />
@@ -93,7 +93,7 @@ export function RencontreSecurite() {
             <span style={{ fontSize: "12px", color: "#1A1A1A", fontWeight: 600 }}>Changer le mot de passe</span>
           </button>
           <button className="w-full py-2.5 text-left">
-            <span style={{ fontSize: "12px", color: "#1A1A1A", fontWeight: 600 }} dangerouslySetInnerHTML={{ __html: "G&eacute;rer les sessions actives" }} />
+            <span style={{ fontSize: "12px", color: "#1A1A1A", fontWeight: 600 }} dangerouslySetInnerHTML={{ __html: "Gérer les sessions actives" }} />
           </button>
         </div>
       </div>
@@ -103,7 +103,7 @@ export function RencontreSecurite() {
         <div className="rounded-2xl p-4" style={{ backgroundColor: `${gold}06`, border: `1px solid ${gold}15` }}>
           <div className="flex items-center gap-2 mb-3">
             <AlertTriangle size={16} color={gold} />
-            <h3 style={{ fontSize: "13px", color: "#1A1A1A", fontWeight: 600 }} dangerouslySetInnerHTML={{ __html: "Conseils de s&eacute;curit&eacute;" }} />
+            <h3 style={{ fontSize: "13px", color: "#1A1A1A", fontWeight: 600 }} dangerouslySetInnerHTML={{ __html: "Conseils de sécurité" }} />
           </div>
           <div className="space-y-2">
             {guidelines.map((g, i) => (
@@ -121,7 +121,7 @@ export function RencontreSecurite() {
         <div className="rounded-2xl overflow-hidden" style={{ backgroundColor: "#FFF", border: "1px solid #E8E2D8" }}>
           <button onClick={() => navigate("/rencontre/aide")} className="w-full flex items-center gap-3 px-4 py-3.5 hover:bg-[#FAF8F5]" style={{ borderBottom: "1px solid #F0EBE4" }}>
             <FileText size={16} color="#3B82F6" />
-            <span className="flex-1 text-left" style={{ fontSize: "13px", color: "#1A1A1A" }} dangerouslySetInnerHTML={{ __html: "Politique de confidentialit&eacute;" }} />
+            <span className="flex-1 text-left" style={{ fontSize: "13px", color: "#1A1A1A" }} dangerouslySetInnerHTML={{ __html: "Politique de confidentialité" }} />
           </button>
           <button className="w-full flex items-center gap-3 px-4 py-3.5 hover:bg-[#FAF8F5]" style={{ borderBottom: "1px solid #F0EBE4" }}>
             <FileText size={16} color="#3B82F6" />

@@ -17,14 +17,14 @@ interface Story {
 }
 
 const mockStories: Story[] = [
-  { id: 1, profileId: 1, image: "https://images.unsplash.com/photo-1759250578864-04ef16185188?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxBZnJpY2FuJTIwd29tYW4lMjBzZWxmaWUlMjBnb2xkZW4lMjBob3VyJTIwdmlicmFudHxlbnwxfHx8fDE3NzQzMTY3NTR8MA&ixlib=rb-4.1.0&q=80&w=1080", caption: "Golden hour &agrave; Bamako &#x2728;", time: "Il y a 2h", views: 87, likes: 34 },
-  { id: 2, profileId: 6, image: "https://images.unsplash.com/photo-1771736822504-1c7130066984?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxCbGFjayUyMG1hbiUyMHVyYmFuJTIwZmFzaGlvbiUyMHN0cmVldCUyMHN0eWxlJTIwY29vbHxlbnwxfHx8fDE3NzQzMTY3NTR8MA&ixlib=rb-4.1.0&q=80&w=1080", caption: "Nouveau look pour la sc&egrave;ne de ce soir &#x1F3B6;", time: "Il y a 4h", views: 56, likes: 21 },
+  { id: 1, profileId: 1, image: "https://images.unsplash.com/photo-1759250578864-04ef16185188?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxBZnJpY2FuJTIwd29tYW4lMjBzZWxmaWUlMjBnb2xkZW4lMjBob3VyJTIwdmlicmFudHxlbnwxfHx8fDE3NzQzMTY3NTR8MA&ixlib=rb-4.1.0&q=80&w=1080", caption: "Golden hour à Bamako &#x2728;", time: "Il y a 2h", views: 87, likes: 34 },
+  { id: 2, profileId: 6, image: "https://images.unsplash.com/photo-1771736822504-1c7130066984?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxCbGFjayUyMG1hbiUyMHVyYmFuJTIwZmFzaGlvbiUyMHN0cmVldCUyMHN0eWxlJTIwY29vbHxlbnwxfHx8fDE3NzQzMTY3NTR8MA&ixlib=rb-4.1.0&q=80&w=1080", caption: "Nouveau look pour la scène de ce soir &#x1F3B6;", time: "Il y a 4h", views: 56, likes: 21 },
   { id: 3, profileId: 3, image: "https://images.unsplash.com/photo-1770393391946-7d9b658deec3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxBZnJpY2FuJTIwd29tYW4lMjBhZnJvJTIwbmF0dXJhbCUyMGJlYXV0eSUyMGdsb3dpbmd8ZW58MXx8fHwxNzc0MzE2MTg5fDA&ixlib=rb-4.1.0&q=80&w=1080", caption: "Mon atelier, mon univers &#x1F3A8;", time: "Il y a 5h", views: 104, likes: 45 },
   { id: 4, profileId: 7, image: "https://images.unsplash.com/photo-1770777352873-d7eac408af7e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxBZnJpY2FuJTIwd29tYW4lMjB0cmFkaXRpb25hbCUyMGpld2VscnklMjByZWdhbCUyMGdvbGRlbnxlbnwxfHx8fDE3NzQzMTYxOTF8MA&ixlib=rb-4.1.0&q=80&w=1080", caption: "Weekend au village, retour aux sources &#x1F33F;", time: "Il y a 8h", views: 72, likes: 28 },
-  { id: 5, profileId: 4, image: "https://images.unsplash.com/photo-1772521234624-f8d395ad1297?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxCbGFjayUyMG1hbiUyMGNhc3VhbCUyMHNtaWxlJTIwaGFuZHNvbWUlMjBvdXRkb29yfGVufDF8fHx8MTc3NDMxNjE4OXww&ixlib=rb-4.1.0&q=80&w=1080", caption: "Apr&egrave;s le sport, on se repose &#x1F4AA;", time: "Il y a 10h", views: 43, likes: 17 },
-  { id: 6, profileId: 5, image: "https://images.unsplash.com/photo-1563378815260-6e67a0c7d5db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxCbGFjayUyMHdvbWFuJTIwYWNjZXNzb3JpZXMlMjBjb2xvcmZ1bCUyMG1hcmtldCUyMEFmcmljYXxlbnwxfHx8fDE3NzQzMTY3NTV8MA&ixlib=rb-4.1.0&q=80&w=1080", caption: "Shopping au march&eacute; HKB &#x1F6CD;&#xFE0F;", time: "Il y a 12h", views: 91, likes: 39 },
-  { id: 7, profileId: 2, image: "https://images.unsplash.com/photo-1754485115876-9221149ccc19?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxCbGFjayUyMG1hbiUyMHN1aXQlMjBjb25maWRlbnQlMjBmYXNoaW9uJTIwcG9ydHJhaXR8ZW58MXx8fHwxNzc0MzE2MTg4fDA&ixlib=rb-4.1.0&q=80&w=1080", caption: "Pr&ecirc;t pour la conf&eacute;rence &#x1F4BC;", time: "Il y a 14h", views: 65, likes: 22 },
-  { id: 8, profileId: 9, image: "https://images.unsplash.com/photo-1625761595359-fc2fad031dc2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxCbGFjayUyMHdvbWFuJTIwbmF0dXJhbCUyMGhhaXIlMjBwaG9uZSUyMHNtaWxpbmd8ZW58MXx8fHwxNzc0MzE2MTkxfDA&ixlib=rb-4.1.0&q=80&w=1080", caption: "Appel vid&eacute;o avec ma meilleure amie &#x1F4F1;", time: "Il y a 18h", views: 38, likes: 14 },
+  { id: 5, profileId: 4, image: "https://images.unsplash.com/photo-1772521234624-f8d395ad1297?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxCbGFjayUyMG1hbiUyMGNhc3VhbCUyMHNtaWxlJTIwaGFuZHNvbWUlMjBvdXRkb29yfGVufDF8fHx8MTc3NDMxNjE4OXww&ixlib=rb-4.1.0&q=80&w=1080", caption: "Après le sport, on se repose &#x1F4AA;", time: "Il y a 10h", views: 43, likes: 17 },
+  { id: 6, profileId: 5, image: "https://images.unsplash.com/photo-1563378815260-6e67a0c7d5db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxCbGFjayUyMHdvbWFuJTIwYWNjZXNzb3JpZXMlMjBjb2xvcmZ1bCUyMG1hcmtldCUyMEFmcmljYXxlbnwxfHx8fDE3NzQzMTY3NTV8MA&ixlib=rb-4.1.0&q=80&w=1080", caption: "Shopping au marché HKB &#x1F6CD;&#xFE0F;", time: "Il y a 12h", views: 91, likes: 39 },
+  { id: 7, profileId: 2, image: "https://images.unsplash.com/photo-1754485115876-9221149ccc19?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxCbGFjayUyMG1hbiUyMHN1aXQlMjBjb25maWRlbnQlMjBmYXNoaW9uJTIwcG9ydHJhaXR8ZW58MXx8fHwxNzc0MzE2MTg4fDA&ixlib=rb-4.1.0&q=80&w=1080", caption: "Prêt pour la conférence &#x1F4BC;", time: "Il y a 14h", views: 65, likes: 22 },
+  { id: 8, profileId: 9, image: "https://images.unsplash.com/photo-1625761595359-fc2fad031dc2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxCbGFjayUyMHdvbWFuJTIwbmF0dXJhbCUyMGhhaXIlMjBwaG9uZSUyMHNtaWxpbmd8ZW58MXx8fHwxNzc0MzE2MTkxfDA&ixlib=rb-4.1.0&q=80&w=1080", caption: "Appel vidéo avec ma meilleure amie &#x1F4F1;", time: "Il y a 18h", views: 38, likes: 14 },
 ];
 
 export function RencontreStories() {
@@ -208,7 +208,7 @@ export function RencontreStories() {
       </div>
 
       {/* Stories feed (card view) */}
-      <h3 className="mb-3" style={{ fontSize: "15px", color: "#1A1A1A" }} dangerouslySetInnerHTML={{ __html: "Stories r&eacute;centes" }} />
+      <h3 className="mb-3" style={{ fontSize: "15px", color: "#1A1A1A" }} dangerouslySetInnerHTML={{ __html: "Stories récentes" }} />
       <div className="grid grid-cols-2 gap-3">
         {mockStories.map((story, i) => {
           const profile = mockProfiles.find(p => p.id === story.profileId);
@@ -265,7 +265,7 @@ export function RencontreStories() {
         <h4 style={{ fontSize: "14px", color: "#1A1A1A", marginBottom: "4px" }} dangerouslySetInnerHTML={{ __html: "Partagez votre moment" }} />
         <p style={{ fontSize: "11px", color: "#9B9285", lineHeight: 1.5 }} dangerouslySetInnerHTML={{ __html: "Publiez une story pour partager votre quotidien avec vos matchs et admirateurs. Visible pendant 24h." }} />
         <button className="rounded-full px-6 py-2.5 mt-3 text-white" style={{ backgroundColor: accent, fontSize: "12px", fontWeight: 700 }}>
-          <span dangerouslySetInnerHTML={{ __html: "Cr&eacute;er une story" }} />
+          <span dangerouslySetInnerHTML={{ __html: "Créer une story" }} />
         </button>
       </div>
     </div>

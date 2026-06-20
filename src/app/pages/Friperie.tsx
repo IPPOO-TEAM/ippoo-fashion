@@ -390,7 +390,7 @@ export function Friperie() {
                 className="text-white/50 uppercase tracking-[0.15em]"
                 style={{ fontSize: "9px", fontWeight: 700 }}
               >
-                <strong className="text-white" style={{ fontWeight: 700 }}>9</strong> catégories &bull; <strong className="text-white" style={{ fontWeight: 700 }}>400+</strong> pièces
+                <strong className="text-white" style={{ fontWeight: 700 }}>9</strong> catégories • <strong className="text-white" style={{ fontWeight: 700 }}>400+</strong> pièces
               </span>
             </div>
 
@@ -454,10 +454,10 @@ export function Friperie() {
               {isLoadingProducts ? "Chargement..." : isFiltering ? "Filtrage..." : `${allFriperieProducts.length} articles disponibles`}
             </span>
             <h2 className="m-0 mb-3" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(22px, 3vw, 32px)", color: "#1A1A1A", fontWeight: 700 }}>
-              Explorer les cat&eacute;gories
+              Explorer les catégories
             </h2>
             <p className="text-[#6B6355] m-0 max-w-md mx-auto" style={{ fontSize: "13px", lineHeight: 1.7 }}>
-              Choisissez une cat&eacute;gorie pour d&eacute;couvrir tous les articles disponibles en seconde main.
+              Choisissez une catégorie pour découvrir tous les articles disponibles en seconde main.
             </p>
           </div>
 
@@ -1437,47 +1437,47 @@ export function Friperie() {
       <EditorialSection
         accentColor="#F97316"
         tag="Friperie, vintage et transmission"
-        title="Le v&ecirc;tement comme"
+        title="Le vêtement comme"
         titleAccent="archive populaire"
         heroImage="https://images.unsplash.com/photo-1578583938321-efff7f124123?w=400&q=80"
-        heroImageAlt="Portants de v&ecirc;tements vintage"
-        subtitle="La friperie n'est pas seulement un march&eacute; du pass&eacute; : elle est une biblioth&egrave;que de tissus, un mus&eacute;e vivant du quotidien."
-        topics={["Friperie", "Vintage", "Seconde main", "Classement des v&ecirc;tements", "V&ecirc;tement comme archive", "La fripe comme m&eacute;moire"]}
+        heroImageAlt="Portants de vêtements vintage"
+        subtitle="La friperie n'est pas seulement un marché du passé : elle est une bibliothèque de tissus, un musée vivant du quotidien."
+        topics={["Friperie", "Vintage", "Seconde main", "Classement des vêtements", "Vêtement comme archive", "La fripe comme mémoire"]}
         blocks={[
           {
             type: "image-text",
             image: "https://images.unsplash.com/photo-1681545303529-b6beb2e19f02?w=400&q=80",
             imageAlt: "Textiles et savoir-faire",
-            text: "C'est pour cela qu'un classement des v&ecirc;tements, m&ecirc;me dans un espace contemporain comme celui de la friperie, du vintage, de la seconde main ou de la revente par cat&eacute;gories, ne devrait pas seulement ob&eacute;ir &agrave; une logique marchande ou d&eacute;corative. Il pourrait aussi raconter une histoire. Chaque pi&egrave;ce qui entre dans un march&eacute; de fripe arrive avec un pass&eacute;, un voyage, une provenance.",
+            text: "C'est pour cela qu'un classement des vêtements, même dans un espace contemporain comme celui de la friperie, du vintage, de la seconde main ou de la revente par catégories, ne devrait pas seulement obéir à une logique marchande ou décorative. Il pourrait aussi raconter une histoire. Chaque pièce qui entre dans un marché de fripe arrive avec un passé, un voyage, une provenance.",
           },
           {
             type: "quote",
-            quote: "La fripe n'est pas seulement un march&eacute; du pass&eacute; ; elle est parfois une biblioth&egrave;que de tissus, une archive populaire, un mus&eacute;e vivant du quotidien. Elle fait circuler des h&eacute;ritages sans toujours les nommer. Chaque portant est une &eacute;tag&egrave;re de m&eacute;moire.",
-            quoteAuthor: "IPPOO &Eacute;ditorial",
+            quote: "La fripe n'est pas seulement un marché du passé ; elle est parfois une bibliothèque de tissus, une archive populaire, un musée vivant du quotidien. Elle fait circuler des héritages sans toujours les nommer. Chaque portant est une étagère de mémoire.",
+            quoteAuthor: "IPPOO Éditorial",
           },
           {
             type: "full-image",
             image: "https://images.unsplash.com/photo-1776153380872-108ba14dc63d?w=400&q=80",
-            imageAlt: "March&eacute; de textiles",
-            text: "Sur les march&eacute;s de Cotonou, de Nairobi ou de Dakar, les ballots de fripe trouvent une seconde vie, r&eacute;interpr&eacute;t&eacute;s par le go&ucirc;t local.",
+            imageAlt: "Marché de textiles",
+            text: "Sur les marchés de Cotonou, de Nairobi ou de Dakar, les ballots de fripe trouvent une seconde vie, réinterprétés par le goût local.",
           },
           {
             type: "text-image",
             image: "https://images.unsplash.com/photo-1680713660046-67b7350ed679?w=400&q=80",
             imageAlt: "Transmission culturelle",
-            text: "Redonner du sens &agrave; ces objets permet de faire comprendre que le v&ecirc;tement est aussi un instrument de transmission, un support de lecture du monde, un t&eacute;moin de ce que les soci&eacute;t&eacute;s ont v&eacute;cu, souffert, c&eacute;l&eacute;br&eacute; ou transform&eacute;. La friperie, quand elle est pens&eacute;e avec conscience, devient un acte de respect envers le v&ecirc;tement et envers ceux qui l'ont port&eacute; avant nous.",
+            text: "Redonner du sens à ces objets permet de faire comprendre que le vêtement est aussi un instrument de transmission, un support de lecture du monde, un témoin de ce que les sociétés ont vécu, souffert, célébré ou transformé. La friperie, quand elle est pensée avec conscience, devient un acte de respect envers le vêtement et envers ceux qui l'ont porté avant nous.",
           },
           {
             type: "image-text",
             image: "https://images.unsplash.com/photo-1746190362005-ee40a3bd67d1?w=400&q=80",
             imageAlt: "Artisanat textile",
-            text: "En Afrique, la fripe cohabite avec une tradition textile vivante et vibrante. Les tailleurs des march&eacute;s transforment les pi&egrave;ces de seconde main en cr&eacute;ations uniques, ajoutent du wax &agrave; un jean, retaillent une veste europ&eacute;enne pour en faire une pi&egrave;ce hybride et audacieuse. C'est dans cette alchimie que na&icirc;t le style africain contemporain.",
+            text: "En Afrique, la fripe cohabite avec une tradition textile vivante et vibrante. Les tailleurs des marchés transforment les pièces de seconde main en créations uniques, ajoutent du wax à un jean, retaillent une veste européenne pour en faire une pièce hybride et audacieuse. C'est dans cette alchimie que naît le style africain contemporain.",
           },
         ]}
       />
 
       <StripCTA
-        text="Friperie haut de gamme &mdash; pi&egrave;ces vintage certifi&eacute;es et s&eacute;lectionn&eacute;es"
+        text="Friperie haut de gamme - pièces vintage certifiées et sélectionnées"
         buttonText="Voir la friperie premium"
         buttonLink="/friperie-haut-de-gamme"
         variant="accent"
@@ -1485,11 +1485,11 @@ export function Friperie() {
 
       <BannerCTA
         variant="dark"
-        title="Vendez vos v&ecirc;tements sur IPPOO"
-        subtitle="Donnez une seconde vie &agrave; vos pi&egrave;ces. D&eacute;posez vos articles en quelques clics et touchez des milliers d'acheteuses."
-        buttonText="D&eacute;poser un article"
+        title="Vendez vos vêtements sur IPPOO"
+        subtitle="Donnez une seconde vie à vos pièces. Déposez vos articles en quelques clics et touchez des milliers d'acheteuses."
+        buttonText="Déposer un article"
         buttonLink="/espace-vendeur"
-        secondaryText="Comment &ccedil;a marche ?"
+        secondaryText="Comment ça marche ?"
         secondaryLink="/reprise-seconde-vie"
       />
     </div>

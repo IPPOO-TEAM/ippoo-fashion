@@ -1,6 +1,7 @@
 import React from "react";
-import { useParams, Link } from "react-router";
+import { useParams, Link, useNavigate } from "react-router";
 import { motion } from "../utils/motion-shim";
+import { useCart, toCartProduct } from "../components/CartContext";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 import {
   ArrowLeft, Star, Heart, ShoppingBag, Check, ChevronRight,
@@ -12,6 +13,8 @@ function formatFCFA(n: number) { return n.toLocaleString("fr-FR") + " FCFA"; }
 
 export function ShopProductDetail() {
   const { shopSlug, id } = useParams<{ shopSlug: string; id: string }>();
+  const navigate = useNavigate();
+  const { addItem } = useCart();
   const product = React.useMemo(() => id ? findProductById(Number(id)) : undefined, [id]);
   const config = React.useMemo(() => product ? getShopConfig(product.shopSlug) : (shopSlug ? getShopConfig(shopSlug) : undefined), [product, shopSlug]);
 
@@ -19,6 +22,7 @@ export function ShopProductDetail() {
   const [selectedColor, setSelectedColor] = React.useState(0);
   const [selectedSize, setSelectedSize] = React.useState(0);
   const [liked, setLiked] = React.useState(false);
+  const [addedToCart, setAddedToCart] = React.useState(false);
   const [qty, setQty] = React.useState(1);
 
   const related = React.useMemo(() => {
@@ -33,13 +37,43 @@ export function ShopProductDetail() {
       <div className="max-w-[1400px] mx-auto px-4 py-20 text-center">
         <Package size={48} className="text-[#E8DCCB] mx-auto mb-4" />
         <h1 className="m-0 mb-3" style={{ fontFamily: "'Playfair Display', serif", fontSize: "28px", color: "#1A1A1A" }}>Produit introuvable</h1>
-        <Link to="/" className="text-[#C9A84C]">Retour &agrave; l'accueil</Link>
+        <Link to="/" className="text-[#C9A84C]">Retour à l'accueil</Link>
       </div>
     );
   }
 
   const accent = config?.accentColor || "#C9A84C";
   const backUrl = config?.backUrl || "/";
+
+  const handleAddToCart = () => {
+    addItem({
+      product: toCartProduct({
+        id: product.id,
+        name: product.name,
+        price: product.price,
+        image: product.image,
+        brand: config?.shopLabel || product.shopSlug,
+      }),
+      quantity: qty,
+      selectedSize: product.sizes?.[selectedSize] ?? "",
+      selectedColor: product.colors?.[selectedColor]?.name ?? "",
+      isBulkOrder: false,
+    });
+    setAddedToCart(true);
+    setTimeout(() => setAddedToCart(false), 2000);
+  };
+
+  const handleBuyNow = () => {
+    navigate("/checkout", {
+      state: {
+        productName: product.name,
+        productImage: product.image,
+        productPrice: product.price,
+        productBrand: config?.shopLabel || product.shopSlug,
+        qty,
+      },
+    });
+  };
 
   return (
     <div>
@@ -89,7 +123,7 @@ export function ShopProductDetail() {
             <div>
               <div className="flex items-center gap-2 mb-2">
                 <span className="uppercase tracking-[0.12em]" style={{ fontSize: "10px", fontWeight: 700, color: accent }}>{product.brand}</span>
-                <span className="text-[#6B6355]" style={{ fontSize: "10px" }}>&bull;</span>
+                <span className="text-[#6B6355]" style={{ fontSize: "10px" }}>•</span>
                 <span className="text-[#6B6355] uppercase tracking-[0.1em]" style={{ fontSize: "10px" }}>{product.subcategory}</span>
               </div>
 
@@ -161,11 +195,17 @@ export function ShopProductDetail() {
                   <span className="w-10 h-10 flex items-center justify-center text-[#1A1A1A] border-x border-black/10" style={{ fontSize: "13px", fontWeight: 700 }}>{qty}</span>
                   <button onClick={() => setQty(qty + 1)} className="w-10 h-10 flex items-center justify-center text-[#6B6355] hover:bg-[#FAF8F5]" style={{ fontSize: "16px" }}>+</button>
                 </div>
-                <Link to="/checkout" className="flex-1 flex items-center justify-center gap-2 text-white py-3 hover:opacity-90 transition-opacity uppercase tracking-[0.12em]"
-                  style={{ fontSize: "12px", fontWeight: 700, backgroundColor: accent }}>
-                  <ShoppingBag size={16} /> Ajouter au panier
-                </Link>
+                <button onClick={handleAddToCart} className="flex-1 flex items-center justify-center gap-2 text-white py-3 hover:opacity-90 transition-opacity uppercase tracking-[0.12em]"
+                  style={{ fontSize: "12px", fontWeight: 700, backgroundColor: addedToCart ? "#10B981" : accent }}>
+                  {addedToCart ? <><Check size={16} /> Ajouté au panier</> : <><ShoppingBag size={16} /> Ajouter au panier</>}
+                </button>
               </div>
+
+              {/* Buy now */}
+              <button onClick={handleBuyNow} className="w-full mb-6 border border-[#1A1A1A] text-[#1A1A1A] py-3 hover:bg-[#1A1A1A] hover:text-white transition-colors uppercase tracking-[0.12em]"
+                style={{ fontSize: "12px", fontWeight: 700 }}>
+                Acheter maintenant
+              </button>
 
               {/* Guarantees */}
               <div className="space-y-2">
@@ -186,7 +226,7 @@ export function ShopProductDetail() {
       {/* Details */}
       <section className="bg-[#FAF8F5] border-t border-black/5">
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-10 lg:py-14">
-          <h2 className="m-0 mb-6" style={{ fontFamily: "'Playfair Display', serif", fontSize: "20px", color: "#1A1A1A" }}>Caract&eacute;ristiques</h2>
+          <h2 className="m-0 mb-6" style={{ fontFamily: "'Playfair Display', serif", fontSize: "20px", color: "#1A1A1A" }}>Caractéristiques</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
             {product.details.map((d, i) => {
               const parts = d.split(" : ");

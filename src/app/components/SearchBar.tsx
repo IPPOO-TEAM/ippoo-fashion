@@ -212,7 +212,7 @@ export function SearchBar({ isOpen, onClose }: SearchBarProps) {
                 <div className="text-center py-8">
                   <Search size={40} className="text-[#6B6355]/30 mx-auto mb-3" />
                   <p className="text-[#6B6355] m-0" style={{ fontSize: "14px" }}>
-                    Aucun résultat pour &ldquo;{query}&rdquo;
+                    Aucun résultat pour “{query}”
                   </p>
                   <p className="text-[#6B6355]/70 m-0 mt-1" style={{ fontSize: "12px" }}>
                     Essayez avec d'autres mots-clés

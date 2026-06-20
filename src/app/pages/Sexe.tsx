@@ -327,7 +327,7 @@ export function Sexe() {
                 animate={{ opacity: 1, y: 0 }}
                 className="fixed inset-4 sm:inset-8 lg:inset-x-[15%] lg:inset-y-[8%] z-[90] bg-white overflow-y-auto shadow-2xl"
               >
-                <button onClick={() => setSelectedProduct(null)} className="absolute top-4 right-4 z-10 w-8 h-8 flex items-center justify-center bg-black/5 hover:bg-black/10 transition-colors" style={{ fontSize: "18px" }}>&times;</button>
+                <button onClick={() => setSelectedProduct(null)} className="absolute top-4 right-4 z-10 w-8 h-8 flex items-center justify-center bg-black/5 hover:bg-black/10 transition-colors" style={{ fontSize: "18px" }}>×</button>
                 <div className="grid grid-cols-1 lg:grid-cols-2 min-h-full">
                   <div className="relative" style={{ minHeight: "280px" }}>
                     <ImageWithFallback src={selectedProduct.image} alt={selectedProduct.name} className="w-full h-full object-cover absolute inset-0" />
@@ -422,7 +422,7 @@ export function Sexe() {
             ))}
           </div>
 
-          {/* Id&eacute;es de rendez-vous */}
+          {/* Idées de rendez-vous */}
           <div className="bg-[#1A1A1A] p-8 lg:p-12">
             <div className="flex items-center gap-3 mb-6">
               <Flower2 size={20} className="text-[#D4568A]" />
@@ -463,7 +463,7 @@ export function Sexe() {
                 </p>
                 <div className="flex flex-wrap gap-3">
                   <span className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-[#0066FF]/8 text-[#0066FF]" style={{ fontSize: "11px", fontWeight: 700 }}>
-                    <MessageCircle size={12} /> Ligne d'&eacute;coute 24h/24
+                    <MessageCircle size={12} /> Ligne d'écoute 24h/24
                   </span>
                   <span className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-[#10B981]/8 text-[#10B981]" style={{ fontSize: "11px", fontWeight: 700 }}>
                     <Users size={12} /> Associations partenaires

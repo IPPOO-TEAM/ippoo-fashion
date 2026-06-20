@@ -34,8 +34,8 @@ export function AdminMediaLibrary() {
     <div className="space-y-6">
       <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-3">
         <div>
-          <h1 className="text-[#1A1A1A] m-0">M&eacute;dias</h1>
-          <p className="text-[#6B6355] m-0 text-sm">{assets.length} fichier(s) dans la biblioth&egrave;que</p>
+          <h1 className="text-[#1A1A1A] m-0">Médias</h1>
+          <p className="text-[#6B6355] m-0 text-sm">{assets.length} fichier(s) dans la bibliothèque</p>
         </div>
         <div className="flex gap-2">
           <button
@@ -54,7 +54,7 @@ export function AdminMediaLibrary() {
           />
           <button
             onClick={() => {
-              if (window.confirm("Supprimer tous les m&eacute;dias ?")) clear();
+              if (window.confirm("Supprimer tous les médias ?")) clear();
             }}
             className="px-4 py-2 bg-white border border-[#EF4444] text-[#EF4444] rounded-lg text-sm font-semibold hover:bg-[#FEE2E2]"
           >
@@ -100,7 +100,7 @@ export function AdminMediaLibrary() {
       {filtered.length === 0 ? (
         <div className="bg-white border border-black/8 rounded-lg p-12 text-center">
           <Upload size={32} className="mx-auto text-[#6B6355] mb-3" />
-          <p className="text-sm text-[#6B6355] m-0">Aucun m&eacute;dia. Uploadez ou ajoutez une URL.</p>
+          <p className="text-sm text-[#6B6355] m-0">Aucun média. Uploadez ou ajoutez une URL.</p>
         </div>
       ) : (
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
@@ -126,7 +126,7 @@ export function AdminMediaLibrary() {
                     title="Copier l'URL"
                   >
                     {copied === a.url ? <Check size={12} /> : <Copy size={12} />}
-                    <span>{copied === a.url ? "Copi&eacute;" : "Copier"}</span>
+                    <span>{copied === a.url ? "Copié" : "Copier"}</span>
                   </button>
                   <button
                     onClick={() => remove(a.id)}

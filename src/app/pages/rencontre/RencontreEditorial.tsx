@@ -7,8 +7,8 @@ import { accent, gold, kenteStripe, mockProfiles } from "./rencontreData";
 import { EditableSection } from "../../components/cms/EditableSection";
 
 const heroArticle = {
-  title: "L'amour &agrave; l'&egrave;re digitale : comment l'Afrique r&eacute;invente la rencontre en ligne",
-  excerpt: "De Dakar &agrave; Accra, de Bamako &agrave; Abidjan, une nouvelle g&eacute;n&eacute;ration de c&eacute;libataires africains transforme les codes de la rencontre. Enqu&ecirc;te sur une r&eacute;volution silencieuse.",
+  title: "L'amour à l'ère digitale : comment l'Afrique réinvente la rencontre en ligne",
+  excerpt: "De Dakar à Accra, de Bamako à Abidjan, une nouvelle génération de célibataires africains transforme les codes de la rencontre. Enquête sur une révolution silencieuse.",
   image: "https://images.unsplash.com/photo-1685575002758-9d01a2027f9d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxBZnJpY2FuJTIwY291cGxlJTIwY29mZmVlJTIwY29udmVyc2F0aW9uJTIwZWxlZ2FudHxlbnwxfHx8fDE3NzQzMTc3MzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
   category: "Dossier",
   readTime: "12 min",
@@ -16,12 +16,12 @@ const heroArticle = {
 };
 
 const articles = [
-  { title: "10 id&eacute;es de premier rendez-vous originales en Afrique de l'Ouest", category: "Lifestyle", readTime: "5 min", image: mockProfiles[2].image },
-  { title: "Comprendre le r&ocirc;le de la famille dans les relations modernes", category: "Culture", readTime: "8 min", image: mockProfiles[6].image },
-  { title: "Les signaux qui montrent que votre match est int&eacute;ress&eacute;(e)", category: "Conseils", readTime: "4 min", image: mockProfiles[0].image },
-  { title: "Mode africaine et s&eacute;duction : comment votre style parle pour vous", category: "Mode & Style", readTime: "6 min", image: mockProfiles[4].image },
-  { title: "Long distance : 5 cl&eacute;s pour maintenir la flamme", category: "Relation", readTime: "7 min", image: mockProfiles[1].image },
-  { title: "T&eacute;moignage : Nous nous sommes rencontr&eacute;s sur IPPOO", category: "Portrait", readTime: "10 min", image: "https://images.unsplash.com/photo-1763546452594-55134fc8f7cf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxCbGFjayUyMGNvdXBsZSUyMHdhbGtpbmclMjBwcm9tZW5hZGUlMjByb21hbnRpYyUyMGNpdHl8ZW58MXx8fHwxNzc0MzE3NzM1fDA&ixlib=rb-4.1.0&q=80&w=1080" },
+  { title: "10 idées de premier rendez-vous originales en Afrique de l'Ouest", category: "Lifestyle", readTime: "5 min", image: mockProfiles[2].image },
+  { title: "Comprendre le rôle de la famille dans les relations modernes", category: "Culture", readTime: "8 min", image: mockProfiles[6].image },
+  { title: "Les signaux qui montrent que votre match est intéressé(e)", category: "Conseils", readTime: "4 min", image: mockProfiles[0].image },
+  { title: "Mode africaine et séduction : comment votre style parle pour vous", category: "Mode & Style", readTime: "6 min", image: mockProfiles[4].image },
+  { title: "Long distance : 5 clés pour maintenir la flamme", category: "Relation", readTime: "7 min", image: mockProfiles[1].image },
+  { title: "Témoignage : Nous nous sommes rencontrés sur IPPOO", category: "Portrait", readTime: "10 min", image: "https://images.unsplash.com/photo-1763546452594-55134fc8f7cf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxCbGFjayUyMGNvdXBsZSUyMHdhbGtpbmclMjBwcm9tZW5hZGUlMjByb21hbnRpYyUyMGNpdHl8ZW58MXx8fHwxNzc0MzE3NzM1fDA&ixlib=rb-4.1.0&q=80&w=1080" },
 ];
 
 const categories = ["Tout", "Conseils", "Culture", "Lifestyle", "Mode & Style", "Relation", "Portrait", "Dossier"];
@@ -44,7 +44,7 @@ export function RencontreEditorial() {
       <div className="px-4 pt-4 pb-3 flex items-center gap-3">
         <button onClick={() => navigate(-1)}><ArrowLeft size={20} color="#1A1A1A" /></button>
         <div>
-          <h2 style={{ fontSize: "18px", color: "#1A1A1A", fontFamily: "'Playfair Display', serif" }} dangerouslySetInnerHTML={{ __html: "Contenus &eacute;ditoriaux" }} />
+          <h2 style={{ fontSize: "18px", color: "#1A1A1A", fontFamily: "'Playfair Display', serif" }} dangerouslySetInnerHTML={{ __html: "Contenus éditoriaux" }} />
           <p style={{ fontSize: "10px", color: "#9B9285" }} dangerouslySetInnerHTML={{ __html: "Articles, conseils et inspirations" }} />
         </div>
       </div>

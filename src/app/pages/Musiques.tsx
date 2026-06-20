@@ -252,42 +252,42 @@ export function Musiques() {
       {/* ═══ ÉDITORIAL : MUSIQUE & MÉMOIRE ═══ */}
       <EditorialSection
         accentColor="#F97316"
-        tag="&Eacute;ditorial"
+        tag="Éditorial"
         title="La musique comme archive de la"
-        titleAccent="souffrance et de la r&eacute;sistance"
+        titleAccent="souffrance et de la résistance"
         heroImage="https://images.unsplash.com/photo-1585659299557-d97daee2ba2e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxibGFjayUyMG1hbiUyMGphenolMjBtdXNpY2lhbiUyMHNheG9waG9uZXxlbnwxfHx8fDE3NzQzMDAyOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
-        heroImageAlt="Musicien jazz afro-am&eacute;ricain"
-        subtitle="Des plantations aux sc&egrave;nes du monde : comment la douleur a engendr&eacute; les plus grandes musiques."
-        topics={["Esclavage", "Plantations", "Chants de travail", "Blues", "Jazz", "Gospel", "Soul", "Funk", "Disco", "Rap", "RnB", "R&eacute;sistance"]}
+        heroImageAlt="Musicien jazz afro-américain"
+        subtitle="Des plantations aux scènes du monde : comment la douleur a engendré les plus grandes musiques."
+        topics={["Esclavage", "Plantations", "Chants de travail", "Blues", "Jazz", "Gospel", "Soul", "Funk", "Disco", "Rap", "RnB", "Résistance"]}
         blocks={[
           {
             type: "image-text",
             image: "https://images.unsplash.com/photo-1767293940906-6aa1c13b514b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxBZnJpY2FuJTIwZHJ1bW1lciUyMHRyYWRpdGlvbmFsJTIwbXVzaWMlMjBwZXJmb3JtYW5jZXxlbnwxfHx8fDE3NzQzMDAyOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
             imageAlt: "Percussionniste africain",
-            text: "&Agrave; travers les souffrances de l'esclavage, des plantations, du travail forc&eacute; et de l'exploitation syst&eacute;matique des corps noirs, se sont form&eacute;es des formes nouvelles de musicalit&eacute;, de langage, d'esth&eacute;tique et de cr&eacute;ation. Il ne faut pas r&eacute;duire cet h&eacute;ritage &agrave; quelques genres connus uniquement dans l'espace am&eacute;ricain, car ce qui est n&eacute; de cette histoire est beaucoup plus vaste. Du djemb&eacute; au steel drum, du balafon au banjo, les instruments eux-m&ecirc;mes racontent la diaspora.",
+            text: "À travers les souffrances de l'esclavage, des plantations, du travail forcé et de l'exploitation systématique des corps noirs, se sont formées des formes nouvelles de musicalité, de langage, d'esthétique et de création. Il ne faut pas réduire cet héritage à quelques genres connus uniquement dans l'espace américain, car ce qui est né de cette histoire est beaucoup plus vaste. Du djembé au steel drum, du balafon au banjo, les instruments eux-mêmes racontent la diaspora.",
           },
           {
             type: "quote",
-            quote: "Les champs, les ports, les lieux de servitude ont vu na&icirc;tre des rythmes, des chants de travail, des cris, des r&eacute;ponses collectives, des spiritualit&eacute;s sonores qui ont progressivement donn&eacute; naissance &agrave; des musiques enti&egrave;res. Chaque note est une pri&egrave;re, chaque refrain une r&eacute;sistance.",
-            quoteAuthor: "IPPOO &Eacute;ditorial",
+            quote: "Les champs, les ports, les lieux de servitude ont vu naître des rythmes, des chants de travail, des cris, des réponses collectives, des spiritualités sonores qui ont progressivement donné naissance à des musiques entières. Chaque note est une prière, chaque refrain une résistance.",
+            quoteAuthor: "IPPOO Éditorial",
           },
           {
             type: "full-image",
             image: "https://images.unsplash.com/photo-1740112252288-6c5c5a149766?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx2aW55bCUyMHJlY29yZCUyMHBsYXllciUyMHR1cm50YWJsZSUyMG11c2ljJTIwcmV0cm98ZW58MXx8fHwxNzc0MzAxMTE5fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
             imageAlt: "Platine vinyle",
-            text: "Du vinyle au streaming, les formats changent mais la vibration reste : chaque sillon grav&eacute; porte la m&eacute;moire d'un peuple.",
+            text: "Du vinyle au streaming, les formats changent mais la vibration reste : chaque sillon gravé porte la mémoire d'un peuple.",
           },
           {
             type: "text-image",
             image: "https://images.unsplash.com/photo-1759867628749-d65d462982cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxkaXNjbyUyMGZ1bmslMjBkYW5jZSUyMGZsb29yJTIwcmV0cm8lMjBmYXNoaW9ufGVufDF8fHx8MTc3NDMwMDI5OHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
             imageAlt: "Ambiance disco funk",
-            text: "Le blues, le jazz, le gospel, la soul, le funk, puis plus tard le disco, le rap, le RnB, et bien d'autres encore, ne sont pas de simples divertissements : ils sont des archives vivantes de la douleur, de la r&eacute;sistance, de la joie reconquise et de l'invention de soi. Chaque musique raconte un moment de l'histoire humaine, une condition sociale, une fa&ccedil;on de survivre &agrave; l'oppression tout en recr&eacute;ant de la beaut&eacute;. Et chacun de ces genres a forg&eacute; sa propre esth&eacute;tique vestimentaire, cr&eacute;ant des silhouettes, des attitudes et des mani&egrave;res d'habiter le monde.",
+            text: "Le blues, le jazz, le gospel, la soul, le funk, puis plus tard le disco, le rap, le RnB, et bien d'autres encore, ne sont pas de simples divertissements : ils sont des archives vivantes de la douleur, de la résistance, de la joie reconquise et de l'invention de soi. Chaque musique raconte un moment de l'histoire humaine, une condition sociale, une façon de survivre à l'oppression tout en recréant de la beauté. Et chacun de ces genres a forgé sa propre esthétique vestimentaire, créant des silhouettes, des attitudes et des manières d'habiter le monde.",
           },
           {
             type: "image-text",
             image: "https://images.unsplash.com/photo-1588538861226-e39cd50040ac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxBZnJpY2FuJTIwZGFuY2VyJTIwdHJhZGl0aW9uYWwlMjBjZXJlbW9ueSUyMG1vdmVtZW50fGVufDF8fHx8MTc3NDMwMTExNHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
             imageAlt: "Danse traditionnelle africaine",
-            text: "En Afrique m&ecirc;me, la musique traditionnelle a toujours &eacute;t&eacute; ins&eacute;parable du mouvement du corps et de la parure. Les danses c&eacute;r&eacute;monielles exigent des tenues sp&eacute;cifiques, des ornements symboliques, des couleurs rituelles. L'afrobeat de Fela Kuti a impos&eacute; autant une vision politique qu'une esth&eacute;tique vestimentaire, m&ecirc;lant sensualit&eacute;, provocation et affirmation culturelle.",
+            text: "En Afrique même, la musique traditionnelle a toujours été inséparable du mouvement du corps et de la parure. Les danses cérémonielles exigent des tenues spécifiques, des ornements symboliques, des couleurs rituelles. L'afrobeat de Fela Kuti a imposé autant une vision politique qu'une esthétique vestimentaire, mêlant sensualité, provocation et affirmation culturelle.",
           },
         ]}
       />

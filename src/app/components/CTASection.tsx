@@ -5,7 +5,7 @@ import { ArrowRight, ShoppingBag, Calendar, BookOpen, Sparkles, Phone, Send, Cro
 const accent = "#D4523A";
 const gold = "#E8A830";
 
-/* ─── 1. Banner CTA — full-width colored band ─── */
+/* ─── 1. Banner CTA - full-width colored band ─── */
 interface BannerCTAProps {
   variant?: "terracotta" | "dark" | "gold" | "gradient";
   title: string;
@@ -71,7 +71,7 @@ export function BannerCTA({
   );
 }
 
-/* ─── 2. Strip CTA — narrow horizontal bar ─── */
+/* ─── 2. Strip CTA - narrow horizontal bar ─── */
 interface StripCTAProps {
   text: string;
   buttonText: string;
@@ -101,7 +101,7 @@ export function StripCTA({ text, buttonText, buttonLink, variant = "light" }: St
   );
 }
 
-/* ─── 3. Card CTA — small card component to add inside grids/sidebars ─── */
+/* ─── 3. Card CTA - small card component to add inside grids/sidebars ─── */
 interface CardCTAProps {
   title: string;
   desc?: string;
@@ -145,7 +145,7 @@ export function CardCTA({ title, desc, buttonText, buttonLink, icon, variant = "
   );
 }
 
-/* ─── 4. Article CTA — "Lire l'article" button for article cards ─── */
+/* ─── 4. Article CTA - "Lire l'article" button for article cards ─── */
 interface ArticleCTAProps {
   link?: string;
   text?: string;
@@ -186,7 +186,7 @@ export function FloatingCTA({ text, link, icon }: FloatingCTAProps) {
   );
 }
 
-/* ─── 6. Dual CTA Section — side by side ─── */
+/* ─── 6. Dual CTA Section - side by side ─── */
 interface DualCTAProps {
   leftTitle: string;
   leftDesc: string;

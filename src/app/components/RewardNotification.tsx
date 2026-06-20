@@ -130,7 +130,7 @@ export function RewardNotification({
                 transition={{ delay: 0.3 }}
                 className="text-3xl font-bold text-gray-900 text-center mb-3"
               >
-                F&eacute;licitations !
+                Félicitations !
               </motion.h2>
 
               <motion.p
@@ -164,7 +164,7 @@ export function RewardNotification({
                 onClick={onClose}
                 className={`w-full py-4 rounded-xl font-bold text-lg bg-gradient-to-r ${couleur} text-white shadow-lg`}
               >
-                R&eacute;clamer mon gain
+                Réclamer mon gain
               </motion.button>
             </motion.div>
           </motion.div>

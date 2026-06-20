@@ -55,7 +55,7 @@ export function RencontreExplorer() {
           <div className="flex items-center justify-between mb-3">
             <span style={{ fontSize: "13px", color: "#1A1A1A", fontWeight: 600 }}>Filtres</span>
             <button onClick={() => { setFilterCity("all"); setFilterAge("all"); }} style={{ fontSize: "10px", color: accent }}>
-              <span dangerouslySetInnerHTML={{ __html: "R&eacute;initialiser" }} />
+              <span dangerouslySetInnerHTML={{ __html: "Réinitialiser" }} />
             </button>
           </div>
           <div className="mb-3">
@@ -69,7 +69,7 @@ export function RencontreExplorer() {
             </div>
           </div>
           <div>
-            <label style={{ fontSize: "10px", color: "#9B9285", textTransform: "uppercase" as const, letterSpacing: "0.08em" }} dangerouslySetInnerHTML={{ __html: "&Acirc;ge" }} />
+            <label style={{ fontSize: "10px", color: "#9B9285", textTransform: "uppercase" as const, letterSpacing: "0.08em" }} dangerouslySetInnerHTML={{ __html: "ge" }} />
             <div className="flex flex-wrap gap-1.5 mt-1.5">
               {[{ v: "all", l: "Tous" }, { v: "20-25", l: "20-25" }, { v: "26-30", l: "26-30" }, { v: "31+", l: "31+" }].map(a => (
                 <button key={a.v} onClick={() => setFilterAge(a.v)} className="rounded-full px-3 py-1" style={{ fontSize: "10px", backgroundColor: filterAge === a.v ? gold : "#FAF8F5", color: filterAge === a.v ? "#FFF" : "#6B6355", border: `1px solid ${filterAge === a.v ? gold : "#E8E2D8"}` }}>
@@ -83,7 +83,7 @@ export function RencontreExplorer() {
 
       {/* Results count */}
       <p className="mb-3" style={{ fontSize: "11px", color: "#9B9285" }}>
-        <span style={{ fontWeight: 700, color: accent }}>{filtered.length}</span> profil{filtered.length > 1 ? "s" : ""} trouv&eacute;{filtered.length > 1 ? "s" : ""}
+        <span style={{ fontWeight: 700, color: accent }}>{filtered.length}</span> profil{filtered.length > 1 ? "s" : ""} trouvé{filtered.length > 1 ? "s" : ""}
       </p>
 
       {/* Grid */}
@@ -117,7 +117,7 @@ export function RencontreExplorer() {
       {filtered.length === 0 && (
         <div className="text-center py-12">
           <Search size={40} color="#E8E2D8" className="mx-auto mb-3" />
-          <p style={{ fontSize: "14px", color: "#9B9285" }} dangerouslySetInnerHTML={{ __html: "Aucun profil trouv&eacute; avec ces crit&egrave;res" }} />
+          <p style={{ fontSize: "14px", color: "#9B9285" }} dangerouslySetInnerHTML={{ __html: "Aucun profil trouvé avec ces critères" }} />
         </div>
       )}
     </div>

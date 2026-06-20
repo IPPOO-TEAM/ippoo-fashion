@@ -65,7 +65,7 @@ export function AdminAudit() {
       action: "edit",
       entity: "produit",
       entityName: "Ensemble Bazin Riche Terracotta",
-      details: "Modification du prix de 85000 &agrave; 89000 FCFA",
+      details: "Modification du prix de 85000 à 89000 FCFA",
       ipAddress: "192.168.1.45",
       status: "success",
     },
@@ -93,7 +93,7 @@ export function AdminAudit() {
       action: "create",
       entity: "commande",
       entityName: "CMD-2026-1234",
-      details: "Nouvelle commande cr&eacute;&eacute;e manuellement",
+      details: "Nouvelle commande créée manuellement",
       ipAddress: "192.168.1.78",
       status: "success",
     },
@@ -149,7 +149,7 @@ export function AdminAudit() {
       action: "login",
       entity: "système",
       entityName: "Connexion au back office",
-      details: "Connexion r&eacute;ussie",
+      details: "Connexion réussie",
       ipAddress: "192.168.1.45",
       status: "success",
     },
@@ -163,7 +163,7 @@ export function AdminAudit() {
       action: "login",
       entity: "système",
       entityName: "Tentative de connexion",
-      details: "&Eacute;chec - Mot de passe incorrect",
+      details: "Échec - Mot de passe incorrect",
       ipAddress: "45.123.67.89",
       status: "error",
     },
@@ -177,7 +177,7 @@ export function AdminAudit() {
       action: "create",
       entity: "utilisateur",
       entityName: "Sophie Martin",
-      details: "Nouvel utilisateur cr&eacute;&eacute; avec r&ocirc;le &Eacute;diteur",
+      details: "Nouvel utilisateur créé avec rôle Éditeur",
       ipAddress: "192.168.1.12",
       status: "success",
     },
@@ -191,7 +191,7 @@ export function AdminAudit() {
       action: "login",
       entity: "système",
       entityName: "Connexion au back office",
-      details: "Connexion r&eacute;ussie",
+      details: "Connexion réussie",
       ipAddress: "192.168.1.12",
       status: "success",
     },
@@ -204,8 +204,8 @@ export function AdminAudit() {
       },
       action: "logout",
       entity: "système",
-      entityName: "D&eacute;connexion",
-      details: "D&eacute;connexion normale",
+      entityName: "Déconnexion",
+      details: "Déconnexion normale",
       ipAddress: "192.168.1.78",
       status: "success",
     },
@@ -219,7 +219,7 @@ export function AdminAudit() {
       action: "view",
       entity: "commande",
       entityName: "CMD-2026-1180",
-      details: "Consultation des d&eacute;tails de la commande",
+      details: "Consultation des détails de la commande",
       ipAddress: "192.168.1.78",
       status: "info",
     },
@@ -234,14 +234,14 @@ export function AdminAudit() {
       bgColor: "bg-blue-50",
     },
     {
-      label: "Connexions r&eacute;ussies",
+      label: "Connexions réussies",
       value: "45",
       icon: LogIn,
       color: "text-green-600",
       bgColor: "bg-green-50",
     },
     {
-      label: "Erreurs d&eacute;tect&eacute;es",
+      label: "Erreurs détectées",
       value: "3",
       icon: AlertCircle,
       color: "text-red-600",
@@ -408,7 +408,7 @@ export function AdminAudit() {
             Journal d'audit
           </h1>
           <p className="text-gray-600 mt-1">
-            Historique complet des actions et &eacute;v&eacute;nements syst&egrave;me
+            Historique complet des actions et événements système
           </p>
         </div>
         <div className="relative">
@@ -516,11 +516,11 @@ export function AdminAudit() {
             className="px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#D4523A]"
           >
             <option value="all">Toutes les actions</option>
-            <option value="create">Cr&eacute;ation</option>
-            <option value="edit">&Eacute;dition</option>
+            <option value="create">Création</option>
+            <option value="edit">Édition</option>
             <option value="delete">Suppression</option>
             <option value="login">Connexion</option>
-            <option value="logout">D&eacute;connexion</option>
+            <option value="logout">Déconnexion</option>
             <option value="view">Consultation</option>
             <option value="export">Export</option>
             <option value="import">Import</option>
@@ -532,14 +532,14 @@ export function AdminAudit() {
             onChange={(e) => setFilterEntity(e.target.value)}
             className="px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#D4523A]"
           >
-            <option value="all">Toutes les entit&eacute;s</option>
+            <option value="all">Toutes les entités</option>
             <option value="produit">Produit</option>
             <option value="commande">Commande</option>
             <option value="client">Client</option>
             <option value="boutique">Boutique</option>
             <option value="contenu">Contenu</option>
             <option value="utilisateur">Utilisateur</option>
-            <option value="système">Syst&egrave;me</option>
+            <option value="système">Système</option>
           </select>
 
           {/* Période */}
@@ -573,10 +573,10 @@ export function AdminAudit() {
                   Action
                 </th>
                 <th className="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">
-                  Entit&eacute;
+                  Entité
                 </th>
                 <th className="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">
-                  D&eacute;tails
+                  Détails
                 </th>
                 <th className="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">
                   IP
@@ -632,11 +632,11 @@ export function AdminAudit() {
                         )}`}
                       >
                         <ActionIcon className="w-3 h-3" />
-                        {log.action === "create" && "Cr&eacute;ation"}
-                        {log.action === "edit" && "&Eacute;dition"}
+                        {log.action === "create" && "Création"}
+                        {log.action === "edit" && "Édition"}
                         {log.action === "delete" && "Suppression"}
                         {log.action === "login" && "Connexion"}
-                        {log.action === "logout" && "D&eacute;connexion"}
+                        {log.action === "logout" && "Déconnexion"}
                         {log.action === "view" && "Consultation"}
                         {log.action === "export" && "Export"}
                         {log.action === "import" && "Import"}
@@ -675,7 +675,7 @@ export function AdminAudit() {
           <div className="text-center py-12">
             <AlertCircle className="w-12 h-12 text-gray-400 mx-auto mb-4" />
             <p className="text-gray-600">
-              Aucun log ne correspond aux filtres s&eacute;lectionn&eacute;s
+              Aucun log ne correspond aux filtres sélectionnés
             </p>
           </div>
         )}
@@ -688,7 +688,7 @@ export function AdminAudit() {
         </p>
         <div className="flex gap-2">
           <button className="px-4 py-2 border border-gray-300 rounded-lg text-gray-700 hover:bg-gray-50 transition-colors">
-            Pr&eacute;c&eacute;dent
+            Précédent
           </button>
           <button className="px-4 py-2 bg-[#D4523A] text-white rounded-lg hover:bg-[#B8401F] transition-colors">
             1

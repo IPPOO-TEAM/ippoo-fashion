@@ -33,7 +33,7 @@ const avatars: Avatar[] = [
   {
     id: "f2",
     name: "Fatou",
-    morphology: "G&eacute;n&eacute;reuse",
+    morphology: "Généreuse",
     genre: "Femme",
     image: "https://images.unsplash.com/photo-1731698758848-4ec49f605cb9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxBZnJpY2FuJTIwd29tYW4lMjBmdWxsJTIwYm9keSUyMHN0YW5kaW5nJTIwbmV1dHJhbCUyMHBvc2V8ZW58MXx8fHwxNzc0MTExNDIxfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
     height: "1m68",
@@ -51,7 +51,7 @@ const avatars: Avatar[] = [
   {
     id: "m1",
     name: "Moussa",
-    morphology: "Athl&eacute;tique",
+    morphology: "Athlétique",
     genre: "Homme",
     image: "https://images.unsplash.com/photo-1667381533782-3e3cd6842a20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxBZnJpY2FuJTIwbWFuJTIwc3RhbmRpbmclMjBmdWxsJTIwYm9keSUyMGZhc2hpb24lMjBuZXV0cmFsfGVufDF8fHx8MTc3NDExMTQyMnww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
     height: "1m82",
@@ -95,7 +95,7 @@ type Garment = {
 
 const garments: Garment[] = [
   {
-    id: "g1", name: "Robe Ankara drap&eacute;e", category: "robes",
+    id: "g1", name: "Robe Ankara drapée", category: "robes",
     image: "https://images.unsplash.com/photo-1763256293604-326f823c3bb7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxBZnJpY2FuJTIwd29tYW4lMjBldmVuaW5nJTIwZ293biUyMGx1eHVyeSUyMGZhc2hpb258ZW58MXx8fHwxNzc0MTExNDI0fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
     price: "45 000", colors: ["#D4523A", "#E8A830", "#1A6B3C", "#2D3E8A", "#1A1A1A"], defaultColor: "#D4523A",
   },
@@ -105,7 +105,7 @@ const garments: Garment[] = [
     price: "38 000", colors: ["#1A1A1A", "#6B4E37", "#D4523A", "#FAF8F5"], defaultColor: "#1A1A1A",
   },
   {
-    id: "g3", name: "Robe blanche c&eacute;r&eacute;monie", category: "robes",
+    id: "g3", name: "Robe blanche cérémonie", category: "robes",
     image: "https://images.unsplash.com/photo-1689141957564-d46cc98fe777?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxBZnJpY2FuJTIwd29tYW4lMjB3aGl0ZSUyMGRyZXNzJTIwYnJpZGFsJTIwZWxlZ2FudHxlbnwxfHx8fDE3NzQxMTE0MzB8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
     price: "72 000", colors: ["#FAF8F5", "#F5E6D0", "#D4C4B0"], defaultColor: "#FAF8F5",
   },
@@ -120,7 +120,7 @@ const garments: Garment[] = [
     price: "28 000", colors: ["#4A6FA5", "#1A1A1A", "#6B6355"], defaultColor: "#4A6FA5",
   },
   {
-    id: "g6", name: "Trench coat &eacute;l&eacute;gant", category: "manteaux",
+    id: "g6", name: "Trench coat élégant", category: "manteaux",
     image: "https://images.unsplash.com/photo-1663044023988-6682a5e55a5e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxBZnJpY2FuJTIwd29tYW4lMjBjb2F0JTIwdHJlbmNoJTIwZmFzaGlvbiUyMGF1dHVtbiUyMGVsZWdhbnR8ZW58MXx8fHwxNzc0MTExNDM2fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
     price: "56 000", colors: ["#6B4E37", "#1A1A1A", "#D4C4B0", "#D4523A"], defaultColor: "#6B4E37",
   },
@@ -134,9 +134,9 @@ type TextureOption = {
 
 const textures: TextureOption[] = [
   { id: "t1", name: "Wax africain", image: "https://images.unsplash.com/photo-1669124806284-9e5292a5c24a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxhbmthcmElMjB3YXglMjBwcmludCUyMGZhYnJpYyUyMHNhbXBsZXMlMjBjb2xvcmZ1bHxlbnwxfHx8fDE3NzQxMTE0MjR8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" },
-  { id: "t2", name: "Soie satin&eacute;e", image: "https://images.unsplash.com/photo-1758551015352-fa735f167422?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzaWxrJTIwc2F0aW4lMjBmYWJyaWMlMjB0ZXh0dXJlJTIwc21vb3RoJTIwbHV4dXJpb3VzfGVufDF8fHx8MTc3NDExMTQyNXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" },
+  { id: "t2", name: "Soie satinée", image: "https://images.unsplash.com/photo-1758551015352-fa735f167422?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzaWxrJTIwc2F0aW4lMjBmYWJyaWMlMjB0ZXh0dXJlJTIwc21vb3RoJTIwbHV4dXJpb3VzfGVufDF8fHx8MTc3NDExMTQyNXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" },
   { id: "t3", name: "Lin naturel", image: "https://images.unsplash.com/photo-1762539747176-5d8f166346de?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxsaW5lbiUyMG5hdHVyYWwlMjBmYWJyaWMlMjB0ZXh0dXJlJTIwYmVpZ2UlMjBjbG9zZXxlbnwxfHx8fDE3NzQxMTE0MjV8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" },
-  { id: "t4", name: "Coton tiss&eacute;", image: "https://images.unsplash.com/photo-1715890317755-e661735daf6c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjb3R0b24lMjBmYWJyaWMlMjB3aGl0ZSUyMHRleHR1cmUlMjB3ZWF2ZSUyMGRldGFpbHxlbnwxfHx8fDE3NzQxMTE0Mjl8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" },
+  { id: "t4", name: "Coton tissé", image: "https://images.unsplash.com/photo-1715890317755-e661735daf6c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjb3R0b24lMjBmYWJyaWMlMjB3aGl0ZSUyMHRleHR1cmUlMjB3ZWF2ZSUyMGRldGFpbHxlbnwxfHx8fDE3NzQxMTE0Mjl8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" },
   { id: "t5", name: "Velours profond", image: "https://images.unsplash.com/photo-1606941541965-b9443d27704d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx2ZWx2ZXQlMjBmYWJyaWMlMjB0ZXh0dXJlJTIwZGVlcCUyMGJ1cmd1bmR5JTIwcmljaHxlbnwxfHx8fDE3NzQxMTE0MzB8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" },
   { id: "t6", name: "Denim brut", image: "https://images.unsplash.com/photo-1770795263583-e2abd887aedc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxkZW5pbSUyMGZhYnJpYyUyMHRleHR1cmUlMjBibHVlJTIwY2xvc2UlMjB1cCUyMGRldGFpbHxlbnwxfHx8fDE3NzQxMTE0MzJ8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" },
 ];
@@ -147,7 +147,7 @@ type TabId = "avatar" | "pieces" | "couleurs" | "textures";
 
 const tabs: { id: TabId; label: string; icon: React.ElementType }[] = [
   { id: "avatar", label: "Avatar", icon: User },
-  { id: "pieces", label: "Pi&egrave;ces", icon: Shirt },
+  { id: "pieces", label: "Pièces", icon: Shirt },
   { id: "couleurs", label: "Couleurs", icon: Palette },
   { id: "textures", label: "Textures", icon: Layers },
 ];
@@ -198,7 +198,7 @@ export function VirtualFitting() {
             Essayez, <span className="text-[#E8A830]">comparez</span>, choisissez
           </h2>
           <p className="text-[#6B6355] max-w-2xl mx-auto m-0" style={{ fontSize: "14px", lineHeight: 1.8 }}>
-            S&eacute;lectionnez un avatar, explorez les pi&egrave;ces, changez les couleurs et les textures pour imaginer votre tenue id&eacute;ale.
+            Sélectionnez un avatar, explorez les pièces, changez les couleurs et les textures pour imaginer votre tenue idéale.
           </p>
         </motion.div>
       </div>
@@ -282,7 +282,7 @@ export function VirtualFitting() {
                                   {isSelected && <Check size={14} className="text-[#D4523A]" />}
                                 </div>
                                 <span className="text-[#6B6355] block" style={{ fontSize: "11px" }}
-                                  dangerouslySetInnerHTML={{ __html: `${av.morphology} &bull; ${av.height} &bull; Taille ${av.size}` }}
+                                  dangerouslySetInnerHTML={{ __html: `${av.morphology} • ${av.height} • Taille ${av.size}` }}
                                 />
                               </div>
                             </motion.button>
@@ -295,9 +295,9 @@ export function VirtualFitting() {
                         <div className="flex items-start gap-2.5">
                           <Ruler size={14} className="text-[#E8A830] mt-0.5 shrink-0" />
                           <div>
-                            <span className="text-[#1A1A1A] block" style={{ fontSize: "11px", fontWeight: 700 }}>Mensurations personnalis&eacute;es</span>
+                            <span className="text-[#1A1A1A] block" style={{ fontSize: "11px", fontWeight: 700 }}>Mensurations personnalisées</span>
                             <span className="text-[#6B6355]" style={{ fontSize: "10px", lineHeight: 1.5 }}>
-                              Saisissez vos mesures pour un avatar sur-mesure (bient&ocirc;t disponible).
+                              Saisissez vos mesures pour un avatar sur-mesure (bientôt disponible).
                             </span>
                           </div>
                         </div>
@@ -305,7 +305,7 @@ export function VirtualFitting() {
                     </motion.div>
                   )}
 
-                  {/* ── Pi&egrave;ces tab ── */}
+                  {/* ── Pièces tab ── */}
                   {activeTab === "pieces" && (
                     <motion.div key="pieces" initial={{ opacity: 0, x: -10 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: 10 }}>
                       {/* Category chips */}
@@ -333,7 +333,7 @@ export function VirtualFitting() {
                           <div className="col-span-2 py-10 text-center">
                             <Shirt size={28} className="text-[#6B6355]/20 mx-auto mb-2" />
                             <p className="text-[#6B6355] m-0" style={{ fontSize: "12px" }}>
-                              Aucune pi&egrave;ce dans cette cat&eacute;gorie pour le moment.
+                              Aucune pièce dans cette catégorie pour le moment.
                             </p>
                           </div>
                         )}
@@ -384,7 +384,7 @@ export function VirtualFitting() {
                       {/* Show all categories hint */}
                       {filteredGarments.length > 0 && (
                         <p className="text-center mt-3 text-[#6B6355] m-0" style={{ fontSize: "11px" }}>
-                          Explorez d'autres cat&eacute;gories ci-dessus
+                          Explorez d'autres catégories ci-dessus
                         </p>
                       )}
                     </motion.div>
@@ -394,7 +394,7 @@ export function VirtualFitting() {
                   {activeTab === "couleurs" && (
                     <motion.div key="couleurs" initial={{ opacity: 0, x: -10 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: 10 }}>
                       <p className="text-[#6B6355] mb-4 m-0" style={{ fontSize: "12px", lineHeight: 1.6 }}>
-                        Changez la couleur de la pi&egrave;ce s&eacute;lectionn&eacute;e pour explorer diff&eacute;rents rendus.
+                        Changez la couleur de la pièce sélectionnée pour explorer différents rendus.
                       </p>
 
                       {/* Current piece info */}
@@ -410,7 +410,7 @@ export function VirtualFitting() {
 
                       {/* Color grid */}
                       <div className="mb-6">
-                        <span className="text-[#1A1A1A] block mb-3" style={{ fontSize: "11px", fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.1em" }}>Couleurs de la pi&egrave;ce</span>
+                        <span className="text-[#1A1A1A] block mb-3" style={{ fontSize: "11px", fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.1em" }}>Couleurs de la pièce</span>
                         <div className="flex flex-wrap gap-3">
                           {selectedGarment.colors.map((c, ci) => (
                             <button
@@ -427,7 +427,7 @@ export function VirtualFitting() {
 
                       {/* Extended palette */}
                       <div>
-                        <span className="text-[#1A1A1A] block mb-3" style={{ fontSize: "11px", fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.1em" }}>Palette &eacute;tendue</span>
+                        <span className="text-[#1A1A1A] block mb-3" style={{ fontSize: "11px", fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.1em" }}>Palette étendue</span>
                         <div className="grid grid-cols-7 gap-2">
                           {[
                             "#D4523A", "#E8A830", "#C04030", "#B8432E", "#7C3AED", "#2D3E8A", "#1A6B3C",
@@ -461,7 +461,7 @@ export function VirtualFitting() {
                   {activeTab === "textures" && (
                     <motion.div key="textures" initial={{ opacity: 0, x: -10 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: 10 }}>
                       <p className="text-[#6B6355] mb-4 m-0" style={{ fontSize: "12px", lineHeight: 1.6 }}>
-                        Appliquez diff&eacute;rentes textures &agrave; la pi&egrave;ce pour visualiser le rendu mati&egrave;re.
+                        Appliquez différentes textures à la pièce pour visualiser le rendu matière.
                       </p>
                       <div className="grid grid-cols-2 gap-3">
                         {textures.map(tex => {
@@ -492,7 +492,7 @@ export function VirtualFitting() {
                         <div className="flex items-start gap-2.5">
                           <Info size={14} className="text-[#E8A830] mt-0.5 shrink-0" />
                           <span className="text-[#6B6355]" style={{ fontSize: "10px", lineHeight: 1.6 }}>
-                            La simulation de texture donne un aper&ccedil;u indicatif du rendu mati&egrave;re. Le r&eacute;sultat final peut varier.
+                            La simulation de texture donne un aperçu indicatif du rendu matière. Le résultat final peut varier.
                           </span>
                         </div>
                       </div>
@@ -520,7 +520,7 @@ export function VirtualFitting() {
                   <button onClick={() => setRotation(r => r + 90)} className="p-2 hover:bg-[#F5F0EB] rounded-full transition-colors" title="Rotation">
                     <RotateCcw size={16} className="text-[#6B6355]" />
                   </button>
-                  <button onClick={resetView} className="p-2 hover:bg-[#F5F0EB] rounded-full transition-colors" title="R&eacute;initialiser">
+                  <button onClick={resetView} className="p-2 hover:bg-[#F5F0EB] rounded-full transition-colors" title="Réinitialiser">
                     <RefreshCw size={16} className="text-[#6B6355]" />
                   </button>
                 </div>
@@ -635,7 +635,7 @@ export function VirtualFitting() {
                 {compareMode && !compareGarment && (
                   <div className="absolute inset-x-0 bottom-0 bg-[#E8A830] text-white px-4 py-3 text-center">
                     <span style={{ fontSize: "12px", fontWeight: 700 }}>
-                      Mode comparaison actif &mdash; S&eacute;lectionnez une deuxi&egrave;me pi&egrave;ce dans l'onglet Pi&egrave;ces
+                      Mode comparaison actif - Sélectionnez une deuxième pièce dans l'onglet Pièces
                     </span>
                   </div>
                 )}
@@ -658,7 +658,7 @@ export function VirtualFitting() {
                           <span className="text-[#6B6355] block" style={{ fontSize: "10px" }} dangerouslySetInnerHTML={{ __html: selectedAvatar.morphology }} />
                         </div>
                         <div>
-                          <span className="text-[#6B6355] block mb-1" style={{ fontSize: "9px", fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.1em" }}>Pi&egrave;ce</span>
+                          <span className="text-[#6B6355] block mb-1" style={{ fontSize: "9px", fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.1em" }}>Pièce</span>
                           <span className="text-[#1A1A1A]" style={{ fontSize: "13px", fontWeight: 700 }} dangerouslySetInnerHTML={{ __html: selectedGarment.name }} />
                           <span className="text-[#D4523A] block" style={{ fontSize: "10px", fontWeight: 700 }}>{selectedGarment.price} FCFA</span>
                         </div>
@@ -685,7 +685,7 @@ export function VirtualFitting() {
               {/* Current selection summary */}
               <div className="bg-white border border-black/5 p-5">
                 <span className="text-[#D4523A] block mb-4 uppercase tracking-[0.15em]" style={{ fontSize: "10px", fontWeight: 700 }}>
-                  Votre s&eacute;lection
+                  Votre sélection
                 </span>
 
                 {/* Avatar mini */}
@@ -695,7 +695,7 @@ export function VirtualFitting() {
                   </div>
                   <div>
                     <span className="text-[#1A1A1A] block" style={{ fontSize: "12px", fontWeight: 700 }}>{selectedAvatar.name}</span>
-                    <span className="text-[#6B6355]" style={{ fontSize: "10px" }} dangerouslySetInnerHTML={{ __html: `${selectedAvatar.morphology} &bull; ${selectedAvatar.genre}` }} />
+                    <span className="text-[#6B6355]" style={{ fontSize: "10px" }} dangerouslySetInnerHTML={{ __html: `${selectedAvatar.morphology} • ${selectedAvatar.genre}` }} />
                   </div>
                 </div>
 
@@ -764,9 +764,9 @@ export function VirtualFitting() {
                   <span className="text-[#E8A830] uppercase tracking-[0.15em]" style={{ fontSize: "10px", fontWeight: 700 }}>Conseils</span>
                 </div>
                 <ul className="m-0 pl-4 space-y-2" style={{ fontSize: "11px", lineHeight: 1.6, color: "rgba(255,255,255,0.6)" }}>
-                  <li>Comparez deux pi&egrave;ces avec le mode comparaison</li>
-                  <li>Changez d'avatar pour voir le rendu sur diff&eacute;rentes morphologies</li>
-                  <li>Zoomez sur les textures pour appr&eacute;cier les d&eacute;tails</li>
+                  <li>Comparez deux pièces avec le mode comparaison</li>
+                  <li>Changez d'avatar pour voir le rendu sur différentes morphologies</li>
+                  <li>Zoomez sur les textures pour apprécier les détails</li>
                   <li>Essayez plusieurs couleurs avant de choisir</li>
                 </ul>
               </div>

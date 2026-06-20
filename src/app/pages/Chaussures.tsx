@@ -132,18 +132,18 @@ export function Chaussures() {
       </section>
 
       <StripCTA
-        text="700 mod&egrave;les de chaussures africaines &mdash; artisanales et contemporaines"
+        text="700 modèles de chaussures africaines - artisanales et contemporaines"
         buttonText="Explorer"
         buttonLink="/catalogue"
         variant="accent"
       />
 
-      <ShopCatalogSection shopSlug="chaussures" title="700 mod&egrave;les de chaussures" subtitle="7 cat&eacute;gories, 100 mod&egrave;les chacune. Cliquez pour explorer." />
+      <ShopCatalogSection shopSlug="chaussures" title="700 modèles de chaussures" subtitle="7 catégories, 100 modèles chacune. Cliquez pour explorer." />
 
       <BannerCTA
         variant="gradient"
         title="Chaussures sur mesure artisanales"
-        subtitle="Nos artisans cr&eacute;ent des chaussures uniques en cuir tann&eacute; main, adapt&eacute;es &agrave; votre pied et votre style."
+        subtitle="Nos artisans créent des chaussures uniques en cuir tanné main, adaptées à votre pied et votre style."
         buttonText="Commander sur mesure"
         buttonLink="/conseil-personnalise"
         secondaryText="Voir les boutiques"

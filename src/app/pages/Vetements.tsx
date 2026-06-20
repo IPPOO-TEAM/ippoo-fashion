@@ -119,7 +119,7 @@ export function Vetements() {
       </section>
 
       <StripCTA
-        text="Plus de 700 pi&egrave;ces &agrave; d&eacute;couvrir dans notre catalogue v&ecirc;tements"
+        text="Plus de 700 pièces à découvrir dans notre catalogue vêtements"
         buttonText="Explorer le catalogue"
         buttonLink="/catalogue"
         variant="accent"
@@ -127,7 +127,7 @@ export function Vetements() {
 
       <ProductsSection seed="vetements" count={8} title="Shopping vetements" subtitle="Notre selection" accentColor="#10B981" />
 
-      <ShopCatalogSection shopSlug="vetements" title="700 pi&egrave;ces &agrave; d&eacute;couvrir" subtitle="7 cat&eacute;gories, 100 pi&egrave;ces chacune. Cliquez pour explorer." />
+      <ShopCatalogSection shopSlug="vetements" title="700 pièces à découvrir" subtitle="7 catégories, 100 pièces chacune. Cliquez pour explorer." />
 
       <section className="bg-[#1A1A1A]">
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-14 lg:py-20 text-center">

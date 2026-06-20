@@ -244,7 +244,7 @@ export function Login() {
               className="text-white/25 uppercase"
               style={{ fontSize: "9px", letterSpacing: "0.2em" }}
             >
-              Mode &bull; Beaute &bull; Culture
+              Mode • Beaute • Culture
             </span>
             <div className="flex items-center gap-3">
               <a href="#" className="text-white/30 hover:text-white/60 transition-colors">

@@ -148,7 +148,7 @@ const faqs = [
   { q: "Puis-je acc\u00e9der aux contenus \u00e0 mon rythme ?", a: "Absolument. Tous les cours, masterclass et guides sont disponibles en permanence dans votre biblioth\u00e8que. Vous avancez \u00e0 votre rythme, revisionnez autant que vous voulez. Seuls les ateliers et sessions Q&R sont en direct (avec replay disponible)." },
   { q: "Y a-t-il un engagement de dur\u00e9e ?", a: "Aucun engagement. Vous pouvez r\u00e9silier \u00e0 tout moment depuis votre espace membre. L'abonnement annuel offre une r\u00e9duction mais reste sans engagement apr\u00e8s la p\u00e9riode pay\u00e9e." },
   { q: "Comment fonctionnent les sessions Q&R ?", a: "Deux fois par mois (plans Premium et Prestige), vous pouvez envoyer vos questions en avance ou les poser en direct lors de la session vid\u00e9o. Les replays sont archiv\u00e9s pour les absentes." },
-  { q: "Les contenus sont-ils adapt\u00e9s aux femmes noires ?", a: "100%. Tous les contenus — couleurs, morphologie, beaut\u00e9, maquillage, soins — sont pens\u00e9s sp\u00e9cifiquement pour les femmes noires et m\u00e9tiss\u00e9es, avec des exemples concrets et des produits adapt\u00e9s." },
+  { q: "Les contenus sont-ils adapt\u00e9s aux femmes noires ?", a: "100%. Tous les contenus - couleurs, morphologie, beaut\u00e9, maquillage, soins - sont pens\u00e9s sp\u00e9cifiquement pour les femmes noires et m\u00e9tiss\u00e9es, avec des exemples concrets et des produits adapt\u00e9s." },
   { q: "Puis-je changer de plan en cours de route ?", a: "Oui, vous pouvez upgrader ou downgrader votre plan \u00e0 tout moment. La diff\u00e9rence est calcul\u00e9e au prorata." },
 ];
 
@@ -171,7 +171,7 @@ export function ClubIPPOO() {
       </div>
 
       {/* ═══════════════════════════════════════════
-          HERO — immersive full-bleed
+          HERO - immersive full-bleed
       ═══════════════════════════════════════════ */}
       <section className="relative overflow-hidden bg-[#1A1A1A]" style={{ minHeight: "85vh" }}>
         <div className="absolute inset-0">
@@ -186,14 +186,14 @@ export function ClubIPPOO() {
                 Club Exclusif
               </span>
               <span className="text-white/30 uppercase tracking-[0.12em]" style={{ fontSize: "9px", fontWeight: 700 }}>
-                Votre parenth&egrave;se premium
+                Votre parenthèse premium
               </span>
             </div>
             <h1 className="text-white m-0 mb-6" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(32px, 6vw, 60px)", lineHeight: 1.05, letterSpacing: "0.02em" }}>
               Club IPPOO<br />Fashion
             </h1>
             <p className="text-white/50 m-0 mb-8 max-w-lg" style={{ fontSize: "15px", lineHeight: 1.9 }}>
-              Un espace membre o&ugrave; le style, la beaut&eacute; et l'organisation du dressing se travaillent avec m&eacute;thode, r&eacute;gularit&eacute; et douceur. Progressez sans dispersion, avec des r&eacute;sultats visibles.
+              Un espace membre où le style, la beauté et l'organisation du dressing se travaillent avec méthode, régularité et douceur. Progressez sans dispersion, avec des résultats visibles.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-3 mb-10">
@@ -201,7 +201,7 @@ export function ClubIPPOO() {
                 <Crown size={16} /> Rejoindre le Club
               </a>
               <a href="#masterclass" className="inline-flex items-center justify-center gap-2 border border-white/20 text-white px-8 py-4 hover:border-white/40 transition-colors uppercase tracking-[0.12em]" style={{ fontSize: "12px", fontWeight: 700 }}>
-                D&eacute;couvrir le programme <ArrowDown size={14} />
+                Découvrir le programme <ArrowDown size={14} />
               </a>
             </div>
 
@@ -223,7 +223,7 @@ export function ClubIPPOO() {
       </section>
 
       {/* ═══════════════════════════════════════════
-          PHILOSOPHY — Ce qu'est le Club
+          PHILOSOPHY - Ce qu'est le Club
       ═══════════════════════════════════════════ */}
       <section className="bg-white">
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-16 lg:py-24">
@@ -231,10 +231,10 @@ export function ClubIPPOO() {
             <div>
               <span className="text-[#C9A84C] uppercase tracking-[0.2em] block mb-4" style={{ fontSize: "10px", fontWeight: 700 }}>Philosophie</span>
               <h2 className="m-0 mb-5" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(24px, 4vw, 36px)", color: "#1A1A1A", lineHeight: 1.15 }}>
-                Une exp&eacute;rience plus intime, plus structur&eacute;e, plus accompagn&eacute;e
+                Une expérience plus intime, plus structurée, plus accompagnée
               </h2>
               <p className="text-[#6B6355] m-0 mb-6" style={{ fontSize: "14px", lineHeight: 1.9 }}>
-                Le Club rassemble l'essentiel d'IPPOO Fashion dans un cadre qui vous aide &agrave; avancer avec m&eacute;thode. Gagner du temps, prendre de meilleures d&eacute;cisions d'achat, construire une allure coh&eacute;rente et se sentir bien dans son image &mdash; chaque jour.
+                Le Club rassemble l'essentiel d'IPPOO Fashion dans un cadre qui vous aide à avancer avec méthode. Gagner du temps, prendre de meilleures décisions d'achat, construire une allure cohérente et se sentir bien dans son image - chaque jour.
               </p>
               <div className="space-y-4">
                 {[
@@ -279,17 +279,17 @@ export function ClubIPPOO() {
       </section>
 
       {/* ═══════════════════════════════════════════
-          MASTERCLASS — 9 modules
+          MASTERCLASS - 9 modules
       ═══════════════════════════════════════════ */}
       <section id="masterclass" className="bg-[#FAF8F5]">
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-16 lg:py-24">
           <div className="text-center mb-12">
-            <span className="text-[#C9A84C] uppercase tracking-[0.2em] block mb-3" style={{ fontSize: "10px", fontWeight: 700 }}>Biblioth&egrave;que de cours</span>
+            <span className="text-[#C9A84C] uppercase tracking-[0.2em] block mb-3" style={{ fontSize: "10px", fontWeight: 700 }}>Bibliothèque de cours</span>
             <h2 className="m-0 mb-3" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(24px, 4vw, 36px)", color: "#1A1A1A" }}>
-              9 masterclass th&eacute;matiques
+              9 masterclass thématiques
             </h2>
             <p className="text-[#6B6355] m-0 max-w-lg mx-auto" style={{ fontSize: "14px", lineHeight: 1.7 }}>
-              Chaque module propose une m&eacute;thode pas &agrave; pas, des exemples concrets, des exercices pratiques et des supports &agrave; t&eacute;l&eacute;charger.
+              Chaque module propose une méthode pas à pas, des exemples concrets, des exercices pratiques et des supports à télécharger.
             </p>
           </div>
 
@@ -310,7 +310,7 @@ export function ClubIPPOO() {
                   {masterclasses[activeModule].desc}
                 </p>
                 <div className="flex items-center gap-4">
-                  <span className="flex items-center gap-1 text-white/40" style={{ fontSize: "11px" }}><Play size={12} /> {masterclasses[activeModule].lessons} le&ccedil;ons</span>
+                  <span className="flex items-center gap-1 text-white/40" style={{ fontSize: "11px" }}><Play size={12} /> {masterclasses[activeModule].lessons} leçons</span>
                   <span className="flex items-center gap-1 text-white/40" style={{ fontSize: "11px" }}><Clock size={12} /> {masterclasses[activeModule].duration}</span>
                   <span className="flex items-center gap-1 text-white/40" style={{ fontSize: "11px" }}><Download size={12} /> Supports PDF</span>
                 </div>
@@ -330,8 +330,8 @@ export function ClubIPPOO() {
                     <div className="flex-1 min-w-0">
                       <h4 className={`m-0 mb-0.5 ${isActive ? "text-[#1A1A1A]" : "text-[#6B6355]"}`} style={{ fontSize: "13px", fontWeight: 700 }}>{mc.title}</h4>
                       <div className="flex items-center gap-3 text-[#6B6355]" style={{ fontSize: "10px" }}>
-                        <span>{mc.lessons} le&ccedil;ons</span>
-                        <span>&bull;</span>
+                        <span>{mc.lessons} leçons</span>
+                        <span>•</span>
                         <span>{mc.duration}</span>
                       </div>
                     </div>
@@ -374,10 +374,10 @@ export function ClubIPPOO() {
             <div className="order-1 lg:order-2">
               <span className="text-[#C9A84C] uppercase tracking-[0.2em] block mb-4" style={{ fontSize: "10px", fontWeight: 700 }}>Guides saisonniers</span>
               <h2 className="m-0 mb-5" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(24px, 4vw, 34px)", color: "#1A1A1A" }}>
-                Pr&eacute;parez chaque saison avec s&eacute;r&eacute;nit&eacute;
+                Préparez chaque saison avec sérénité
               </h2>
               <p className="text-[#6B6355] m-0 mb-6" style={{ fontSize: "14px", lineHeight: 1.9 }}>
-                Chaque saison apporte ses d&eacute;fis et ses opportunit&eacute;s. Nos guides vous aident &agrave; pr&eacute;parer la transition, actualiser vos silhouettes, et identifier les pi&egrave;ces pertinentes &agrave; ajouter &mdash; sans accumulation.
+                Chaque saison apporte ses défis et ses opportunités. Nos guides vous aident à préparer la transition, actualiser vos silhouettes, et identifier les pièces pertinentes à ajouter - sans accumulation.
               </p>
               <ul className="space-y-3 p-0 m-0 list-none">
                 {[
@@ -403,12 +403,12 @@ export function ClubIPPOO() {
       <section className="bg-[#1A1A1A]">
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-16 lg:py-24">
           <div className="text-center mb-12">
-            <span className="text-[#C9A84C] uppercase tracking-[0.2em] block mb-3" style={{ fontSize: "10px", fontWeight: 700 }}>Rendez-vous r&eacute;guliers</span>
+            <span className="text-[#C9A84C] uppercase tracking-[0.2em] block mb-3" style={{ fontSize: "10px", fontWeight: 700 }}>Rendez-vous réguliers</span>
             <h2 className="text-white m-0 mb-3" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(24px, 4vw, 36px)" }}>
-              Le rythme qui cr&eacute;e la transformation
+              Le rythme qui crée la transformation
             </h2>
             <p className="text-white/40 m-0 max-w-lg mx-auto" style={{ fontSize: "14px", lineHeight: 1.7 }}>
-              Des rendez-vous qui donnent du rythme, renforcent la motivation et cr&eacute;ent une dynamique de progression visible.
+              Des rendez-vous qui donnent du rythme, renforcent la motivation et créent une dynamique de progression visible.
             </p>
           </div>
 
@@ -443,7 +443,7 @@ export function ClubIPPOO() {
           <div className="text-center mb-12">
             <span className="text-[#C9A84C] uppercase tracking-[0.2em] block mb-3" style={{ fontSize: "10px", fontWeight: 700 }}>Ateliers en direct</span>
             <h2 className="m-0 mb-3" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(22px, 4vw, 32px)", color: "#1A1A1A" }}>
-              Des ateliers pour passer &agrave; l'action
+              Des ateliers pour passer à l'action
             </h2>
             <p className="text-[#6B6355] m-0 max-w-md mx-auto" style={{ fontSize: "13px", lineHeight: 1.7 }}>
               Sessions pratiques en petit groupe, avec replay disponible pour les membres Premium et Prestige.
@@ -475,10 +475,10 @@ export function ClubIPPOO() {
             <div>
               <span className="text-[#C9A84C] uppercase tracking-[0.2em] block mb-4" style={{ fontSize: "10px", fontWeight: 700 }}>Shopping intelligent</span>
               <h2 className="m-0 mb-5" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(24px, 4vw, 34px)", color: "#1A1A1A" }}>
-                Acheter avec intention, construire avec strat&eacute;gie
+                Acheter avec intention, construire avec stratégie
               </h2>
               <p className="text-[#6B6355] m-0 mb-6" style={{ fontSize: "14px", lineHeight: 1.9 }}>
-                Plus de craquages impulsifs, plus de doublons. Le Club vous apprend &agrave; reconna&icirc;tre une bonne mati&egrave;re, une coupe r&eacute;ussie et une finition durable, pour investir au bon endroit.
+                Plus de craquages impulsifs, plus de doublons. Le Club vous apprend à reconnaître une bonne matière, une coupe réussie et une finition durable, pour investir au bon endroit.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -508,7 +508,7 @@ export function ClubIPPOO() {
                 <h4 className="m-0 mb-2 text-[#1A1A1A]" style={{ fontSize: "12px", fontWeight: 700 }}>
                   <Flame size={12} className="inline text-[#F97316] mr-1" /> Capsule Essentielle
                 </h4>
-                <p className="text-[#6B6355] m-0 mb-2" style={{ fontSize: "10px", lineHeight: 1.6 }}>30 pi&egrave;ces &rarr; 200+ looks possibles</p>
+                <p className="text-[#6B6355] m-0 mb-2" style={{ fontSize: "10px", lineHeight: 1.6 }}>30 pièces &rarr; 200+ looks possibles</p>
                 <div className="flex gap-1">
                   {["#1A1A1A", "#F5F0EB", "#B86B5A", "#C9A84C", "#6B6355", "#0066FF"].map(c => (
                     <div key={c} className="w-4 h-4 rounded-full border border-black/10" style={{ backgroundColor: c }} />
@@ -530,12 +530,12 @@ export function ClubIPPOO() {
         </div>
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-20 lg:py-32 relative z-10">
           <div className="max-w-xl">
-            <span className="text-[#C9A84C] uppercase tracking-[0.2em] block mb-4" style={{ fontSize: "10px", fontWeight: 700 }}>&Eacute;nergie &amp; bien-&ecirc;tre</span>
+            <span className="text-[#C9A84C] uppercase tracking-[0.2em] block mb-4" style={{ fontSize: "10px", fontWeight: 700 }}>Énergie &amp; bien-être</span>
             <h2 className="text-white m-0 mb-5" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(24px, 4vw, 36px)" }}>
-              Le style commence de l'int&eacute;rieur
+              Le style commence de l'intérieur
             </h2>
             <p className="text-white/50 m-0 mb-8" style={{ fontSize: "14px", lineHeight: 1.9 }}>
-              Le Club int&egrave;gre des contenus autour de l'image de soi, des rituels beaut&eacute; qui apaisent, et d'une relation au style plus sereine. Parce que la confiance est le plus bel accessoire.
+              Le Club intègre des contenus autour de l'image de soi, des rituels beauté qui apaisent, et d'une relation au style plus sereine. Parce que la confiance est le plus bel accessoire.
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
               {[
@@ -564,9 +564,9 @@ export function ClubIPPOO() {
       <section className="bg-[#FAF8F5]">
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-16 lg:py-24">
           <div className="text-center mb-12">
-            <span className="text-[#C9A84C] uppercase tracking-[0.2em] block mb-3" style={{ fontSize: "10px", fontWeight: 700 }}>T&eacute;moignages</span>
+            <span className="text-[#C9A84C] uppercase tracking-[0.2em] block mb-3" style={{ fontSize: "10px", fontWeight: 700 }}>Témoignages</span>
             <h2 className="m-0" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(24px, 4vw, 34px)", color: "#1A1A1A" }}>
-              Elles ont transform&eacute; leur style
+              Elles ont transformé leur style
             </h2>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
@@ -577,7 +577,7 @@ export function ClubIPPOO() {
                   {Array.from({ length: 5 }, (_, si) => <Star key={si} size={12} className="text-[#C9A84C] fill-[#C9A84C]" />)}
                 </div>
                 <p className="text-[#1A1A1A] m-0 mb-5" style={{ fontSize: "14px", lineHeight: 1.8, fontStyle: "italic" }}>
-                  &laquo;&nbsp;{t.text}&nbsp;&raquo;
+                  &laquo; {t.text} &raquo;
                 </p>
                 <div className="flex items-center gap-3 pt-4 border-t border-black/5">
                   <div className="w-12 h-12 rounded-full overflow-hidden shrink-0">
@@ -585,7 +585,7 @@ export function ClubIPPOO() {
                   </div>
                   <div className="flex-1">
                     <div className="text-[#1A1A1A]" style={{ fontSize: "13px", fontWeight: 700 }}>{t.name}</div>
-                    <div className="text-[#6B6355]" style={{ fontSize: "10px" }}>{t.city} &bull; {t.since}</div>
+                    <div className="text-[#6B6355]" style={{ fontSize: "10px" }}>{t.city} • {t.since}</div>
                   </div>
                   <span className="px-2 py-0.5 uppercase tracking-[0.08em]" style={{ fontSize: "8px", fontWeight: 700, backgroundColor: plans.find(p => p.name === t.plan || p.name.includes(t.plan.split(" ")[0]))?.color ? `${plans.find(p => p.name === t.plan || p.name.includes(t.plan.split(" ")[0]))?.color}15` : "#F5F0EB", color: plans.find(p => p.name === t.plan || p.name.includes(t.plan.split(" ")[0]))?.color || "#6B6355" }}>
                     {t.plan}
@@ -608,7 +608,7 @@ export function ClubIPPOO() {
               Choisissez votre formule
             </h2>
             <p className="text-white/40 m-0 mb-6 max-w-md mx-auto" style={{ fontSize: "13px", lineHeight: 1.7 }}>
-              Sans engagement. R&eacute;siliez &agrave; tout moment. Changez de plan quand vous voulez.
+              Sans engagement. Résiliez à tout moment. Changez de plan quand vous voulez.
             </p>
 
             {/* Billing toggle */}
@@ -641,7 +641,7 @@ export function ClubIPPOO() {
                 </div>
                 {billing === "annual" && (
                   <div className="mb-4 px-2 py-1 bg-[#10B981]/10 text-[#10B981] inline-block" style={{ fontSize: "10px", fontWeight: 700 }}>
-                    &Eacute;conomie : {formatFCFA((plan.price - plan.annual) * 12)}/an
+                    Économie : {formatFCFA((plan.price - plan.annual) * 12)}/an
                   </div>
                 )}
                 <ul className="m-0 p-0 list-none space-y-2.5 mb-6">
@@ -664,7 +664,7 @@ export function ClubIPPOO() {
           </div>
 
           <p className="text-center text-white/20 mt-6" style={{ fontSize: "11px" }}>
-            Paiement s&eacute;curis&eacute; par Mobile Money, carte bancaire ou virement. Facture disponible.
+            Paiement sécurisé par Mobile Money, carte bancaire ou virement. Facture disponible.
           </p>
         </div>
       </section>
@@ -704,7 +704,7 @@ export function ClubIPPOO() {
       </section>
 
       {/* ═══════════════════════════════════════════
-          GALERIE — Images du Club
+          GALERIE - Images du Club
       ═══════════════════════════════════════════ */}
       <section className="bg-[#FAF8F5]">
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-12">
@@ -725,7 +725,7 @@ export function ClubIPPOO() {
       <section className="bg-white">
         <div className="max-w-[800px] mx-auto px-4 lg:px-8 py-16 lg:py-24">
           <div className="text-center mb-10">
-            <span className="text-[#C9A84C] uppercase tracking-[0.2em] block mb-3" style={{ fontSize: "10px", fontWeight: 700 }}>Questions fr&eacute;quentes</span>
+            <span className="text-[#C9A84C] uppercase tracking-[0.2em] block mb-3" style={{ fontSize: "10px", fontWeight: 700 }}>Questions fréquentes</span>
             <h2 className="m-0" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(22px, 4vw, 30px)", color: "#1A1A1A" }}>
               Tout savoir sur le Club
             </h2>
@@ -762,10 +762,10 @@ export function ClubIPPOO() {
           <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
             <Crown size={32} className="text-[#C9A84C] mx-auto mb-5" />
             <h2 className="text-white m-0 mb-4" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(24px, 5vw, 40px)" }}>
-              Pr&ecirc;te &agrave; transformer votre style&nbsp;?
+              Prête à transformer votre style ?
             </h2>
             <p className="text-white/40 m-0 mb-8 max-w-md mx-auto" style={{ fontSize: "14px", lineHeight: 1.8 }}>
-              Rejoignez le Club IPPOO Fashion et commencez &agrave; construire une allure coh&eacute;rente, avec m&eacute;thode et douceur.
+              Rejoignez le Club IPPOO Fashion et commencez à construire une allure cohérente, avec méthode et douceur.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <a href="#plans" className="inline-flex items-center gap-2 bg-[#C9A84C] text-[#1A1A1A] px-10 py-4 hover:bg-[#D4B68A] transition-colors uppercase tracking-[0.12em]" style={{ fontSize: "12px", fontWeight: 700 }}>

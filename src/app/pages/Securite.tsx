@@ -96,7 +96,7 @@ export function Securite() {
                     {session.device}
                     {session.current && <span className="bg-[#10B981]/10 text-[#10B981] px-2 py-0.5 uppercase tracking-[0.1em]" style={{ fontSize: "8px", fontWeight: 700 }}>Actuelle</span>}
                   </div>
-                  <div className="text-[#6B6355]" style={{ fontSize: "11px" }}>{session.location} &bull; {session.date}</div>
+                  <div className="text-[#6B6355]" style={{ fontSize: "11px" }}>{session.location} • {session.date}</div>
                 </div>
                 {!session.current && (
                   <button className="text-[#EF4444] hover:text-[#DC2626] uppercase tracking-[0.1em]" style={{ fontSize: "10px", fontWeight: 700 }}>

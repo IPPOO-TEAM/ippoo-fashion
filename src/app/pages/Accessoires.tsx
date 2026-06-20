@@ -243,13 +243,13 @@ export function Accessoires() {
           <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7 }} className="max-w-2xl">
             <div className="flex items-center gap-3 mb-5">
               <span className="px-3 py-1.5 text-white uppercase tracking-[0.15em]" style={{ fontSize: "9px", fontWeight: 700, backgroundColor: "#F97316" }}>Accessoires</span>
-              <span className="text-white uppercase tracking-[0.15em]" style={{ fontSize: "9px", fontWeight: 700 }}><strong>13</strong> cat&eacute;gories &bull; <strong>{totalItems}</strong> sous-cat&eacute;gories</span>
+              <span className="text-white uppercase tracking-[0.15em]" style={{ fontSize: "9px", fontWeight: 700 }}><strong>13</strong> catégories • <strong>{totalItems}</strong> sous-catégories</span>
             </div>
             <h1 className="text-white uppercase m-0 mb-5" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(32px, 6vw, 56px)", letterSpacing: "0.06em", lineHeight: 1.05 }}>
               L'univers complet de l'accessoire
             </h1>
             <p className="text-white/50 mb-8 max-w-lg" style={{ fontSize: "15px", lineHeight: 1.8 }}>
-              Sacs, bijoux, montres, lunettes, foulards, tech, sport, c&eacute;r&eacute;monie&hellip; 13 cat&eacute;gories pour accessoiriser chaque moment de votre vie avec style.
+              Sacs, bijoux, montres, lunettes, foulards, tech, sport, cérémonie… 13 catégories pour accessoiriser chaque moment de votre vie avec style.
             </p>
             <div className="flex items-center gap-8 lg:gap-12">
               {[{ value: "13", label: "Cat\u00e9gories" }, { value: String(totalItems), label: "Types" }, { value: "350+", label: "Articles" }].map((s) => (
@@ -263,16 +263,16 @@ export function Accessoires() {
         </div>
       </section>
 
-      {/* 13 Cat&eacute;gories - Grandes cartes visuelles */}
+      {/* 13 Catégories - Grandes cartes visuelles */}
       <section className="bg-[#FAF8F5]" ref={catalogueRef}>
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-12 lg:py-20">
           <div className="text-center mb-10">
-            <span className="text-[#F97316] uppercase tracking-[0.2em] block mb-2" style={{ fontSize: "10px", fontWeight: 700 }}>Explorer par cat&eacute;gorie</span>
+            <span className="text-[#F97316] uppercase tracking-[0.2em] block mb-2" style={{ fontSize: "10px", fontWeight: 700 }}>Explorer par catégorie</span>
             <h2 className="m-0 mb-2" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(22px, 3vw, 34px)", color: "#1A1A1A", letterSpacing: "0.03em" }}>
               13 univers d'accessoires
             </h2>
             <p className="text-[#6B6355] max-w-lg mx-auto" style={{ fontSize: "13px", lineHeight: 1.6 }}>
-              Cliquez sur une cat&eacute;gorie pour d&eacute;couvrir tous les articles disponibles
+              Cliquez sur une catégorie pour découvrir tous les articles disponibles
             </p>
           </div>
 
@@ -298,7 +298,7 @@ export function Accessoires() {
             ))}
           </div>
 
-          {/* Grille de cat&eacute;gories */}
+          {/* Grille de catégories */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
             {visibleCats.map((cat, i) => {
               const Icon = cat.icon;
@@ -337,7 +337,7 @@ export function Accessoires() {
                     </div>
                   </div>
 
-                  {/* Description + sous-cat&eacute;gories */}
+                  {/* Description + sous-catégories */}
                   <div className="p-4 lg:p-5">
                     <p className="text-[#6B6355] m-0 mb-3" style={{ fontSize: "12px", lineHeight: 1.6 }}>
                       {cat.desc}
@@ -368,7 +368,7 @@ export function Accessoires() {
                 className="inline-flex items-center gap-2 px-6 py-3 bg-[#1A1A1A] text-white uppercase tracking-[0.12em] hover:bg-[#333] transition-colors"
                 style={{ fontSize: "11px", fontWeight: 700 }}
               >
-                Voir les {categories.length - 6} autres cat&eacute;gories
+                Voir les {categories.length - 6} autres catégories
                 <ChevronDown size={14} />
               </button>
             </div>
@@ -380,8 +380,8 @@ export function Accessoires() {
       <section className="bg-white">
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-12 lg:py-20">
           <div className="text-center mb-10">
-            <span className="text-[#F97316] uppercase tracking-[0.2em] block mb-2" style={{ fontSize: "10px", fontWeight: 700 }}>S&eacute;lection curat&eacute;e</span>
-            <h2 className="m-0" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(22px, 3vw, 32px)", color: "#1A1A1A", letterSpacing: "0.03em" }}>Pi&egrave;ces d'exception</h2>
+            <span className="text-[#F97316] uppercase tracking-[0.2em] block mb-2" style={{ fontSize: "10px", fontWeight: 700 }}>Sélection curatée</span>
+            <h2 className="m-0" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(22px, 3vw, 32px)", color: "#1A1A1A", letterSpacing: "0.03em" }}>Pièces d'exception</h2>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
             {featuredItems.map((item, i) => (
@@ -399,7 +399,7 @@ export function Accessoires() {
                 <div className="p-4 lg:p-5">
                   <div className="flex items-center gap-2 mb-1">
                     <span className="text-[#6B6355] uppercase tracking-[0.1em]" style={{ fontSize: "9px" }}>{item.brand}</span>
-                    <span className="text-[#6B6355]" style={{ fontSize: "8px" }}>&bull;</span>
+                    <span className="text-[#6B6355]" style={{ fontSize: "8px" }}>•</span>
                     <span className="uppercase tracking-[0.1em]" style={{ fontSize: "8px", fontWeight: 700, color: item.color }}>{item.cat}</span>
                   </div>
                   <h3 className="text-[#1A1A1A] m-0 mb-2 group-hover:text-[#F97316] transition-colors" style={{ fontFamily: "'Playfair Display', serif", fontSize: "16px", lineHeight: 1.3 }}>{item.name}</h3>
@@ -456,7 +456,7 @@ export function Accessoires() {
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-12 lg:py-20">
           <div className="text-center mb-10">
             <span className="text-[#0066FF] uppercase tracking-[0.2em] block mb-2" style={{ fontSize: "10px", fontWeight: 700 }}>Magazine</span>
-            <h2 className="m-0" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(22px, 3vw, 32px)", color: "#1A1A1A", letterSpacing: "0.03em" }}>&Agrave; lire aussi</h2>
+            <h2 className="m-0" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(22px, 3vw, 32px)", color: "#1A1A1A", letterSpacing: "0.03em" }}>À lire aussi</h2>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
             {articles.map((a, i) => (
@@ -482,11 +482,11 @@ export function Accessoires() {
 
       <DualCTA
         leftTitle="Personnalisez vos accessoires"
-        leftDesc="Gravure, choix des mat&eacute;riaux et design sur mesure &mdash; nos artisans cr&eacute;ent des pi&egrave;ces uniques pour vous."
+        leftDesc="Gravure, choix des matériaux et design sur mesure - nos artisans créent des pièces uniques pour vous."
         leftButton="Demander un devis"
         leftLink="/conseil-personnalise"
         rightTitle="Ouvrez votre boutique"
-        rightDesc="Vous &ecirc;tes artisan ou cr&eacute;ateur d'accessoires ? Vendez vos cr&eacute;ations sur IPPOO."
+        rightDesc="Vous êtes artisan ou créateur d'accessoires ? Vendez vos créations sur IPPOO."
         rightButton="Devenir vendeur"
         rightLink="/espace-vendeur"
       />

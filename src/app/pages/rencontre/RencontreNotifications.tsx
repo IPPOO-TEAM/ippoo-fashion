@@ -15,18 +15,18 @@ interface Notification {
 }
 
 const mockNotifications: Notification[] = [
-  { id: 1, type: "match", profileId: 3, text: "Nouveau match ! Vous et <strong>Aissatou</strong> vous &ecirc;tes mutuellement aim&eacute;(e)s.", time: "Il y a 5 min", read: false },
-  { id: 2, type: "like", profileId: 7, text: "<strong>Fatoumata</strong> a aim&eacute; votre profil.", time: "Il y a 15 min", read: false },
-  { id: 3, type: "message", profileId: 1, text: "<strong>Aminata</strong> vous a envoy&eacute; un nouveau message.", time: "Il y a 30 min", read: false },
-  { id: 4, type: "superlike", profileId: 5, text: "<strong>Nadia</strong> vous a envoy&eacute; un Super Like !", time: "Il y a 1h", read: false },
-  { id: 5, type: "visit", profileId: 4, text: "<strong>Ibrahim</strong> a visit&eacute; votre profil.", time: "Il y a 2h", read: true },
-  { id: 6, type: "event", text: "Soir&eacute;e c&eacute;libataires Abidjan le 5 Avril - Inscrivez-vous maintenant !", time: "Il y a 3h", read: true },
-  { id: 7, type: "like", profileId: 6, text: "<strong>Moussa</strong> a aim&eacute; votre profil.", time: "Il y a 4h", read: true },
-  { id: 8, type: "visit", profileId: 2, text: "<strong>Kwame</strong> a visit&eacute; votre profil 3 fois cette semaine.", time: "Il y a 6h", read: true },
-  { id: 9, type: "system", text: "Votre profil est compl&eacute;t&eacute; &agrave; 92%. Ajoutez une vid&eacute;o pour augmenter vos chances de match.", time: "Il y a 8h", read: true },
+  { id: 1, type: "match", profileId: 3, text: "Nouveau match ! Vous et <strong>Aissatou</strong> vous êtes mutuellement aimé(e)s.", time: "Il y a 5 min", read: false },
+  { id: 2, type: "like", profileId: 7, text: "<strong>Fatoumata</strong> a aimé votre profil.", time: "Il y a 15 min", read: false },
+  { id: 3, type: "message", profileId: 1, text: "<strong>Aminata</strong> vous a envoyé un nouveau message.", time: "Il y a 30 min", read: false },
+  { id: 4, type: "superlike", profileId: 5, text: "<strong>Nadia</strong> vous a envoyé un Super Like !", time: "Il y a 1h", read: false },
+  { id: 5, type: "visit", profileId: 4, text: "<strong>Ibrahim</strong> a visité votre profil.", time: "Il y a 2h", read: true },
+  { id: 6, type: "event", text: "Soirée célibataires Abidjan le 5 Avril - Inscrivez-vous maintenant !", time: "Il y a 3h", read: true },
+  { id: 7, type: "like", profileId: 6, text: "<strong>Moussa</strong> a aimé votre profil.", time: "Il y a 4h", read: true },
+  { id: 8, type: "visit", profileId: 2, text: "<strong>Kwame</strong> a visité votre profil 3 fois cette semaine.", time: "Il y a 6h", read: true },
+  { id: 9, type: "system", text: "Votre profil est complété à 92%. Ajoutez une vidéo pour augmenter vos chances de match.", time: "Il y a 8h", read: true },
   { id: 10, type: "match", profileId: 9, text: "Nouveau match avec <strong>Mariam</strong> !", time: "Hier", read: true },
-  { id: 11, type: "like", profileId: 8, text: "<strong>Oumar</strong> a aim&eacute; votre profil.", time: "Hier", read: true },
-  { id: 12, type: "event", text: "Speed Dating Dakar le 12 Avril - Places limit&eacute;es !", time: "Hier", read: true },
+  { id: 11, type: "like", profileId: 8, text: "<strong>Oumar</strong> a aimé votre profil.", time: "Hier", read: true },
+  { id: 12, type: "event", text: "Speed Dating Dakar le 12 Avril - Places limitées !", time: "Hier", read: true },
 ];
 
 const getIcon = (type: string) => {
@@ -85,7 +85,7 @@ export function RencontreNotifications() {
               {unreadCount > 0 ? (
                 <span><span style={{ color: accent, fontWeight: 700 }}>{unreadCount}</span> non lue{unreadCount > 1 ? "s" : ""}</span>
               ) : (
-                <span dangerouslySetInnerHTML={{ __html: "Tout est &agrave; jour" }} />
+                <span dangerouslySetInnerHTML={{ __html: "Tout est à jour" }} />
               )}
             </p>
           </div>
@@ -171,7 +171,7 @@ export function RencontreNotifications() {
         <div className="text-center py-16">
           <BellOff size={40} color="#E8E2D8" className="mx-auto mb-3" />
           <p style={{ fontSize: "14px", color: "#9B9285" }} dangerouslySetInnerHTML={{ __html: "Aucune notification" }} />
-          <p style={{ fontSize: "11px", color: "#C4BEB4", marginTop: "4px" }} dangerouslySetInnerHTML={{ __html: filter === "unread" ? "Toutes vos notifications ont &eacute;t&eacute; lues." : "Vous n'avez pas encore de notifications." }} />
+          <p style={{ fontSize: "11px", color: "#C4BEB4", marginTop: "4px" }} dangerouslySetInnerHTML={{ __html: filter === "unread" ? "Toutes vos notifications ont été lues." : "Vous n'avez pas encore de notifications." }} />
         </div>
       )}
 
@@ -180,7 +180,7 @@ export function RencontreNotifications() {
         <div className="rounded-2xl p-4" style={{ backgroundColor: "#FFF", border: "1px solid #E8E2D8" }}>
           <div className="flex items-center gap-2 mb-3">
             <Settings size={16} color="#6B6355" />
-            <h3 style={{ fontSize: "14px", color: "#1A1A1A", fontWeight: 600 }} dangerouslySetInnerHTML={{ __html: "Pr&eacute;f&eacute;rences de notification" }} />
+            <h3 style={{ fontSize: "14px", color: "#1A1A1A", fontWeight: 600 }} dangerouslySetInnerHTML={{ __html: "Préférences de notification" }} />
           </div>
           <div className="space-y-2">
             {[
@@ -188,7 +188,7 @@ export function RencontreNotifications() {
               { label: "Nouveaux matchs", enabled: true },
               { label: "Messages", enabled: true },
               { label: "Visites de profil", enabled: false },
-              { label: "&Eacute;v&eacute;nements", enabled: true },
+              { label: "Événements", enabled: true },
               { label: "Promotions", enabled: false },
             ].map((pref, i) => {
               const [on, setOn] = React.useState(pref.enabled);

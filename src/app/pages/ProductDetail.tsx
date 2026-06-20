@@ -9,6 +9,7 @@ import {
 import { ProductsSection, type Product } from "../components/ProductsSection";
 import { pickImage, pickGallery, type ImageCategory } from "../data/images";
 import { SEO, productJsonLd } from "../components/SEO";
+import { useCart, toCartProduct } from "../components/CartContext";
 
 function formatFCFA(n: number) {
   return n.toLocaleString("fr-FR") + " FCFA";
@@ -399,6 +400,7 @@ function ProductGallery({ images, badge, badgeColor, liked, onToggleLike }: {
 export function ProductDetail() {
   const { id } = useParams();
   const navigate = useNavigate();
+  const { addItem } = useCart();
   const product = getProductById(Number(id));
   const [selectedSize, setSelectedSize] = React.useState<string | null>(null);
   const [selectedColor, setSelectedColor] = React.useState(0);
@@ -420,19 +422,33 @@ export function ProductDetail() {
   }
 
   const handleAddToCart = () => {
+    addItem({
+      product: toCartProduct({
+        id: product.id,
+        name: product.name,
+        price: product.price,
+        image: product.image,
+        brand: product.brand,
+      }),
+      quantity: qty,
+      selectedSize: selectedSize || (product.sizes?.[0] ?? ""),
+      selectedColor: product.colors?.[selectedColor]?.name ?? "",
+      isBulkOrder: false,
+    });
     setAddedToCart(true);
-    setTimeout(() => {
-      setAddedToCart(false);
-      navigate("/checkout", {
-        state: {
-          productName: product.name,
-          productImage: product.image,
-          productPrice: product.price,
-          productBrand: product.brand,
-          qty,
-        },
-      });
-    }, 1000);
+    setTimeout(() => setAddedToCart(false), 2000);
+  };
+
+  const handleBuyNow = () => {
+    navigate("/checkout", {
+      state: {
+        productName: product.name,
+        productImage: product.image,
+        productPrice: product.price,
+        productBrand: product.brand,
+        qty,
+      },
+    });
   };
 
   return (
@@ -588,6 +604,15 @@ export function ProductDetail() {
                   <Share2 size={16} className="text-[#6B6355]" />
                 </button>
               </div>
+
+              {/* Buy now */}
+              <button
+                onClick={handleBuyNow}
+                className="w-full mb-6 bg-[#1A1A1A] text-white py-3 uppercase tracking-[0.12em] hover:bg-black transition-colors"
+                style={{ fontSize: "12px", fontWeight: 700 }}
+              >
+                Acheter maintenant
+              </button>
 
               {/* Guarantees */}
               <div className="border-t border-black/5 pt-5 space-y-3">

@@ -1,5 +1,5 @@
 // ══════════════════════════════════════════════════════════════════
-// Produits Friperie supplémentaires — Catégories manquantes
+// Produits Friperie supplémentaires - Catégories manquantes
 // Enfants, Beauté Vintage, Maroquinerie, Upcyclé
 // ══════════════════════════════════════════════════════════════════
 import type { FriperieProduct } from "./friperieProducts";

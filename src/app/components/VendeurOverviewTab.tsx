@@ -82,7 +82,7 @@ export const VendeurOverviewTab = React.memo(({
         <div className="lg:col-span-2 bg-white p-5 border border-black/5">
           <div className="flex items-center justify-between mb-5">
             <h3 className="m-0 text-[#1A1A1A]" style={{ fontSize: "14px", fontWeight: 700 }}>Revenus cette semaine</h3>
-            <span className="text-[#10B981]" style={{ fontSize: "11px", fontWeight: 700 }}>+18% vs sem. derni&egrave;re</span>
+            <span className="text-[#10B981]" style={{ fontSize: "11px", fontWeight: 700 }}>+18% vs sem. dernière</span>
           </div>
           <div className="flex items-end gap-2 h-[160px]">
             {weeklyRevenue.map(d => (
@@ -98,7 +98,7 @@ export const VendeurOverviewTab = React.memo(({
         {/* Recent orders */}
         <div className="bg-white p-5 border border-black/5">
           <div className="flex items-center justify-between mb-4">
-            <h3 className="m-0 text-[#1A1A1A]" style={{ fontSize: "14px", fontWeight: 700 }}>Derni&egrave;res commandes</h3>
+            <h3 className="m-0 text-[#1A1A1A]" style={{ fontSize: "14px", fontWeight: 700 }}>Dernières commandes</h3>
             <button onClick={() => setActiveTab("orders")} className="text-[#B86B5A]" style={{ fontSize: "10px", fontWeight: 700 }}>Voir tout</button>
           </div>
           <div className="space-y-3">
@@ -108,7 +108,7 @@ export const VendeurOverviewTab = React.memo(({
                 <div key={order.id} className="flex items-center justify-between py-2 border-b border-black/5 last:border-0">
                   <div>
                     <div className="text-[#1A1A1A]" style={{ fontSize: "11px", fontWeight: 600 }}>{order.id}</div>
-                    <div className="text-[#6B6355]" style={{ fontSize: "9px" }}>{order.customer} &bull; {order.date}</div>
+                    <div className="text-[#6B6355]" style={{ fontSize: "9px" }}>{order.customer} • {order.date}</div>
                   </div>
                   <div className="text-right">
                     <div className="text-[#1A1A1A]" style={{ fontSize: "11px", fontWeight: 700 }}>{formatFCFA(order.total)}</div>
@@ -125,7 +125,7 @@ export const VendeurOverviewTab = React.memo(({
       <div className="bg-white p-5 border border-black/5 mt-6">
         <div className="flex items-center justify-between mb-4">
           <h3 className="m-0 text-[#1A1A1A]" style={{ fontSize: "14px", fontWeight: 700 }}>Produits les plus vus</h3>
-          <button onClick={() => setActiveTab("products")} className="text-[#B86B5A]" style={{ fontSize: "10px", fontWeight: 700 }}>G&eacute;rer les produits</button>
+          <button onClick={() => setActiveTab("products")} className="text-[#B86B5A]" style={{ fontSize: "10px", fontWeight: 700 }}>Gérer les produits</button>
         </div>
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
           {activeProducts.map(p => (

@@ -28,39 +28,39 @@ const IMG = {
 const accent = "#0891B2";
 
 const pillars = [
-  { icon: History, title: "Raconter l'histoire", desc: "Sans m&eacute;moire, il n'y a pas de continuit&eacute; possible. Chaque g&eacute;n&eacute;ration a la responsabilit&eacute; de transmettre ce qu'elle a re&ccedil;u, v&eacute;cu, transform&eacute;.", image: IMG.elderChild },
-  { icon: GraduationCap, title: "L'&eacute;cole de la m&eacute;moire", desc: "L'enseignement perp&eacute;tue les traces du pass&eacute; et aide chacun &agrave; comprendre d'o&ugrave; il vient. Le v&ecirc;tement participe &agrave; cette p&eacute;dagogie du sensible.", image: IMG.museumArt },
-  { icon: BookOpen, title: "V&ecirc;tement &eacute;cho", desc: "L'&eacute;cho mat&eacute;riel de ce que furent les soci&eacute;t&eacute;s, les luttes, les hi&eacute;rarchies, les r&ecirc;ves et les r&eacute;voltes. Chaque pi&egrave;ce de tissu porte une voix.", image: IMG.indigo },
-  { icon: Footprints, title: "Mode ou consommation", desc: "Sans conscience, la mode devient consommation pure. Avec elle, elle redevient culture, h&eacute;ritage, dialogue entre les &eacute;poques.", image: IMG.market },
-  { icon: Library, title: "Archives textiles", desc: "Les mus&eacute;es, les collections priv&eacute;es, les march&eacute;s de fripe : autant de lieux o&ugrave; le v&ecirc;tement ancien continue de t&eacute;moigner, de raconter.", image: IMG.thrift },
-  { icon: Globe, title: "Oralit&eacute; du pagne", desc: "Chaque pagne porte un nom, et chaque nom raconte une histoire, une dynamique sociale, un rapport de force. La parole tiss&eacute;e dans l'&eacute;toffe.", image: IMG.ceremony },
+  { icon: History, title: "Raconter l'histoire", desc: "Sans mémoire, il n'y a pas de continuité possible. Chaque génération a la responsabilité de transmettre ce qu'elle a reçu, vécu, transformé.", image: IMG.elderChild },
+  { icon: GraduationCap, title: "L'école de la mémoire", desc: "L'enseignement perpétue les traces du passé et aide chacun à comprendre d'où il vient. Le vêtement participe à cette pédagogie du sensible.", image: IMG.museumArt },
+  { icon: BookOpen, title: "Vêtement écho", desc: "L'écho matériel de ce que furent les sociétés, les luttes, les hiérarchies, les rêves et les révoltes. Chaque pièce de tissu porte une voix.", image: IMG.indigo },
+  { icon: Footprints, title: "Mode ou consommation", desc: "Sans conscience, la mode devient consommation pure. Avec elle, elle redevient culture, héritage, dialogue entre les époques.", image: IMG.market },
+  { icon: Library, title: "Archives textiles", desc: "Les musées, les collections privées, les marchés de fripe : autant de lieux où le vêtement ancien continue de témoigner, de raconter.", image: IMG.thrift },
+  { icon: Globe, title: "Oralité du pagne", desc: "Chaque pagne porte un nom, et chaque nom raconte une histoire, une dynamique sociale, un rapport de force. La parole tissée dans l'étoffe.", image: IMG.ceremony },
 ];
 
 const articles = [
   {
-    title: "La m&eacute;moire des tissus : ce que les pagnes anciens nous apprennent",
-    cat: "H&eacute;ritage",
+    title: "La mémoire des tissus : ce que les pagnes anciens nous apprennent",
+    cat: "Héritage",
     image: IMG.weaving,
     time: "12 min",
     link: "/transmission",
   },
   {
-    title: "Quand grand-m&egrave;re transmet le geste : l'art du nou&eacute; et du drap&eacute;",
+    title: "Quand grand-mère transmet le geste : l'art du noué et du drapé",
     cat: "Transmission",
     image: IMG.grandma,
     time: "9 min",
     link: "/transmission",
   },
   {
-    title: "Le mus&eacute;e vivant de la friperie : des v&ecirc;tements qui parlent",
+    title: "Le musée vivant de la friperie : des vêtements qui parlent",
     cat: "Friperie",
     image: IMG.thrift,
     time: "7 min",
     link: "/friperie",
   },
   {
-    title: "Enseignement de la mode en Afrique : entre tradition et modernit&eacute;",
-    cat: "&Eacute;ducation",
+    title: "Enseignement de la mode en Afrique : entre tradition et modernité",
+    cat: "Éducation",
     image: IMG.museumArt,
     time: "11 min",
     link: "/formation-stylisme",
@@ -75,7 +75,7 @@ export function Transmission() {
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-3 flex items-center gap-2 text-[#6B6355]" style={{ fontSize: "11px" }}>
           <Link to="/">Accueil</Link>
           <span>/</span>
-          <span className="text-[#1A1A1A]" style={{ fontWeight: 700 }} dangerouslySetInnerHTML={{ __html: "Transmission, m&eacute;moire &amp; histoire" }} />
+          <span className="text-[#1A1A1A]" style={{ fontWeight: 700 }} dangerouslySetInnerHTML={{ __html: "Transmission, mémoire &amp; histoire" }} />
         </div>
       </div>
 
@@ -89,17 +89,17 @@ export function Transmission() {
           <div className="max-w-2xl">
             
             <h1 className="text-white mt-5 m-0 mb-5" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(30px, 5.5vw, 52px)", lineHeight: 1.05 }}>
-              <span dangerouslySetInnerHTML={{ __html: "Transmission, m&eacute;moire et " }} />
+              <span dangerouslySetInnerHTML={{ __html: "Transmission, mémoire et " }} />
               <span className="text-[#E8A830]">histoire</span>
             </h1>
-            <p className="text-white/55 max-w-lg" style={{ fontSize: "15px", lineHeight: 1.85 }} dangerouslySetInnerHTML={{ __html: "Un peuple qui oublie son pass&eacute; ne peut construire son avenir. Raconter l'histoire des objets, des styles et des signes, c'est perp&eacute;tuer la m&eacute;moire et nourrir l'identit&eacute;." }} />
+            <p className="text-white/55 max-w-lg" style={{ fontSize: "15px", lineHeight: 1.85 }} dangerouslySetInnerHTML={{ __html: "Un peuple qui oublie son passé ne peut construire son avenir. Raconter l'histoire des objets, des styles et des signes, c'est perpétuer la mémoire et nourrir l'identité." }} />
             <div className="flex flex-wrap gap-3 mt-8">
               <Link to="/cultures" className="inline-flex items-center gap-2 text-white px-6 py-3 uppercase tracking-[0.12em]" style={{ fontSize: "11px", fontWeight: 700, backgroundColor: accent }}>
                 <span dangerouslySetInnerHTML={{ __html: "Explorer les cultures" }} />
                 <ArrowRight size={14} />
               </Link>
               <Link to="/mode-therapie" className="inline-flex items-center gap-2 text-white px-6 py-3 uppercase tracking-[0.12em]" style={{ fontSize: "11px", fontWeight: 700, border: "1px solid rgba(255,255,255,0.2)" }}>
-                <span dangerouslySetInnerHTML={{ __html: "Mode &amp; th&eacute;rapie" }} />
+                <span dangerouslySetInnerHTML={{ __html: "Mode &amp; thérapie" }} />
                 <ArrowRight size={14} />
               </Link>
             </div>
@@ -112,19 +112,19 @@ export function Transmission() {
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8">
           <div className="text-center mb-10">
             
-            <h2 className="m-0 mt-3 text-[#1A1A1A]" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(22px, 3vw, 32px)" }} dangerouslySetInnerHTML={{ __html: "Les visages de la m&eacute;moire textile" }} />
-            <p className="text-[#6B6355] mt-2 max-w-lg mx-auto" style={{ fontSize: "13px", lineHeight: 1.7 }} dangerouslySetInnerHTML={{ __html: "Du tissage ancestral au march&eacute; color&eacute;, chaque image est un chapitre de notre histoire vestimentaire commune." }} />
+            <h2 className="m-0 mt-3 text-[#1A1A1A]" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(22px, 3vw, 32px)" }} dangerouslySetInnerHTML={{ __html: "Les visages de la mémoire textile" }} />
+            <p className="text-[#6B6355] mt-2 max-w-lg mx-auto" style={{ fontSize: "13px", lineHeight: 1.7 }} dangerouslySetInnerHTML={{ __html: "Du tissage ancestral au marché coloré, chaque image est un chapitre de notre histoire vestimentaire commune." }} />
           </div>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-3 lg:gap-4">
             {[
               { src: IMG.kente, label: "Kente ancestral", aspect: "aspect-[3/4]" },
-              { src: IMG.motherDaughter, label: "De m&egrave;re en fille", aspect: "aspect-square" },
+              { src: IMG.motherDaughter, label: "De mère en fille", aspect: "aspect-square" },
               { src: IMG.indigo, label: "Teinture indigo", aspect: "aspect-[3/4]" },
-              { src: IMG.festival, label: "F&ecirc;te traditionnelle", aspect: "aspect-square" },
-              { src: IMG.market, label: "March&eacute; aux tissus", aspect: "aspect-square" },
+              { src: IMG.festival, label: "Fête traditionnelle", aspect: "aspect-square" },
+              { src: IMG.market, label: "Marché aux tissus", aspect: "aspect-square" },
               { src: IMG.vintage, label: "Archives de mode", aspect: "aspect-[3/4]" },
               { src: IMG.museum, label: "Patrimoine culturel", aspect: "aspect-square" },
-              { src: IMG.elderChild, label: "Sagesse partag&eacute;e", aspect: "aspect-[3/4]" },
+              { src: IMG.elderChild, label: "Sagesse partagée", aspect: "aspect-[3/4]" },
             ].map((item, i) => (
               <div key={i} className={`relative overflow-hidden ${item.aspect}`}>
                 <ImageWithFallback src={item.src} alt="" className="w-full h-full object-cover" />
@@ -142,7 +142,7 @@ export function Transmission() {
       <section style={{ backgroundColor: "#FAF8F5" }}>
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-14 lg:py-20 text-center">
           <div className="w-12 h-0.5 mx-auto mb-6" style={{ backgroundColor: accent }} />
-          <blockquote className="m-0 text-[#1A1A1A]" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(20px, 3vw, 32px)", lineHeight: 1.4, fontStyle: "italic" }} dangerouslySetInnerHTML={{ __html: "&laquo; Un pagne sans histoire est un tissu mort.<br/>Un tissu avec m&eacute;moire est une &acirc;me vivante. &raquo;" }} />
+          <blockquote className="m-0 text-[#1A1A1A]" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(20px, 3vw, 32px)", lineHeight: 1.4, fontStyle: "italic" }} dangerouslySetInnerHTML={{ __html: "&laquo; Un pagne sans histoire est un tissu mort.<br/>Un tissu avec mémoire est une âme vivante. &raquo;" }} />
           
         </div>
       </section>
@@ -153,7 +153,7 @@ export function Transmission() {
           <div className="text-center mb-12">
             
             <h2 className="m-0 mt-3 text-[#1A1A1A]" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(22px, 3vw, 32px)" }} dangerouslySetInnerHTML={{ __html: "Les six piliers de la transmission" }} />
-            <p className="text-[#6B6355] mt-2 max-w-lg mx-auto" style={{ fontSize: "13px", lineHeight: 1.7 }} dangerouslySetInnerHTML={{ __html: "Parce que chaque pi&egrave;ce de tissu porte en elle une parcelle du monde qui l'a vue na&icirc;tre." }} />
+            <p className="text-[#6B6355] mt-2 max-w-lg mx-auto" style={{ fontSize: "13px", lineHeight: 1.7 }} dangerouslySetInnerHTML={{ __html: "Parce que chaque pièce de tissu porte en elle une parcelle du monde qui l'a vue naître." }} />
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
             {pillars.map((p, i) => {
@@ -182,10 +182,10 @@ export function Transmission() {
         <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/40 to-transparent" />
         <div className="relative z-10 max-w-[1400px] mx-auto px-4 lg:px-8 flex flex-col justify-center" style={{ minHeight: "360px" }}>
           <div className="max-w-lg">
-            <h2 className="text-white m-0 mb-3" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(22px, 3.5vw, 36px)", lineHeight: 1.15 }} dangerouslySetInnerHTML={{ __html: "Chaque fil tiss&eacute; est une parole<br/>transmise &agrave; la g&eacute;n&eacute;ration suivante." }} />
-            <p className="text-white/60 m-0 mb-6" style={{ fontSize: "14px", lineHeight: 1.7 }} dangerouslySetInnerHTML={{ __html: "Du bogolan malien au kente ghan&eacute;en, d&eacute;couvrez comment le textile africain porte en lui des si&egrave;cles de sagesse, de luttes et de beaut&eacute;." }} />
+            <h2 className="text-white m-0 mb-3" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(22px, 3.5vw, 36px)", lineHeight: 1.15 }} dangerouslySetInnerHTML={{ __html: "Chaque fil tissé est une parole<br/>transmise à la génération suivante." }} />
+            <p className="text-white/60 m-0 mb-6" style={{ fontSize: "14px", lineHeight: 1.7 }} dangerouslySetInnerHTML={{ __html: "Du bogolan malien au kente ghanéen, découvrez comment le textile africain porte en lui des siècles de sagesse, de luttes et de beauté." }} />
             <Link to="/tissus" className="inline-flex items-center gap-2 text-white px-6 py-3 uppercase tracking-[0.12em]" style={{ fontSize: "11px", fontWeight: 700, backgroundColor: accent }}>
-              <span dangerouslySetInnerHTML={{ __html: "D&eacute;couvrir les tissus" }} />
+              <span dangerouslySetInnerHTML={{ __html: "Découvrir les tissus" }} />
               <ArrowRight size={14} />
             </Link>
           </div>
@@ -195,42 +195,42 @@ export function Transmission() {
       {/* ══ EDITORIAL ══ */}
       <EditorialSection
         accentColor={accent}
-        tag="&Eacute;ditorial &mdash; M&eacute;moire et continuit&eacute;"
-        title="Sans m&eacute;moire, pas de"
-        titleAccent="continuit&eacute; possible"
+        tag="Éditorial - Mémoire et continuité"
+        title="Sans mémoire, pas de"
+        titleAccent="continuité possible"
         heroImage={IMG.motherDaughter}
-        heroImageAlt="Transmission entre g&eacute;n&eacute;rations"
-        subtitle="Raconter l'histoire des objets, des styles et des signes est fondamental : c'est le fil invisible qui relie les g&eacute;n&eacute;rations."
-        topics={["Importance de l'histoire", "&Eacute;cole", "Perp&eacute;tuation des m&eacute;moires", "V&ecirc;tement &eacute;cho du pass&eacute;", "Mode vs consommation", "Archives textiles", "Oralit&eacute;"]}
+        heroImageAlt="Transmission entre générations"
+        subtitle="Raconter l'histoire des objets, des styles et des signes est fondamental : c'est le fil invisible qui relie les générations."
+        topics={["Importance de l'histoire", "École", "Perpétuation des mémoires", "Vêtement écho du passé", "Mode vs consommation", "Archives textiles", "Oralité"]}
         blocks={[
           {
             type: "image-text",
             image: IMG.grandma,
             imageAlt: "Transmission orale",
-            text: "Raconter l'histoire de ces objets, de ces styles et de ces signes est donc fondamental, car sans m&eacute;moire il n'y a pas de continuit&eacute; possible. Si l'&eacute;cole enseigne l'histoire, c'est pour perp&eacute;tuer les traces du pass&eacute; et aider chacun &agrave; comprendre d'o&ugrave; il vient. Il en va de m&ecirc;me pour le v&ecirc;tement : chaque pi&egrave;ce porte en elle une parcelle du monde qui l'a vue na&icirc;tre, un fragment de civilisation, un souffle de vie collective.",
+            text: "Raconter l'histoire de ces objets, de ces styles et de ces signes est donc fondamental, car sans mémoire il n'y a pas de continuité possible. Si l'école enseigne l'histoire, c'est pour perpétuer les traces du passé et aider chacun à comprendre d'où il vient. Il en va de même pour le vêtement : chaque pièce porte en elle une parcelle du monde qui l'a vue naître, un fragment de civilisation, un souffle de vie collective.",
           },
           {
             type: "quote",
-            quote: "Le v&ecirc;tement participe &agrave; cette mission de m&eacute;moire. Il est l'&eacute;cho mat&eacute;riel de ce que furent les soci&eacute;t&eacute;s, les luttes, les hi&eacute;rarchies, les r&ecirc;ves et les r&eacute;voltes. Une veste des ann&eacute;es 60 ne raconte pas la m&ecirc;me chose qu'un boubou de c&eacute;r&eacute;monie bamileke &mdash; et pourtant, les deux portent en eux la dignit&eacute; d'un peuple.",
-            quoteAuthor: "IPPOO &Eacute;ditorial",
+            quote: "Le vêtement participe à cette mission de mémoire. Il est l'écho matériel de ce que furent les sociétés, les luttes, les hiérarchies, les rêves et les révoltes. Une veste des années 60 ne raconte pas la même chose qu'un boubou de cérémonie bamileke - et pourtant, les deux portent en eux la dignité d'un peuple.",
+            quoteAuthor: "IPPOO Éditorial",
           },
           {
             type: "full-image",
             image: IMG.weaving,
             imageAlt: "Tissage traditionnel",
-            text: "Le tissage traditionnel, de la bande de kente ghan&eacute;enne au bogolan malien, incarne la patience et la pr&eacute;cision de g&eacute;n&eacute;rations de tisserands.",
+            text: "Le tissage traditionnel, de la bande de kente ghanéenne au bogolan malien, incarne la patience et la précision de générations de tisserands.",
           },
           {
             type: "text-image",
             image: IMG.vintage,
             imageAlt: "Archives de mode africaine",
-            text: "Sans cette conscience, la mode devient consommation pure ; avec elle, elle redevient culture. Elle permet de relier le pass&eacute; &agrave; l'avenir, et de comprendre que ce que nous portons n'est jamais totalement neutre. Chaque choix vestimentaire est un vote, une d&eacute;claration, un positionnement dans le flux de l'histoire humaine. Les mus&eacute;es d'art africain, les collections ethnographiques, les archives textiles des grandes maisons de couture du continent &mdash; tous ces lieux t&eacute;moignent de cette richesse que nous avons la responsabilit&eacute; de prot&eacute;ger et de transmettre.",
+            text: "Sans cette conscience, la mode devient consommation pure ; avec elle, elle redevient culture. Elle permet de relier le passé à l'avenir, et de comprendre que ce que nous portons n'est jamais totalement neutre. Chaque choix vestimentaire est un vote, une déclaration, un positionnement dans le flux de l'histoire humaine. Les musées d'art africain, les collections ethnographiques, les archives textiles des grandes maisons de couture du continent - tous ces lieux témoignent de cette richesse que nous avons la responsabilité de protéger et de transmettre.",
           },
           {
             type: "image-text",
             image: IMG.ceremony,
-            imageAlt: "C&eacute;r&eacute;monie traditionnelle",
-            text: "En Afrique, la transmission passe aussi par l'oralit&eacute; : les proverbes vestimentaires, les noms donn&eacute;s aux pagnes, les r&eacute;cits associ&eacute;s aux motifs. Chaque pagne porte un nom &mdash; &laquo; Mon mari est capable &raquo;, &laquo; L'&oelig;il de ma rivale &raquo;, &laquo; Tu sors, je sors &raquo; &mdash; et chaque nom raconte une histoire, une dynamique sociale, un rapport de force entre hommes et femmes.",
+            imageAlt: "Cérémonie traditionnelle",
+            text: "En Afrique, la transmission passe aussi par l'oralité : les proverbes vestimentaires, les noms donnés aux pagnes, les récits associés aux motifs. Chaque pagne porte un nom - &laquo; Mon mari est capable &raquo;, &laquo; L'œil de ma rivale &raquo;, &laquo; Tu sors, je sors &raquo; - et chaque nom raconte une histoire, une dynamique sociale, un rapport de force entre hommes et femmes.",
           },
         ]}
       />
@@ -241,7 +241,7 @@ export function Transmission() {
           <div className="flex items-end justify-between mb-10">
             <div>
               <span className="uppercase tracking-[0.2em] block mb-1" style={{ fontSize: "10px", fontWeight: 700, color: accent }} dangerouslySetInnerHTML={{ __html: "Articles" }} />
-              <h2 className="m-0" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(20px, 3vw, 28px)", color: "#1A1A1A" }} dangerouslySetInnerHTML={{ __html: "Lectures recommand&eacute;es" }} />
+              <h2 className="m-0" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(20px, 3vw, 28px)", color: "#1A1A1A" }} dangerouslySetInnerHTML={{ __html: "Lectures recommandées" }} />
             </div>
             <Link to="/blog" className="hidden sm:flex items-center gap-2 uppercase tracking-[0.12em]" style={{ fontSize: "10px", fontWeight: 700, color: accent }}>
               <span>Tous les articles</span>
@@ -267,7 +267,7 @@ export function Transmission() {
       </section>
 
       {/* ══ PRODUCTS ══ */}
-      <ProductsSection seed="transmission" count={8} title="Shopping h&eacute;ritage" subtitle="S&eacute;lection transmission &amp; m&eacute;moire" accentColor={accent} />
+      <ProductsSection seed="transmission" count={8} title="Shopping héritage" subtitle="Sélection transmission &amp; mémoire" accentColor={accent} />
 
       {/* ══ CTA FINAL ══ */}
       <section className="bg-[#1A1A1A]">
@@ -280,10 +280,10 @@ export function Transmission() {
             <div className="text-center lg:text-left">
               <BookOpen size={24} className="mx-auto lg:mx-0 mb-4" style={{ color: accent }} />
               <h2 className="text-white m-0 mb-4" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(20px, 3vw, 30px)" }} dangerouslySetInnerHTML={{ __html: "Ce que nous portons<br/>n'est jamais neutre." }} />
-              <p className="text-white/40 max-w-md mx-auto lg:mx-0 mb-8" style={{ fontSize: "13px", lineHeight: 1.7 }} dangerouslySetInnerHTML={{ __html: "Chaque v&ecirc;tement est un vote, une d&eacute;claration, un positionnement dans le flux de l'histoire humaine. Explorez les autres dimensions de la mode comme m&eacute;moire vivante." }} />
+              <p className="text-white/40 max-w-md mx-auto lg:mx-0 mb-8" style={{ fontSize: "13px", lineHeight: 1.7 }} dangerouslySetInnerHTML={{ __html: "Chaque vêtement est un vote, une déclaration, un positionnement dans le flux de l'histoire humaine. Explorez les autres dimensions de la mode comme mémoire vivante." }} />
               <div className="flex items-center justify-center lg:justify-start gap-4 flex-wrap">
                 <Link to="/representation" className="inline-flex items-center gap-2 text-white px-6 py-3 uppercase tracking-[0.12em]" style={{ fontSize: "11px", fontWeight: 700, backgroundColor: accent }}>
-                  <span dangerouslySetInnerHTML={{ __html: "Repr&eacute;sentation" }} /> <ArrowRight size={14} />
+                  <span dangerouslySetInnerHTML={{ __html: "Représentation" }} /> <ArrowRight size={14} />
                 </Link>
                 <Link to="/mouvements" className="inline-flex items-center gap-2 border text-white px-6 py-3 uppercase tracking-[0.12em]" style={{ fontSize: "11px", fontWeight: 700, borderColor: "rgba(255,255,255,0.2)" }}>
                   Mouvements <ArrowRight size={14} />

@@ -46,7 +46,7 @@ const img = {
   impFloral: "https://images.unsplash.com/photo-1664151100543-831e51069d1f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxibGFjayUyMHdvbWFuJTIwZmxvcmFsJTIwdHJvcGljYWwlMjBwcmludCUyMGRyZXNzJTIwc3VtbWVyfGVufDF8fHx8MTc3MzgxMzczMHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
   impKente: "https://images.unsplash.com/photo-1629160477511-e5e730a661ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxhZnJpY2FuJTIwd29tYW4lMjBrZW50ZSUyMHN0cmlwJTIwd292ZW4lMjBzaGF3bCUyMGVsZWdhbnR8ZW58MXx8fHwxNzczODEzNzQ0fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
   impBogolan: "https://images.unsplash.com/photo-1686146711957-04aec031396b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxhZnJpY2FuJTIwZmFicmljJTIwbWFya2V0JTIwY29sb3JmdWwlMjByb2xscyUyMHZlbmRvciUyMEFjY3JhfGVufDF8fHx8MTc3MzgxMzcxN3ww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
-  // ── Divers (anciennes entr&eacute;es conserv&eacute;es, non r&eacute;p&eacute;t&eacute;es) ──
+  // ── Divers (anciennes entrées conservées, non répétées) ──
   mood: "https://images.unsplash.com/photo-1764305065980-9560baf91c5f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxibGFjayUyMGFmcmljYW4lMjB3b21hbiUyMGNvbG9yZnVsJTIwYW5rYXJhJTIwZHJlc3MlMjBlZGl0b3JpYWx8ZW58MXx8fHwxNzczODA5NzcyfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
   runway: "https://images.unsplash.com/photo-1764998113473-bae96c1c3072?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxibGFjayUyMG1vZGVsJTIwaGF1dGUlMjBjb3V0dXJlJTIwc3R1ZGlvJTIwcG9ydHJhaXQlMjBkcmVzc3xlbnwxfHx8fDE3NzM4MDk4MDh8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
   elegant: "https://images.unsplash.com/photo-1756485161657-e005fc9e4393?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxlbGVnYW50JTIwYWZyaWNhbiUyMGJsYWNrJTIwd29tYW4lMjBldmVuaW5nJTIwZ293biUyMGRyZXNzfGVufDF8fHx8MTc3MzgwOTc3M3ww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
@@ -434,41 +434,41 @@ export function Tendances() {
       <EditorialSection
         accentColor="#EF4444"
         tag="Tendances contemporaines"
-        title="Quand le pass&eacute; &eacute;claire le"
-        titleAccent="pr&eacute;sent de la mode"
+        title="Quand le passé éclaire le"
+        titleAccent="présent de la mode"
         heroImage="https://images.unsplash.com/photo-1767036840849-4e8f68fa58ad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxoaXAlMjBob3AlMjBzdHJlZXR3ZWFyJTIwdXJiYW4lMjBmYXNoaW9uJTIwYmxhY2t8ZW58MXx8fHwxNzc0MzAwMjk3fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
         heroImageAlt="Mode urbaine contemporaine"
-        subtitle="Du rap &agrave; l'afrobeat, les dynamiques culturelles d'aujourd'hui prolongent une longue cha&icirc;ne de transmissions."
-        topics={["Rap", "RnB", "Pop urbaine", "Afrobeat nig&eacute;rian", "Styles d'aujourd'hui", "Continuit&eacute; pass&eacute;-pr&eacute;sent"]}
+        subtitle="Du rap à l'afrobeat, les dynamiques culturelles d'aujourd'hui prolongent une longue chaîne de transmissions."
+        topics={["Rap", "RnB", "Pop urbaine", "Afrobeat nigérian", "Styles d'aujourd'hui", "Continuité passé-présent"]}
         blocks={[
           {
             type: "image-text",
             image: "https://images.unsplash.com/photo-1700912679829-bd525d1724a8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxBZnJpY2FuJTIwZmFzaGlvbiUyMGRlc2lnbmVyJTIwZmFicmljJTIwdGV4dGlsZXxlbnwxfHx8fDE3NzQzMDAyOTF8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
             imageAlt: "Designer africain",
-            text: "Aujourd'hui encore, les dynamiques culturelles contemporaines prolongent cette histoire. Le rap, le RnB, certaines formes de pop urbaine, l'afrobeat nig&eacute;rian et d'autres courants mondiaux influencent tr&egrave;s fortement les mani&egrave;res de s'habiller, de se coiffer, de se montrer et de se d&eacute;finir. Chaque nouvelle vague musicale charrie avec elle un vocabulaire vestimentaire in&eacute;dit, des codes visuels que la rue s'approprie avant m&ecirc;me que les podiums ne les consacrent.",
+            text: "Aujourd'hui encore, les dynamiques culturelles contemporaines prolongent cette histoire. Le rap, le RnB, certaines formes de pop urbaine, l'afrobeat nigérian et d'autres courants mondiaux influencent très fortement les manières de s'habiller, de se coiffer, de se montrer et de se définir. Chaque nouvelle vague musicale charrie avec elle un vocabulaire vestimentaire inédit, des codes visuels que la rue s'approprie avant même que les podiums ne les consacrent.",
           },
           {
             type: "quote",
-            quote: "Ces nouveaut&eacute;s ne naissent jamais de nulle part : elles s'inscrivent dans une longue cha&icirc;ne de transmissions, de reprises, de d&eacute;tournements et de renaissances. Le vintage n'est pas un retour en arri&egrave;re : c'est un dialogue avec le futur.",
-            quoteAuthor: "IPPOO &Eacute;ditorial",
+            quote: "Ces nouveautés ne naissent jamais de nulle part : elles s'inscrivent dans une longue chaîne de transmissions, de reprises, de détournements et de renaissances. Le vintage n'est pas un retour en arrière : c'est un dialogue avec le futur.",
+            quoteAuthor: "IPPOO Éditorial",
           },
           {
             type: "full-image",
             image: "https://images.unsplash.com/photo-1733324961705-97bd6cd7f4ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxBZnJpY2FuJTIwZmFzaGlvbiUyMHNob3clMjBydW53YXklMjBtb2RlbCUyMHdhbGtpbmd8ZW58MXx8fHwxNzc0MzAxMTE4fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
-            imageAlt: "D&eacute;fil&eacute; de mode africain",
-            text: "Les podiums du continent dictent d&eacute;sormais les tendances mondiales : une r&eacute;volution silencieuse mais inexorable.",
+            imageAlt: "Défilé de mode africain",
+            text: "Les podiums du continent dictent désormais les tendances mondiales : une révolution silencieuse mais inexorable.",
           },
           {
             type: "text-image",
             image: "https://images.unsplash.com/photo-1701974833100-2c31f9b18d2c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxBZnJpY2FuJTIwdHJhZGl0aW9uYWwlMjBjZXJlbW9ueSUyMGNvbG9yZnVsJTIwY2xvdGhpbmd8ZW58MXx8fHwxNzc0MzAwMjk4fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
-            imageAlt: "C&eacute;r&eacute;monie traditionnelle",
-            text: "En d&eacute;finitive, le v&ecirc;tement est bien plus qu'un simple accessoire de mode. Il est un instrument de m&eacute;moire, de distinction, de transmission, de communication, de protection et parfois m&ecirc;me de gu&eacute;rison. Il accompagne la musique, les mouvements sociaux, les appartenances collectives, les r&eacute;voltes politiques, les th&eacute;rapies personnelles et les grandes transformations du monde.",
+            imageAlt: "Cérémonie traditionnelle",
+            text: "En définitive, le vêtement est bien plus qu'un simple accessoire de mode. Il est un instrument de mémoire, de distinction, de transmission, de communication, de protection et parfois même de guérison. Il accompagne la musique, les mouvements sociaux, les appartenances collectives, les révoltes politiques, les thérapies personnelles et les grandes transformations du monde.",
           },
           {
             type: "image-text",
             image: "https://images.unsplash.com/photo-1770012117468-9b1ee7aba977?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx2aW50YWdlJTIwY2xvdGhpbmclMjByYWNrJTIwdGhyaWZ0JTIwc3RvcmV8ZW58MXx8fHwxNzc0MzAwMjkxfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
-            imageAlt: "V&ecirc;tements vintage",
-            text: "Ainsi, parler de v&ecirc;tements, de vintage, de friperie ou de style ne devrait jamais se limiter &agrave; une question de go&ucirc;t. C'est aussi parler de circulation des m&eacute;moires, d'archives populaires, de r&eacute;sistances culturelles et de r&eacute;cits humains. Chaque pi&egrave;ce de seconde main porte en elle l'&eacute;cho d'une vie ant&eacute;rieure, d'un geste, d'un moment.",
+            imageAlt: "Vêtements vintage",
+            text: "Ainsi, parler de vêtements, de vintage, de friperie ou de style ne devrait jamais se limiter à une question de goût. C'est aussi parler de circulation des mémoires, d'archives populaires, de résistances culturelles et de récits humains. Chaque pièce de seconde main porte en elle l'écho d'une vie antérieure, d'un geste, d'un moment.",
           },
         ]}
       />
@@ -487,11 +487,11 @@ export function Tendances() {
 
       <BannerCTA
         variant="gradient"
-        title="Restez &agrave; la pointe des tendances"
-        subtitle="Explorez notre catalogue et d&eacute;couvrez les pi&egrave;ces tendance avant tout le monde. Livraison partout en Afrique."
+        title="Restez à la pointe des tendances"
+        subtitle="Explorez notre catalogue et découvrez les pièces tendance avant tout le monde. Livraison partout en Afrique."
         buttonText="Explorer le catalogue"
         buttonLink="/catalogue"
-        secondaryText="Voir les nouveaut&eacute;s"
+        secondaryText="Voir les nouveautés"
         secondaryLink="/nouveautes"
       />
     </div>

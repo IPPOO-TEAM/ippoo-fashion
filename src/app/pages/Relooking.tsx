@@ -136,7 +136,7 @@ export function Relooking() {
         </div>
       </section>
 
-      {/* LES 5 ÉTAPES — avec images */}
+      {/* LES 5 ÉTAPES - avec images */}
       <section className="bg-[#F5F0EB]">
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-12 lg:py-20">
           <div className="text-center mb-12">
@@ -171,7 +171,7 @@ export function Relooking() {
                 <p className="text-[#1A1A1A] m-0" style={{ fontFamily: "'Playfair Display', serif", fontSize: "14px", fontStyle: "italic" }}>
                   "Chaque femme a un style unique qui ne demande qu'à être révélé."
                 </p>
-                <span className="text-[#6B6355] mt-1 block" style={{ fontSize: "11px" }}>— L'équipe IPPOO Relooking</span>
+                <span className="text-[#6B6355] mt-1 block" style={{ fontSize: "11px" }}>- L'équipe IPPOO Relooking</span>
               </div>
             </motion.div>
           </div>
@@ -284,7 +284,7 @@ export function Relooking() {
                   <p className="text-[#4A4A4A] m-0 mb-4" style={{ fontSize: "13px", lineHeight: 1.7, fontStyle: "italic" }}>"{t.text}"</p>
                   <div className="flex items-center gap-2">
                     <span className="text-[#1A1A1A]" style={{ fontSize: "13px", fontWeight: 700 }}>{t.name}</span>
-                    <span className="text-[#6B6355]" style={{ fontSize: "12px" }}>— {t.city}</span>
+                    <span className="text-[#6B6355]" style={{ fontSize: "12px" }}>- {t.city}</span>
                   </div>
                 </div>
               </motion.div>
@@ -314,7 +314,7 @@ export function Relooking() {
         </div>
       </section>
 
-      <ShopCatalogSection shopSlug="relooking" title="700 prestations &amp; produits relooking" subtitle="7 cat&eacute;gories, 100 articles chacune." />
+      <ShopCatalogSection shopSlug="relooking" title="700 prestations &amp; produits relooking" subtitle="7 catégories, 100 articles chacune." />
     </div>
   );
 }

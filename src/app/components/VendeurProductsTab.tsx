@@ -32,7 +32,7 @@ export const VendeurProductsTab = React.memo(({
       <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 mb-6">
         <div>
           <h2 className="m-0 mb-1 text-[#1A1A1A]" style={{ fontSize: "20px", fontWeight: 700 }}>Mes produits</h2>
-          <p className="text-[#6B6355] m-0" style={{ fontSize: "12px" }}>{mockProducts.length} produits &bull; {activeProductsCount} actifs</p>
+          <p className="text-[#6B6355] m-0" style={{ fontSize: "12px" }}>{mockProducts.length} produits • {activeProductsCount} actifs</p>
         </div>
         <button onClick={() => setShowAddProduct(true)}
           className="flex items-center gap-2 bg-[#B86B5A] text-white px-5 py-2.5 hover:bg-[#9A5548] transition-colors uppercase tracking-[0.12em]"

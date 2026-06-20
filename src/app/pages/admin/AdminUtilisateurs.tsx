@@ -59,12 +59,12 @@ const initialUsers: User[] = [
       telephone: "+225 07 23 45 67 89",
       role: "Éditeur",
       statut: "Actif",
-      dateInscription: "20 F&eacute;v 2024",
+      dateInscription: "20 Fév 2024",
       derniereConnexion: "22 Mai 2026, 12:15",
     },
     {
       id: 3,
-      nom: "Traor&eacute;",
+      nom: "Traoré",
       prenom: "Ibrahim",
       email: "ibrahim.traore@email.com",
       telephone: "+225 07 34 56 78 90",
@@ -88,7 +88,7 @@ const initialUsers: User[] = [
     },
     {
       id: 5,
-      nom: "Kon&eacute;",
+      nom: "Koné",
       prenom: "Moussa",
       email: "moussa.kone@email.com",
       telephone: "+225 07 56 78 90 12",
@@ -125,13 +125,13 @@ const initialUsers: User[] = [
     },
     {
       id: 8,
-      nom: "Sangar&eacute;",
+      nom: "Sangaré",
       prenom: "Mariam",
       email: "mariam.sangare@email.com",
       telephone: "+225 07 89 01 23 45",
       role: "Client",
       statut: "Actif",
-      dateInscription: "30 Ao&ucirc;t 2024",
+      dateInscription: "30 Août 2024",
       derniereConnexion: "22 Mai 2026, 16:45",
       commandes: 67,
       totalDepense: 5600000,
@@ -345,7 +345,7 @@ export function AdminUtilisateurs() {
             Gestion des Utilisateurs
           </h1>
           <p className="text-gray-600 mt-1">
-            G&eacute;rez les utilisateurs, r&ocirc;les et permissions
+            Gérez les utilisateurs, rôles et permissions
           </p>
         </div>
         <button
@@ -392,7 +392,7 @@ export function AdminUtilisateurs() {
             <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-gray-400" />
             <input
               type="text"
-              placeholder="Rechercher par nom, pr&eacute;nom ou email..."
+              placeholder="Rechercher par nom, prénom ou email..."
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               className="w-full pl-10 pr-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#D4523A]"
@@ -403,9 +403,9 @@ export function AdminUtilisateurs() {
             onChange={(e) => setSelectedRole(e.target.value)}
             className="px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#D4523A]"
           >
-            <option>Tous les r&ocirc;les</option>
+            <option>Tous les rôles</option>
             <option>Administrateur</option>
-            <option>&Eacute;diteur</option>
+            <option>Éditeur</option>
             <option>Vendeur</option>
             <option>Client</option>
           </select>
@@ -435,7 +435,7 @@ export function AdminUtilisateurs() {
                   Contact
                 </th>
                 <th className="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">
-                  R&ocirc;le
+                  Rôle
                 </th>
                 <th className="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">
                   Statut
@@ -444,7 +444,7 @@ export function AdminUtilisateurs() {
                   Inscription
                 </th>
                 <th className="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">
-                  Derni&egrave;re connexion
+                  Dernière connexion
                 </th>
                 <th className="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">
                   Actions
@@ -551,7 +551,7 @@ export function AdminUtilisateurs() {
         <div className="text-center py-12 bg-white rounded-xl border border-gray-200">
           <Users className="w-12 h-12 text-gray-400 mx-auto mb-4" />
           <p className="text-gray-600">
-            Aucun utilisateur ne correspond aux filtres s&eacute;lectionn&eacute;s
+            Aucun utilisateur ne correspond aux filtres sélectionnés
           </p>
         </div>
       )}

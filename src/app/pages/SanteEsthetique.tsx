@@ -26,12 +26,12 @@ const IMG = {
 const accent = "#10B981";
 
 const features = [
-  { icon: Stethoscope, title: "Votre peau m&eacute;rite de l'attention", desc: "Que vous ayez la peau s&egrave;che, grasse, mixte ou sensible, nous vous orientons vers des soins adapt&eacute;s. Une peau saine, c'est le premier accessoire de beaut&eacute;.", image: IMG.faceMask },
-  { icon: Apple, title: "Mangez bien, brillez plus", desc: "L'&eacute;clat de votre teint, la force de vos cheveux, votre &eacute;nergie au quotidien : tout passe aussi par l'assiette. Nourrir votre beaut&eacute; de l'int&eacute;rieur.", image: IMG.nutrition },
+  { icon: Stethoscope, title: "Votre peau mérite de l'attention", desc: "Que vous ayez la peau sèche, grasse, mixte ou sensible, nous vous orientons vers des soins adaptés. Une peau saine, c'est le premier accessoire de beauté.", image: IMG.faceMask },
+  { icon: Apple, title: "Mangez bien, brillez plus", desc: "L'éclat de votre teint, la force de vos cheveux, votre énergie au quotidien : tout passe aussi par l'assiette. Nourrir votre beauté de l'intérieur.", image: IMG.nutrition },
   { icon: Eye, title: "Vos yeux, votre charme", desc: "Les lunettes ne sont pas qu'un outil de vision, c'est un vrai accessoire de style. Trouvez les montures qui transforment votre regard.", image: IMG.glasses },
-  { icon: Sun, title: "L'esth&eacute;tique &agrave; votre rythme", desc: "Pas de pression, pas de jugement. Soin du visage, conseil capillaire ou orientation esth&eacute;tique : nous vous accompagnons vers des professionnels de confiance.", image: IMG.spa },
-  { icon: HeartPulse, title: "Un &eacute;quilibre qui se voit", desc: "Mode, soin, nutrition, mouvement. Quand tout s'harmonise, votre confiance en vous devient palpable. C'est cette vision holistique que nous portons.", image: IMG.fitness },
-  { icon: Sparkles, title: "Des experts &agrave; votre port&eacute;e", desc: "Nous collaborons avec des dermatologues, des nutritionnistes et des esth&eacute;ticiens qui partagent notre vision. Vous n'&ecirc;tes jamais seul(e).", image: IMG.sheaButter },
+  { icon: Sun, title: "L'esthétique à votre rythme", desc: "Pas de pression, pas de jugement. Soin du visage, conseil capillaire ou orientation esthétique : nous vous accompagnons vers des professionnels de confiance.", image: IMG.spa },
+  { icon: HeartPulse, title: "Un équilibre qui se voit", desc: "Mode, soin, nutrition, mouvement. Quand tout s'harmonise, votre confiance en vous devient palpable. C'est cette vision holistique que nous portons.", image: IMG.fitness },
+  { icon: Sparkles, title: "Des experts à votre portée", desc: "Nous collaborons avec des dermatologues, des nutritionnistes et des esthéticiens qui partagent notre vision. Vous n'êtes jamais seul(e).", image: IMG.sheaButter },
 ];
 
 const articles = [
@@ -50,14 +50,14 @@ const articles = [
     link: "/coiffure",
   },
   {
-    title: "Bien choisir ses lunettes : la monture qui &eacute;pouse votre visage",
+    title: "Bien choisir ses lunettes : la monture qui épouse votre visage",
     cat: "Optique",
     image: IMG.glassesDisplay,
     time: "6 min",
     link: "/lunettes",
   },
   {
-    title: "Nutrition et &eacute;clat : ce que votre assiette fait &agrave; votre peau",
+    title: "Nutrition et éclat : ce que votre assiette fait à votre peau",
     cat: "Nutrition",
     image: IMG.nutrition,
     time: "9 min",
@@ -73,7 +73,7 @@ export function SanteEsthetique() {
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-3 flex items-center gap-2 text-[#6B6355]" style={{ fontSize: "11px" }}>
           <Link to="/">Accueil</Link>
           <span>/</span>
-          <span className="text-[#1A1A1A]" style={{ fontWeight: 700 }} dangerouslySetInnerHTML={{ __html: "Sant&eacute;, bien-&ecirc;tre &amp; esth&eacute;tique" }} />
+          <span className="text-[#1A1A1A]" style={{ fontWeight: 700 }} dangerouslySetInnerHTML={{ __html: "Santé, bien-être &amp; esthétique" }} />
         </div>
       </div>
 
@@ -85,15 +85,15 @@ export function SanteEsthetique() {
         </div>
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-20 lg:py-32 relative z-10">
           <div className="max-w-2xl">
-            <span className="px-3 py-1.5 text-white uppercase tracking-[0.15em]" style={{ fontSize: "9px", fontWeight: 700, backgroundColor: accent }}>Bien-&ecirc;tre</span>
+            <span className="px-3 py-1.5 text-white uppercase tracking-[0.15em]" style={{ fontSize: "9px", fontWeight: 700, backgroundColor: accent }}>Bien-être</span>
             <h1 className="text-white mt-5 m-0 mb-5" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(30px, 5.5vw, 52px)", lineHeight: 1.05 }}>
               <span>Prenez soin de vous. </span>
               <span className="text-[#E8A830]">Tout le reste suivra.</span>
             </h1>
-            <p className="text-white/55 max-w-lg" style={{ fontSize: "15px", lineHeight: 1.85 }} dangerouslySetInnerHTML={{ __html: "Quand vous dormez bien, quand votre peau est lumineuse, quand vous vous sentez en forme, tout change. Votre d&eacute;marche, votre assurance, la mani&egrave;re dont vous portez vos v&ecirc;tements. Chez IPPOO FASHION, nous pensons la beaut&eacute; dans sa globalit&eacute;." }} />
+            <p className="text-white/55 max-w-lg" style={{ fontSize: "15px", lineHeight: 1.85 }} dangerouslySetInnerHTML={{ __html: "Quand vous dormez bien, quand votre peau est lumineuse, quand vous vous sentez en forme, tout change. Votre démarche, votre assurance, la manière dont vous portez vos vêtements. Chez IPPOO FASHION, nous pensons la beauté dans sa globalité." }} />
             <div className="flex flex-wrap gap-3 mt-8">
               <Link to="/beaute" className="inline-flex items-center gap-2 text-white px-6 py-3 uppercase tracking-[0.12em]" style={{ fontSize: "11px", fontWeight: 700, backgroundColor: accent }}>
-                <span dangerouslySetInnerHTML={{ __html: "Univers beaut&eacute;" }} />
+                <span dangerouslySetInnerHTML={{ __html: "Univers beauté" }} />
                 <ArrowRight size={14} />
               </Link>
               <Link to="/zen" className="inline-flex items-center gap-2 text-white px-6 py-3 uppercase tracking-[0.12em]" style={{ fontSize: "11px", fontWeight: 700, border: "1px solid rgba(255,255,255,0.2)" }}>
@@ -110,18 +110,18 @@ export function SanteEsthetique() {
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8">
           <div className="text-center mb-10">
             <span className="uppercase tracking-[0.2em]" style={{ fontSize: "10px", fontWeight: 700, color: accent }} dangerouslySetInnerHTML={{ __html: "Harmonie du corps" }} />
-            <h2 className="m-0 mt-3 text-[#1A1A1A]" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(22px, 3vw, 32px)" }} dangerouslySetInnerHTML={{ __html: "La beaut&eacute; se cultive, se nourrit, se vit" }} />
-            <p className="text-[#6B6355] mt-2 max-w-lg mx-auto" style={{ fontSize: "13px", lineHeight: 1.7 }} dangerouslySetInnerHTML={{ __html: "Chaque geste de soin est un geste d'amour envers soi-m&ecirc;me. D&eacute;couvrez nos piliers du bien-&ecirc;tre." }} />
+            <h2 className="m-0 mt-3 text-[#1A1A1A]" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(22px, 3vw, 32px)" }} dangerouslySetInnerHTML={{ __html: "La beauté se cultive, se nourrit, se vit" }} />
+            <p className="text-[#6B6355] mt-2 max-w-lg mx-auto" style={{ fontSize: "13px", lineHeight: 1.7 }} dangerouslySetInnerHTML={{ __html: "Chaque geste de soin est un geste d'amour envers soi-même. Découvrez nos piliers du bien-être." }} />
           </div>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-3 lg:gap-4">
             {[
               { src: IMG.glowingSkin, label: "Peau lumineuse", aspect: "aspect-[3/4]" },
-              { src: IMG.spa, label: "D&eacute;tente absolue", aspect: "aspect-square" },
-              { src: IMG.nutrition, label: "Nutrition &eacute;clat", aspect: "aspect-[3/4]" },
+              { src: IMG.spa, label: "Détente absolue", aspect: "aspect-square" },
+              { src: IMG.nutrition, label: "Nutrition éclat", aspect: "aspect-[3/4]" },
               { src: IMG.braids, label: "Coiffure &amp; style", aspect: "aspect-square" },
               { src: IMG.fitness, label: "Corps en mouvement", aspect: "aspect-square" },
               { src: IMG.sheaButter, label: "Soins naturels", aspect: "aspect-[3/4]" },
-              { src: IMG.glasses, label: "Regard sublim&eacute;", aspect: "aspect-square" },
+              { src: IMG.glasses, label: "Regard sublimé", aspect: "aspect-square" },
               { src: IMG.faceMask, label: "Rituel de soin", aspect: "aspect-[3/4]" },
             ].map((item, i) => (
               <div key={i} className={`relative overflow-hidden ${item.aspect}`}>
@@ -140,7 +140,7 @@ export function SanteEsthetique() {
       <section style={{ backgroundColor: "#FAF8F5" }}>
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-14 lg:py-20 text-center">
           <div className="w-12 h-0.5 mx-auto mb-6" style={{ backgroundColor: accent }} />
-          <blockquote className="m-0 text-[#1A1A1A]" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(20px, 3vw, 32px)", lineHeight: 1.4, fontStyle: "italic" }} dangerouslySetInnerHTML={{ __html: "&laquo; La vraie &eacute;l&eacute;gance ne commence pas dans la garde-robe.<br/>Elle commence dans la mani&egrave;re dont vous vous sentez<br/>quand vous ouvrez les yeux le matin. &raquo;" }} />
+          <blockquote className="m-0 text-[#1A1A1A]" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(20px, 3vw, 32px)", lineHeight: 1.4, fontStyle: "italic" }} dangerouslySetInnerHTML={{ __html: "&laquo; La vraie élégance ne commence pas dans la garde-robe.<br/>Elle commence dans la manière dont vous vous sentez<br/>quand vous ouvrez les yeux le matin. &raquo;" }} />
           <p className="mt-4 uppercase tracking-[0.15em]" style={{ fontSize: "10px", fontWeight: 700, color: accent }}>IPPOO FASHION</p>
         </div>
       </section>
@@ -150,8 +150,8 @@ export function SanteEsthetique() {
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8">
           <div className="text-center mb-12">
             <span className="uppercase tracking-[0.2em]" style={{ fontSize: "10px", fontWeight: 700, color: accent }}>Nos engagements</span>
-            <h2 className="m-0 mt-3 text-[#1A1A1A]" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(22px, 3vw, 32px)" }} dangerouslySetInnerHTML={{ __html: "Six dimensions du bien-&ecirc;tre" }} />
-            <p className="text-[#6B6355] mt-2 max-w-lg mx-auto" style={{ fontSize: "13px", lineHeight: 1.7 }} dangerouslySetInnerHTML={{ __html: "Parce que la beaut&eacute; est un &eacute;cosyst&egrave;me : peau, cheveux, regard, nutrition, mouvement et accompagnement." }} />
+            <h2 className="m-0 mt-3 text-[#1A1A1A]" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(22px, 3vw, 32px)" }} dangerouslySetInnerHTML={{ __html: "Six dimensions du bien-être" }} />
+            <p className="text-[#6B6355] mt-2 max-w-lg mx-auto" style={{ fontSize: "13px", lineHeight: 1.7 }} dangerouslySetInnerHTML={{ __html: "Parce que la beauté est un écosystème : peau, cheveux, regard, nutrition, mouvement et accompagnement." }} />
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
             {features.map((f, i) => {
@@ -182,10 +182,10 @@ export function SanteEsthetique() {
         <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/40 to-transparent" />
         <div className="relative z-10 max-w-[1400px] mx-auto px-4 lg:px-8 flex flex-col justify-center" style={{ minHeight: "360px" }}>
           <div className="max-w-lg">
-            <h2 className="text-white m-0 mb-3" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(22px, 3.5vw, 36px)", lineHeight: 1.15 }} dangerouslySetInnerHTML={{ __html: "Votre corps est votre premier v&ecirc;tement.<br/>Habillez-le de soin." }} />
-            <p className="text-white/60 m-0 mb-6" style={{ fontSize: "14px", lineHeight: 1.7 }} dangerouslySetInnerHTML={{ __html: "La plus belle robe du monde ne remplacera jamais une peau &eacute;clatante, un corps en &eacute;quilibre, un esprit apais&eacute;. Le bien-&ecirc;tre est le fondement du style." }} />
+            <h2 className="text-white m-0 mb-3" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(22px, 3.5vw, 36px)", lineHeight: 1.15 }} dangerouslySetInnerHTML={{ __html: "Votre corps est votre premier vêtement.<br/>Habillez-le de soin." }} />
+            <p className="text-white/60 m-0 mb-6" style={{ fontSize: "14px", lineHeight: 1.7 }} dangerouslySetInnerHTML={{ __html: "La plus belle robe du monde ne remplacera jamais une peau éclatante, un corps en équilibre, un esprit apaisé. Le bien-être est le fondement du style." }} />
             <Link to="/sport" className="inline-flex items-center gap-2 text-white px-6 py-3 uppercase tracking-[0.12em]" style={{ fontSize: "11px", fontWeight: 700, backgroundColor: accent }}>
-              <span dangerouslySetInnerHTML={{ __html: "D&eacute;couvrir Sport &amp; Forme" }} />
+              <span dangerouslySetInnerHTML={{ __html: "Découvrir Sport &amp; Forme" }} />
               <ArrowRight size={14} />
             </Link>
           </div>
@@ -196,7 +196,7 @@ export function SanteEsthetique() {
       <section style={{ backgroundColor: "#FAF8F5" }}>
         <div className="max-w-[1000px] mx-auto px-4 lg:px-8 py-14 lg:py-20">
           <div className="mb-8">
-            <span className="uppercase tracking-[0.2em]" style={{ fontSize: "10px", fontWeight: 700, color: accent }} dangerouslySetInnerHTML={{ __html: "&Eacute;ditorial" }} />
+            <span className="uppercase tracking-[0.2em]" style={{ fontSize: "10px", fontWeight: 700, color: accent }} dangerouslySetInnerHTML={{ __html: "Éditorial" }} />
             <h2 className="m-0 mt-3 text-[#1A1A1A]" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(22px, 3vw, 32px)" }}>
               <span>Prenez soin de vous. </span>
               <span style={{ color: accent }}>Tout le reste suivra.</span>
@@ -211,14 +211,14 @@ export function SanteEsthetique() {
               </div>
             </div>
             <div>
-              <p className="text-[#4A4A4A] m-0" style={{ fontSize: "14px", lineHeight: 1.85 }} dangerouslySetInnerHTML={{ __html: "Vous avez beau porter la plus belle robe du monde, si vous &ecirc;tes fatigu&eacute;(e), si votre peau est terne, si vous vous sentez en d&eacute;calage avec votre corps, &ccedil;a se voit. Et surtout, &ccedil;a se ressent. La mode et le bien-&ecirc;tre ne sont pas deux mondes s&eacute;par&eacute;s, ils sont ins&eacute;parables. Quand vous prenez soin de vous, votre mani&egrave;re de vous habiller change naturellement. Vous osez plus. Vous choisissez mieux. Vous vous sentez &agrave; votre place dans chaque tenue." }} />
+              <p className="text-[#4A4A4A] m-0" style={{ fontSize: "14px", lineHeight: 1.85 }} dangerouslySetInnerHTML={{ __html: "Vous avez beau porter la plus belle robe du monde, si vous êtes fatigué(e), si votre peau est terne, si vous vous sentez en décalage avec votre corps, ça se voit. Et surtout, ça se ressent. La mode et le bien-être ne sont pas deux mondes séparés, ils sont inséparables. Quand vous prenez soin de vous, votre manière de vous habiller change naturellement. Vous osez plus. Vous choisissez mieux. Vous vous sentez à votre place dans chaque tenue." }} />
             </div>
           </div>
 
           {/* Quote 1 */}
           <div className="my-10 lg:my-14 py-8 px-6 lg:px-12 border-l-4" style={{ borderColor: accent, backgroundColor: `${accent}08` }}>
-            <p className="text-[#1A1A1A] m-0 italic" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(16px, 2.5vw, 22px)", lineHeight: 1.6 }} dangerouslySetInnerHTML={{ __html: "&laquo; La vraie &eacute;l&eacute;gance ne commence pas dans la garde-robe. Elle commence dans la mani&egrave;re dont vous vous sentez quand vous ouvrez les yeux le matin. &raquo;" }} />
-            <span className="block mt-4 uppercase tracking-[0.15em]" style={{ fontSize: "10px", fontWeight: 700, color: accent }} dangerouslySetInnerHTML={{ __html: "&mdash; L'&eacute;quipe IPPOO FASHION" }} />
+            <p className="text-[#1A1A1A] m-0 italic" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(16px, 2.5vw, 22px)", lineHeight: 1.6 }} dangerouslySetInnerHTML={{ __html: "&laquo; La vraie élégance ne commence pas dans la garde-robe. Elle commence dans la manière dont vous vous sentez quand vous ouvrez les yeux le matin. &raquo;" }} />
+            <span className="block mt-4 uppercase tracking-[0.15em]" style={{ fontSize: "10px", fontWeight: 700, color: accent }} dangerouslySetInnerHTML={{ __html: "- L'équipe IPPOO FASHION" }} />
           </div>
 
           {/* Block 2 : full-image */}
@@ -226,7 +226,7 @@ export function SanteEsthetique() {
             <div className="relative overflow-hidden" style={{ aspectRatio: "21/9" }}>
               <ImageWithFallback src={IMG.skincare} alt="" className="w-full h-full object-cover" />
               <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
-              <p className="absolute bottom-0 left-0 right-0 text-white p-5 lg:p-8 m-0" style={{ fontSize: "14px", lineHeight: 1.7 }} dangerouslySetInnerHTML={{ __html: "Des soins naturels, des produits adapt&eacute;s &agrave; votre type de peau, des routines simples qui font la diff&eacute;rence. Votre beaut&eacute; m&eacute;rite cette attention." }} />
+              <p className="absolute bottom-0 left-0 right-0 text-white p-5 lg:p-8 m-0" style={{ fontSize: "14px", lineHeight: 1.7 }} dangerouslySetInnerHTML={{ __html: "Des soins naturels, des produits adaptés à votre type de peau, des routines simples qui font la différence. Votre beauté mérite cette attention." }} />
             </div>
           </div>
 
@@ -238,7 +238,7 @@ export function SanteEsthetique() {
               </div>
             </div>
             <div className="lg:order-1">
-              <p className="text-[#4A4A4A] m-0" style={{ fontSize: "14px", lineHeight: 1.85 }} dangerouslySetInnerHTML={{ __html: "Vos cheveux racontent aussi votre histoire. Que vous portiez des tresses, un afro naturel, des m&egrave;ches ou un tissage, chaque coiffure fait partie de votre expression. Nous vous orientons vers des soins capillaires adapt&eacute;s et des coiffures qui compl&egrave;tent votre look du jour. Parce que la coiffure, c'est le cadre du visage, et un bon cadre change tout au tableau." }} />
+              <p className="text-[#4A4A4A] m-0" style={{ fontSize: "14px", lineHeight: 1.85 }} dangerouslySetInnerHTML={{ __html: "Vos cheveux racontent aussi votre histoire. Que vous portiez des tresses, un afro naturel, des mèches ou un tissage, chaque coiffure fait partie de votre expression. Nous vous orientons vers des soins capillaires adaptés et des coiffures qui complètent votre look du jour. Parce que la coiffure, c'est le cadre du visage, et un bon cadre change tout au tableau." }} />
             </div>
           </div>
 
@@ -250,7 +250,7 @@ export function SanteEsthetique() {
               </div>
             </div>
             <div>
-              <p className="text-[#4A4A4A] m-0" style={{ fontSize: "14px", lineHeight: 1.85 }} dangerouslySetInnerHTML={{ __html: "Et puis il y a les lunettes. Si vous en portez, vous savez &agrave; quel point la bonne monture peut transformer un visage. Trop rondes, trop carr&eacute;es, trop lourdes, ou juste parfaites. Nous vous aidons &agrave; trouver la monture qui &eacute;pouse la forme de votre visage et qui s'accorde avec vos tenues. Parce que vos lunettes, c'est la premi&egrave;re chose qu'on voit quand on vous regarde." }} />
+              <p className="text-[#4A4A4A] m-0" style={{ fontSize: "14px", lineHeight: 1.85 }} dangerouslySetInnerHTML={{ __html: "Et puis il y a les lunettes. Si vous en portez, vous savez à quel point la bonne monture peut transformer un visage. Trop rondes, trop carrées, trop lourdes, ou juste parfaites. Nous vous aidons à trouver la monture qui épouse la forme de votre visage et qui s'accorde avec vos tenues. Parce que vos lunettes, c'est la première chose qu'on voit quand on vous regarde." }} />
             </div>
           </div>
 
@@ -259,14 +259,14 @@ export function SanteEsthetique() {
             <div className="relative overflow-hidden" style={{ aspectRatio: "21/9" }}>
               <ImageWithFallback src={IMG.fitness} alt="" className="w-full h-full object-cover" />
               <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
-              <p className="absolute bottom-0 left-0 right-0 text-white p-5 lg:p-8 m-0" style={{ fontSize: "14px", lineHeight: 1.7 }} dangerouslySetInnerHTML={{ __html: "Le mouvement lib&egrave;re le corps et l'esprit. Une marche, du yoga, de la danse ou un sport intense &mdash; chaque effort vous rapproche de votre meilleure version." }} />
+              <p className="absolute bottom-0 left-0 right-0 text-white p-5 lg:p-8 m-0" style={{ fontSize: "14px", lineHeight: 1.7 }} dangerouslySetInnerHTML={{ __html: "Le mouvement libère le corps et l'esprit. Une marche, du yoga, de la danse ou un sport intense - chaque effort vous rapproche de votre meilleure version." }} />
             </div>
           </div>
 
           {/* Quote 2 */}
           <div className="my-10 lg:my-14 py-8 px-6 lg:px-12 border-l-4" style={{ borderColor: accent, backgroundColor: `${accent}08` }}>
-            <p className="text-[#1A1A1A] m-0 italic" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(16px, 2.5vw, 22px)", lineHeight: 1.6 }} dangerouslySetInnerHTML={{ __html: "&laquo; Quand votre peau brille, quand vos cheveux sont soign&eacute;s, quand vos lunettes compl&egrave;tent votre regard, le v&ecirc;tement n'a presque plus rien &agrave; faire. Il vous accompagne, c'est tout. &raquo;" }} />
-            <span className="block mt-4 uppercase tracking-[0.15em]" style={{ fontSize: "10px", fontWeight: 700, color: accent }} dangerouslySetInnerHTML={{ __html: "&mdash; IPPOO FASHION" }} />
+            <p className="text-[#1A1A1A] m-0 italic" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(16px, 2.5vw, 22px)", lineHeight: 1.6 }} dangerouslySetInnerHTML={{ __html: "&laquo; Quand votre peau brille, quand vos cheveux sont soignés, quand vos lunettes complètent votre regard, le vêtement n'a presque plus rien à faire. Il vous accompagne, c'est tout. &raquo;" }} />
+            <span className="block mt-4 uppercase tracking-[0.15em]" style={{ fontSize: "10px", fontWeight: 700, color: accent }} dangerouslySetInnerHTML={{ __html: "- IPPOO FASHION" }} />
           </div>
         </div>
       </section>
@@ -277,7 +277,7 @@ export function SanteEsthetique() {
           <div className="flex items-end justify-between mb-10">
             <div>
               <span className="uppercase tracking-[0.2em] block mb-1" style={{ fontSize: "10px", fontWeight: 700, color: accent }}>Articles</span>
-              <h2 className="m-0" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(20px, 3vw, 28px)", color: "#1A1A1A" }} dangerouslySetInnerHTML={{ __html: "Lectures recommand&eacute;es" }} />
+              <h2 className="m-0" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(20px, 3vw, 28px)", color: "#1A1A1A" }} dangerouslySetInnerHTML={{ __html: "Lectures recommandées" }} />
             </div>
             <Link to="/blog" className="hidden sm:flex items-center gap-2 uppercase tracking-[0.12em]" style={{ fontSize: "10px", fontWeight: 700, color: accent }}>
               <span>Tous les articles</span>
@@ -303,7 +303,7 @@ export function SanteEsthetique() {
       </section>
 
       {/* ══ PRODUCTS ══ */}
-      <ProductsSection seed="sante" count={8} title="Shopping bien-&ecirc;tre" subtitle="Soins, accessoires &amp; beaut&eacute; pour vous" accentColor={accent} />
+      <ProductsSection seed="sante" count={8} title="Shopping bien-être" subtitle="Soins, accessoires &amp; beauté pour vous" accentColor={accent} />
 
       {/* ══ CTA FINAL ══ */}
       <section className="bg-[#1A1A1A]">
@@ -315,14 +315,14 @@ export function SanteEsthetique() {
             </div>
             <div className="text-center lg:text-left">
               <HeartPulse size={24} className="mx-auto lg:mx-0 mb-4" style={{ color: accent }} />
-              <h2 className="text-white m-0 mb-4" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(20px, 3vw, 30px)" }} dangerouslySetInnerHTML={{ __html: "Votre bien-&ecirc;tre est<br/>votre plus bel accessoire." }} />
-              <p className="text-white/40 max-w-md mx-auto lg:mx-0 mb-8" style={{ fontSize: "13px", lineHeight: 1.7 }} dangerouslySetInnerHTML={{ __html: "Explorez nos univers beaut&eacute;, soin, coiffure et optique. Parce que prendre soin de soi, c'est d&eacute;j&agrave; s'habiller de confiance." }} />
+              <h2 className="text-white m-0 mb-4" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(20px, 3vw, 30px)" }} dangerouslySetInnerHTML={{ __html: "Votre bien-être est<br/>votre plus bel accessoire." }} />
+              <p className="text-white/40 max-w-md mx-auto lg:mx-0 mb-8" style={{ fontSize: "13px", lineHeight: 1.7 }} dangerouslySetInnerHTML={{ __html: "Explorez nos univers beauté, soin, coiffure et optique. Parce que prendre soin de soi, c'est déjà s'habiller de confiance." }} />
               <div className="flex items-center justify-center lg:justify-start gap-4 flex-wrap">
                 <Link to="/beaute" className="inline-flex items-center gap-2 text-white px-6 py-3 uppercase tracking-[0.12em]" style={{ fontSize: "11px", fontWeight: 700, backgroundColor: accent }}>
-                  <span dangerouslySetInnerHTML={{ __html: "Beaut&eacute;" }} /> <ArrowRight size={14} />
+                  <span dangerouslySetInnerHTML={{ __html: "Beauté" }} /> <ArrowRight size={14} />
                 </Link>
                 <Link to="/zen" className="inline-flex items-center gap-2 border text-white px-6 py-3 uppercase tracking-[0.12em]" style={{ fontSize: "11px", fontWeight: 700, borderColor: "rgba(255,255,255,0.2)" }}>
-                  <span dangerouslySetInnerHTML={{ __html: "Bien-&ecirc;tre" }} /> <ArrowRight size={14} />
+                  <span dangerouslySetInnerHTML={{ __html: "Bien-être" }} /> <ArrowRight size={14} />
                 </Link>
                 <Link to="/coiffure" className="inline-flex items-center gap-2 border text-white px-6 py-3 uppercase tracking-[0.12em]" style={{ fontSize: "11px", fontWeight: 700, borderColor: "rgba(255,255,255,0.2)" }}>
                   Coiffure <ArrowRight size={14} />

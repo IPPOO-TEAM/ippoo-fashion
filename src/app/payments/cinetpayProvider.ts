@@ -14,7 +14,7 @@ import type {
 //   3. Re-export `paymentProvider = CinetPayProvider` from src/app/payments/index.ts
 //
 // Until then, this falls back to a sandbox flow that mirrors the real one but
-// resolves synthetically — useful for staging without leaking credentials.
+// resolves synthetically - useful for staging without leaking credentials.
 
 const API_BASE = "https://api-checkout.cinetpay.com/v2/payment";
 
@@ -89,7 +89,7 @@ export const CinetPayProvider: PaymentProvider = {
     const transactionId = `IPPOO-${Date.now().toString(36).toUpperCase()}-${Math.random().toString(36).slice(2, 7).toUpperCase()}`;
 
     if (!isConfigured()) {
-      // Sandbox fallback — pretend the gateway succeeded.
+      // Sandbox fallback - pretend the gateway succeeded.
       const intent: PaymentIntent = {
         id: `pi_sandbox_${crypto.randomUUID()}`,
         amount: input.amount,

@@ -30,11 +30,11 @@ const adminLinks = [
   { to: "/admin/utilisateurs", label: "Utilisateurs", icon: Users },
   { to: "/admin/contenu", label: "Contenu", icon: FileText },
   { to: "/admin/page-builder", label: "Page Builder", icon: Layers },
-  { to: "/admin/medias", label: "M&eacute;dias", icon: ImageIcon },
+  { to: "/admin/medias", label: "Médias", icon: ImageIcon },
   { to: "/admin/import", label: "Import", icon: Upload },
   { to: "/admin/audit", label: "Audit", icon: Activity },
   { to: "/admin/analytics", label: "Analytics", icon: BarChart3 },
-  { to: "/admin/parametres", label: "Param&egrave;tres", icon: Settings },
+  { to: "/admin/parametres", label: "Paramètres", icon: Settings },
 ];
 
 export function AdminLayout() {
@@ -124,14 +124,14 @@ export function AdminLayout() {
                       className="flex items-center gap-3 px-4 py-3 hover:bg-[#F8F9FA] transition-colors text-[#1A1A1A]"
                     >
                       <Settings size={16} />
-                      <span className="text-sm">Param&egrave;tres</span>
+                      <span className="text-sm">Paramètres</span>
                     </Link>
                     <button
                       onClick={handleLogout}
                       className="w-full flex items-center gap-3 px-4 py-3 hover:bg-[#FEE2E2] transition-colors text-[#EF4444]"
                     >
                       <LogOut size={16} />
-                      <span className="text-sm">D&eacute;connexion</span>
+                      <span className="text-sm">Déconnexion</span>
                     </button>
                   </motion.div>
                 )}

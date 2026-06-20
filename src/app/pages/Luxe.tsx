@@ -219,7 +219,7 @@ export function Luxe() {
         </div>
       </div>
 
-      {/* HERO — Immersive fullscreen */}
+      {/* HERO - Immersive fullscreen */}
       <section className="relative overflow-hidden" style={{ minHeight: "520px" }}>
         <ImageWithFallback
           src={img.hero}
@@ -303,7 +303,7 @@ export function Luxe() {
         <div className="absolute bottom-0 left-0 w-full h-[2px]" style={{ background: `linear-gradient(90deg, transparent 0%, ${ACCENT} 30%, ${ACCENT} 70%, transparent 100%)` }} />
       </section>
 
-      {/* KEY NUMBERS — Animated counters */}
+      {/* KEY NUMBERS - Animated counters */}
       <section className="bg-[#1A1A1A]">
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-10 lg:py-14">
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
@@ -338,7 +338,7 @@ export function Luxe() {
         </div>
       </section>
 
-      {/* UNIVERS DU LUXE — 6 categories */}
+      {/* UNIVERS DU LUXE - 6 categories */}
       <section className="max-w-[1400px] mx-auto px-4 lg:px-8 py-12 lg:py-20">
         <div className="text-center mb-10 lg:mb-14">
           <span
@@ -422,7 +422,7 @@ export function Luxe() {
         </div>
       </section>
 
-      {/* PIECES D'EXCEPTION — Premium product grid */}
+      {/* PIECES D'EXCEPTION - Premium product grid */}
       <section className="bg-[#FAF8F5]">
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-12 lg:py-20">
           <div className="flex items-center justify-between mb-10">
@@ -549,7 +549,7 @@ export function Luxe() {
         </div>
       </section>
 
-      {/* MAISONS — Luxury brands */}
+      {/* MAISONS - Luxury brands */}
       <section className="bg-[#1A1A1A] relative overflow-hidden">
         {/* Floating luxury editorial image */}
         <motion.div
@@ -631,7 +631,7 @@ export function Luxe() {
         </div>
       </section>
 
-      {/* ARTICLES EDITORIAL — Magazine layout */}
+      {/* ARTICLES EDITORIAL - Magazine layout */}
       <section className="max-w-[1400px] mx-auto px-4 lg:px-8 py-12 lg:py-20">
         <div className="flex items-center justify-between mb-8 border-b-2 border-[#1A1A1A] pb-3">
           <div className="flex items-center gap-3">
@@ -805,11 +805,11 @@ export function Luxe() {
 
       <DualCTA
         leftTitle="Shopping prestige"
-        leftDesc="Explorez notre s&eacute;lection de pi&egrave;ces de cr&eacute;ateurs africains haut de gamme, livr&eacute;es avec certificat d'authenticit&eacute;."
+        leftDesc="Explorez notre sélection de pièces de créateurs africains haut de gamme, livrées avec certificat d'authenticité."
         leftButton="Voir le catalogue luxe"
         leftLink="/catalogue"
         rightTitle="Service conciergerie"
-        rightDesc="Un personal shopper IPPOO d&eacute;di&eacute; pour vos achats prestige. Sourcing, essayage priv&eacute; et livraison premium."
+        rightDesc="Un personal shopper IPPOO dédié pour vos achats prestige. Sourcing, essayage privé et livraison premium."
         rightButton="Contacter un conseiller"
         rightLink="/conseil-personnalise"
       />

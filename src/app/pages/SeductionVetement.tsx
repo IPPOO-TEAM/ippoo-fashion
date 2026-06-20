@@ -93,7 +93,7 @@ export function SeductionVetement() {
         <div className="max-w-[1400px] mx-auto px-5 lg:px-8">
           <div className="text-center mb-12">
             <span className="text-[#B86B5A] uppercase tracking-[0.2em] mb-3 block" style={{ fontSize: "11px", fontWeight: 700 }}>Les essentielles</span>
-            <h2 className="text-[#1A1A1A]" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(22px, 3vw, 32px)" }}>Les coupes qui s&eacute;duisent</h2>
+            <h2 className="text-[#1A1A1A]" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(22px, 3vw, 32px)" }}>Les coupes qui séduisent</h2>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
             {coupes.map((c, i) => (

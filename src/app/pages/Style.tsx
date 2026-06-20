@@ -128,7 +128,7 @@ export function Style() {
       </section>
 
       <StripCTA
-        text="Trouvez les pi&egrave;ces cl&eacute;s pour affirmer votre style personnel"
+        text="Trouvez les pièces clés pour affirmer votre style personnel"
         buttonText="Voir le catalogue"
         buttonLink="/catalogue"
         variant="dark"
@@ -138,9 +138,9 @@ export function Style() {
 
       <BannerCTA
         variant="gradient"
-        title="Votre style, magnifi&eacute;"
-        subtitle="Un styliste IPPOO analyse votre morphologie, vos couleurs et votre personnalit&eacute; pour cr&eacute;er votre signature mode."
-        buttonText="R&eacute;server un conseil"
+        title="Votre style, magnifié"
+        subtitle="Un styliste IPPOO analyse votre morphologie, vos couleurs et votre personnalité pour créer votre signature mode."
+        buttonText="Réserver un conseil"
         buttonLink="/conseil-personnalise"
         secondaryText="En savoir plus"
         secondaryLink="/relooking"

@@ -107,7 +107,7 @@ export function AdminLogin() {
                     type={showPassword ? "text" : "password"}
                     value={password}
                     onChange={(e) => setPassword(e.target.value)}
-                    placeholder="&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;"
+                    placeholder="••••••••"
                     required
                     className="w-full pl-11 pr-11 py-3 border border-black/15 rounded-lg outline-none focus:border-[#D4523A] transition-colors text-sm"
                   />
@@ -128,7 +128,7 @@ export function AdminLogin() {
                   <span className="text-sm text-[#6B6355]">Se souvenir de moi</span>
                 </label>
                 <button type="button" className="text-sm text-[#D4523A] hover:underline">
-                  Mot de passe oubli&eacute; ?
+                  Mot de passe oublié ?
                 </button>
               </div>
 
@@ -145,7 +145,7 @@ export function AdminLogin() {
             {/* Demo credentials */}
             <div className="mt-6 pt-6 border-t border-black/8">
               <p className="text-xs text-[#6B6355] text-center mb-2">
-                <strong>D&eacute;mo :</strong> admin@ippoo.com / admin123
+                <strong>Démo :</strong> admin@ippoo.com / admin123
               </p>
             </div>
           </div>
@@ -153,7 +153,7 @@ export function AdminLogin() {
 
         {/* Footer */}
         <p className="text-center text-white/60 text-xs mt-6">
-          &copy; 2026 IPPOO FASHION - Tous droits r&eacute;serv&eacute;s
+          &copy; 2026 IPPOO FASHION - Tous droits réservés
         </p>
       </motion.div>
     </div>

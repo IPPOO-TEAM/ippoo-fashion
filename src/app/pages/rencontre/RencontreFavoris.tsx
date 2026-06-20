@@ -20,7 +20,7 @@ export function RencontreFavoris() {
   const tabs: { key: Tab; label: string; count: number }[] = [
     { key: "profils", label: "Profils", count: favoriteProfiles.length },
     { key: "conversations", label: "Conversations", count: 3 },
-    { key: "evenements", label: "&Eacute;v&eacute;nements", count: 2 },
+    { key: "evenements", label: "Événements", count: 2 },
   ];
 
   return (
@@ -29,7 +29,7 @@ export function RencontreFavoris() {
         <button onClick={() => navigate(-1)}><ArrowLeft size={20} color="#1A1A1A" /></button>
         <div>
           <h2 style={{ fontSize: "18px", color: "#1A1A1A", fontFamily: "'Playfair Display', serif" }}>Favoris</h2>
-          <p style={{ fontSize: "10px", color: "#9B9285" }} dangerouslySetInnerHTML={{ __html: "Vos s&eacute;lections personnelles" }} />
+          <p style={{ fontSize: "10px", color: "#9B9285" }} dangerouslySetInnerHTML={{ __html: "Vos sélections personnelles" }} />
         </div>
       </div>
 
@@ -93,7 +93,7 @@ export function RencontreFavoris() {
               </div>
               <div className="flex-1">
                 <h4 style={{ fontSize: "13px", color: "#1A1A1A", fontWeight: 600 }} dangerouslySetInnerHTML={{ __html: p.name }} />
-                <p style={{ fontSize: "10px", color: "#9B9285" }} dangerouslySetInnerHTML={{ __html: "Conversation enregistr&eacute;e" }} />
+                <p style={{ fontSize: "10px", color: "#9B9285" }} dangerouslySetInnerHTML={{ __html: "Conversation enregistrée" }} />
               </div>
               <Bookmark size={16} color={gold} fill={gold} />
             </div>
@@ -113,7 +113,7 @@ export function RencontreFavoris() {
                 <div className="p-3 flex-1">
                   <span className="rounded-full px-2 py-0.5 inline-block mb-1" style={{ fontSize: "8px", fontWeight: 700, backgroundColor: "#7C3AED15", color: "#7C3AED" }} dangerouslySetInnerHTML={{ __html: ev.type }} />
                   <h4 style={{ fontSize: "12px", color: "#1A1A1A", lineHeight: 1.3 }} dangerouslySetInnerHTML={{ __html: ev.title }} />
-                  <p style={{ fontSize: "10px", color: "#9B9285", marginTop: "2px" }} dangerouslySetInnerHTML={{ __html: `${ev.date} &bull; ${ev.city}` }} />
+                  <p style={{ fontSize: "10px", color: "#9B9285", marginTop: "2px" }} dangerouslySetInnerHTML={{ __html: `${ev.date} • ${ev.city}` }} />
                 </div>
                 <Bookmark size={14} color={gold} fill={gold} className="m-3 flex-shrink-0" />
               </div>

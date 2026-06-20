@@ -1,6 +1,7 @@
 import React from "react";
-import { useParams, Link } from "react-router";
+import { useParams, Link, useNavigate } from "react-router";
 import { motion } from "../utils/motion-shim";
+import { useCart, toCartProduct } from "../components/CartContext";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 import {
   ArrowLeft, Star, Heart, ShoppingBag, Check, ChevronRight,
@@ -12,11 +13,46 @@ function formatFCFA(n: number) { return n.toLocaleString("fr-FR") + " FCFA"; }
 
 export function LunettesProductDetail() {
   const { id } = useParams<{ id: string }>();
+  const navigate = useNavigate();
+  const { addItem } = useCart();
   const product = React.useMemo(() => id ? getLunettesProduct(Number(id)) : undefined, [id]);
   const [selectedImage, setSelectedImage] = React.useState(0);
   const [selectedColor, setSelectedColor] = React.useState(0);
   const [liked, setLiked] = React.useState(false);
+  const [addedToCart, setAddedToCart] = React.useState(false);
   const [qty, setQty] = React.useState(1);
+
+  const handleAddToCart = () => {
+    if (!product) return;
+    addItem({
+      product: toCartProduct({
+        id: product.id,
+        name: product.name,
+        price: product.price,
+        image: product.image,
+        brand: (product as any).brand,
+      }),
+      quantity: qty,
+      selectedSize: "",
+      selectedColor: product.colors?.[selectedColor]?.name ?? "",
+      isBulkOrder: false,
+    });
+    setAddedToCart(true);
+    setTimeout(() => setAddedToCart(false), 2000);
+  };
+
+  const handleBuyNow = () => {
+    if (!product) return;
+    navigate("/checkout", {
+      state: {
+        productName: product.name,
+        productImage: product.image,
+        productPrice: product.price,
+        productBrand: (product as any).brand || "IPPOO Lunettes",
+        qty,
+      },
+    });
+  };
 
   const catSlug = React.useMemo(() => {
     if (!product) return "";
@@ -87,7 +123,7 @@ export function LunettesProductDetail() {
             <div>
               <div className="flex items-center gap-2 mb-2">
                 <span className="text-[#C9A84C] uppercase tracking-[0.12em]" style={{ fontSize: "10px", fontWeight: 700 }}>{product.brand}</span>
-                <span className="text-[#6B6355]" style={{ fontSize: "10px" }}>&bull;</span>
+                <span className="text-[#6B6355]" style={{ fontSize: "10px" }}>•</span>
                 <span className="text-[#6B6355] uppercase tracking-[0.1em]" style={{ fontSize: "10px" }}>{product.subcategory}</span>
               </div>
 
@@ -135,7 +171,7 @@ export function LunettesProductDetail() {
                 <div className="bg-[#FAF8F5] p-3 text-center">
                   <Eye size={14} className="text-[#C9A84C] mx-auto mb-1" />
                   <span className="text-[#1A1A1A] block" style={{ fontSize: "11px", fontWeight: 700 }}>{product.material}</span>
-                  <span className="text-[#6B6355]" style={{ fontSize: "9px" }}>Mat&eacute;riau</span>
+                  <span className="text-[#6B6355]" style={{ fontSize: "9px" }}>Matériau</span>
                 </div>
               </div>
 
@@ -160,10 +196,15 @@ export function LunettesProductDetail() {
                   <span className="w-10 h-10 flex items-center justify-center text-[#1A1A1A] border-x border-black/10" style={{ fontSize: "13px", fontWeight: 700 }}>{qty}</span>
                   <button onClick={() => setQty(qty + 1)} className="w-10 h-10 flex items-center justify-center text-[#6B6355] hover:bg-[#FAF8F5]" style={{ fontSize: "16px" }}>+</button>
                 </div>
-                <Link to="/checkout" className="flex-1 flex items-center justify-center gap-2 bg-[#C9A84C] text-[#1A1A1A] py-3 hover:bg-[#D4B68A] transition-colors uppercase tracking-[0.12em]" style={{ fontSize: "12px", fontWeight: 700 }}>
-                  <ShoppingBag size={16} /> Ajouter au panier
-                </Link>
+                <button onClick={handleAddToCart} className="flex-1 flex items-center justify-center gap-2 text-[#1A1A1A] py-3 hover:bg-[#D4B68A] transition-colors uppercase tracking-[0.12em]" style={{ fontSize: "12px", fontWeight: 700, backgroundColor: addedToCart ? "#10B981" : "#C9A84C" }}>
+                  {addedToCart ? <><Check size={16} /> Ajouté au panier</> : <><ShoppingBag size={16} /> Ajouter au panier</>}
+                </button>
               </div>
+
+              {/* Buy now */}
+              <button onClick={handleBuyNow} className="w-full mb-6 border border-[#1A1A1A] text-[#1A1A1A] py-3 hover:bg-[#1A1A1A] hover:text-white transition-colors uppercase tracking-[0.12em]" style={{ fontSize: "12px", fontWeight: 700 }}>
+                Acheter maintenant
+              </button>
 
               {/* Guarantees */}
               <div className="space-y-2">
@@ -189,7 +230,7 @@ export function LunettesProductDetail() {
       <section className="bg-[#FAF8F5] border-t border-black/5">
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-10 lg:py-14">
           <h2 className="m-0 mb-6" style={{ fontFamily: "'Playfair Display', serif", fontSize: "20px", color: "#1A1A1A" }}>
-            Caract&eacute;ristiques techniques
+            Caractéristiques techniques
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
             {product.details.map((d, i) => {
@@ -211,7 +252,7 @@ export function LunettesProductDetail() {
           <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-10 lg:py-14">
             <div className="flex items-center justify-between mb-6">
               <h2 className="m-0" style={{ fontFamily: "'Playfair Display', serif", fontSize: "20px", color: "#1A1A1A" }}>
-                Mod&egrave;les similaires
+                Modèles similaires
               </h2>
               {catSlug && (
                 <Link to={`/lunettes/${catSlug}`} className="text-[#C9A84C] flex items-center gap-1 hover:underline" style={{ fontSize: "12px", fontWeight: 700 }}>

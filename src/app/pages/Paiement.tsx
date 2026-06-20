@@ -118,11 +118,11 @@ export function Paiement() {
 
   const validerFormulaireMobileMoney = (): boolean => {
     if (!numeroTelephone) {
-      setErreur("Veuillez entrer votre num&eacute;ro de t&eacute;l&eacute;phone");
+      setErreur("Veuillez entrer votre numéro de téléphone");
       return false;
     }
     if (numeroTelephone.length < 10) {
-      setErreur("Num&eacute;ro de t&eacute;l&eacute;phone invalide");
+      setErreur("Numéro de téléphone invalide");
       return false;
     }
     if (!nomComplet) {
@@ -134,11 +134,11 @@ export function Paiement() {
 
   const validerFormulaireCarteBancaire = (): boolean => {
     if (!numeroCarte) {
-      setErreur("Veuillez entrer votre num&eacute;ro de carte");
+      setErreur("Veuillez entrer votre numéro de carte");
       return false;
     }
     if (numeroCarte.replace(/\s/g, "").length !== 16) {
-      setErreur("Num&eacute;ro de carte invalide (16 chiffres requis)");
+      setErreur("Numéro de carte invalide (16 chiffres requis)");
       return false;
     }
     if (!nomCarte) {
@@ -227,10 +227,10 @@ export function Paiement() {
           >
             <Lock className="w-12 h-12 mx-auto mb-4" />
             <h1 className="text-4xl md:text-5xl font-bold mb-4">
-              Paiement S&eacute;curis&eacute;
+              Paiement Sécurisé
             </h1>
             <p className="text-lg md:text-xl text-white/90">
-              Choisissez votre m&eacute;thode de paiement pr&eacute;f&eacute;r&eacute;e
+              Choisissez votre méthode de paiement préférée
             </p>
           </motion.div>
         </div>
@@ -249,7 +249,7 @@ export function Paiement() {
                 className="bg-white rounded-2xl p-8 shadow-lg"
               >
                 <h2 className="text-2xl font-bold text-gray-900 mb-6">
-                  S&eacute;lectionnez votre m&eacute;thode de paiement
+                  Sélectionnez votre méthode de paiement
                 </h2>
 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -288,7 +288,7 @@ export function Paiement() {
                 <div className="mt-8 flex items-center gap-2 text-sm text-gray-600 bg-blue-50 p-4 rounded-xl">
                   <Shield className="w-5 h-5 text-blue-600 flex-shrink-0" />
                   <span>
-                    Toutes les transactions sont s&eacute;curis&eacute;es et crypt&eacute;es
+                    Toutes les transactions sont sécurisées et cryptées
                   </span>
                 </div>
               </motion.div>
@@ -332,7 +332,7 @@ export function Paiement() {
                   <div className="space-y-6">
                     <div>
                       <label className="block text-sm font-semibold text-gray-700 mb-2">
-                        Num&eacute;ro de t&eacute;l&eacute;phone
+                        Numéro de téléphone
                       </label>
                       <div className="relative">
                         <Smartphone className="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-gray-400" />
@@ -345,7 +345,7 @@ export function Paiement() {
                         />
                       </div>
                       <p className="text-xs text-gray-500 mt-2">
-                        Entrez le num&eacute;ro associ&eacute; &agrave; votre compte {methodeActuelle.nom}
+                        Entrez le numéro associé à votre compte {methodeActuelle.nom}
                       </p>
                     </div>
 
@@ -357,7 +357,7 @@ export function Paiement() {
                         type="text"
                         value={nomComplet}
                         onChange={(e) => setNomComplet(e.target.value)}
-                        placeholder="Pr&eacute;nom NOM"
+                        placeholder="Prénom NOM"
                         className="w-full px-4 py-4 border-2 border-gray-300 rounded-xl focus:outline-none focus:border-[#D4523A] text-lg"
                       />
                     </div>
@@ -368,7 +368,7 @@ export function Paiement() {
                         Instructions
                       </h4>
                       <ol className="text-sm text-amber-800 space-y-1 ml-7 list-decimal">
-                        <li>Validez votre num&eacute;ro de t&eacute;l&eacute;phone</li>
+                        <li>Validez votre numéro de téléphone</li>
                         <li>Vous recevrez une demande de confirmation sur votre mobile</li>
                         <li>Composez votre code PIN pour valider le paiement</li>
                         <li>Vous recevrez un SMS de confirmation</li>
@@ -382,7 +382,7 @@ export function Paiement() {
                   <div className="space-y-6">
                     <div>
                       <label className="block text-sm font-semibold text-gray-700 mb-2">
-                        Num&eacute;ro de carte
+                        Numéro de carte
                       </label>
                       <div className="relative">
                         <CreditCard className="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-gray-400" />
@@ -443,8 +443,8 @@ export function Paiement() {
                     <div className="bg-blue-50 border border-blue-200 rounded-xl p-4 flex items-start gap-3">
                       <Shield className="w-5 h-5 text-blue-600 flex-shrink-0 mt-0.5" />
                       <div className="text-sm text-blue-800">
-                        <p className="font-semibold mb-1">Paiement 100% s&eacute;curis&eacute;</p>
-                        <p>Vos informations bancaires sont crypt&eacute;es et ne sont jamais stock&eacute;es sur nos serveurs.</p>
+                        <p className="font-semibold mb-1">Paiement 100% sécurisé</p>
+                        <p>Vos informations bancaires sont cryptées et ne sont jamais stockées sur nos serveurs.</p>
                       </div>
                     </div>
                   </div>
@@ -503,21 +503,21 @@ export function Paiement() {
                 </motion.div>
 
                 <h2 className="text-3xl font-bold text-gray-900 mb-4">
-                  Paiement R&eacute;ussi !
+                  Paiement Réussi !
                 </h2>
 
                 <p className="text-lg text-gray-600 mb-8">
-                  Votre paiement de <span className="font-bold text-[#D4523A]">{montantTotal.toLocaleString("fr-FR")} FCFA</span> a &eacute;t&eacute; trait&eacute; avec succ&egrave;s.
+                  Votre paiement de <span className="font-bold text-[#D4523A]">{montantTotal.toLocaleString("fr-FR")} FCFA</span> a été traité avec succès.
                 </p>
 
                 <div className="bg-gray-50 rounded-xl p-6 mb-8">
                   <div className="grid grid-cols-2 gap-4 text-sm">
                     <div className="text-left">
-                      <p className="text-gray-600 mb-1">M&eacute;thode de paiement</p>
+                      <p className="text-gray-600 mb-1">Méthode de paiement</p>
                       <p className="font-semibold text-gray-900">{methodeActuelle?.nom}</p>
                     </div>
                     <div className="text-left">
-                      <p className="text-gray-600 mb-1">R&eacute;f&eacute;rence</p>
+                      <p className="text-gray-600 mb-1">Référence</p>
                       <p className="font-semibold text-gray-900 font-mono">#{Math.random().toString(36).substring(2, 10).toUpperCase()}</p>
                     </div>
                     <div className="text-left">
@@ -542,7 +542,7 @@ export function Paiement() {
                     onClick={() => window.print()}
                     className="flex-1 bg-white border-2 border-gray-300 text-gray-700 py-3 px-6 rounded-xl font-semibold hover:bg-gray-50 transition-colors"
                   >
-                    Imprimer le re&ccedil;u
+                    Imprimer le reçu
                   </button>
                 </div>
               </motion.div>
@@ -557,7 +557,7 @@ export function Paiement() {
               className="bg-white rounded-2xl p-6 shadow-lg"
             >
               <h3 className="text-xl font-bold text-gray-900 mb-6">
-                R&eacute;sum&eacute; de la commande
+                Résumé de la commande
               </h3>
 
               <div className="space-y-4 mb-6">
@@ -578,22 +578,22 @@ export function Paiement() {
               <div className="bg-green-50 border border-green-200 rounded-xl p-4 mb-6">
                 <p className="text-sm text-green-800 flex items-center gap-2">
                   <CheckCircle className="w-4 h-4" />
-                  <span>Livraison gratuite d&egrave;s 50 000 FCFA</span>
+                  <span>Livraison gratuite dès 50 000 FCFA</span>
                 </p>
               </div>
 
               <div className="space-y-3 text-xs text-gray-600">
                 <div className="flex items-start gap-2">
                   <Shield className="w-4 h-4 text-[#D4523A] flex-shrink-0 mt-0.5" />
-                  <span>Paiement 100% s&eacute;curis&eacute;</span>
+                  <span>Paiement 100% sécurisé</span>
                 </div>
                 <div className="flex items-start gap-2">
                   <CheckCircle className="w-4 h-4 text-[#D4523A] flex-shrink-0 mt-0.5" />
-                  <span>Garantie satisfait ou rembours&eacute;</span>
+                  <span>Garantie satisfait ou remboursé</span>
                 </div>
                 <div className="flex items-start gap-2">
                   <Lock className="w-4 h-4 text-[#D4523A] flex-shrink-0 mt-0.5" />
-                  <span>Vos donn&eacute;es sont prot&eacute;g&eacute;es</span>
+                  <span>Vos données sont protégées</span>
                 </div>
               </div>
             </motion.div>

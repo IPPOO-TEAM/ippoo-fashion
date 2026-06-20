@@ -16,13 +16,16 @@ interface HeroSlide {
 interface HeroCarouselProps {
   slides: HeroSlide[];
   decorativeImage?: string;
+  /** Délai entre chaque slide en ms (défaut 6000). 0 désactive l'autoplay. */
+  autoPlayInterval?: number;
 }
 
 /**
  * Hero Carousel optimisé - rendu memoized pour éviter les Long Tasks
  */
-export const HeroCarousel = React.memo(({ slides, decorativeImage }: HeroCarouselProps) => {
+export const HeroCarousel = React.memo(({ slides, decorativeImage, autoPlayInterval = 6000 }: HeroCarouselProps) => {
   const [currentSlide, setCurrentSlide] = React.useState(0);
+  const [isPaused, setIsPaused] = React.useState(false);
 
   const nextSlide = React.useCallback(() => {
     setCurrentSlide((s) => (s + 1) % slides.length);
@@ -36,8 +39,21 @@ export const HeroCarousel = React.memo(({ slides, decorativeImage }: HeroCarouse
     setCurrentSlide(index);
   }, []);
 
+  // Défilement automatique, en pause au survol / focus.
+  React.useEffect(() => {
+    if (autoPlayInterval <= 0 || isPaused || slides.length <= 1) return;
+    const id = setInterval(nextSlide, autoPlayInterval);
+    return () => clearInterval(id);
+  }, [autoPlayInterval, isPaused, slides.length, nextSlide]);
+
   return (
-    <section className="relative overflow-hidden bg-[#1A1A1A]">
+    <section
+      className="relative overflow-hidden bg-[#1A1A1A]"
+      onMouseEnter={() => setIsPaused(true)}
+      onMouseLeave={() => setIsPaused(false)}
+      onFocusCapture={() => setIsPaused(true)}
+      onBlurCapture={() => setIsPaused(false)}
+    >
       {/* Editorial portrait decorative */}
       {decorativeImage && (
         <div className="hidden 2xl:block absolute right-8 bottom-0 pointer-events-none z-[5]" style={{ opacity: 0.15 }}>
@@ -126,10 +142,23 @@ export const HeroCarousel = React.memo(({ slides, decorativeImage }: HeroCarouse
               aria-label={`Aller au slide ${i + 1}`}
               className={
                 i === currentSlide
-                  ? "w-6 h-1.5 bg-[#D4B68A] transition-all"
+                  ? "relative w-6 h-1.5 bg-white/30 overflow-hidden transition-all"
                   : "w-1.5 h-1.5 bg-white/40 hover:bg-white/60 transition-all"
               }
-            />
+            >
+              {i === currentSlide && (
+                <motion.span
+                  className="absolute inset-y-0 left-0 bg-[#D4B68A]"
+                  initial={{ width: "0%" }}
+                  animate={{ width: isPaused || autoPlayInterval <= 0 ? "100%" : ["0%", "100%"] }}
+                  transition={
+                    isPaused || autoPlayInterval <= 0
+                      ? { duration: 0.3 }
+                      : { duration: autoPlayInterval / 1000, ease: "linear" }
+                  }
+                />
+              )}
+            </button>
           ))}
         </div>
         <button

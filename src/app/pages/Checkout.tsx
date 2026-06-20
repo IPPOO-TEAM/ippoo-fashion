@@ -508,7 +508,7 @@ export function Checkout() {
                         </div>
                         <div className="flex items-center justify-between">
                           <p className="text-[#6B6355] m-0" style={{ fontSize: "11px" }}>
-                            Montant &agrave; d&eacute;duire : <span className="font-bold text-[#1A1A1A]">{formatFCFA(total)}</span>
+                            Montant à déduire : <span className="font-bold text-[#1A1A1A]">{formatFCFA(total)}</span>
                           </p>
                           <p className="text-[#10B981] m-0" style={{ fontSize: "11px", fontWeight: 700 }}>
                             Reste : {formatFCFA(150000 - total)}
@@ -518,7 +518,7 @@ export function Checkout() {
 
                       <div className="bg-gradient-to-r from-[#E8A830]/10 to-[#B86B5A]/10 border-l-4 border-[#E8A830] p-4 rounded">
                         <p className="text-[#1A1A1A] m-0" style={{ fontSize: "11px", lineHeight: 1.6 }}>
-                          <strong>Paiement instantan&eacute; :</strong> Votre commande sera confirm&eacute;e imm&eacute;diatement apr&egrave;s validation.
+                          <strong>Paiement instantané :</strong> Votre commande sera confirmée immédiatement après validation.
                         </p>
                       </div>
                     </div>
@@ -553,7 +553,7 @@ export function Checkout() {
                           </p>
                           <p className="text-[#6B6355] m-0" style={{ fontSize: "12px", lineHeight: 1.6 }}>
                             Ouvrez votre app Mobile Money ou bancaire,<br />
-                            s&eacute;lectionnez &ldquo;Payer par QR&rdquo; et scannez le code ci-dessus.
+                            sélectionnez “Payer par QR” et scannez le code ci-dessus.
                           </p>
                         </div>
                         <div className="mt-4 flex items-center justify-center gap-2 text-[#0066FF]">
@@ -621,7 +621,7 @@ export function Checkout() {
 
                       <div className="grid grid-cols-2 gap-3">
                         <div>
-                          <label className="text-[#6B6355] uppercase tracking-[0.1em] block mb-1.5" style={{ fontSize: "10px" }}>Date d&rsquo;expiration</label>
+                          <label className="text-[#6B6355] uppercase tracking-[0.1em] block mb-1.5" style={{ fontSize: "10px" }}>Date d’expiration</label>
                           <input
                             type="text"
                             value={cardExpiry}
@@ -659,7 +659,7 @@ export function Checkout() {
                             </p>
                             <p className="text-[#6B6355] m-0" style={{ fontSize: "10px", lineHeight: 1.6 }}>
                               Vos informations bancaires sont cryptees avec le protocole SSL 256-bit.
-                              Aucune donnee n&rsquo;est stockee sur nos serveurs.
+                              Aucune donnee n’est stockee sur nos serveurs.
                             </p>
                           </div>
                         </div>

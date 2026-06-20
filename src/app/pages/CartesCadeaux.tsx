@@ -41,7 +41,7 @@ export function CartesCadeaux() {
   const designs: CardDesign[] = [
     {
       id: 1,
-      nom: "El&eacute;gance",
+      nom: "Elégance",
       image: "https://images.unsplash.com/photo-1604762512326-751e36c988f4?w=400&q=80",
       theme: "classique",
       gradient: "from-gray-800 to-gray-600",
@@ -55,7 +55,7 @@ export function CartesCadeaux() {
     },
     {
       id: 3,
-      nom: "F&ecirc;te",
+      nom: "Fête",
       image: "https://images.unsplash.com/photo-1492138786289-d8969922e1fe?w=400&q=80",
       theme: "celebration",
       gradient: "from-purple-500 to-indigo-500",
@@ -87,21 +87,21 @@ export function CartesCadeaux() {
     {
       icon: Gift,
       titre: "Cadeau parfait",
-      description: "Le cadeau id&eacute;al pour toutes les occasions",
+      description: "Le cadeau idéal pour toutes les occasions",
     },
     {
       icon: Calendar,
-      titre: "Validit&eacute; 1 an",
+      titre: "Validité 1 an",
       description: "Utilisable pendant 12 mois",
     },
     {
       icon: CreditCard,
-      titre: "Simple &agrave; utiliser",
+      titre: "Simple à utiliser",
       description: "En boutique et en ligne",
     },
     {
       icon: Share2,
-      titre: "Envoi instantan&eacute;",
+      titre: "Envoi instantané",
       description: "Par email ou SMS",
     },
   ];
@@ -225,7 +225,7 @@ export function CartesCadeaux() {
 
               <div>
                 <label className="block text-sm font-medium text-gray-700 mb-2">
-                  Ou montant personnalis&eacute;
+                  Ou montant personnalisé
                 </label>
                 <div className="relative">
                   <input
@@ -256,7 +256,7 @@ export function CartesCadeaux() {
                   2
                 </div>
                 <h3 className="text-2xl font-bold text-gray-900">
-                  S&eacute;lectionnez un design
+                  Sélectionnez un design
                 </h3>
               </div>
 
@@ -359,7 +359,7 @@ export function CartesCadeaux() {
                 <div>
                   <label className="block text-sm font-medium text-gray-700 mb-2">
                     <MessageSquare className="w-4 h-4 inline mr-1" />
-                    Message personnalis&eacute; (optionnel)
+                    Message personnalisé (optionnel)
                   </label>
                   <textarea
                     value={destinataire.message}
@@ -395,7 +395,7 @@ export function CartesCadeaux() {
               className="bg-white rounded-2xl p-8 shadow-lg"
             >
               <h3 className="text-2xl font-bold text-gray-900 mb-6 text-center">
-                Aper&ccedil;u de votre carte
+                Aperçu de votre carte
               </h3>
 
               {/* Carte preview */}
@@ -463,7 +463,7 @@ export function CartesCadeaux() {
       <section className="bg-white py-16">
         <div className="max-w-4xl mx-auto px-6">
           <h2 className="text-3xl font-bold text-gray-900 mb-8 text-center">
-            Questions Fr&eacute;quentes
+            Questions Fréquentes
           </h2>
 
           <div className="space-y-4">

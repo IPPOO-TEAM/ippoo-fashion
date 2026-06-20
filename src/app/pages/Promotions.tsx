@@ -37,7 +37,7 @@ export function Promotions() {
     {
       id: 1,
       titre: "VENTE FLASH - 48H",
-      description: "Jusqu'&agrave; -70% sur une s&eacute;lection de v&ecirc;tements",
+      description: "Jusqu'à -70% sur une sélection de vêtements",
       type: "flash",
       reduction: "-70%",
       dateDebut: "22 Mai 2026",
@@ -50,7 +50,7 @@ export function Promotions() {
     {
       id: 2,
       titre: "HAPPY HOUR BEAUTÉ",
-      description: "30% de remise sur tous les produits beaut&eacute;",
+      description: "30% de remise sur tous les produits beauté",
       type: "pourcentage",
       reduction: "-30%",
       dateDebut: "22 Mai 2026",
@@ -63,7 +63,7 @@ export function Promotions() {
     {
       id: 3,
       titre: "CADEAU DÈS 50 000 FCFA",
-      description: "Un bijou offert pour tout achat sup&eacute;rieur &agrave; 50 000 FCFA",
+      description: "Un bijou offert pour tout achat supérieur à 50 000 FCFA",
       type: "cadeau",
       reduction: "Cadeau",
       dateDebut: "20 Mai 2026",
@@ -76,7 +76,7 @@ export function Promotions() {
     {
       id: 4,
       titre: "SOLDES D'ÉTÉ",
-      description: "De -20% &agrave; -50% sur toute la collection &eacute;t&eacute;",
+      description: "De -20% à -50% sur toute la collection été",
       type: "pourcentage",
       reduction: "-50%",
       dateDebut: "15 Mai 2026",
@@ -89,7 +89,7 @@ export function Promotions() {
     {
       id: 5,
       titre: "TRIO MAGIQUE",
-      description: "Achetez 2 articles, le 3&egrave;me &agrave; -50%",
+      description: "Achetez 2 articles, le 3ème à -50%",
       type: "special",
       reduction: "2+1",
       dateDebut: "22 Mai 2026",
@@ -102,7 +102,7 @@ export function Promotions() {
     {
       id: 6,
       titre: "NOUVELLE COLLECTION -20%",
-      description: "20% de r&eacute;duction sur la nouvelle collection printemps",
+      description: "20% de réduction sur la nouvelle collection printemps",
       type: "pourcentage",
       reduction: "-20%",
       dateDebut: "18 Mai 2026",
@@ -119,7 +119,7 @@ export function Promotions() {
     { id: "flash", label: "Ventes Flash", icon: Zap },
     { id: "pourcentage", label: "Pourcentages", icon: TrendingDown },
     { id: "cadeau", label: "Cadeaux", icon: Gift },
-    { id: "special", label: "Sp&eacute;ciales", icon: Star },
+    { id: "special", label: "Spéciales", icon: Star },
   ];
 
   const filteredPromotions = filter === "all"
@@ -164,7 +164,7 @@ export function Promotions() {
               Les Meilleures Offres
             </h1>
             <p className="text-xl md:text-2xl text-white/90 max-w-3xl mx-auto">
-              Ne ratez pas nos promotions exceptionnelles sur une s&eacute;lection de produits
+              Ne ratez pas nos promotions exceptionnelles sur une sélection de produits
             </p>
           </motion.div>
         </div>
@@ -279,7 +279,7 @@ export function Promotions() {
           <div className="text-center py-16">
             <Tag className="w-16 h-16 text-gray-300 mx-auto mb-4" />
             <p className="text-gray-600 text-lg">
-              Aucune promotion dans cette cat&eacute;gorie pour le moment
+              Aucune promotion dans cette catégorie pour le moment
             </p>
           </div>
         )}
@@ -298,7 +298,7 @@ export function Promotions() {
               Ne Ratez Aucune Promotion
             </h2>
             <p className="text-xl mb-8 text-white/90">
-              Inscrivez-vous &agrave; notre newsletter et recevez nos meilleures offres en avant-premi&egrave;re
+              Inscrivez-vous à notre newsletter et recevez nos meilleures offres en avant-première
             </p>
             <div className="flex flex-col sm:flex-row gap-4 max-w-md mx-auto">
               <input

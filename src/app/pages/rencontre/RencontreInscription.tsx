@@ -6,23 +6,23 @@ import { ArrowLeft, Heart, User, Mail, Lock, MapPin, Calendar, Camera, ChevronRi
 import { accent, gold, kenteStripe } from "./rencontreData";
 
 const steps = [
-  { id: 1, title: "Identit&eacute;", desc: "Informations de base" },
-  { id: 2, title: "Profil", desc: "Pr&eacute;sentez-vous" },
-  { id: 3, title: "Pr&eacute;f&eacute;rences", desc: "Vos attentes" },
+  { id: 1, title: "Identité", desc: "Informations de base" },
+  { id: 2, title: "Profil", desc: "Présentez-vous" },
+  { id: 3, title: "Préférences", desc: "Vos attentes" },
   { id: 4, title: "Photos", desc: "Montrez-vous" },
 ];
 
 const interests = [
-  "Mode", "Cuisine", "Voyages", "Musique", "Art", "Lecture", "Sport", "Cin&eacute;ma",
-  "Danse", "Yoga", "Photographie", "Nature", "Tech", "Business", "Spiritualit&eacute;",
-  "Th&eacute;&acirc;tre", "D&eacute;veloppement personnel", "Design", "Gastronomie", "Po&eacute;sie"
+  "Mode", "Cuisine", "Voyages", "Musique", "Art", "Lecture", "Sport", "Cinéma",
+  "Danse", "Yoga", "Photographie", "Nature", "Tech", "Business", "Spiritualité",
+  "Théâtre", "Développement personnel", "Design", "Gastronomie", "Poésie"
 ];
 
 const lifestyleOptions = [
-  { label: "Relation s&eacute;rieuse", selected: true },
-  { label: "D&eacute;couvrir", selected: false },
-  { label: "Amiti&eacute;", selected: false },
-  { label: "Coup de c&oelig;ur", selected: false },
+  { label: "Relation sérieuse", selected: true },
+  { label: "Découvrir", selected: false },
+  { label: "Amitié", selected: false },
+  { label: "Coup de cœur", selected: false },
 ];
 
 export function RencontreInscription() {
@@ -30,7 +30,7 @@ export function RencontreInscription() {
   const [currentStep, setCurrentStep] = React.useState(1);
   const [showPassword, setShowPassword] = React.useState(false);
   const [selectedInterests, setSelectedInterests] = React.useState<string[]>(["Mode", "Voyages"]);
-  const [selectedGoal, setSelectedGoal] = React.useState("Relation s&eacute;rieuse");
+  const [selectedGoal, setSelectedGoal] = React.useState("Relation sérieuse");
   const [form, setForm] = React.useState({
     firstName: "", lastName: "", email: "", password: "", birthDate: "",
     gender: "", city: "", country: "", bio: "", profession: "",
@@ -52,7 +52,7 @@ export function RencontreInscription() {
         </button>
         <div className="flex-1">
           <h2 style={{ fontSize: "18px", color: "#1A1A1A", fontFamily: "'Playfair Display', serif" }}>Inscription</h2>
-          <p style={{ fontSize: "10px", color: "#9B9285" }} dangerouslySetInnerHTML={{ __html: `&Eacute;tape ${currentStep} sur 4` }} />
+          <p style={{ fontSize: "10px", color: "#9B9285" }} dangerouslySetInnerHTML={{ __html: `Étape ${currentStep} sur 4` }} />
         </div>
         <div className="flex items-center gap-1">
           <Heart size={14} color={accent} fill={accent} />
@@ -84,13 +84,13 @@ export function RencontreInscription() {
       {/* Step 1: Identity */}
       {currentStep === 1 && (
         <motion.div initial={{ opacity: 0, x: 20 }} animate={{ opacity: 1, x: 0 }} className="px-4">
-          <h3 className="mb-1" style={{ fontSize: "18px", color: "#1A1A1A", fontFamily: "'Playfair Display', serif" }} dangerouslySetInnerHTML={{ __html: "Cr&eacute;ez votre compte" }} />
-          <p className="mb-5" style={{ fontSize: "11px", color: "#9B9285", lineHeight: 1.5 }} dangerouslySetInnerHTML={{ __html: "Commencez par renseigner vos informations essentielles. Ces donn&eacute;es restent confidentielles." }} />
+          <h3 className="mb-1" style={{ fontSize: "18px", color: "#1A1A1A", fontFamily: "'Playfair Display', serif" }} dangerouslySetInnerHTML={{ __html: "Créez votre compte" }} />
+          <p className="mb-5" style={{ fontSize: "11px", color: "#9B9285", lineHeight: 1.5 }} dangerouslySetInnerHTML={{ __html: "Commencez par renseigner vos informations essentielles. Ces données restent confidentielles." }} />
 
           <div className="space-y-3">
             <div className="grid grid-cols-2 gap-3">
               <div>
-                <label style={{ fontSize: "11px", color: "#6B6355", fontWeight: 600, marginBottom: "4px", display: "block" }} dangerouslySetInnerHTML={{ __html: "Pr&eacute;nom" }} />
+                <label style={{ fontSize: "11px", color: "#6B6355", fontWeight: 600, marginBottom: "4px", display: "block" }} dangerouslySetInnerHTML={{ __html: "Prénom" }} />
                 <div className="flex items-center gap-2 rounded-xl px-3 py-2.5" style={{ border: "1px solid #E8E2D8", backgroundColor: "#FFF" }}>
                   <User size={14} color="#C4BEB4" />
                   <input type="text" value={form.firstName} onChange={e => setForm({...form, firstName: e.target.value})} placeholder="Aminata" className="flex-1 outline-none bg-transparent" style={{ fontSize: "12px" }} />
@@ -117,7 +117,7 @@ export function RencontreInscription() {
               <label style={{ fontSize: "11px", color: "#6B6355", fontWeight: 600, marginBottom: "4px", display: "block" }}>Mot de passe</label>
               <div className="flex items-center gap-2 rounded-xl px-3 py-2.5" style={{ border: "1px solid #E8E2D8", backgroundColor: "#FFF" }}>
                 <Lock size={14} color="#C4BEB4" />
-                <input type={showPassword ? "text" : "password"} value={form.password} onChange={e => setForm({...form, password: e.target.value})} placeholder="8 caract&egrave;res minimum" className="flex-1 outline-none bg-transparent" style={{ fontSize: "12px" }} />
+                <input type={showPassword ? "text" : "password"} value={form.password} onChange={e => setForm({...form, password: e.target.value})} placeholder="8 caractères minimum" className="flex-1 outline-none bg-transparent" style={{ fontSize: "12px" }} />
                 <button onClick={() => setShowPassword(!showPassword)}>
                   {showPassword ? <EyeOff size={14} color="#C4BEB4" /> : <Eye size={14} color="#C4BEB4" />}
                 </button>
@@ -154,7 +154,7 @@ export function RencontreInscription() {
               <div>
                 <label style={{ fontSize: "11px", color: "#6B6355", fontWeight: 600, marginBottom: "4px", display: "block" }}>Pays</label>
                 <div className="flex items-center gap-2 rounded-xl px-3 py-2.5" style={{ border: "1px solid #E8E2D8", backgroundColor: "#FFF" }}>
-                  <input type="text" value={form.country} onChange={e => setForm({...form, country: e.target.value})} placeholder="C&ocirc;te d'Ivoire" className="flex-1 outline-none bg-transparent" style={{ fontSize: "12px" }} />
+                  <input type="text" value={form.country} onChange={e => setForm({...form, country: e.target.value})} placeholder="Côte d'Ivoire" className="flex-1 outline-none bg-transparent" style={{ fontSize: "12px" }} />
                 </div>
               </div>
             </div>
@@ -165,19 +165,19 @@ export function RencontreInscription() {
       {/* Step 2: Profile */}
       {currentStep === 2 && (
         <motion.div initial={{ opacity: 0, x: 20 }} animate={{ opacity: 1, x: 0 }} className="px-4">
-          <h3 className="mb-1" style={{ fontSize: "18px", color: "#1A1A1A", fontFamily: "'Playfair Display', serif" }} dangerouslySetInnerHTML={{ __html: "Pr&eacute;sentez-vous" }} />
-          <p className="mb-5" style={{ fontSize: "11px", color: "#9B9285", lineHeight: 1.5 }} dangerouslySetInnerHTML={{ __html: "Votre profil est votre identit&eacute; relationnelle. Plus il est riche, meilleures seront vos suggestions." }} />
+          <h3 className="mb-1" style={{ fontSize: "18px", color: "#1A1A1A", fontFamily: "'Playfair Display', serif" }} dangerouslySetInnerHTML={{ __html: "Présentez-vous" }} />
+          <p className="mb-5" style={{ fontSize: "11px", color: "#9B9285", lineHeight: 1.5 }} dangerouslySetInnerHTML={{ __html: "Votre profil est votre identité relationnelle. Plus il est riche, meilleures seront vos suggestions." }} />
 
           <div className="space-y-4">
             <div>
               <label style={{ fontSize: "11px", color: "#6B6355", fontWeight: 600, marginBottom: "4px", display: "block" }}>Profession</label>
               <div className="flex items-center gap-2 rounded-xl px-3 py-2.5" style={{ border: "1px solid #E8E2D8", backgroundColor: "#FFF" }}>
-                <input type="text" value={form.profession} onChange={e => setForm({...form, profession: e.target.value})} placeholder="Ex: Styliste, Architecte, M&eacute;decin..." className="flex-1 outline-none bg-transparent" style={{ fontSize: "12px" }} />
+                <input type="text" value={form.profession} onChange={e => setForm({...form, profession: e.target.value})} placeholder="Ex: Styliste, Architecte, Médecin..." className="flex-1 outline-none bg-transparent" style={{ fontSize: "12px" }} />
               </div>
             </div>
 
             <div>
-              <label style={{ fontSize: "11px", color: "#6B6355", fontWeight: 600, marginBottom: "4px", display: "block" }} dangerouslySetInnerHTML={{ __html: "Bio &mdash; Pr&eacute;sentation personnelle" }} />
+              <label style={{ fontSize: "11px", color: "#6B6355", fontWeight: 600, marginBottom: "4px", display: "block" }} dangerouslySetInnerHTML={{ __html: "Bio - Présentation personnelle" }} />
               <textarea
                 value={form.bio} onChange={e => setForm({...form, bio: e.target.value})}
                 placeholder="Parlez de vous, de vos passions, de votre vision de la vie et de ce que vous recherchez..."
@@ -188,7 +188,7 @@ export function RencontreInscription() {
             </div>
 
             <div>
-              <label style={{ fontSize: "11px", color: "#6B6355", fontWeight: 600, marginBottom: "8px", display: "block" }} dangerouslySetInnerHTML={{ __html: "Centres d'int&eacute;r&ecirc;t (s&eacute;lectionnez au moins 3)" }} />
+              <label style={{ fontSize: "11px", color: "#6B6355", fontWeight: 600, marginBottom: "8px", display: "block" }} dangerouslySetInnerHTML={{ __html: "Centres d'intérêt (sélectionnez au moins 3)" }} />
               <div className="flex flex-wrap gap-2">
                 {interests.map(i => (
                   <button key={i} onClick={() => toggleInterest(i)} className="rounded-full px-3 py-1.5 transition-all" style={{ fontSize: "11px", fontWeight: 600, backgroundColor: selectedInterests.includes(i) ? `${accent}12` : "#FFF", color: selectedInterests.includes(i) ? accent : "#6B6355", border: `1px solid ${selectedInterests.includes(i) ? accent : "#E8E2D8"}` }} dangerouslySetInnerHTML={{ __html: i }} />
@@ -202,8 +202,8 @@ export function RencontreInscription() {
       {/* Step 3: Preferences */}
       {currentStep === 3 && (
         <motion.div initial={{ opacity: 0, x: 20 }} animate={{ opacity: 1, x: 0 }} className="px-4">
-          <h3 className="mb-1" style={{ fontSize: "18px", color: "#1A1A1A", fontFamily: "'Playfair Display', serif" }} dangerouslySetInnerHTML={{ __html: "Vos pr&eacute;f&eacute;rences relationnelles" }} />
-          <p className="mb-5" style={{ fontSize: "11px", color: "#9B9285", lineHeight: 1.5 }} dangerouslySetInnerHTML={{ __html: "Ces informations nous aident &agrave; vous proposer des profils qui correspondent &agrave; vos attentes." }} />
+          <h3 className="mb-1" style={{ fontSize: "18px", color: "#1A1A1A", fontFamily: "'Playfair Display', serif" }} dangerouslySetInnerHTML={{ __html: "Vos préférences relationnelles" }} />
+          <p className="mb-5" style={{ fontSize: "11px", color: "#9B9285", lineHeight: 1.5 }} dangerouslySetInnerHTML={{ __html: "Ces informations nous aident à vous proposer des profils qui correspondent à vos attentes." }} />
 
           <div className="space-y-4">
             <div>
@@ -219,12 +219,12 @@ export function RencontreInscription() {
             </div>
 
             <div>
-              <label className="mb-2 block" style={{ fontSize: "11px", color: "#6B6355", fontWeight: 600 }} dangerouslySetInnerHTML={{ __html: "Tranche d'&acirc;ge recherch&eacute;e" }} />
+              <label className="mb-2 block" style={{ fontSize: "11px", color: "#6B6355", fontWeight: 600 }} dangerouslySetInnerHTML={{ __html: "Tranche d'âge recherchée" }} />
               <div className="flex items-center gap-3">
                 <div className="flex-1 rounded-xl px-3 py-2.5" style={{ border: "1px solid #E8E2D8", backgroundColor: "#FFF" }}>
                   <input type="number" placeholder="22" className="w-full outline-none bg-transparent text-center" style={{ fontSize: "12px" }} />
                 </div>
-                <span style={{ fontSize: "12px", color: "#9B9285" }}>&agrave;</span>
+                <span style={{ fontSize: "12px", color: "#9B9285" }}>à</span>
                 <div className="flex-1 rounded-xl px-3 py-2.5" style={{ border: "1px solid #E8E2D8", backgroundColor: "#FFF" }}>
                   <input type="number" placeholder="38" className="w-full outline-none bg-transparent text-center" style={{ fontSize: "12px" }} />
                 </div>
@@ -233,7 +233,7 @@ export function RencontreInscription() {
             </div>
 
             <div>
-              <label className="mb-2 block" style={{ fontSize: "11px", color: "#6B6355", fontWeight: 600 }} dangerouslySetInnerHTML={{ __html: "Localisation pr&eacute;f&eacute;r&eacute;e" }} />
+              <label className="mb-2 block" style={{ fontSize: "11px", color: "#6B6355", fontWeight: 600 }} dangerouslySetInnerHTML={{ __html: "Localisation préférée" }} />
               <div className="flex gap-2 flex-wrap">
                 {["Ma ville", "Mon pays", "Afrique de l'Ouest", "Toute l'Afrique", "International"].map(l => (
                   <button key={l} className="rounded-full px-3 py-1.5" style={{ fontSize: "11px", backgroundColor: "#FFF", color: "#6B6355", border: "1px solid #E8E2D8" }} dangerouslySetInnerHTML={{ __html: l }} />
@@ -244,7 +244,7 @@ export function RencontreInscription() {
             <div>
               <label className="mb-2 block" style={{ fontSize: "11px", color: "#6B6355", fontWeight: 600 }} dangerouslySetInnerHTML={{ __html: "Valeurs importantes pour vous" }} />
               <div className="flex flex-wrap gap-2">
-                {["Famille", "Foi", "Ambition", "Libert&eacute;", "Respect", "Loyaut&eacute;", "Humour", "Culture", "Ind&eacute;pendance", "G&eacute;n&eacute;rosit&eacute;"].map(v => (
+                {["Famille", "Foi", "Ambition", "Liberté", "Respect", "Loyauté", "Humour", "Culture", "Indépendance", "Générosité"].map(v => (
                   <button key={v} className="rounded-full px-3 py-1.5" style={{ fontSize: "10px", backgroundColor: "#FFF", color: "#6B6355", border: "1px solid #E8E2D8" }} dangerouslySetInnerHTML={{ __html: v }} />
                 ))}
               </div>
@@ -257,7 +257,7 @@ export function RencontreInscription() {
       {currentStep === 4 && (
         <motion.div initial={{ opacity: 0, x: 20 }} animate={{ opacity: 1, x: 0 }} className="px-4">
           <h3 className="mb-1" style={{ fontSize: "18px", color: "#1A1A1A", fontFamily: "'Playfair Display', serif" }} dangerouslySetInnerHTML={{ __html: "Ajoutez vos photos" }} />
-          <p className="mb-5" style={{ fontSize: "11px", color: "#9B9285", lineHeight: 1.5 }} dangerouslySetInnerHTML={{ __html: "Ajoutez au moins 2 photos. Privil&eacute;giez des photos lumineuses, bien cadr&eacute;es et valorisantes." }} />
+          <p className="mb-5" style={{ fontSize: "11px", color: "#9B9285", lineHeight: 1.5 }} dangerouslySetInnerHTML={{ __html: "Ajoutez au moins 2 photos. Privilégiez des photos lumineuses, bien cadrées et valorisantes." }} />
 
           <div className="grid grid-cols-3 gap-3 mb-5">
             {[0,1,2,3,4,5].map(i => (
@@ -275,11 +275,11 @@ export function RencontreInscription() {
             <h4 className="mb-2" style={{ fontSize: "12px", color: "#1A1A1A", fontWeight: 600 }} dangerouslySetInnerHTML={{ __html: "&#x1F4A1; Conseils pour de bonnes photos" }} />
             <div className="space-y-1.5">
               {[
-                "Utilisez la lumi&egrave;re naturelle",
+                "Utilisez la lumière naturelle",
                 "Montrez votre visage clairement",
                 "Souriez naturellement",
-                "Variez les cadrages (portrait, mi-corps, activit&eacute;)",
-                "&Eacute;vitez les filtres excessifs",
+                "Variez les cadrages (portrait, mi-corps, activité)",
+                "Évitez les filtres excessifs",
               ].map((tip, i) => (
                 <div key={i} className="flex items-center gap-2">
                   <CheckCircle2 size={10} color={gold} />
@@ -294,7 +294,7 @@ export function RencontreInscription() {
             <button onClick={() => navigate("/rencontre")} className="rounded-full px-8 py-3 text-white" style={{ background: `linear-gradient(135deg, ${accent}, ${gold})`, fontSize: "13px", fontWeight: 700 }}>
               <span dangerouslySetInnerHTML={{ __html: "Finaliser mon inscription &#x2764;&#xFE0F;" }} />
             </button>
-            <p className="mt-2" style={{ fontSize: "9px", color: "#C4BEB4" }} dangerouslySetInnerHTML={{ __html: "En vous inscrivant, vous acceptez nos conditions d'utilisation et notre politique de confidentialit&eacute;." }} />
+            <p className="mt-2" style={{ fontSize: "9px", color: "#C4BEB4" }} dangerouslySetInnerHTML={{ __html: "En vous inscrivant, vous acceptez nos conditions d'utilisation et notre politique de confidentialité." }} />
           </div>
         </motion.div>
       )}
@@ -311,7 +311,7 @@ export function RencontreInscription() {
       {/* Login link */}
       <div className="px-4 mt-4 text-center">
         <p style={{ fontSize: "11px", color: "#9B9285" }}>
-          <span dangerouslySetInnerHTML={{ __html: "D&eacute;j&agrave; membre ? " }} />
+          <span dangerouslySetInnerHTML={{ __html: "Déjà membre ? " }} />
           <button onClick={() => navigate("/rencontre/connexion")} style={{ color: accent, fontWeight: 600 }}>Se connecter</button>
         </p>
       </div>

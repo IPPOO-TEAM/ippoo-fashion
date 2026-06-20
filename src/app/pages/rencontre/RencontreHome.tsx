@@ -19,39 +19,39 @@ const manImg = "https://images.unsplash.com/photo-1550051414-003c9007794c?crop=e
 const platformStats = [
   { value: "12 450+", label: "Membres actifs", icon: Users },
   { value: "3 200+", label: "Matchs ce mois", icon: Heart },
-  { value: "850+", label: "Couples form&eacute;s", icon: Sparkles },
+  { value: "850+", label: "Couples formés", icon: Sparkles },
   { value: "15", label: "Pays africains", icon: Globe },
 ];
 
 const features = [
-  { icon: Search, title: "Algorithme intelligent", desc: "Notre IA analyse vos valeurs, int&eacute;r&ecirc;ts et style de vie pour vous proposer des profils &agrave; haute compatibilit&eacute;.", color: accent, path: "/rencontre/matching" },
-  { icon: Shield, title: "Profils v&eacute;rifi&eacute;s", desc: "Chaque membre passe par une v&eacute;rification d'identit&eacute; et de photos pour garantir l'authenticit&eacute;.", color: "#22C55E", path: "/rencontre/verification" },
-  { icon: Camera, title: "Stories 24h", desc: "Partagez vos moments de vie en stories &eacute;ph&eacute;m&egrave;res et d&eacute;couvrez la personnalit&eacute; r&eacute;elle de vos matchs.", color: "#EC4899", path: "/rencontre/stories" },
-  { icon: CalendarHeart, title: "&Eacute;v&eacute;nements exclusifs", desc: "Soir&eacute;es c&eacute;libataires, speed dating, ateliers cuisine... rencontrez-vous en vrai.", color: "#7C3AED", path: "/rencontre/evenements" },
-  { icon: MessageCircle, title: "Messagerie priv&eacute;e", desc: "Discutez en priv&eacute; avec vos matchs par messages, notes vocales et appels vid&eacute;o.", color: "#3B82F6", path: "/rencontre/messagerie" },
-  { icon: BarChart3, title: "Tableau de bord", desc: "Suivez vos statistiques : visites, likes, taux de match et score de compatibilit&eacute; en temps r&eacute;el.", color: gold, path: "/rencontre/dashboard" },
+  { icon: Search, title: "Algorithme intelligent", desc: "Notre IA analyse vos valeurs, intérêts et style de vie pour vous proposer des profils à haute compatibilité.", color: accent, path: "/rencontre/matching" },
+  { icon: Shield, title: "Profils vérifiés", desc: "Chaque membre passe par une vérification d'identité et de photos pour garantir l'authenticité.", color: "#22C55E", path: "/rencontre/verification" },
+  { icon: Camera, title: "Stories 24h", desc: "Partagez vos moments de vie en stories éphémères et découvrez la personnalité réelle de vos matchs.", color: "#EC4899", path: "/rencontre/stories" },
+  { icon: CalendarHeart, title: "Événements exclusifs", desc: "Soirées célibataires, speed dating, ateliers cuisine... rencontrez-vous en vrai.", color: "#7C3AED", path: "/rencontre/evenements" },
+  { icon: MessageCircle, title: "Messagerie privée", desc: "Discutez en privé avec vos matchs par messages, notes vocales et appels vidéo.", color: "#3B82F6", path: "/rencontre/messagerie" },
+  { icon: BarChart3, title: "Tableau de bord", desc: "Suivez vos statistiques : visites, likes, taux de match et score de compatibilité en temps réel.", color: gold, path: "/rencontre/dashboard" },
 ];
 
 const howItWorks = [
-  { step: "01", title: "Cr&eacute;ez votre profil", desc: "Photos, bio, centres d'int&eacute;r&ecirc;t et pr&eacute;f&eacute;rences. Plus votre profil est complet, meilleures seront vos suggestions." },
-  { step: "02", title: "D&eacute;couvrez des profils", desc: "Parcourez les suggestions personnalis&eacute;es, explorez la grille, ou swipez en mode matching." },
-  { step: "03", title: "Connectez-vous", desc: "Envoyez un like ou un super like. Si c'est r&eacute;ciproque, c'est un match ! Lancez la conversation." },
-  { step: "04", title: "Rencontrez-vous", desc: "Passez du virtuel au r&eacute;el lors de nos &eacute;v&eacute;nements ou organisez votre propre rendez-vous." },
+  { step: "01", title: "Créez votre profil", desc: "Photos, bio, centres d'intérêt et préférences. Plus votre profil est complet, meilleures seront vos suggestions." },
+  { step: "02", title: "Découvrez des profils", desc: "Parcourez les suggestions personnalisées, explorez la grille, ou swipez en mode matching." },
+  { step: "03", title: "Connectez-vous", desc: "Envoyez un like ou un super like. Si c'est réciproque, c'est un match ! Lancez la conversation." },
+  { step: "04", title: "Rencontrez-vous", desc: "Passez du virtuel au réel lors de nos événements ou organisez votre propre rendez-vous." },
 ];
 
 const testimonials = [
-  { name: "Aminata & Kwame", city: "Abidjan", text: "On s'est rencontr&eacute;s sur IPPOO Rencontre il y a 8 mois. Aujourd'hui on pr&eacute;pare notre mariage ! L'algorithme de compatibilit&eacute; ne ment pas.", image: coupleImg },
-  { name: "Fatoumata", city: "Dakar", text: "J'ai essay&eacute; plusieurs applis de rencontre, mais IPPOO est la seule qui comprend vraiment la culture africaine. Les profils sont vrais et les &eacute;v&eacute;nements sont g&eacute;niaux.", image: womanImg },
-  { name: "Ibrahim", city: "Bamako", text: "Le tableau de bord m'a permis d'am&eacute;liorer mon profil et d'augmenter mes matchs de 300%. L'approche data-driven est top.", image: manImg },
+  { name: "Aminata & Kwame", city: "Abidjan", text: "On s'est rencontrés sur IPPOO Rencontre il y a 8 mois. Aujourd'hui on prépare notre mariage ! L'algorithme de compatibilité ne ment pas.", image: coupleImg },
+  { name: "Fatoumata", city: "Dakar", text: "J'ai essayé plusieurs applis de rencontre, mais IPPOO est la seule qui comprend vraiment la culture africaine. Les profils sont vrais et les événements sont géniaux.", image: womanImg },
+  { name: "Ibrahim", city: "Bamako", text: "Le tableau de bord m'a permis d'améliorer mon profil et d'augmenter mes matchs de 300%. L'approche data-driven est top.", image: manImg },
 ];
 
 const premiumPerks = [
-  "Likes illimit&eacute;s chaque jour",
-  "Voir qui vous a aim&eacute;(e)",
+  "Likes illimités chaque jour",
+  "Voir qui vous a aimé(e)",
   "5 Super Likes par jour",
-  "Appels vid&eacute;o illimit&eacute;s",
-  "Boost de visibilit&eacute; hebdomadaire",
-  "Acc&egrave;s aux &eacute;v&eacute;nements VIP",
+  "Appels vidéo illimités",
+  "Boost de visibilité hebdomadaire",
+  "Accès aux événements VIP",
 ];
 
 export function RencontreHome() {
@@ -93,10 +93,10 @@ export function RencontreHome() {
             
             <h1 className="text-white mb-2" style={{ fontSize: "28px", fontFamily: "'Playfair Display', serif", lineHeight: 1.15 }}>
               <span dangerouslySetInnerHTML={{ __html: "Trouvez votre " }} />
-              <span style={{ color: gold }} dangerouslySetInnerHTML={{ __html: "&acirc;me s&oelig;ur" }} />
+              <span style={{ color: gold }} dangerouslySetInnerHTML={{ __html: "âme sœur" }} />
               <span dangerouslySetInnerHTML={{ __html: " parmi " }} />
               <span style={{ color: accent }} dangerouslySetInnerHTML={{ __html: "12 450" }} />
-              <span dangerouslySetInnerHTML={{ __html: " c&oelig;urs qui battent" }} />
+              <span dangerouslySetInnerHTML={{ __html: " cœurs qui battent" }} />
             </h1>
             <p className="text-white/80 mb-4" style={{ fontSize: "12px", lineHeight: 1.6 }} dangerouslySetInnerHTML={{ __html: "L'algorithme qui comprend vos valeurs, votre culture et vos aspirations. Des matchs authentiques, des rencontres vraies." }} />
             <div className="flex gap-2">
@@ -171,7 +171,7 @@ export function RencontreHome() {
 
       {/* ═══════════════════ QUICK NAV GRID ═══════════════════ */}
       <div className="px-4 py-5">
-        <h3 className="mb-3" style={{ fontSize: "15px", color: "#1A1A1A", fontFamily: "'Playfair Display', serif" }} dangerouslySetInnerHTML={{ __html: "Acc&egrave;s rapide" }} />
+        <h3 className="mb-3" style={{ fontSize: "15px", color: "#1A1A1A", fontFamily: "'Playfair Display', serif" }} dangerouslySetInnerHTML={{ __html: "Accès rapide" }} />
         <div className="grid grid-cols-4 gap-2 mb-2">
           {[
             { icon: Heart, label: "Matching", color: accent, path: "/rencontre/matching" },
@@ -187,10 +187,10 @@ export function RencontreHome() {
         </div>
         <div className="grid grid-cols-4 gap-2 mb-2">
           {[
-            { icon: CalendarHeart, label: "&Eacute;v&eacute;nements", color: "#7C3AED", path: "/rencontre/evenements" },
+            { icon: CalendarHeart, label: "Événements", color: "#7C3AED", path: "/rencontre/evenements" },
             { icon: Brain, label: "Tests", color: "#EC4899", path: "/rencontre/questionnaires" },
-            { icon: MessageCircle, label: "&Eacute;changes", color: "#22C55E", path: "/rencontre/echanges-guides" },
-            { icon: Palette, label: "Communaut&eacute;s", color: gold, path: "/rencontre/communautes" },
+            { icon: MessageCircle, label: "Échanges", color: "#22C55E", path: "/rencontre/echanges-guides" },
+            { icon: Palette, label: "Communautés", color: gold, path: "/rencontre/communautes" },
           ].map((a, i) => (
             <button key={i} onClick={() => navigate(a.path)} className="rounded-xl p-3 text-center transition-all hover:scale-105" style={{ backgroundColor: `${a.color}08`, border: `1px solid ${a.color}18` }}>
               <a.icon size={20} color={a.color} className="mx-auto mb-1" />
@@ -227,7 +227,7 @@ export function RencontreHome() {
             Voir tout <ArrowRight size={12} />
           </button>
         </div>
-        <p className="mb-3" style={{ fontSize: "11px", color: "#9B9285", lineHeight: 1.5 }} dangerouslySetInnerHTML={{ __html: "S&eacute;lectionn&eacute;s par notre algorithme en fonction de votre compatibilit&eacute;, vos int&eacute;r&ecirc;ts et votre localisation." }} />
+        <p className="mb-3" style={{ fontSize: "11px", color: "#9B9285", lineHeight: 1.5 }} dangerouslySetInnerHTML={{ __html: "Sélectionnés par notre algorithme en fonction de votre compatibilité, vos intérêts et votre localisation." }} />
         <div className="flex gap-3 overflow-x-auto pb-2" style={{ scrollbarWidth: "none" }}>
           {suggested.map((p, i) => (
             <motion.div key={p.id} initial={{ opacity: 0, scale: 0.95 }} animate={{ opacity: 1, scale: 1 }} transition={{ delay: i * 0.08 }}
@@ -286,7 +286,7 @@ export function RencontreHome() {
         <div className="px-4">
           <div className="text-center mb-5">
             
-            <h3 style={{ fontSize: "20px", fontFamily: "'Playfair Display', serif", color: "#333333" }} dangerouslySetInnerHTML={{ __html: "4 &eacute;tapes vers l'amour" }} />
+            <h3 style={{ fontSize: "20px", fontFamily: "'Playfair Display', serif", color: "#333333" }} dangerouslySetInnerHTML={{ __html: "4 étapes vers l'amour" }} />
           </div>
           <div className="space-y-4">
             {howItWorks.map((step, i) => (
@@ -370,7 +370,7 @@ export function RencontreHome() {
       <section className="py-6" style={{ backgroundColor: "#FAF8F5" }}>
         <div className="px-4">
           <div className="text-center mb-5">
-            <h3 style={{ fontSize: "20px", color: "#1A1A1A", fontFamily: "'Playfair Display', serif" }} dangerouslySetInnerHTML={{ __html: "Ils se sont trouv&eacute;s sur IPPOO" }} />
+            <h3 style={{ fontSize: "20px", color: "#1A1A1A", fontFamily: "'Playfair Display', serif" }} dangerouslySetInnerHTML={{ __html: "Ils se sont trouvés sur IPPOO" }} />
           </div>
           <div className="space-y-3">
             {testimonials.map((t, i) => (
@@ -382,7 +382,7 @@ export function RencontreHome() {
                 <div className="flex-1">
                   <div className="flex items-center gap-1.5 mb-1">
                     <span style={{ fontSize: "12px", color: "#1A1A1A", fontWeight: 600 }} dangerouslySetInnerHTML={{ __html: t.name }} />
-                    <span style={{ fontSize: "9px", color: "#9B9285" }} dangerouslySetInnerHTML={{ __html: `&bull; ${t.city}` }} />
+                    <span style={{ fontSize: "9px", color: "#9B9285" }} dangerouslySetInnerHTML={{ __html: `• ${t.city}` }} />
                   </div>
                   <div className="flex gap-0.5 mb-1.5">
                     {[...Array(5)].map((_, s) => <Star key={s} size={10} color={gold} fill={gold} />)}
@@ -400,13 +400,13 @@ export function RencontreHome() {
         <div className="text-center mb-4">
           <Heart size={18} color={accent} className="mx-auto mb-2" />
           <h3 style={{ fontSize: "18px", color: "#1A1A1A", fontFamily: "'Playfair Display', serif" }} dangerouslySetInnerHTML={{ __html: "L'amour en images" }} />
-          <p style={{ fontSize: "11px", color: "#9B9285", marginTop: "4px" }} dangerouslySetInnerHTML={{ __html: "Couples, soir&eacute;es, &eacute;v&eacute;nements... la magie IPPOO" }} />
+          <p style={{ fontSize: "11px", color: "#9B9285", marginTop: "4px" }} dangerouslySetInnerHTML={{ __html: "Couples, soirées, événements... la magie IPPOO" }} />
         </div>
         <div className="grid grid-cols-3 gap-2">
           {[
             { img: coupleImg, label: "Couple heureux", path: "/rencontre/explorer" },
-            { img: "https://images.unsplash.com/photo-1653242832879-d730d48617f9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxBZnJpY2FuJTIwY291cGxlJTIwcm9tYW50aWMlMjBkaW5uZXIlMjBkYXRlfGVufDF8fHx8MTc3NDMyMjQ4OXww&ixlib=rb-4.1.0&q=80&w=1080", label: "D&icirc;ner romantique", path: "/rencontre/evenements" },
-            { img: "https://images.unsplash.com/photo-1773040835786-bc72d16c3e40?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxBZnJpY2FuJTIwc2luZ2xlcyUyMHBhcnR5JTIwc29jaWFsJTIwZXZlbnQlMjBuaWdodHxlbnwxfHx8fDE3NzQzMjI0NzV8MA&ixlib=rb-4.1.0&q=80&w=1080", label: "Soir&eacute;e", path: "/rencontre/evenements" },
+            { img: "https://images.unsplash.com/photo-1653242832879-d730d48617f9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxBZnJpY2FuJTIwY291cGxlJTIwcm9tYW50aWMlMjBkaW5uZXIlMjBkYXRlfGVufDF8fHx8MTc3NDMyMjQ4OXww&ixlib=rb-4.1.0&q=80&w=1080", label: "Dîner romantique", path: "/rencontre/evenements" },
+            { img: "https://images.unsplash.com/photo-1773040835786-bc72d16c3e40?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxBZnJpY2FuJTIwc2luZ2xlcyUyMHBhcnR5JTIwc29jaWFsJTIwZXZlbnQlMjBuaWdodHxlbnwxfHx8fDE3NzQzMjI0NzV8MA&ixlib=rb-4.1.0&q=80&w=1080", label: "Soirée", path: "/rencontre/evenements" },
             { img: weddingImg, label: "Mariage", path: "/rencontre/editorial" },
             { img: "https://images.unsplash.com/photo-1685575002758-9d01a2027f9d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxBZnJpY2FuJTIwY291cGxlJTIwY29mZmVlJTIwY2FmZSUyMGNvbnZlcnNhdGlvbiUyMHNtaWxpbmd8ZW58MXx8fHwxNzc0MzIyNDc2fDA&ixlib=rb-4.1.0&q=80&w=1080", label: "Speed dating", path: "/rencontre/evenements" },
             { img: "https://images.unsplash.com/photo-1716475816753-0a61b8fb13bc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxCbGFjayUyMGNvdXBsZSUyMGhvbGRpbmclMjBoYW5kcyUyMHdhbGtpbmclMjBzdW5zZXR8ZW58MXx8fHwxNzc0MzIyNDc2fDA&ixlib=rb-4.1.0&q=80&w=1080", label: "Promenade", path: "/rencontre/matching" },
@@ -429,13 +429,13 @@ export function RencontreHome() {
         <div className="flex items-center justify-between mb-3">
           <div className="flex items-center gap-2">
             <CalendarHeart size={16} color="#7C3AED" />
-            <h3 style={{ fontSize: "15px", color: "#1A1A1A", fontFamily: "'Playfair Display', serif" }} dangerouslySetInnerHTML={{ __html: "&Eacute;v&eacute;nements &agrave; venir" }} />
+            <h3 style={{ fontSize: "15px", color: "#1A1A1A", fontFamily: "'Playfair Display', serif" }} dangerouslySetInnerHTML={{ __html: "Événements à venir" }} />
           </div>
           <button onClick={() => navigate("/rencontre/evenements")} className="flex items-center gap-1" style={{ fontSize: "11px", color: accent, fontWeight: 600 }}>
             Voir tout <ArrowRight size={12} />
           </button>
         </div>
-        <p className="mb-3" style={{ fontSize: "11px", color: "#9B9285", lineHeight: 1.5 }} dangerouslySetInnerHTML={{ __html: "Rencontrez-vous en vrai lors de nos &eacute;v&eacute;nements organis&eacute;s dans toute l'Afrique." }} />
+        <p className="mb-3" style={{ fontSize: "11px", color: "#9B9285", lineHeight: 1.5 }} dangerouslySetInnerHTML={{ __html: "Rencontrez-vous en vrai lors de nos événements organisés dans toute l'Afrique." }} />
         {mockEvents.slice(0, 3).map((ev, i) => (
           <motion.div key={ev.id} initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: i * 0.08 }}
             onClick={() => navigate("/rencontre/evenements")} className="rounded-2xl overflow-hidden mb-3 cursor-pointer group" style={{ border: "1px solid #E8E2D8", backgroundColor: "#FFF" }}>
@@ -447,7 +447,7 @@ export function RencontreHome() {
               <div className="p-3 flex-1">
                 <span className="rounded-full px-2 py-0.5 inline-block mb-1" style={{ fontSize: "8px", fontWeight: 700, backgroundColor: "#7C3AED15", color: "#7C3AED" }} dangerouslySetInnerHTML={{ __html: ev.type }} />
                 <h4 style={{ fontSize: "12px", color: "#1A1A1A", lineHeight: 1.3 }} dangerouslySetInnerHTML={{ __html: ev.title }} />
-                <p style={{ fontSize: "10px", color: "#9B9285", marginTop: "2px" }} dangerouslySetInnerHTML={{ __html: `${ev.date} &bull; ${ev.city}` }} />
+                <p style={{ fontSize: "10px", color: "#9B9285", marginTop: "2px" }} dangerouslySetInnerHTML={{ __html: `${ev.date} • ${ev.city}` }} />
                 <p style={{ fontSize: "10px", color: accent, fontWeight: 600, marginTop: "3px" }} dangerouslySetInnerHTML={{ __html: ev.price }} />
               </div>
             </div>
@@ -463,7 +463,7 @@ export function RencontreHome() {
               <Crown size={26} color={gold} />
             </div>
             <h3 className="text-white mb-1" style={{ fontSize: "18px", fontFamily: "'Playfair Display', serif" }}>IPPOO Premium</h3>
-            <p style={{ fontSize: "11px", color: "rgba(255,255,255,0.5)", lineHeight: 1.5, marginBottom: "12px" }} dangerouslySetInnerHTML={{ __html: "Multipliez vos chances de trouver l'amour avec des fonctionnalit&eacute;s exclusives." }} />
+            <p style={{ fontSize: "11px", color: "rgba(255,255,255,0.5)", lineHeight: 1.5, marginBottom: "12px" }} dangerouslySetInnerHTML={{ __html: "Multipliez vos chances de trouver l'amour avec des fonctionnalités exclusives." }} />
             <div className="grid grid-cols-2 gap-2 text-left mb-4">
               {premiumPerks.map((perk, i) => (
                 <div key={i} className="flex items-center gap-1.5">
@@ -474,7 +474,7 @@ export function RencontreHome() {
             </div>
             <div className="flex gap-2 justify-center">
               <button onClick={() => navigate("/rencontre/premium")} className="rounded-full px-6 py-2.5 text-white" style={{ backgroundColor: gold, fontSize: "12px", fontWeight: 700 }}>
-                <span dangerouslySetInnerHTML={{ __html: "D&eacute;couvrir les offres" }} />
+                <span dangerouslySetInnerHTML={{ __html: "Découvrir les offres" }} />
               </button>
               <button onClick={() => navigate("/rencontre/premium")} className="rounded-full px-4 py-2.5" style={{ fontSize: "11px", color: gold, border: `1px solid ${gold}40` }}>
                 <span dangerouslySetInnerHTML={{ __html: "Comparer" }} />
@@ -493,7 +493,7 @@ export function RencontreHome() {
             </div>
             <div className="flex-1">
               <h4 style={{ fontSize: "13px", color: "#1A1A1A", fontWeight: 600 }} dangerouslySetInnerHTML={{ __html: "Vos statistiques de la semaine" }} />
-              <p style={{ fontSize: "10px", color: "#9B9285", lineHeight: 1.4 }} dangerouslySetInnerHTML={{ __html: "235 visites &bull; 59 likes &bull; 8 matchs &bull; +18% par rapport &agrave; la semaine derni&egrave;re" }} />
+              <p style={{ fontSize: "10px", color: "#9B9285", lineHeight: 1.4 }} dangerouslySetInnerHTML={{ __html: "235 visites • 59 likes • 8 matchs • +18% par rapport à la semaine dernière" }} />
             </div>
             <button onClick={() => navigate("/rencontre/dashboard")} className="rounded-full w-8 h-8 flex items-center justify-center flex-shrink-0" style={{ backgroundColor: accent }}>
               <ArrowRight size={14} color="#FFF" />
@@ -506,13 +506,13 @@ export function RencontreHome() {
       <section className="py-6" style={{ backgroundColor: "#FAF8F5" }}>
         <div className="px-4 text-center">
           <Shield size={28} color="#22C55E" className="mx-auto mb-2" />
-          <h3 className="mb-1" style={{ fontSize: "16px", color: "#1A1A1A", fontFamily: "'Playfair Display', serif" }} dangerouslySetInnerHTML={{ __html: "Votre s&eacute;curit&eacute;, notre priorit&eacute;" }} />
-          <p style={{ fontSize: "11px", color: "#9B9285", lineHeight: 1.6, maxWidth: "350px", margin: "0 auto" }} dangerouslySetInnerHTML={{ __html: "Tous les profils sont v&eacute;rifi&eacute;s, vos donn&eacute;es sont chiffr&eacute;es, et notre &eacute;quipe de mod&eacute;ration veille 24h/24." }} />
+          <h3 className="mb-1" style={{ fontSize: "16px", color: "#1A1A1A", fontFamily: "'Playfair Display', serif" }} dangerouslySetInnerHTML={{ __html: "Votre sécurité, notre priorité" }} />
+          <p style={{ fontSize: "11px", color: "#9B9285", lineHeight: 1.6, maxWidth: "350px", margin: "0 auto" }} dangerouslySetInnerHTML={{ __html: "Tous les profils sont vérifiés, vos données sont chiffrées, et notre équipe de modération veille 24h/24." }} />
           <div className="flex justify-center gap-6 mt-4">
             {[
-              { icon: BadgeCheck, label: "Profils v&eacute;rifi&eacute;s", color: "#22C55E" },
-              { icon: Lock, label: "Donn&eacute;es chiffr&eacute;es", color: "#3B82F6" },
-              { icon: Award, label: "Mod&eacute;ration 24/7", color: "#7C3AED" },
+              { icon: BadgeCheck, label: "Profils vérifiés", color: "#22C55E" },
+              { icon: Lock, label: "Données chiffrées", color: "#3B82F6" },
+              { icon: Award, label: "Modération 24/7", color: "#7C3AED" },
             ].map((item, i) => (
               <div key={i} className="text-center">
                 <div className="rounded-full w-10 h-10 flex items-center justify-center mx-auto mb-1" style={{ backgroundColor: `${item.color}10` }}>
@@ -528,12 +528,12 @@ export function RencontreHome() {
 
       {/* ═══════════════════ FOOTER CTA ═══════════════════ */}
       <section className="px-4 py-8 text-center">
-        <h3 className="mb-2" style={{ fontSize: "20px", color: "#1A1A1A", fontFamily: "'Playfair Display', serif" }} dangerouslySetInnerHTML={{ __html: "Pr&ecirc;t(e) &agrave; trouver l'amour ?" }} />
-        <p className="mb-4" style={{ fontSize: "12px", color: "#9B9285", lineHeight: 1.6 }} dangerouslySetInnerHTML={{ __html: "Rejoignez des milliers de c&eacute;libataires africains qui ont d&eacute;j&agrave; trouv&eacute; leur moiti&eacute; sur IPPOO Rencontre." }} />
+        <h3 className="mb-2" style={{ fontSize: "20px", color: "#1A1A1A", fontFamily: "'Playfair Display', serif" }} dangerouslySetInnerHTML={{ __html: "Prêt(e) à trouver l'amour ?" }} />
+        <p className="mb-4" style={{ fontSize: "12px", color: "#9B9285", lineHeight: 1.6 }} dangerouslySetInnerHTML={{ __html: "Rejoignez des milliers de célibataires africains qui ont déjà trouvé leur moitié sur IPPOO Rencontre." }} />
         <button onClick={() => navigate("/rencontre/matching")} className="rounded-full px-8 py-3 text-white" style={{ background: `linear-gradient(135deg, ${accent}, ${gold})`, fontSize: "14px", fontWeight: 700 }}>
           <span dangerouslySetInnerHTML={{ __html: "Trouver mon match &#x2764;&#xFE0F;" }} />
         </button>
-        <p className="mt-3" style={{ fontSize: "10px", color: "#C4BEB4" }} dangerouslySetInnerHTML={{ __html: "Gratuit &bull; Sans engagement &bull; 12 450+ membres actifs" }} />
+        <p className="mt-3" style={{ fontSize: "10px", color: "#C4BEB4" }} dangerouslySetInnerHTML={{ __html: "Gratuit • Sans engagement • 12 450+ membres actifs" }} />
       </section>
 
       {/* Bottom kente */}

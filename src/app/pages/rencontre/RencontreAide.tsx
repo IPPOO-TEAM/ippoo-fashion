@@ -6,25 +6,25 @@ import { accent, gold, kenteStripe } from "./rencontreData";
 
 const faqCategories = [
   { icon: User, title: "Compte & Profil", color: accent, questions: [
-    { q: "Comment cr&eacute;er un compte ?", a: "Rendez-vous sur la page d'inscription, remplissez le formulaire en 4 &eacute;tapes (identit&eacute;, profil, pr&eacute;f&eacute;rences, photos) et validez. Un email de confirmation vous sera envoy&eacute;." },
-    { q: "Comment compl&eacute;ter mon profil ?", a: "Acc&eacute;dez &agrave; 'Mon Profil' depuis le menu. Ajoutez une bio, vos centres d'int&eacute;r&ecirc;t, votre profession, vos valeurs et au moins 2 photos. Plus votre profil est complet, meilleures seront vos suggestions." },
-    { q: "Comment faire v&eacute;rifier mon profil ?", a: "Rendez-vous dans les param&egrave;tres de votre profil et cliquez sur 'V&eacute;rification'. Suivez les instructions pour soumettre une photo de v&eacute;rification et un document d'identit&eacute;." },
-    { q: "Comment r&eacute;cup&eacute;rer mon mot de passe ?", a: "Sur la page de connexion, cliquez sur 'Mot de passe oubli&eacute;'. Entrez votre email et suivez les instructions re&ccedil;ues par email." },
+    { q: "Comment créer un compte ?", a: "Rendez-vous sur la page d'inscription, remplissez le formulaire en 4 étapes (identité, profil, préférences, photos) et validez. Un email de confirmation vous sera envoyé." },
+    { q: "Comment compléter mon profil ?", a: "Accédez à 'Mon Profil' depuis le menu. Ajoutez une bio, vos centres d'intérêt, votre profession, vos valeurs et au moins 2 photos. Plus votre profil est complet, meilleures seront vos suggestions." },
+    { q: "Comment faire vérifier mon profil ?", a: "Rendez-vous dans les paramètres de votre profil et cliquez sur 'Vérification'. Suivez les instructions pour soumettre une photo de vérification et un document d'identité." },
+    { q: "Comment récupérer mon mot de passe ?", a: "Sur la page de connexion, cliquez sur 'Mot de passe oublié'. Entrez votre email et suivez les instructions reçues par email." },
   ]},
   { icon: Heart, title: "Matching & Rencontre", color: gold, questions: [
-    { q: "Comment fonctionne le matching ?", a: "Notre algorithme analyse votre personnalit&eacute;, vos valeurs, vos centres d'int&eacute;r&ecirc;t et votre mode de vie pour vous proposer des profils compatibles. Le pourcentage de compatibilit&eacute; refl&egrave;te ces affinit&eacute;s." },
-    { q: "Qu'est-ce qu'un Super Like ?", a: "Un Super Like est un signal fort qui montre &agrave; l'autre que vous &ecirc;tes particuli&egrave;rement int&eacute;ress&eacute;(e). Vous en recevez 1 par jour en gratuit, 5 par jour en Premium." },
-    { q: "Comment am&eacute;liorer mes chances de match ?", a: "Compl&eacute;tez votre profil &agrave; 100%, ajoutez des photos vari&eacute;es et de qualit&eacute;, remplissez les questionnaires d'affinit&eacute;s et soyez actif r&eacute;guli&egrave;rement." },
+    { q: "Comment fonctionne le matching ?", a: "Notre algorithme analyse votre personnalité, vos valeurs, vos centres d'intérêt et votre mode de vie pour vous proposer des profils compatibles. Le pourcentage de compatibilité reflète ces affinités." },
+    { q: "Qu'est-ce qu'un Super Like ?", a: "Un Super Like est un signal fort qui montre à l'autre que vous êtes particulièrement intéressé(e). Vous en recevez 1 par jour en gratuit, 5 par jour en Premium." },
+    { q: "Comment améliorer mes chances de match ?", a: "Complétez votre profil à 100%, ajoutez des photos variées et de qualité, remplissez les questionnaires d'affinités et soyez actif régulièrement." },
   ]},
   { icon: CreditCard, title: "Abonnement & Paiement", color: "#7C3AED", questions: [
-    { q: "Quelles sont les offres disponibles ?", a: "IPPOO propose une offre gratuite et deux formules Premium : Or (4 990 FCFA/mois) et Diamant (9 990 FCFA/mois). Chaque formule offre des fonctionnalit&eacute;s croissantes." },
-    { q: "Comment payer ?", a: "Nous acceptons les paiements par carte bancaire, Mobile Money (Orange Money, MTN, Wave) et PayPal. Les paiements sont s&eacute;curis&eacute;s et chiffr&eacute;s." },
-    { q: "Comment annuler mon abonnement ?", a: "Acc&eacute;dez &agrave; Param&egrave;tres > Abonnement. Vous pouvez annuler &agrave; tout moment. L'acc&egrave;s Premium reste actif jusqu'&agrave; la fin de la p&eacute;riode pay&eacute;e." },
+    { q: "Quelles sont les offres disponibles ?", a: "IPPOO propose une offre gratuite et deux formules Premium : Or (4 990 FCFA/mois) et Diamant (9 990 FCFA/mois). Chaque formule offre des fonctionnalités croissantes." },
+    { q: "Comment payer ?", a: "Nous acceptons les paiements par carte bancaire, Mobile Money (Orange Money, MTN, Wave) et PayPal. Les paiements sont sécurisés et chiffrés." },
+    { q: "Comment annuler mon abonnement ?", a: "Accédez à Paramètres > Abonnement. Vous pouvez annuler à tout moment. L'accès Premium reste actif jusqu'à la fin de la période payée." },
   ]},
-  { icon: Shield, title: "S&eacute;curit&eacute; & Signalement", color: "#22C55E", questions: [
-    { q: "Comment signaler un profil ?", a: "Sur le profil concern&eacute;, appuyez sur les trois points, puis 'Signaler'. S&eacute;lectionnez le motif et ajoutez des d&eacute;tails si n&eacute;cessaire. Notre &eacute;quipe traite chaque signalement sous 24h." },
+  { icon: Shield, title: "Sécurité & Signalement", color: "#22C55E", questions: [
+    { q: "Comment signaler un profil ?", a: "Sur le profil concerné, appuyez sur les trois points, puis 'Signaler'. Sélectionnez le motif et ajoutez des détails si nécessaire. Notre équipe traite chaque signalement sous 24h." },
     { q: "Comment bloquer quelqu'un ?", a: "Sur le profil ou dans la conversation, appuyez sur 'Bloquer'. La personne ne pourra plus vous voir, vous contacter ou interagir avec votre profil." },
-    { q: "Mes donn&eacute;es sont-elles prot&eacute;g&eacute;es ?", a: "Oui. Toutes les donn&eacute;es sont chiffr&eacute;es, stock&eacute;es sur des serveurs s&eacute;curis&eacute;s et ne sont jamais revendues &agrave; des tiers." },
+    { q: "Mes données sont-elles protégées ?", a: "Oui. Toutes les données sont chiffrées, stockées sur des serveurs sécurisés et ne sont jamais revendues à des tiers." },
   ]},
 ];
 
@@ -40,7 +40,7 @@ export function RencontreAide() {
         <button onClick={() => navigate(-1)}><ArrowLeft size={20} color="#1A1A1A" /></button>
         <div>
           <h2 style={{ fontSize: "18px", color: "#1A1A1A", fontFamily: "'Playfair Display', serif" }}>Aide & Support</h2>
-          <p style={{ fontSize: "10px", color: "#9B9285" }} dangerouslySetInnerHTML={{ __html: "Questions fr&eacute;quentes et assistance" }} />
+          <p style={{ fontSize: "10px", color: "#9B9285" }} dangerouslySetInnerHTML={{ __html: "Questions fréquentes et assistance" }} />
         </div>
       </div>
 
@@ -58,7 +58,7 @@ export function RencontreAide() {
       <div className="px-4 pb-4">
         <div className="grid grid-cols-3 gap-2">
           {[
-            { icon: BookOpen, label: "Guide de d&eacute;marrage", color: accent },
+            { icon: BookOpen, label: "Guide de démarrage", color: accent },
             { icon: Flag, label: "Signaler", color: "#EF4444" },
             { icon: MessageCircle, label: "Contacter le support", color: "#3B82F6" },
           ].map((link, i) => (
@@ -114,8 +114,8 @@ export function RencontreAide() {
       <div className="px-4">
         <div className="rounded-2xl p-5 text-center" style={{ background: `linear-gradient(135deg, ${accent}06, ${gold}06)`, border: `1px solid ${accent}12` }}>
           <MessageCircle size={28} color={accent} className="mx-auto mb-2" />
-          <h3 style={{ fontSize: "14px", color: "#1A1A1A", fontWeight: 600, marginBottom: "4px" }} dangerouslySetInnerHTML={{ __html: "Besoin d'aide suppl&eacute;mentaire ?" }} />
-          <p style={{ fontSize: "11px", color: "#9B9285", lineHeight: 1.5, marginBottom: "12px" }} dangerouslySetInnerHTML={{ __html: "Notre &eacute;quipe de support est disponible du lundi au samedi, de 8h &agrave; 20h." }} />
+          <h3 style={{ fontSize: "14px", color: "#1A1A1A", fontWeight: 600, marginBottom: "4px" }} dangerouslySetInnerHTML={{ __html: "Besoin d'aide supplémentaire ?" }} />
+          <p style={{ fontSize: "11px", color: "#9B9285", lineHeight: 1.5, marginBottom: "12px" }} dangerouslySetInnerHTML={{ __html: "Notre équipe de support est disponible du lundi au samedi, de 8h à 20h." }} />
           <div className="flex gap-2 justify-center">
             <button className="rounded-full px-4 py-2 flex items-center gap-1.5" style={{ backgroundColor: accent, fontSize: "11px", fontWeight: 600, color: "#FFF" }}>
               <MessageCircle size={12} />

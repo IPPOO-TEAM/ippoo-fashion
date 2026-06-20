@@ -37,9 +37,9 @@ export function NotFound() {
           className="text-[#6B6355] mb-10 max-w-md mx-auto"
           style={{ fontSize: "15px", lineHeight: 1.6 }}
         >
-          La page que vous cherchez a peut-&ecirc;tre &eacute;t&eacute; d&eacute;plac&eacute;e,
-          renomm&eacute;e ou n&apos;existe plus. V&eacute;rifiez l&apos;adresse ou
-          revenez &agrave; l&apos;accueil.
+          La page que vous cherchez a peut-être été déplacée,
+          renommée ou n&apos;existe plus. Vérifiez l&apos;adresse ou
+          revenez à l&apos;accueil.
         </p>
 
         <div className="flex flex-col sm:flex-row gap-3 justify-center">

@@ -48,8 +48,8 @@ export function MarketplaceCategory() {
   if (!catMeta || !category) {
     return (
       <div className="max-w-[1400px] mx-auto px-4 py-20 text-center">
-        <h1 style={{ fontFamily: "'Playfair Display', serif", fontSize: "28px" }}>Cat&eacute;gorie introuvable</h1>
-        <Link to="/marketplace" className="text-[#B86B5A] mt-4 inline-block">Retour &agrave; la marketplace</Link>
+        <h1 style={{ fontFamily: "'Playfair Display', serif", fontSize: "28px" }}>Catégorie introuvable</h1>
+        <Link to="/marketplace" className="text-[#B86B5A] mt-4 inline-block">Retour à la marketplace</Link>
       </div>
     );
   }
@@ -105,9 +105,9 @@ export function MarketplaceCategory() {
             className="px-3 py-2 bg-white border border-black/10 text-[#1A1A1A] focus:outline-none" style={{ fontSize: "12px" }}>
             <option value="rating">Meilleures notes</option>
             <option value="price-asc">Prix croissant</option>
-            <option value="price-desc">Prix d&eacute;croissant</option>
+            <option value="price-desc">Prix décroissant</option>
           </select>
-          <span className="text-[#6B6355]" style={{ fontSize: "11px" }}>{filtered.length} r&eacute;sultats</span>
+          <span className="text-[#6B6355]" style={{ fontSize: "11px" }}>{filtered.length} résultats</span>
         </div>
       </div>
 
@@ -117,9 +117,9 @@ export function MarketplaceCategory() {
           {filtered.length === 0 ? (
             <div className="text-center py-20">
               <ShoppingBag size={48} className="text-[#E8DCCB] mx-auto mb-4" />
-              <p className="text-[#6B6355]" style={{ fontSize: "14px" }}>Aucun produit trouv&eacute; pour cette recherche.</p>
+              <p className="text-[#6B6355]" style={{ fontSize: "14px" }}>Aucun produit trouvé pour cette recherche.</p>
               <button onClick={() => { setSearch(""); setSelectedSub("all"); }} className="text-[#B86B5A] mt-2" style={{ fontSize: "13px" }}>
-                R&eacute;initialiser les filtres
+                Réinitialiser les filtres
               </button>
             </div>
           ) : (
@@ -169,7 +169,7 @@ export function MarketplaceCategory() {
                     Charger plus ({Math.min(20, filtered.length - visibleCount)} produits) <ChevronDown size={14} />
                   </button>
                   <p className="text-[#6B6355] mt-2" style={{ fontSize: "11px" }}>
-                    {visibleCount} sur {filtered.length} affich&eacute;s
+                    {visibleCount} sur {filtered.length} affichés
                   </p>
                 </div>
               )}

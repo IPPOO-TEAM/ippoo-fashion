@@ -25,7 +25,7 @@ const images = {
   posture: "https://images.unsplash.com/photo-1623578240321-211cdc54ae16?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx3b21hbiUyMGNvbmZpZGVuY2UlMjBwb3N0dXJlJTIwc2lsaG91ZXR0ZSUyMGVsZWdhbnR8ZW58MXx8fHwxNzczNzg1NjY5fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
   burgundy: "https://images.unsplash.com/photo-1730140495891-c7dda2c8acdd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxhZnJpY2FuJTIwd29tYW4lMjBidXJndW5keSUyMGRyZXNzJTIwZXZlbmluZyUyMHNvcGhpc3RpY2F0ZWR8ZW58MXx8fHwxNzczNzg1NjcwfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
   lipstick: "https://images.unsplash.com/photo-1644672014230-cf7cf1abed27?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxhZnJpY2FuJTIwd29tYW4lMjBib2xkJTIwbGlwc3RpY2slMjBiZWF1dHklMjBjbG9zZSUyMHBvcnRyYWl0fGVufDF8fHx8MTc3Mzc4NTY3MXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
-  // Images Figma fournies — utilisées sur la page
+  // Images Figma fournies - utilisées sur la page
   seduction1: "figma:asset/b5c923ad7301de510d9b329dc087926da74ccbf7.png",
   seduction2: "figma:asset/9979b0d873ec9bb0ad1d007d72456de45e12b29a.png",
   seduction3: "figma:asset/96ff0685e8ce8c585364774866af5d8d9559cbc5.png",
@@ -164,7 +164,7 @@ const themes = [
   { icon: Star, title: "Toutes les Facettes", subtitle: "Minimaliste, glamour, mystérieuse, solaire", desc: "Chaque femme explore ce qui la rend unique et crée sa propre signature de charme naturel et de sophistication.", image: images.lipstick, color: "#1A1A1A", slug: "/seduction/facettes" },
 ];
 
-// ─��─ Boutique Séduction — Produits personnalisables ────────────
+// ─��─ Boutique Séduction - Produits personnalisables ────────────
 type BoutiqueProduct = {
   id: number;
   image: string;
@@ -772,7 +772,7 @@ export function Seduction() {
             </div>
           </div>
 
-          {/* Featured article — always first */}
+          {/* Featured article - always first */}
           <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="relative overflow-hidden group cursor-pointer mb-10" style={{ minHeight: "400px" }}>
             <ImageWithFallback src={blogPosts[6].image} alt={blogPosts[6].title} className="w-full h-full object-cover absolute inset-0 group-hover:scale-105 transition-transform duration-700" />
             <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/50 to-transparent" />
@@ -1232,7 +1232,7 @@ export function Seduction() {
               <div className="w-10 h-[2px] bg-[#C9A84C]" />
               <div>
                 <span className="text-[#C9A84C] uppercase tracking-[0.2em] block mb-1" style={{ fontSize: "10px", fontWeight: 700 }}>Catalogue</span>
-                <h3 className="m-0" style={{ fontFamily: "'Playfair Display', serif", fontSize: "20px", color: "#1A1A1A" }}>Articles parure & s&eacute;duction</h3>
+                <h3 className="m-0" style={{ fontFamily: "'Playfair Display', serif", fontSize: "20px", color: "#1A1A1A" }}>Articles parure & séduction</h3>
               </div>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
@@ -1310,7 +1310,7 @@ export function Seduction() {
               <div className="w-10 h-[2px] bg-[#8B2252]" />
               <div>
                 <span className="text-[#8B2252] uppercase tracking-[0.2em] block mb-1" style={{ fontSize: "10px", fontWeight: 700 }}>Catalogue</span>
-                <h3 className="m-0" style={{ fontFamily: "'Playfair Display', serif", fontSize: "20px", color: "#1A1A1A" }}>Articles lingerie & intimit&eacute;</h3>
+                <h3 className="m-0" style={{ fontFamily: "'Playfair Display', serif", fontSize: "20px", color: "#1A1A1A" }}>Articles lingerie & intimité</h3>
               </div>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
@@ -1375,7 +1375,7 @@ export function Seduction() {
               <div className="w-10 h-[2px] bg-[#10B981]" />
               <div>
                 <span className="text-[#10B981] uppercase tracking-[0.2em] block mb-1" style={{ fontSize: "10px", fontWeight: 700 }}>Catalogue</span>
-                <h3 className="m-0" style={{ fontFamily: "'Playfair Display', serif", fontSize: "20px", color: "#1A1A1A" }}>Soins, rituels & mati&egrave;res</h3>
+                <h3 className="m-0" style={{ fontFamily: "'Playfair Display', serif", fontSize: "20px", color: "#1A1A1A" }}>Soins, rituels & matières</h3>
               </div>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
@@ -1440,7 +1440,7 @@ export function Seduction() {
               <div className="w-10 h-[2px] bg-[#6B4A8A]" />
               <div>
                 <span className="text-[#6B4A8A] uppercase tracking-[0.2em] block mb-1" style={{ fontSize: "10px", fontWeight: 700 }}>Catalogue</span>
-                <h3 className="m-0" style={{ fontFamily: "'Playfair Display', serif", fontSize: "20px", color: "#1A1A1A" }}>Style, signature & pr&eacute;sence</h3>
+                <h3 className="m-0" style={{ fontFamily: "'Playfair Display', serif", fontSize: "20px", color: "#1A1A1A" }}>Style, signature & présence</h3>
               </div>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">

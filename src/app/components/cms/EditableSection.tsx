@@ -32,7 +32,7 @@ export function EditableSection({ pageId, slotId, fallback, children, className 
         <Link
           to={`/admin/page-builder/${pageId}?slot=${slotId}`}
           className="absolute top-2 right-2 z-30 p-2 bg-[#D4523A] text-white rounded-full shadow-lg opacity-0 group-hover:opacity-100 transition-opacity hover:bg-[#B8451F]"
-          title="&Eacute;diter cette section"
+          title="Éditer cette section"
         >
           <Pencil size={14} />
         </Link>

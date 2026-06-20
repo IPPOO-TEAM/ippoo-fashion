@@ -73,14 +73,14 @@ export function ImagePicker({ value, onChange, label }: Props) {
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-center justify-between p-4 border-b border-black/8">
-              <h3 className="font-bold text-[#1A1A1A] m-0">S&eacute;lectionner une image</h3>
+              <h3 className="font-bold text-[#1A1A1A] m-0">Sélectionner une image</h3>
               <button onClick={() => setOpen(false)} className="p-1 hover:bg-black/5 rounded">
                 <X size={18} />
               </button>
             </div>
             <div className="flex border-b border-black/8">
               {[
-                { id: "library", label: "Biblioth&egrave;que", icon: ImageIcon },
+                { id: "library", label: "Bibliothèque", icon: ImageIcon },
                 { id: "upload", label: "Upload", icon: Upload },
                 { id: "url", label: "URL", icon: Link2 },
               ].map((t) => {
@@ -105,7 +105,7 @@ export function ImagePicker({ value, onChange, label }: Props) {
                 <>
                   {assets.length === 0 ? (
                     <p className="text-sm text-[#6B6355] text-center py-8">
-                      Biblioth&egrave;que vide. Importez une image via Upload ou URL.
+                      Bibliothèque vide. Importez une image via Upload ou URL.
                     </p>
                   ) : (
                     <div className="grid grid-cols-3 sm:grid-cols-4 gap-3">
@@ -166,7 +166,7 @@ export function ImagePicker({ value, onChange, label }: Props) {
                       if (f) void handleUpload(f);
                     }}
                   />
-                  <p className="text-xs text-[#6B6355] mt-3">PNG, JPG, WebP &mdash; max 4 Mo</p>
+                  <p className="text-xs text-[#6B6355] mt-3">PNG, JPG, WebP - max 4 Mo</p>
                   {error && <p className="text-xs text-[#EF4444] mt-2">{error}</p>}
                 </div>
               )}
@@ -184,7 +184,7 @@ export function ImagePicker({ value, onChange, label }: Props) {
                     disabled={!urlInput.trim()}
                     className="w-full px-4 py-2 bg-[#D4523A] text-white rounded-lg text-sm font-semibold disabled:opacity-50"
                   >
-                    Ajouter &agrave; la biblioth&egrave;que
+                    Ajouter à la bibliothèque
                   </button>
                 </div>
               )}

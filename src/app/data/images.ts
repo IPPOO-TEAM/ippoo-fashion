@@ -1,5 +1,5 @@
 /**
- * IPPOO FASHION — Central African Image Registry
+ * IPPOO FASHION - Central African Image Registry
  *
  * Source of truth for every Unsplash image used on the platform.
  * Rules enforced by construction:

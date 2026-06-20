@@ -173,7 +173,7 @@ function VendeurDashboardInner() {
                 Ma Boutique IPPOO
                 <span className="px-1.5 py-0.5 bg-[#10B981]/10 text-[#10B981] rounded-full" style={{ fontSize: "8px", fontWeight: 700 }}>PRO</span>
               </div>
-              <div className="text-[#6B6355]" style={{ fontSize: "10px" }}>Dakar, S&eacute;n&eacute;gal</div>
+              <div className="text-[#6B6355]" style={{ fontSize: "10px" }}>Dakar, Sénégal</div>
             </div>
           </div>
           <div className="flex items-center gap-3">
@@ -316,7 +316,7 @@ function VendeurDashboardInner() {
             <div className="p-5 space-y-4">
               <div>
                 <label className="block text-[#1A1A1A] mb-1" style={{ fontSize: "11px", fontWeight: 700 }}>Nom du produit *</label>
-                <input type="text" placeholder="Ex: Robe Ankara Structur&eacute;e" className="w-full px-4 py-2.5 border border-black/10 text-[#1A1A1A] focus:border-[#B86B5A] focus:outline-none" style={{ fontSize: "13px" }} />
+                <input type="text" placeholder="Ex: Robe Ankara Structurée" className="w-full px-4 py-2.5 border border-black/10 text-[#1A1A1A] focus:border-[#B86B5A] focus:outline-none" style={{ fontSize: "13px" }} />
               </div>
               <div className="grid grid-cols-2 gap-3">
                 <div>
@@ -329,14 +329,14 @@ function VendeurDashboardInner() {
                 </div>
               </div>
               <div>
-                <label className="block text-[#1A1A1A] mb-1" style={{ fontSize: "11px", fontWeight: 700 }}>Cat&eacute;gorie *</label>
+                <label className="block text-[#1A1A1A] mb-1" style={{ fontSize: "11px", fontWeight: 700 }}>Catégorie *</label>
                 <select className="w-full px-4 py-2.5 border border-black/10 text-[#1A1A1A] focus:border-[#B86B5A] focus:outline-none" style={{ fontSize: "13px" }}>
-                  <option>Mode Femme</option><option>Mode Homme</option><option>Bijoux</option><option>Beaut&eacute;</option><option>Accessoires</option><option>Chaussures</option>
+                  <option>Mode Femme</option><option>Mode Homme</option><option>Bijoux</option><option>Beauté</option><option>Accessoires</option><option>Chaussures</option>
                 </select>
               </div>
               <div>
                 <label className="block text-[#1A1A1A] mb-1" style={{ fontSize: "11px", fontWeight: 700 }}>Description *</label>
-                <textarea rows={3} placeholder="D&eacute;crivez votre produit..." className="w-full px-4 py-2.5 border border-black/10 text-[#1A1A1A] focus:border-[#B86B5A] focus:outline-none resize-none" style={{ fontSize: "13px" }} />
+                <textarea rows={3} placeholder="Décrivez votre produit..." className="w-full px-4 py-2.5 border border-black/10 text-[#1A1A1A] focus:border-[#B86B5A] focus:outline-none resize-none" style={{ fontSize: "13px" }} />
               </div>
               <div>
                 <label className="block text-[#1A1A1A] mb-1" style={{ fontSize: "11px", fontWeight: 700 }}>
@@ -355,7 +355,7 @@ function VendeurDashboardInner() {
                     Cliquez ou glissez vos photos (max 5, 5MB chacune)
                   </p>
                   <p className="text-[#6B6355]/60 m-0 mt-1" style={{ fontSize: "9px" }}>
-                    Formats accept&eacute;s: JPG, PNG, WebP
+                    Formats acceptés: JPG, PNG, WebP
                   </p>
                 </div>
 

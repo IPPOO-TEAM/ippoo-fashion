@@ -67,7 +67,7 @@ export function Recompenses() {
       id: 2,
       type: "first_purchase",
       titre: "Premier Achat",
-      description: "R&eacute;duction sur votre premi&egrave;re commande",
+      description: "Réduction sur votre première commande",
       pourcentage: 20,
       icone: ShoppingBag,
       couleur: "from-green-500 to-teal-500",
@@ -87,7 +87,7 @@ export function Recompenses() {
       id: 4,
       type: "referral",
       titre: "Parrainage",
-      description: "Gagnez pour chaque ami parrain&eacute;",
+      description: "Gagnez pour chaque ami parrainé",
       montant: 3000,
       icone: UserPlus,
       couleur: "from-orange-500 to-red-500",
@@ -98,7 +98,7 @@ export function Recompenses() {
       id: 5,
       type: "milestone",
       titre: "Client VIP",
-      description: "D&eacute;bloqu&eacute; apr&egrave;s 10 achats",
+      description: "Débloqué après 10 achats",
       pourcentage: 30,
       icone: Crown,
       couleur: "from-yellow-500 to-orange-500",
@@ -120,8 +120,8 @@ export function Recompenses() {
   const missions: Mission[] = [
     {
       id: 1,
-      titre: "Compl&eacute;tez votre profil",
-      description: "Ajoutez photo, adresse et num&eacute;ro",
+      titre: "Complétez votre profil",
+      description: "Ajoutez photo, adresse et numéro",
       progression: 3,
       total: 3,
       recompense: 200,
@@ -140,7 +140,7 @@ export function Recompenses() {
     },
     {
       id: 3,
-      titre: "Partagez sur les r&eacute;seaux",
+      titre: "Partagez sur les réseaux",
       description: "Partagez IPPOO avec vos amis",
       progression: 0,
       total: 1,
@@ -150,8 +150,8 @@ export function Recompenses() {
     },
     {
       id: 4,
-      titre: "7 jours cons&eacute;cutifs",
-      description: "Connectez-vous 7 jours d'affil&eacute;e",
+      titre: "7 jours consécutifs",
+      description: "Connectez-vous 7 jours d'affilée",
       progression: 4,
       total: 7,
       recompense: 1000,
@@ -275,7 +275,7 @@ export function Recompenses() {
                 transition={{ delay: 0.3 }}
                 className="text-3xl font-bold text-gray-900 text-center mb-3"
               >
-                F&eacute;licitations !
+                Félicitations !
               </motion.h2>
 
               <motion.p
@@ -312,7 +312,7 @@ export function Recompenses() {
                 onClick={() => setShowModal(false)}
                 className={`w-full py-4 rounded-xl font-bold text-lg bg-gradient-to-r ${rewardActuelle.couleur} text-white shadow-lg`}
               >
-                R&eacute;clamer mon gain
+                Réclamer mon gain
               </motion.button>
             </motion.div>
           </motion.div>
@@ -365,10 +365,10 @@ export function Recompenses() {
               <Trophy className="w-20 h-20" />
             </motion.div>
             <h1 className="text-5xl md:text-6xl font-bold mb-4">
-              Vos R&eacute;compenses
+              Vos Récompenses
             </h1>
             <p className="text-xl md:text-2xl text-white/90 mb-8">
-              Gagnez des points et des cadeaux &agrave; chaque action
+              Gagnez des points et des cadeaux à chaque action
             </p>
 
             {/* Compteur de points */}
@@ -400,7 +400,7 @@ export function Recompenses() {
       {/* Récompenses disponibles */}
       <section className="max-w-7xl mx-auto px-6 py-16">
         <h2 className="text-3xl font-bold text-gray-900 mb-8">
-          R&eacute;compenses Disponibles
+          Récompenses Disponibles
         </h2>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -421,7 +421,7 @@ export function Recompenses() {
                 {reward.debloque && (
                   <div className="absolute top-4 right-4 z-10 bg-green-500 text-white px-3 py-1 rounded-full text-xs font-semibold flex items-center gap-1">
                     <CheckCircle className="w-3 h-3" />
-                    D&eacute;bloqu&eacute;
+                    Débloqué
                   </div>
                 )}
 
@@ -460,7 +460,7 @@ export function Recompenses() {
                       whileTap={{ scale: 0.95 }}
                       className={`w-full py-3 rounded-xl font-semibold bg-gradient-to-r ${reward.couleur} text-white shadow-lg`}
                     >
-                      R&eacute;clamer
+                      Réclamer
                     </motion.button>
                   ) : (
                     <div className="text-center">
@@ -472,7 +472,7 @@ export function Recompenses() {
                         disabled
                         className="w-full py-3 rounded-xl font-semibold bg-gray-200 text-gray-500 cursor-not-allowed"
                       >
-                        Verrouill&eacute;
+                        Verrouillé
                       </button>
                     </div>
                   )}
@@ -555,7 +555,7 @@ export function Recompenses() {
                       className="flex items-center gap-2 text-green-600 font-semibold"
                     >
                       <CheckCircle className="w-5 h-5" />
-                      <span>Mission termin&eacute;e !</span>
+                      <span>Mission terminée !</span>
                     </motion.div>
                   )}
                 </motion.div>
@@ -592,13 +592,13 @@ export function Recompenses() {
               Programme de Parrainage
             </h2>
             <p className="text-xl text-white/90 mb-8">
-              Invitez vos amis et gagnez jusqu'&agrave; <span className="font-bold">50 000 FCFA</span> par mois
+              Invitez vos amis et gagnez jusqu'à <span className="font-bold">50 000 FCFA</span> par mois
             </p>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8">
               <div className="bg-white/20 backdrop-blur-sm rounded-xl p-4">
                 <div className="text-3xl font-bold mb-1">3 000 FCFA</div>
-                <div className="text-sm text-white/90">Par ami parrain&eacute;</div>
+                <div className="text-sm text-white/90">Par ami parrainé</div>
               </div>
               <div className="bg-white/20 backdrop-blur-sm rounded-xl p-4">
                 <div className="text-3xl font-bold mb-1">20%</div>

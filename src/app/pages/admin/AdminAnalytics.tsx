@@ -33,22 +33,22 @@ import {
 
 const revenueData = [
   { month: "Jan", revenue: 4200000, target: 4000000, orders: 120 },
-  { month: "F&eacute;v", revenue: 5100000, target: 4500000, orders: 145 },
+  { month: "Fév", revenue: 5100000, target: 4500000, orders: 145 },
   { month: "Mar", revenue: 6800000, target: 5000000, orders: 189 },
   { month: "Avr", revenue: 5900000, target: 5500000, orders: 167 },
   { month: "Mai", revenue: 7200000, target: 6000000, orders: 198 },
   { month: "Juin", revenue: 8500000, target: 6500000, orders: 234 },
   { month: "Juil", revenue: 9200000, target: 7000000, orders: 256 },
-  { month: "Ao&ucirc;", revenue: 10100000, target: 7500000, orders: 278 },
+  { month: "Aoû", revenue: 10100000, target: 7500000, orders: 278 },
   { month: "Sep", revenue: 11300000, target: 8000000, orders: 301 },
   { month: "Oct", revenue: 10800000, target: 8500000, orders: 289 },
   { month: "Nov", revenue: 11900000, target: 9000000, orders: 312 },
-  { month: "D&eacute;c", revenue: 12450000, target: 9500000, orders: 284 },
+  { month: "Déc", revenue: 12450000, target: 9500000, orders: 284 },
 ];
 
 const categoryPerformance = [
   { category: "Mode Femme", sales: 4200, revenue: 35000000, growth: 23 },
-  { category: "Beaut&eacute;", sales: 2800, revenue: 18500000, growth: 18 },
+  { category: "Beauté", sales: 2800, revenue: 18500000, growth: 18 },
   { category: "Bijoux", sales: 1900, revenue: 24000000, growth: 32 },
   { category: "Mode Homme", sales: 2300, revenue: 15000000, growth: 12 },
   { category: "Accessoires", sales: 1600, revenue: 12000000, growth: 15 },
@@ -57,24 +57,24 @@ const categoryPerformance = [
 
 const customerSegments = [
   { segment: "Nouveaux", value: 1250, color: "#E8A830" },
-  { segment: "R&eacute;currents", value: 2340, color: "#D4523A" },
+  { segment: "Récurrents", value: 2340, color: "#D4523A" },
   { segment: "VIP", value: 450, color: "#0066FF" },
   { segment: "Inactifs", value: 890, color: "#6B6355" },
 ];
 
 const trafficSources = [
   { source: "Recherche Google", visits: 3450, conversions: 12.5 },
-  { source: "R&eacute;seaux sociaux", visits: 2890, conversions: 8.3 },
+  { source: "Réseaux sociaux", visits: 2890, conversions: 8.3 },
   { source: "Direct", visits: 2100, conversions: 15.2 },
   { source: "Email", visits: 1560, conversions: 22.8 },
-  { source: "Publicit&eacute;", visits: 980, conversions: 6.7 },
+  { source: "Publicité", visits: 980, conversions: 6.7 },
 ];
 
 const performanceMetrics = [
   { metric: "Conversion", value: 65, fullMark: 100 },
   { metric: "Engagement", value: 78, fullMark: 100 },
   { metric: "Satisfaction", value: 82, fullMark: 100 },
-  { metric: "Fid&eacute;lit&eacute;", value: 71, fullMark: 100 },
+  { metric: "Fidélité", value: 71, fullMark: 100 },
   { metric: "Recommandation", value: 88, fullMark: 100 },
 ];
 
@@ -115,7 +115,7 @@ export function AdminAnalytics() {
           <h1 className="text-2xl font-bold text-[#1A1A1A] m-0 mb-2" style={{ fontFamily: "'Playfair Display', serif" }}>
             Analytics & Rapports
           </h1>
-          <p className="text-[#6B6355] text-sm m-0">Analyse d&eacute;taill&eacute;e de vos performances</p>
+          <p className="text-[#6B6355] text-sm m-0">Analyse détaillée de vos performances</p>
         </div>
         <div className="flex gap-3">
           <select className="px-4 py-2.5 border border-black/15 rounded-lg text-sm outline-none">
@@ -290,7 +290,7 @@ export function AdminAnalytics() {
           transition={{ delay: 0.5 }}
           className="bg-white p-6 rounded-xl border border-black/8"
         >
-          <h3 className="text-lg font-bold text-[#1A1A1A] mb-6">Performance par cat&eacute;gorie</h3>
+          <h3 className="text-lg font-bold text-[#1A1A1A] mb-6">Performance par catégorie</h3>
           <ResponsiveContainer width="100%" height={300}>
             <BarChart data={categoryPerformance}>
               <CartesianGrid strokeDasharray="3 3" stroke="#E5E7EB" />
@@ -340,7 +340,7 @@ export function AdminAnalytics() {
           transition={{ delay: 0.7 }}
           className="bg-white p-6 rounded-xl border border-black/8"
         >
-          <h3 className="text-lg font-bold text-[#1A1A1A] mb-6">M&eacute;triques de performance</h3>
+          <h3 className="text-lg font-bold text-[#1A1A1A] mb-6">Métriques de performance</h3>
           <ResponsiveContainer width="100%" height={280}>
             <RadarChart data={performanceMetrics}>
               <PolarGrid stroke="#E5E7EB" />

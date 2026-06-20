@@ -22,12 +22,12 @@ const IMG = {
 const accent = "#E8A830";
 
 const features = [
-  { icon: Crown, title: "Chaque culture, chaque tenue", desc: "B&eacute;t&eacute;, Bamilek&eacute;, Wolof, Yoruba, Luba, Swahili... Un catalogue class&eacute; par r&eacute;gion, ethnie, type de c&eacute;r&eacute;monie et usage.", image: IMG.headwrap },
-  { icon: Gem, title: "La dot, c'est sacr&eacute;", desc: "Espace d&eacute;di&eacute; avec accessoires symboliques, explications culturelles et guides pratiques pour que tout soit parfait.", image: IMG.dowry },
-  { icon: BookOpen, title: "Comprendre pour mieux porter", desc: "Pourquoi cette couleur ? Pourquoi ce tissu ? Nos articles et vid&eacute;os vous aident &agrave; comprendre l'h&eacute;ritage que vous portez.", image: IMG.loomArtisan },
-  { icon: ShoppingBag, title: "Commandez pour toute la famille", desc: "Les c&eacute;r&eacute;monies, c'est rarement individuel. Commande de groupe avec tailles personnalis&eacute;es pour chaque membre.", image: IMG.weddingGroup },
-  { icon: Camera, title: "Les d&eacute;tails qui comptent", desc: "Perles, cauris, bracelets de cheville, coiffes... Chaque accessoire a son r&ocirc;le. Notre catalogue montre quoi associer et pourquoi.", image: IMG.beads },
-  { icon: Sparkles, title: "Visualisez avant la c&eacute;r&eacute;monie", desc: "Pr&eacute;visualisation sur photo ou avatar pour valider votre choix sereinement avant de commander.", image: IMG.queen },
+  { icon: Crown, title: "Chaque culture, chaque tenue", desc: "Bété, Bamileké, Wolof, Yoruba, Luba, Swahili... Un catalogue classé par région, ethnie, type de cérémonie et usage.", image: IMG.headwrap },
+  { icon: Gem, title: "La dot, c'est sacré", desc: "Espace dédié avec accessoires symboliques, explications culturelles et guides pratiques pour que tout soit parfait.", image: IMG.dowry },
+  { icon: BookOpen, title: "Comprendre pour mieux porter", desc: "Pourquoi cette couleur ? Pourquoi ce tissu ? Nos articles et vidéos vous aident à comprendre l'héritage que vous portez.", image: IMG.loomArtisan },
+  { icon: ShoppingBag, title: "Commandez pour toute la famille", desc: "Les cérémonies, c'est rarement individuel. Commande de groupe avec tailles personnalisées pour chaque membre.", image: IMG.weddingGroup },
+  { icon: Camera, title: "Les détails qui comptent", desc: "Perles, cauris, bracelets de cheville, coiffes... Chaque accessoire a son rôle. Notre catalogue montre quoi associer et pourquoi.", image: IMG.beads },
+  { icon: Sparkles, title: "Visualisez avant la cérémonie", desc: "Prévisualisation sur photo ou avatar pour valider votre choix sereinement avant de commander.", image: IMG.queen },
 ];
 
 export function TraditionsDot() {
@@ -52,13 +52,13 @@ export function TraditionsDot() {
           <div className="max-w-2xl">
             <span className="px-3 py-1.5 text-white uppercase tracking-[0.15em]" style={{ fontSize: "9px", fontWeight: 700, backgroundColor: accent }}>Traditions</span>
             <h1 className="text-white mt-5 m-0 mb-5" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(30px, 5.5vw, 52px)", lineHeight: 1.05 }}>
-              <span dangerouslySetInnerHTML={{ __html: "Vos racines m&eacute;ritent " }} />
-              <span style={{ color: accent }} dangerouslySetInnerHTML={{ __html: "d'&ecirc;tre port&eacute;es avec fiert&eacute;." }} />
+              <span dangerouslySetInnerHTML={{ __html: "Vos racines méritent " }} />
+              <span style={{ color: accent }} dangerouslySetInnerHTML={{ __html: "d'être portées avec fierté." }} />
             </h1>
-            <p className="text-white/55 max-w-lg" style={{ fontSize: "15px", lineHeight: 1.85 }} dangerouslySetInnerHTML={{ __html: "Le jour de votre dot, de votre mariage coutumier, d'un bapt&ecirc;me ou d'une c&eacute;r&eacute;monie de famille, vous ne portez pas juste un v&ecirc;tement. Vous portez une histoire, un h&eacute;ritage, un message." }} />
+            <p className="text-white/55 max-w-lg" style={{ fontSize: "15px", lineHeight: 1.85 }} dangerouslySetInnerHTML={{ __html: "Le jour de votre dot, de votre mariage coutumier, d'un baptême ou d'une cérémonie de famille, vous ne portez pas juste un vêtement. Vous portez une histoire, un héritage, un message." }} />
             <div className="flex flex-wrap gap-3 mt-8">
               <Link to="/evenementiel" className="inline-flex items-center gap-2 text-white px-6 py-3 uppercase tracking-[0.12em]" style={{ fontSize: "11px", fontWeight: 700, backgroundColor: accent }}>
-                <span dangerouslySetInnerHTML={{ __html: "&Eacute;v&eacute;nementiel" }} />
+                <span dangerouslySetInnerHTML={{ __html: "Événementiel" }} />
                 <ArrowRight size={14} />
               </Link>
               <Link to="/mariages" className="inline-flex items-center gap-2 text-white px-6 py-3 uppercase tracking-[0.12em]" style={{ fontSize: "11px", fontWeight: 700, border: "1px solid rgba(255,255,255,0.2)" }}>
@@ -74,20 +74,20 @@ export function TraditionsDot() {
       <section className="bg-white py-14 lg:py-20">
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8">
           <div className="text-center mb-10">
-            <span className="uppercase tracking-[0.2em]" style={{ fontSize: "10px", fontWeight: 700, color: accent }} dangerouslySetInnerHTML={{ __html: "H&eacute;ritage vivant" }} />
-            <h2 className="m-0 mt-3 text-[#1A1A1A]" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(22px, 3vw, 32px)" }} dangerouslySetInnerHTML={{ __html: "Porter sa culture, avancer la t&ecirc;te haute" }} />
-            <p className="text-[#6B6355] mt-2 max-w-lg mx-auto" style={{ fontSize: "13px", lineHeight: 1.7 }} dangerouslySetInnerHTML={{ __html: "Chaque tenue traditionnelle porte en elle des si&egrave;cles de savoir-faire, de symbolique et de beaut&eacute;." }} />
+            <span className="uppercase tracking-[0.2em]" style={{ fontSize: "10px", fontWeight: 700, color: accent }} dangerouslySetInnerHTML={{ __html: "Héritage vivant" }} />
+            <h2 className="m-0 mt-3 text-[#1A1A1A]" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(22px, 3vw, 32px)" }} dangerouslySetInnerHTML={{ __html: "Porter sa culture, avancer la tête haute" }} />
+            <p className="text-[#6B6355] mt-2 max-w-lg mx-auto" style={{ fontSize: "13px", lineHeight: 1.7 }} dangerouslySetInnerHTML={{ __html: "Chaque tenue traditionnelle porte en elle des siècles de savoir-faire, de symbolique et de beauté." }} />
           </div>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-3 lg:gap-4">
             {[
-              { src: IMG.headwrap, label: "Kente ghan&eacute;en", aspect: "aspect-[3/4]" },
-              { src: IMG.dowry, label: "C&eacute;r&eacute;monie de dot", aspect: "aspect-square" },
+              { src: IMG.headwrap, label: "Kente ghanéen", aspect: "aspect-[3/4]" },
+              { src: IMG.dowry, label: "Cérémonie de dot", aspect: "aspect-square" },
               { src: IMG.queen, label: "Reine d'un jour", aspect: "aspect-[3/4]" },
               { src: IMG.beads, label: "Perles &amp; cauris", aspect: "aspect-square" },
               { src: IMG.weaving, label: "Tissage artisanal", aspect: "aspect-square" },
               { src: IMG.fabricRolls, label: "Tissus d'exception", aspect: "aspect-[3/4]" },
               { src: IMG.jewelry, label: "Bijoux symboliques", aspect: "aspect-square" },
-              { src: IMG.weddingGroup, label: "Famille coordonn&eacute;e", aspect: "aspect-[3/4]" },
+              { src: IMG.weddingGroup, label: "Famille coordonnée", aspect: "aspect-[3/4]" },
             ].map((item, i) => (
               <div key={i} className={`relative overflow-hidden ${item.aspect}`}>
                 <ImageWithFallback src={item.src} alt="" className="w-full h-full object-cover" />
@@ -105,7 +105,7 @@ export function TraditionsDot() {
       <section style={{ backgroundColor: "#FAF8F5" }}>
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-14 lg:py-20 text-center">
           <div className="w-12 h-0.5 mx-auto mb-6" style={{ backgroundColor: accent }} />
-          <blockquote className="m-0 text-[#1A1A1A]" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(20px, 3vw, 32px)", lineHeight: 1.4, fontStyle: "italic" }} dangerouslySetInnerHTML={{ __html: "&laquo; Porter sa culture, ce n'est pas regarder en arri&egrave;re.<br/>C'est montrer d'o&ugrave; l'on vient<br/>en avan&ccedil;ant la t&ecirc;te haute. &raquo;" }} />
+          <blockquote className="m-0 text-[#1A1A1A]" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(20px, 3vw, 32px)", lineHeight: 1.4, fontStyle: "italic" }} dangerouslySetInnerHTML={{ __html: "&laquo; Porter sa culture, ce n'est pas regarder en arrière.<br/>C'est montrer d'où l'on vient<br/>en avançant la tête haute. &raquo;" }} />
           <p className="mt-4 uppercase tracking-[0.15em]" style={{ fontSize: "10px", fontWeight: 700, color: accent }}>IPPOO FASHION</p>
         </div>
       </section>
@@ -146,10 +146,10 @@ export function TraditionsDot() {
         <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/40 to-transparent" />
         <div className="relative z-10 max-w-[1400px] mx-auto px-4 lg:px-8 flex flex-col justify-center" style={{ minHeight: "360px" }}>
           <div className="max-w-lg">
-            <h2 className="text-white m-0 mb-3" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(22px, 3.5vw, 36px)", lineHeight: 1.15 }} dangerouslySetInnerHTML={{ __html: "Chaque rouleau de tissu<br/>porte des si&egrave;cles de savoir-faire." }} />
-            <p className="text-white/60 m-0 mb-6" style={{ fontSize: "14px", lineHeight: 1.7 }} dangerouslySetInnerHTML={{ __html: "Wax, bazin, kente, bogolan, indigo... Chaque textile africain est une &oelig;uvre d'art &agrave; part enti&egrave;re, tiss&eacute;e et teinte selon des techniques ancestrales." }} />
+            <h2 className="text-white m-0 mb-3" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(22px, 3.5vw, 36px)", lineHeight: 1.15 }} dangerouslySetInnerHTML={{ __html: "Chaque rouleau de tissu<br/>porte des siècles de savoir-faire." }} />
+            <p className="text-white/60 m-0 mb-6" style={{ fontSize: "14px", lineHeight: 1.7 }} dangerouslySetInnerHTML={{ __html: "Wax, bazin, kente, bogolan, indigo... Chaque textile africain est une œuvre d'art à part entière, tissée et teinte selon des techniques ancestrales." }} />
             <Link to="/tissus" className="inline-flex items-center gap-2 text-white px-6 py-3 uppercase tracking-[0.12em]" style={{ fontSize: "11px", fontWeight: 700, backgroundColor: accent }}>
-              <span dangerouslySetInnerHTML={{ __html: "D&eacute;couvrir nos Tissus" }} />
+              <span dangerouslySetInnerHTML={{ __html: "Découvrir nos Tissus" }} />
               <ArrowRight size={14} />
             </Link>
           </div>
@@ -160,10 +160,10 @@ export function TraditionsDot() {
       <section style={{ backgroundColor: "#FAF8F5" }}>
         <div className="max-w-[1000px] mx-auto px-4 lg:px-8 py-14 lg:py-20">
           <div className="mb-8">
-            <span className="uppercase tracking-[0.2em]" style={{ fontSize: "10px", fontWeight: 700, color: accent }} dangerouslySetInnerHTML={{ __html: "&Eacute;ditorial" }} />
+            <span className="uppercase tracking-[0.2em]" style={{ fontSize: "10px", fontWeight: 700, color: accent }} dangerouslySetInnerHTML={{ __html: "Éditorial" }} />
             <h2 className="m-0 mt-3 text-[#1A1A1A]" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(22px, 3vw, 32px)" }}>
-              <span dangerouslySetInnerHTML={{ __html: "Vos racines m&eacute;ritent " }} />
-              <span style={{ color: accent }} dangerouslySetInnerHTML={{ __html: "d'&ecirc;tre port&eacute;es avec fiert&eacute;." }} />
+              <span dangerouslySetInnerHTML={{ __html: "Vos racines méritent " }} />
+              <span style={{ color: accent }} dangerouslySetInnerHTML={{ __html: "d'être portées avec fierté." }} />
             </h2>
           </div>
 
@@ -174,20 +174,20 @@ export function TraditionsDot() {
               </div>
             </div>
             <div>
-              <p className="text-[#4A4A4A] m-0" style={{ fontSize: "14px", lineHeight: 1.85 }} dangerouslySetInnerHTML={{ __html: "Quand vous enfilez votre tenue traditionnelle, quelque chose change en vous. Vous vous tenez plus droit(e), votre regard porte plus loin, votre pr&eacute;sence s'impose. Ce n'est pas juste un tissu, c'est une armure de fiert&eacute;. Chez IPPOO FASHION, nous avons cr&eacute;&eacute; cet espace pour que chaque culture, chaque tradition, chaque c&eacute;r&eacute;monie trouve la tenue qu'elle m&eacute;rite." }} />
+              <p className="text-[#4A4A4A] m-0" style={{ fontSize: "14px", lineHeight: 1.85 }} dangerouslySetInnerHTML={{ __html: "Quand vous enfilez votre tenue traditionnelle, quelque chose change en vous. Vous vous tenez plus droit(e), votre regard porte plus loin, votre présence s'impose. Ce n'est pas juste un tissu, c'est une armure de fierté. Chez IPPOO FASHION, nous avons créé cet espace pour que chaque culture, chaque tradition, chaque cérémonie trouve la tenue qu'elle mérite." }} />
             </div>
           </div>
 
           <div className="my-10 lg:my-14 py-8 px-6 lg:px-12 border-l-4" style={{ borderColor: accent, backgroundColor: `${accent}08` }}>
-            <p className="text-[#1A1A1A] m-0 italic" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(16px, 2.5vw, 22px)", lineHeight: 1.6 }} dangerouslySetInnerHTML={{ __html: "&laquo; Porter sa culture, ce n'est pas regarder en arri&egrave;re. C'est montrer d'o&ugrave; l'on vient en avan&ccedil;ant la t&ecirc;te haute. &raquo;" }} />
-            <span className="block mt-4 uppercase tracking-[0.15em]" style={{ fontSize: "10px", fontWeight: 700, color: accent }} dangerouslySetInnerHTML={{ __html: "&mdash; L'&eacute;quipe IPPOO FASHION" }} />
+            <p className="text-[#1A1A1A] m-0 italic" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(16px, 2.5vw, 22px)", lineHeight: 1.6 }} dangerouslySetInnerHTML={{ __html: "&laquo; Porter sa culture, ce n'est pas regarder en arrière. C'est montrer d'où l'on vient en avançant la tête haute. &raquo;" }} />
+            <span className="block mt-4 uppercase tracking-[0.15em]" style={{ fontSize: "10px", fontWeight: 700, color: accent }} dangerouslySetInnerHTML={{ __html: "- L'équipe IPPOO FASHION" }} />
           </div>
 
           <div className="my-10">
             <div className="relative overflow-hidden" style={{ aspectRatio: "21/9" }}>
               <ImageWithFallback src={IMG.weaving} alt="" className="w-full h-full object-cover" />
               <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
-              <p className="absolute bottom-0 left-0 right-0 text-white p-5 lg:p-8 m-0" style={{ fontSize: "14px", lineHeight: 1.7 }} dangerouslySetInnerHTML={{ __html: "Derri&egrave;re chaque tenue traditionnelle, il y a des mains : celles de tisserands, de teinturiers, de couturi&egrave;res qui transmettent un savoir ancestral." }} />
+              <p className="absolute bottom-0 left-0 right-0 text-white p-5 lg:p-8 m-0" style={{ fontSize: "14px", lineHeight: 1.7 }} dangerouslySetInnerHTML={{ __html: "Derrière chaque tenue traditionnelle, il y a des mains : celles de tisserands, de teinturiers, de couturières qui transmettent un savoir ancestral." }} />
             </div>
           </div>
 
@@ -198,7 +198,7 @@ export function TraditionsDot() {
               </div>
             </div>
             <div className="lg:order-1">
-              <p className="text-[#4A4A4A] m-0" style={{ fontSize: "14px", lineHeight: 1.85 }} dangerouslySetInnerHTML={{ __html: "En choisissant vos tenues c&eacute;r&eacute;monielles sur IPPOO FASHION, vous soutenez aussi cet &eacute;cosyst&egrave;me de cr&eacute;ateurs et d'artisans qui font vivre nos cultures. Nous mettons en lumi&egrave;re leur travail, leurs histoires et leur art, parce que c'est en les soutenant qu'on garde nos traditions vivantes." }} />
+              <p className="text-[#4A4A4A] m-0" style={{ fontSize: "14px", lineHeight: 1.85 }} dangerouslySetInnerHTML={{ __html: "En choisissant vos tenues cérémonielles sur IPPOO FASHION, vous soutenez aussi cet écosystème de créateurs et d'artisans qui font vivre nos cultures. Nous mettons en lumière leur travail, leurs histoires et leur art, parce que c'est en les soutenant qu'on garde nos traditions vivantes." }} />
             </div>
           </div>
 
@@ -209,13 +209,13 @@ export function TraditionsDot() {
               </div>
             </div>
             <div>
-              <p className="text-[#4A4A4A] m-0" style={{ fontSize: "14px", lineHeight: 1.85 }} dangerouslySetInnerHTML={{ __html: "Les bijoux, les coiffes, les perles et les accessoires symboliques ne sont pas de simples ornements. Ils portent des significations profondes : le statut, l'appartenance, la b&eacute;n&eacute;diction ou la protection. Notre catalogue d'accessoires traditionnels vous explique le r&ocirc;le de chaque pi&egrave;ce et vous aide &agrave; composer un ensemble compl&egrave;tement authentique." }} />
+              <p className="text-[#4A4A4A] m-0" style={{ fontSize: "14px", lineHeight: 1.85 }} dangerouslySetInnerHTML={{ __html: "Les bijoux, les coiffes, les perles et les accessoires symboliques ne sont pas de simples ornements. Ils portent des significations profondes : le statut, l'appartenance, la bénédiction ou la protection. Notre catalogue d'accessoires traditionnels vous explique le rôle de chaque pièce et vous aide à composer un ensemble complètement authentique." }} />
             </div>
           </div>
 
           <div className="my-10 lg:my-14 py-8 px-6 lg:px-12 border-l-4" style={{ borderColor: accent, backgroundColor: `${accent}08` }}>
-            <p className="text-[#1A1A1A] m-0 italic" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(16px, 2.5vw, 22px)", lineHeight: 1.6 }} dangerouslySetInnerHTML={{ __html: "&laquo; Votre prochaine c&eacute;r&eacute;monie sera inoubliable. Et votre tenue sera &agrave; la hauteur de ce moment. &raquo;" }} />
-            <span className="block mt-4 uppercase tracking-[0.15em]" style={{ fontSize: "10px", fontWeight: 700, color: accent }} dangerouslySetInnerHTML={{ __html: "&mdash; IPPOO FASHION" }} />
+            <p className="text-[#1A1A1A] m-0 italic" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(16px, 2.5vw, 22px)", lineHeight: 1.6 }} dangerouslySetInnerHTML={{ __html: "&laquo; Votre prochaine cérémonie sera inoubliable. Et votre tenue sera à la hauteur de ce moment. &raquo;" }} />
+            <span className="block mt-4 uppercase tracking-[0.15em]" style={{ fontSize: "10px", fontWeight: 700, color: accent }} dangerouslySetInnerHTML={{ __html: "- IPPOO FASHION" }} />
           </div>
         </div>
       </section>
@@ -231,16 +231,16 @@ export function TraditionsDot() {
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
             {[
-              { title: "Tenues Traditionnelles", items: ["Catalogue par r&eacute;gion, ethnie et c&eacute;r&eacute;monie", "Fiches d&eacute;taill&eacute;es avec histoire et symbolique", "Galeries photos et vid&eacute;os immersives"] },
-              { title: "Dot &amp; C&eacute;r&eacute;monies", items: ["Espace d&eacute;di&eacute; aux tenues de dot", "Accessoires symboliques expliqu&eacute;s", "Guides pratiques par culture", "Commandes de groupe int&eacute;gr&eacute;es"] },
-              { title: "Contenus pour Comprendre", items: ["Articles sur les h&eacute;ritages vestimentaires", "Tutoriels vid&eacute;o par culture", "Moodboards par r&eacute;gion et c&eacute;r&eacute;monie"] },
+              { title: "Tenues Traditionnelles", items: ["Catalogue par région, ethnie et cérémonie", "Fiches détaillées avec histoire et symbolique", "Galeries photos et vidéos immersives"] },
+              { title: "Dot &amp; Cérémonies", items: ["Espace dédié aux tenues de dot", "Accessoires symboliques expliqués", "Guides pratiques par culture", "Commandes de groupe intégrées"] },
+              { title: "Contenus pour Comprendre", items: ["Articles sur les héritages vestimentaires", "Tutoriels vidéo par culture", "Moodboards par région et cérémonie"] },
             ].map((m, i) => (
               <div key={i} className="bg-[#FAF8F5] border border-black/5 p-5">
                 <h4 className="text-[#1A1A1A] m-0 mb-3" style={{ fontSize: "14px", fontWeight: 700 }} dangerouslySetInnerHTML={{ __html: m.title }} />
                 <ul className="m-0 p-0 list-none space-y-1.5">
                   {m.items.map((it, j) => (
                     <li key={j} className="flex items-start gap-2 text-[#6B6355]" style={{ fontSize: "12px", lineHeight: 1.6 }}>
-                      <span style={{ color: accent, marginTop: "2px" }}>&bull;</span>
+                      <span style={{ color: accent, marginTop: "2px" }}>•</span>
                       <span dangerouslySetInnerHTML={{ __html: it }} />
                     </li>
                   ))}
@@ -252,7 +252,7 @@ export function TraditionsDot() {
       </section>
 
       {/* ══ PRODUCTS ══ */}
-      <ProductsSection seed="traditions" count={8} title="Pi&egrave;ces traditionnelles" subtitle="Pour honorer vos racines" accentColor={accent} />
+      <ProductsSection seed="traditions" count={8} title="Pièces traditionnelles" subtitle="Pour honorer vos racines" accentColor={accent} />
 
       {/* ══ CTA FINAL ══ */}
       <section className="bg-[#1A1A1A]">
@@ -264,11 +264,11 @@ export function TraditionsDot() {
             </div>
             <div className="text-center lg:text-left">
               <Crown size={24} className="mx-auto lg:mx-0 mb-4" style={{ color: accent }} />
-              <h2 className="text-white m-0 mb-4" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(20px, 3vw, 30px)" }} dangerouslySetInnerHTML={{ __html: "Vos traditions m&eacute;ritent<br/>les plus belles tenues." }} />
-              <p className="text-white/40 max-w-md mx-auto lg:mx-0 mb-8" style={{ fontSize: "13px", lineHeight: 1.7 }} dangerouslySetInnerHTML={{ __html: "Pr&eacute;parez votre c&eacute;r&eacute;monie avec nos outils d&eacute;di&eacute;s. D&eacute;couvrez aussi nos espaces &eacute;v&eacute;nementiel et mariages." }} />
+              <h2 className="text-white m-0 mb-4" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(20px, 3vw, 30px)" }} dangerouslySetInnerHTML={{ __html: "Vos traditions méritent<br/>les plus belles tenues." }} />
+              <p className="text-white/40 max-w-md mx-auto lg:mx-0 mb-8" style={{ fontSize: "13px", lineHeight: 1.7 }} dangerouslySetInnerHTML={{ __html: "Préparez votre cérémonie avec nos outils dédiés. Découvrez aussi nos espaces événementiel et mariages." }} />
               <div className="flex items-center justify-center lg:justify-start gap-4 flex-wrap">
                 <Link to="/evenementiel" className="inline-flex items-center gap-2 text-white px-6 py-3 uppercase tracking-[0.12em]" style={{ fontSize: "11px", fontWeight: 700, backgroundColor: accent }}>
-                  <span dangerouslySetInnerHTML={{ __html: "&Eacute;v&eacute;nementiel" }} /> <ArrowRight size={14} />
+                  <span dangerouslySetInnerHTML={{ __html: "Événementiel" }} /> <ArrowRight size={14} />
                 </Link>
                 <Link to="/mariages" className="inline-flex items-center gap-2 border text-white px-6 py-3 uppercase tracking-[0.12em]" style={{ fontSize: "11px", fontWeight: 700, borderColor: "rgba(255,255,255,0.2)" }}>
                   Mariages <ArrowRight size={14} />

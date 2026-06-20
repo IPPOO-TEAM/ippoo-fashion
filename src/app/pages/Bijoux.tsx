@@ -116,7 +116,7 @@ export function Bijoux() {
       </section>
 
       <StripCTA
-        text="Bijoux artisanaux africains &mdash; pi&egrave;ces uniques en or, laiton et perles"
+        text="Bijoux artisanaux africains - pièces uniques en or, laiton et perles"
         buttonText="Voir la collection"
         buttonLink="/catalogue"
         variant="accent"
@@ -127,7 +127,7 @@ export function Bijoux() {
       <BannerCTA
         variant="dark"
         title="Bijoux sur mesure &amp; personnalisation"
-        subtitle="Nos artisans cr&eacute;ent des pi&egrave;ces uniques adapt&eacute;es &agrave; vos envies. Gravure, choix des mat&eacute;riaux et design exclusif."
+        subtitle="Nos artisans créent des pièces uniques adaptées à vos envies. Gravure, choix des matériaux et design exclusif."
         buttonText="Demander un devis"
         buttonLink="/conseil-personnalise"
         secondaryText="Voir les boutiques"

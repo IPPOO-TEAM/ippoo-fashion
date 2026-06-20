@@ -1,6 +1,6 @@
 import React from "react";
 import { Link } from "react-router";
-import { useDeferredRender } from "../hooks/useDeferredRender";
+import { useProgressivePhases } from "../hooks/useDeferredRender";
 import {
   ArrowRight,
   TrendingUp,
@@ -126,25 +126,25 @@ const img = {
   espaceVendeur: "https://images.unsplash.com/photo-1637328613628-bc050ce89953?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzZWxsZXIlMjB2ZW5kb3IlMjBzaG9wJTIwb3duZXIlMjBib3V0aXF1ZXxlbnwxfHx8fDE3NzM4OTI1Njl8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
 };
 
-// ─── Stories Data — align&eacute;s avec la navigation principale ───────
+// ─── Stories Data - alignés avec la navigation principale ───────
 const stories = [
   { id: 1, label: "Marketplace", image: img.marketplace, color: "#D4523A", to: "/marketplace" },
   { id: 2, label: "Catalogue", image: img.catalogue, color: "#C9A84C", to: "/catalogue" },
   { id: 3, label: "Boutiques", image: img.boutique, color: "#1A1A1A", to: "/boutiques" },
   { id: 4, label: "Friperie", image: img.friperieVintage, color: "#F97316", to: "/friperie" },
-  { id: 5, label: "&Eacute;rotisme", image: img.seduction, color: "#D4568A", to: "/seduction" },
+  { id: 5, label: "Érotisme", image: img.seduction, color: "#D4568A", to: "/seduction" },
   { id: 6, label: "Sexe", image: img.wellness, color: "#10B981", to: "/sexe" },
-  { id: 7, label: "Nouveaut&eacute;s", image: img.runway, color: "#E8A830", to: "/nouveautes" },
+  { id: 7, label: "Nouveautés", image: img.runway, color: "#E8A830", to: "/nouveautes" },
   { id: 8, label: "Mode", image: img.modernFashion, color: "#D4523A", to: "/mode" },
   { id: 9, label: "Tendances", image: img.trends, color: "#D4568A", to: "/tendances" },
   { id: 10, label: "Luxe", image: img.luxuryJewelry, color: "#C9A84C", to: "/luxe" },
   { id: 11, label: "Style", image: img.styleConfident, color: "#6B6355", to: "/style" },
-  { id: 12, label: "Beaut&eacute;", image: img.beautyGlam, color: "#D4568A", to: "/beaute" },
+  { id: 12, label: "Beauté", image: img.beautyGlam, color: "#D4568A", to: "/beaute" },
   { id: 13, label: "Lifestyle", image: img.lifestylePro, color: "#5A8F7B", to: "/lifestyle" },
   { id: 14, label: "Magazines", image: img.magazineEditorial, color: "#1A1A1A", to: "/magazines" },
   { id: 15, label: "Blog", image: img.blog, color: "#6366F1", to: "/blog" },
   { id: 16, label: "Club IPPOO", image: img.clubParty, color: "#D4523A", to: "/club-ippoo" },
-  { id: 17, label: "V&ecirc;tements", image: img.vetements, color: "#8B5CF6", to: "/vetements" },
+  { id: 17, label: "Vêtements", image: img.vetements, color: "#8B5CF6", to: "/vetements" },
   { id: 18, label: "Access.", image: img.accessoires, color: "#EC4899", to: "/accessoires" },
   { id: 19, label: "Chaussures", image: img.chaussures, color: "#F59E0B", to: "/chaussures" },
   { id: 20, label: "Bijoux", image: img.bijoux, color: "#C9A84C", to: "/bijoux" },
@@ -154,22 +154,22 @@ const stories = [
   { id: 24, label: "Textile", image: img.textile, color: "#C9A84C", to: "/textile" },
   { id: 25, label: "Mercerie", image: img.mercerie, color: "#8B5CF6", to: "/mercerie" },
   { id: 26, label: "Motifs", image: img.motifs, color: "#D4568A", to: "/motifs" },
-  { id: 27, label: "Imprim&eacute;s", image: img.imprimes, color: "#F59E0B", to: "/imprimes" },
+  { id: 27, label: "Imprimés", image: img.imprimes, color: "#F59E0B", to: "/imprimes" },
   { id: 28, label: "Couleurs", image: img.couleurs, color: "#10B981", to: "/couleurs" },
   { id: 29, label: "Cahier", image: img.cahierTendances, color: "#E8A830", to: "/cahier-tendances" },
   { id: 30, label: "Durable", image: img.modeDurable, color: "#10B981", to: "/mode-durable" },
   { id: 31, label: "Relooking", image: img.relooking, color: "#D4568A", to: "/relooking" },
   { id: 32, label: "Marques", image: img.marques, color: "#1A1A1A", to: "/marques" },
-  { id: 33, label: "D&eacute;co", image: img.decoration, color: "#F97316", to: "/decoration" },
-  { id: 34, label: "Cosm&eacute;to", image: img.cosmetique, color: "#D4568A", to: "/cosmetique" },
+  { id: 33, label: "Déco", image: img.decoration, color: "#F97316", to: "/decoration" },
+  { id: 34, label: "Cosméto", image: img.cosmetique, color: "#D4568A", to: "/cosmetique" },
   { id: 35, label: "Maquillage", image: img.maquillage, color: "#EC4899", to: "/maquillage" },
   { id: 36, label: "Coiffure", image: img.coiffure, color: "#8B5CF6", to: "/coiffure" },
   { id: 37, label: "Mariages", image: img.mariages, color: "#C9A84C", to: "/mariages" },
-  { id: 38, label: "G&eacute;n&eacute;ra.", image: img.generations, color: "#F59E0B", to: "/generations" },
+  { id: 38, label: "Généra.", image: img.generations, color: "#F59E0B", to: "/generations" },
   { id: 39, label: "Fortes", image: img.femmesFortes, color: "#D4523A", to: "/femmes-fortes" },
   { id: 40, label: "Mamans", image: img.femmesMamans, color: "#EC4899", to: "/femmes-mamans" },
   { id: 41, label: "Enceintes", image: img.femmesEnceintes, color: "#F472B6", to: "/femmes-enceintes" },
-  { id: 42, label: "B&eacute;b&eacute;", image: img.nouveauNe, color: "#FBBF24", to: "/nouveau-ne" },
+  { id: 42, label: "Bébé", image: img.nouveauNe, color: "#FBBF24", to: "/nouveau-ne" },
   { id: 43, label: "Zen", image: img.zen, color: "#10B981", to: "/zen" },
   { id: 44, label: "Forme", image: img.forme, color: "#14B8A6", to: "/forme" },
   { id: 45, label: "Sport", image: img.sport, color: "#F97316", to: "/sport" },
@@ -195,13 +195,13 @@ const trending = [
   "Mariages Chic",
 ];
 
-// ─── L'Univers IPPOO — 15 piliers align&eacute;s sur le menu ──────────
+// ─── L'Univers IPPOO - 15 piliers alignés sur le menu ──────────
 const editoPillars = [
   {
     icon: Gem,
     title: "Marketplace",
     subtitle: "Shopping en ligne",
-    desc: "D&eacute;couvrez notre place de march&eacute; d&eacute;di&eacute;e &agrave; la mode africaine : marques, cr&eacute;ateurs et tendances.",
+    desc: "Découvrez notre place de marché dédiée à la mode africaine : marques, créateurs et tendances.",
     to: "/marketplace",
     color: "#D4523A",
     image: img.hero1,
@@ -210,7 +210,7 @@ const editoPillars = [
     icon: Crown,
     title: "Catalogue",
     subtitle: "Produits & collections",
-    desc: "Parcourez notre s&eacute;lection compl&egrave;te : v&ecirc;tements, accessoires, bijoux et pi&egrave;ces d'exception.",
+    desc: "Parcourez notre sélection complète : vêtements, accessoires, bijoux et pièces d'exception.",
     to: "/catalogue",
     color: "#C9A84C",
     image: img.jewelry,
@@ -219,7 +219,7 @@ const editoPillars = [
     icon: Scissors,
     title: "Boutiques",
     subtitle: "Nos partenaires",
-    desc: "Nos boutiques et ateliers partenaires : savoir-faire artisanal et cr&eacute;ations sur mesure.",
+    desc: "Nos boutiques et ateliers partenaires : savoir-faire artisanal et créations sur mesure.",
     to: "/boutiques",
     color: "#1A1A1A",
     image: img.atelier,
@@ -228,34 +228,34 @@ const editoPillars = [
     icon: Recycle,
     title: "Friperie",
     subtitle: "Mode durable",
-    desc: "Trouvez des pi&egrave;ces uniques et vintage dans notre friperie &eacute;co-responsable.",
+    desc: "Trouvez des pièces uniques et vintage dans notre friperie éco-responsable.",
     to: "/friperie",
     color: "#F97316",
     image: img.friperie,
   },
   {
     icon: Flame,
-    title: "&Eacute;rotisme et S&eacute;duction",
-    subtitle: "Sensualit&eacute; & confiance",
-    desc: "L'art de la s&eacute;duction &agrave; l'africaine : looks audacieux, attitude et charisme affirm&eacute;.",
+    title: "Érotisme et Séduction",
+    subtitle: "Sensualité & confiance",
+    desc: "L'art de la séduction à l'africaine : looks audacieux, attitude et charisme affirmé.",
     to: "/seduction",
     color: "#D4568A",
     image: img.seduction,
   },
   {
     icon: Heart,
-    title: "Sexe & Bien-&ecirc;tre",
-    subtitle: "Sant&eacute; & intimit&eacute;",
-    desc: "Conseils bien-&ecirc;tre, sant&eacute; intime et &eacute;panouissement personnel dans la bienveillance.",
+    title: "Sexe & Bien-être",
+    subtitle: "Santé & intimité",
+    desc: "Conseils bien-être, santé intime et épanouissement personnel dans la bienveillance.",
     to: "/sexe",
     color: "#D4523A",
     image: img.zen,
   },
   {
     icon: Sparkles,
-    title: "Nouveaut&eacute;s",
-    subtitle: "Derni&egrave;res sorties",
-    desc: "Les toutes derni&egrave;res tendances, collections et coups de c&oelig;ur de la r&eacute;daction.",
+    title: "Nouveautés",
+    subtitle: "Dernières sorties",
+    desc: "Les toutes dernières tendances, collections et coups de cŸur de la rédaction.",
     to: "/nouveautes",
     color: "#E8A830",
     image: img.runway,
@@ -263,8 +263,8 @@ const editoPillars = [
   {
     icon: Shirt,
     title: "Mode",
-    subtitle: "Cr&eacute;ateurs & d&eacute;fil&eacute;s",
-    desc: "Suivez l'actualit&eacute; de la mode africaine : podiums, cr&eacute;ateurs et collections in&eacute;dites.",
+    subtitle: "Créateurs & défilés",
+    desc: "Suivez l'actualité de la mode africaine : podiums, créateurs et collections inédites.",
     to: "/mode",
     color: "#D4523A",
     image: img.hero2,
@@ -273,7 +273,7 @@ const editoPillars = [
     icon: TrendingUp,
     title: "Tendances",
     subtitle: "Ce qui fait le buzz",
-    desc: "Rep&eacute;rez les tendances du moment : couleurs, coupes, motifs et accessoires must-have.",
+    desc: "Repérez les tendances du moment : couleurs, coupes, motifs et accessoires must-have.",
     to: "/tendances",
     color: "#D4568A",
     image: img.colorful,
@@ -281,8 +281,8 @@ const editoPillars = [
   {
     icon: Gem,
     title: "Luxe",
-    subtitle: "Pr&ecirc;t &agrave; porter de luxe",
-    desc: "L'excellence de la mode africaine : pi&egrave;ces d'exception, mati&egrave;res nobles et savoir-faire artisanal.",
+    subtitle: "Prêt à porter de luxe",
+    desc: "L'excellence de la mode africaine : pièces d'exception, matières nobles et savoir-faire artisanal.",
     to: "/luxe",
     color: "#C9A84C",
     image: img.hero3,
@@ -291,16 +291,16 @@ const editoPillars = [
     icon: Glasses,
     title: "Style",
     subtitle: "Conseil & relooking",
-    desc: "Trouvez votre style personnel : conseils morpho, associations et astuces pour affirmer votre identit&eacute;.",
+    desc: "Trouvez votre style personnel : conseils morpho, associations et astuces pour affirmer votre identité.",
     to: "/style",
     color: "#6B6355",
     image: img.mirror,
   },
   {
     icon: Sparkles,
-    title: "Beaut&eacute;",
+    title: "Beauté",
     subtitle: "Soin & maquillage",
-    desc: "Routines beaut&eacute;, coiffures protectrices et cosm&eacute;tique naturelle pour sublimer votre teint.",
+    desc: "Routines beauté, coiffures protectrices et cosmétique naturelle pour sublimer votre teint.",
     to: "/beaute",
     color: "#D4568A",
     image: img.makeup,
@@ -309,7 +309,7 @@ const editoPillars = [
     icon: Sun,
     title: "Lifestyle",
     subtitle: "Art de vivre",
-    desc: "Culture, bien-&ecirc;tre, d&eacute;coration et inspirations pour un quotidien &eacute;l&eacute;gant et &eacute;quilibr&eacute;.",
+    desc: "Culture, bien-être, décoration et inspirations pour un quotidien élégant et équilibré.",
     to: "/lifestyle",
     color: "#5A8F7B",
     image: img.pro,
@@ -317,8 +317,8 @@ const editoPillars = [
   {
     icon: BookOpen,
     title: "Magazines",
-    subtitle: "Nos &eacute;ditions",
-    desc: "Le magazine digital IPPOO : dossiers mode, interviews exclusives et portfolios inspir&eacute;s.",
+    subtitle: "Nos éditions",
+    desc: "Le magazine digital IPPOO : dossiers mode, interviews exclusives et portfolios inspirés.",
     to: "/magazines",
     color: "#1A1A1A",
     image: img.podcast,
@@ -326,8 +326,8 @@ const editoPillars = [
   {
     icon: Users,
     title: "Club IPPOO",
-    subtitle: "Communaut&eacute; & avantages",
-    desc: "Rejoignez le Club IPPOO : acc&egrave;s exclusif, &eacute;v&eacute;nements priv&eacute;s et r&eacute;seau de passionn&eacute;s.",
+    subtitle: "Communauté & avantages",
+    desc: "Rejoignez le Club IPPOO : accès exclusif, événements privés et réseau de passionnés.",
     to: "/club-ippoo",
     color: "#D4523A",
     image: img.couple,
@@ -469,7 +469,9 @@ export function Home() {
   const [liked, setLiked] = React.useState<Set<number>>(new Set());
   const [saved, setSaved] = React.useState<Set<number>>(new Set());
   const [showMoreBlog, setShowMoreBlog] = React.useState(false);
-  const showBelowFold = useDeferredRender(1);
+  // Monte les sections sous la ligne de flottaison en 6 phases successives
+  // pour éviter une seule Long Task de ~1s au chargement.
+  const phase = useProgressivePhases(6);
 
   // Optimisation: useCallback pour éviter la recréation des fonctions à chaque render
   const toggleLike = React.useCallback((id: number) => {
@@ -492,7 +494,7 @@ export function Home() {
     <div>
       <SEO
         title="Mode africaine et marketplace lifestyle"
-        description="IPPOO Fashion — Découvrez les meilleurs créateurs africains : vêtements, beauté, accessoires, friperie haut de gamme et bien plus."
+        description="IPPOO Fashion - Découvrez les meilleurs créateurs africains : vêtements, beauté, accessoires, friperie haut de gamme et bien plus."
         url="/"
         jsonLd={organizationJsonLd()}
       />
@@ -530,17 +532,17 @@ export function Home() {
       {/* ═══ HERO - A LA UNE ═══ */}
       <HeroCarousel slides={heroSlides} decorativeImage={figLuxuryBags} />
 
-      {showBelowFold && <>
-      {/* ═══ L'UNIVERS IPPOO FASHION — Manifeste éditorial ═══ */}
+      {phase >= 1 && <>
+      {/* ═══ L'UNIVERS IPPOO FASHION - Manifeste éditorial ═══ */}
       <section className="bg-white border-b border-black/5">
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-10 lg:py-16">
           {/* Intro with floating portraits */}
           <div className="relative text-center max-w-3xl mx-auto mb-10 lg:mb-14">
-            {/* Floating portrait left — desktop only */}
+            {/* Floating portrait left - desktop only */}
             <div className="hidden xl:block absolute -left-[220px] top-1/2 -translate-y-1/2">
               <img src={figHeadwrap} alt="IPPOO Fashion" className="w-[180px] h-auto drop-shadow-[0_8px_30px_rgba(184,107,90,0.15)]" />
             </div>
-            {/* Floating portrait right — desktop only */}
+            {/* Floating portrait right - desktop only */}
             <div className="hidden xl:block absolute -right-[220px] top-1/2 -translate-y-1/2">
               <img src={figBantuKnots} alt="IPPOO Fashion" className="w-[170px] h-auto drop-shadow-[0_8px_30px_rgba(184,107,90,0.15)]" />
             </div>
@@ -564,12 +566,12 @@ export function Home() {
             </p>
           </div>
 
-          {/* 9 piliers — un par section du menu - Optimisé */}
+          {/* 9 piliers - un par section du menu - Optimisé */}
           <OptimizedPillarGrid pillars={editoPillars} visibleCount={6} />
         </div>
       </section>
 
-      {/* ═══ EDITORIAL BANNER — Groupe de femmes ═══ */}
+      {/* ═══ EDITORIAL BANNER - Groupe de femmes ═══ */}
       <section className="relative overflow-hidden bg-[#F5F0EB] border-y border-black/5">
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-0 items-center">
@@ -693,11 +695,13 @@ export function Home() {
             className="text-white/50"
             style={{ fontSize: "10px", letterSpacing: "0.15em" }}
           >
-            MODE &bull; BEAUTÉ &bull; CULTURE &bull; LIFESTYLE
+            MODE • BEAUTÉ • CULTURE • LIFESTYLE
           </span>
         </div>
       </div>
 
+      </>}
+      {phase >= 2 && <>
       {/* ═══ MODE & TENDANCES ═══ */}
       <section className="max-w-[1400px] mx-auto px-4 lg:px-8 py-8 lg:py-12">
         <SectionHeader tag="Mode" title="Mode & Tendances" to="/mode" />
@@ -829,6 +833,8 @@ export function Home() {
         </div>
       </section>
 
+      </>}
+      {phase >= 3 && <>
       {/* ═══ LA COULEUR AU CENTRE ═══ */}
       <section className="bg-gradient-to-br from-[#F5F0EB] to-[#EDE5D8]">
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-10 lg:py-14">
@@ -982,6 +988,8 @@ export function Home() {
         </div>
       </section>
 
+      </>}
+      {phase >= 4 && <>
       {/* ═══ DECRYPTAGE MARQUES ═══ */}
       <section className="bg-[#1A1A1A] relative overflow-hidden">
         {/* Floating editorial portrait */}
@@ -1117,7 +1125,9 @@ export function Home() {
         </div>
       </section>
 
-      {/* ═══ FEMMES ACTIVES & MAMANS — Citation editoriale ═══ */}
+      </>}
+      {phase >= 5 && <>
+      {/* ═══ FEMMES ACTIVES & MAMANS - Citation editoriale ═══ */}
       <section className="bg-[#F5F0EB] border-y border-black/5">
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-10 lg:py-14">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
@@ -1348,6 +1358,8 @@ export function Home() {
         </React.Suspense>
       </DeferredSection>
 
+      </>}
+      {phase >= 6 && <>
       {/* ═══ MINIATURES - Blog ═══ */}
       <section className="max-w-[1400px] mx-auto px-4 lg:px-8 py-8 lg:py-12">
         <SectionHeader tag="Blog" title="Derniers Articles" to="/blog" />

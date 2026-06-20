@@ -183,7 +183,7 @@ export function SplashScreen({ onFinish }: { onFinish: () => void }) {
                 textTransform: "uppercase",
               }}
             >
-              Mode &bull; Beaute &bull; Culture &bull; Lifestyle
+              Mode • Beaute • Culture • Lifestyle
             </span>
           </div>
         </div>

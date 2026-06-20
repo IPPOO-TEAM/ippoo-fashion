@@ -41,14 +41,14 @@ const packs = [
     items: [
       "3 t-shirts basiques (noir, blanc, gris)",
       "1 jean slim coton stretch",
-      "1 pantalon toile l&eacute;ger",
+      "1 pantalon toile léger",
       "1 paire de baskets urbaines",
       "3 paires de chaussettes",
-      "3 sous-v&ecirc;tements coton",
+      "3 sous-vêtements coton",
     ],
     price: "8 100",
     oldPrice: "11 200",
-    usage: "D&eacute;placements, &eacute;tudes, quotidien",
+    usage: "Déplacements, études, quotidien",
     popular: true,
   },
   {
@@ -58,11 +58,11 @@ const packs = [
     badgeColor: "#E8A830",
     image: IMG.date,
     items: [
-      "1 chemisette imprim&eacute;e",
+      "1 chemisette imprimée",
       "1 pantalon chino slim",
       "1 paire de chaussures de sortie",
       "1 ceinture simili cuir",
-      "1 d&eacute;bardeur color&eacute;",
+      "1 débardeur coloré",
     ],
     price: "7 200",
     oldPrice: "9 900",
@@ -71,20 +71,20 @@ const packs = [
   },
   {
     id: "sport",
-    label: "Pack Sport & D&eacute;tente",
+    label: "Pack Sport & Détente",
     badge: "Actif",
     badgeColor: "#10B981",
     image: IMG.jogger,
     items: [
       "1 ensemble jogging complet (veste + pantalon)",
       "2 t-shirts respirants",
-      "1 short sport l&eacute;ger",
+      "1 short sport léger",
       "1 paire de baskets running",
       "3 paires de chaussettes sport",
     ],
     price: "8 900",
     oldPrice: "12 000",
-    usage: "Sport, d&eacute;tente, terrain",
+    usage: "Sport, détente, terrain",
     popular: false,
   },
   {
@@ -96,17 +96,17 @@ const packs = [
     items: [
       "5 t-shirts basiques assortis",
       "2 jeans (slim + regular)",
-      "1 pantalon toile l&eacute;ger",
+      "1 pantalon toile léger",
       "1 chemisette casual",
-      "1 veste l&eacute;g&egrave;re denim ou bomber",
+      "1 veste légère denim ou bomber",
       "2 paires de baskets (quotidien + sortie)",
-      "1 paire de sandales d&eacute;tente",
-      "5 sous-v&ecirc;tements coton",
+      "1 paire de sandales détente",
+      "5 sous-vêtements coton",
       "5 paires de chaussettes",
     ],
     price: "17 400",
     oldPrice: "23 800",
-    usage: "Garde-robe compl&egrave;te toutes occasions",
+    usage: "Garde-robe complète toutes occasions",
     popular: true,
   },
   {
@@ -118,29 +118,29 @@ const packs = [
     items: [
       "2 chemises col mao",
       "1 polo basique uni",
-      "1 pantalon habill&eacute; slim",
+      "1 pantalon habillé slim",
       "1 chino stretch",
       "1 paire de mocassins souples",
-      "1 ceinture cuir tress&eacute;",
+      "1 ceinture cuir tressé",
     ],
     price: "10 500",
     oldPrice: "14 500",
-    usage: "Travail, entretiens, &eacute;v&eacute;nements",
+    usage: "Travail, entretiens, événements",
     popular: false,
   },
   {
     id: "campus",
     label: "Pack Campus",
-    badge: "&Eacute;tudiant",
+    badge: "Étudiant",
     badgeColor: "#7C3AED",
     image: IMG.campus,
     items: [
       "3 t-shirts graphiques",
-      "1 hoodie zip&eacute; l&eacute;ger",
+      "1 hoodie zipé léger",
       "1 jean confort",
       "1 bermuda cargo",
       "1 paire de baskets tendance",
-      "1 sac &agrave; dos urbain",
+      "1 sac à dos urbain",
     ],
     price: "9 600",
     oldPrice: "13 000",
@@ -152,23 +152,23 @@ const packs = [
 // ─── Usages / Moments ──────────────────────────────────────────────
 
 const usages = [
-  { icon: TrendingUp, label: "D&eacute;placements", desc: "Confort et style en mouvement", image: IMG.moto },
-  { icon: Clock, label: "&Eacute;tudes & Campus", desc: "Looks pratiques et actuels", image: IMG.campus },
-  { icon: Users, label: "Sorties & Social", desc: "Pr&eacute;sentation soign&eacute;e sans exc&egrave;s", image: IMG.cafe },
-  { icon: Zap, label: "Sport & D&eacute;tente", desc: "Tenues techniques accessibles", image: IMG.sport },
-  { icon: Shield, label: "Travail & Pro", desc: "Smart casual, propre et adapt&eacute;", image: IMG.smart },
-  { icon: Heart, label: "Rencontres", desc: "Look confiant et bien pens&eacute;", image: IMG.date },
+  { icon: TrendingUp, label: "Déplacements", desc: "Confort et style en mouvement", image: IMG.moto },
+  { icon: Clock, label: "Études & Campus", desc: "Looks pratiques et actuels", image: IMG.campus },
+  { icon: Users, label: "Sorties & Social", desc: "Présentation soignée sans excès", image: IMG.cafe },
+  { icon: Zap, label: "Sport & Détente", desc: "Tenues techniques accessibles", image: IMG.sport },
+  { icon: Shield, label: "Travail & Pro", desc: "Smart casual, propre et adapté", image: IMG.smart },
+  { icon: Heart, label: "Rencontres", desc: "Look confiant et bien pensé", image: IMG.date },
 ];
 
 // ─── Avantages ───────────────────────────────────────────��─────────
 
 const avantages = [
-  { icon: Package, title: "Packs pr&ecirc;ts &agrave; porter", desc: "Des ensembles compos&eacute;s pour &eacute;viter la prise de t&ecirc;te et les achats isol&eacute;s non coordonn&eacute;s." },
-  { icon: Wallet, title: "Prix pack r&eacute;duit", desc: "Chaque pack b&eacute;n&eacute;ficie d'un tarif global inf&eacute;rieur &agrave; l'achat pi&egrave;ce par pi&egrave;ce." },
-  { icon: CreditCard, title: "Paiement &eacute;chelonn&eacute;", desc: "Selon les offres, possibilit&eacute; de r&eacute;gler en 2 ou 3 fois sans frais." },
-  { icon: Layers, title: "Pi&egrave;ces combinables", desc: "Toutes les pi&egrave;ces sont pens&eacute;es pour s'associer entre elles facilement." },
-  { icon: RefreshCw, title: "Rotation facile", desc: "Assez de pi&egrave;ces pour assurer une rotation vestimentaire propre sur la semaine." },
-  { icon: Eye, title: "Style sans exc&egrave;s", desc: "Un look soign&eacute; et actuel, sans forcer sur le budget ni sur l'extravagance." },
+  { icon: Package, title: "Packs prêts à porter", desc: "Des ensembles composés pour éviter la prise de tête et les achats isolés non coordonnés." },
+  { icon: Wallet, title: "Prix pack réduit", desc: "Chaque pack bénéficie d'un tarif global inférieur à l'achat pièce par pièce." },
+  { icon: CreditCard, title: "Paiement échelonné", desc: "Selon les offres, possibilité de régler en 2 ou 3 fois sans frais." },
+  { icon: Layers, title: "Pièces combinables", desc: "Toutes les pièces sont pensées pour s'associer entre elles facilement." },
+  { icon: RefreshCw, title: "Rotation facile", desc: "Assez de pièces pour assurer une rotation vestimentaire propre sur la semaine." },
+  { icon: Eye, title: "Style sans excès", desc: "Un look soigné et actuel, sans forcer sur le budget ni sur l'extravagance." },
 ];
 
 // ─── Component ──────────────────────────────────────────────────────
@@ -218,7 +218,7 @@ export function ModeJeune() {
               Le style urbain africain,<br />en version <span className="text-[#E8A830]">accessible</span>
             </h1>
             <p className="text-white/70 max-w-xl mb-8 m-0" style={{ fontSize: "16px", lineHeight: 1.8 }}>
-              Des packs pens&eacute;s pour la vraie vie, avec une approche moderne, pratique et adapt&eacute;e au rythme, aux envies et aux usages de la jeunesse.
+              Des packs pensés pour la vraie vie, avec une approche moderne, pratique et adaptée au rythme, aux envies et aux usages de la jeunesse.
             </p>
             <div className="flex flex-col sm:flex-row gap-3">
               <motion.a
@@ -229,7 +229,7 @@ export function ModeJeune() {
                 style={{ fontSize: "12px", fontWeight: 700 }}
               >
                 <Package size={16} />
-                D&eacute;couvrir les packs
+                Découvrir les packs
               </motion.a>
               <motion.a
                 href="#argumentaire"
@@ -252,14 +252,14 @@ export function ModeJeune() {
             <motion.div initial={{ opacity: 0, x: -30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }}>
               
               <h2 className="text-[#1A1A1A] mb-6" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(26px, 4vw, 40px)", lineHeight: 1.15 }}>
-                S'habiller avec <span className="text-[#D4523A]">coh&eacute;rence</span>, sans pression budg&eacute;taire
+                S'habiller avec <span className="text-[#D4523A]">cohérence</span>, sans pression budgétaire
               </h2>
               <div className="text-[#6B6355] space-y-4" style={{ fontSize: "14.5px", lineHeight: 1.85 }}>
                 <p className="m-0">
-                  La page Mode jeune s'adresse &agrave; une g&eacute;n&eacute;ration qui veut soigner son image, affirmer son style et s'habiller avec plus de coh&eacute;rence sans devoir supporter une d&eacute;pense importante en une seule fois. Elle propose des s&eacute;lections et des packs construits autour des essentiels du quotidien, avec des t-shirts, jeans, pantalons toile, baskets, ensembles de jogging, chemisettes, sandales, chaussures de sortie, d&eacute;bardeurs et sous-v&ecirc;tements pens&eacute;s pour accompagner les r&eacute;alit&eacute;s de la vie urbaine.
+                  La page Mode jeune s'adresse à une génération qui veut soigner son image, affirmer son style et s'habiller avec plus de cohérence sans devoir supporter une dépense importante en une seule fois. Elle propose des sélections et des packs construits autour des essentiels du quotidien, avec des t-shirts, jeans, pantalons toile, baskets, ensembles de jogging, chemisettes, sandales, chaussures de sortie, débardeurs et sous-vêtements pensés pour accompagner les réalités de la vie urbaine.
                 </p>
                 <p className="m-0">
-                  Chaque ensemble est con&ccedil;u pour r&eacute;pondre &agrave; des usages concrets, entre d&eacute;placement, &eacute;tudes, travail, d&eacute;tente, sorties et pr&eacute;sence sociale, avec une attention port&eacute;e &agrave; la praticit&eacute;, au style, &agrave; la r&eacute;gularit&eacute; vestimentaire et &agrave; la ma&icirc;trise du budget.
+                  Chaque ensemble est conçu pour répondre à des usages concrets, entre déplacement, études, travail, détente, sorties et présence sociale, avec une attention portée à la praticité, au style, à la régularité vestimentaire et à la maîtrise du budget.
                 </p>
                 
               </div>
@@ -271,12 +271,12 @@ export function ModeJeune() {
                     <ImageWithFallback src={IMG.femme} alt="Mode jeune femme africaine" className="w-full object-cover hover:scale-105 transition-transform duration-700" style={{ aspectRatio: "3/4" }} />
                   </div>
                   <div className="overflow-hidden">
-                    <ImageWithFallback src={IMG.moto} alt="Mobilit&eacute; urbaine" className="w-full object-cover hover:scale-105 transition-transform duration-700" style={{ aspectRatio: "4/3" }} />
+                    <ImageWithFallback src={IMG.moto} alt="Mobilité urbaine" className="w-full object-cover hover:scale-105 transition-transform duration-700" style={{ aspectRatio: "4/3" }} />
                   </div>
                 </div>
                 <div className="space-y-3 pt-8">
                   <div className="overflow-hidden">
-                    <ImageWithFallback src={IMG.cafe} alt="Jeunesse et sociabilit&eacute;" className="w-full object-cover hover:scale-105 transition-transform duration-700" style={{ aspectRatio: "4/3" }} />
+                    <ImageWithFallback src={IMG.cafe} alt="Jeunesse et sociabilité" className="w-full object-cover hover:scale-105 transition-transform duration-700" style={{ aspectRatio: "4/3" }} />
                   </div>
                   <div className="overflow-hidden">
                     <ImageWithFallback src={IMG.sneakers} alt="Style urbain sneakers" className="w-full object-cover hover:scale-105 transition-transform duration-700" style={{ aspectRatio: "3/4" }} />
@@ -303,10 +303,10 @@ export function ModeJeune() {
           <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="text-center mb-14">
             
             <h2 className="text-[#1A1A1A] mb-4" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(26px, 4vw, 38px)", lineHeight: 1.15 }}>
-              Un style adapt&eacute; &agrave; chaque <span className="text-[#D4523A]">usage</span>
+              Un style adapté à chaque <span className="text-[#D4523A]">usage</span>
             </h2>
             <p className="text-[#6B6355] max-w-2xl mx-auto m-0" style={{ fontSize: "14.5px", lineHeight: 1.8 }}>
-              Les packs couvrent les moments cl&eacute;s de la vie urbaine, des d&eacute;placements quotidiens aux sorties, en passant par le sport et le cadre professionnel.
+              Les packs couvrent les moments clés de la vie urbaine, des déplacements quotidiens aux sorties, en passant par le sport et le cadre professionnel.
             </p>
           </motion.div>
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
@@ -348,7 +348,7 @@ export function ModeJeune() {
               Choisissez votre <span className="text-[#E8A830]">pack</span>
             </h2>
             <p className="text-[#6B6355] max-w-2xl mx-auto m-0" style={{ fontSize: "14.5px", lineHeight: 1.8 }}>
-              Des packs complets, coordonn&eacute;s et accessibles pour couvrir tous les besoins vestimentaires de la semaine.
+              Des packs complets, coordonnés et accessibles pour couvrir tous les besoins vestimentaires de la semaine.
             </p>
           </motion.div>
 
@@ -451,7 +451,7 @@ export function ModeJeune() {
           >
             <CreditCard size={18} className="text-[#E8A830] shrink-0" />
             <span className="text-[#6B6355]" style={{ fontSize: "12px", lineHeight: 1.6 }}>
-              <strong className="text-[#1A1A1A]">Paiement &eacute;chelonn&eacute; disponible</strong> &mdash; Selon les offres, r&eacute;glez en 2 ou 3 fois sans frais suppl&eacute;mentaires.
+              <strong className="text-[#1A1A1A]">Paiement échelonné disponible</strong> - Selon les offres, réglez en 2 ou 3 fois sans frais supplémentaires.
             </span>
           </motion.div>
         </div>
@@ -471,7 +471,7 @@ export function ModeJeune() {
             >
               
               <span className="text-white" style={{ fontSize: "13px", lineHeight: 1.6 }}>
-                Des prix &eacute;tudi&eacute;s pour permettre &agrave; chacun de se constituer une garde-robe compl&egrave;te.
+                Des prix étudiés pour permettre à chacun de se constituer une garde-robe complète.
               </span>
             </motion.div>
           </div>
@@ -479,17 +479,17 @@ export function ModeJeune() {
             <motion.div initial={{ opacity: 0, x: 20 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }}>
               
               <h2 className="text-white mb-6" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(24px, 3.5vw, 36px)", lineHeight: 1.2 }}>
-                Une garde-robe <span className="text-[#E8A830]">coh&eacute;rente</span>, fond&eacute;e sur les habitudes r&eacute;elles
+                Une garde-robe <span className="text-[#E8A830]">cohérente</span>, fondée sur les habitudes réelles
               </h2>
               <div className="text-white/60 space-y-4" style={{ fontSize: "14px", lineHeight: 1.85 }}>
                 <p className="m-0">
-                  Les packs permettent de construire une garde-robe coh&eacute;rente, fond&eacute;e sur les habitudes r&eacute;elles de la jeunesse urbaine et sur des pi&egrave;ces faciles &agrave; porter au quotidien.
+                  Les packs permettent de construire une garde-robe cohérente, fondée sur les habitudes réelles de la jeunesse urbaine et sur des pièces faciles à porter au quotidien.
                 </p>
                 <p className="m-0">
-                  L'offre privil&eacute;gie des ensembles simples &agrave; associer, adapt&eacute;s &agrave; plusieurs moments de la journ&eacute;e et pens&eacute;s pour r&eacute;pondre &agrave; des besoins imm&eacute;diats en mati&egrave;re de pr&eacute;sentation, de confort et de style.
+                  L'offre privilégie des ensembles simples à associer, adaptés à plusieurs moments de la journée et pensés pour répondre à des besoins immédiats en matière de présentation, de confort et de style.
                 </p>
                 <p className="m-0">
-                  Selon les offres disponibles, certaines formules peuvent &eacute;galement int&eacute;grer un paiement &eacute;chelonn&eacute;, afin de rendre l'acc&egrave;s plus souple et plus compatible avec les r&eacute;alit&eacute;s budg&eacute;taires du public vis&eacute;.
+                  Selon les offres disponibles, certaines formules peuvent également intégrer un paiement échelonné, afin de rendre l'accès plus souple et plus compatible avec les réalités budgétaires du public visé.
                 </p>
               </div>
               <div className="mt-8 grid grid-cols-3 gap-4">
@@ -548,7 +548,7 @@ export function ModeJeune() {
           <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="text-center mb-10">
             
             <h2 className="text-[#1A1A1A] mb-4" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(24px, 4vw, 36px)", lineHeight: 1.15 }}>
-              L'&eacute;nergie de la <span className="text-[#D4523A]">jeunesse urbaine</span>
+              L'énergie de la <span className="text-[#D4523A]">jeunesse urbaine</span>
             </h2>
           </motion.div>
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3">
@@ -584,7 +584,7 @@ export function ModeJeune() {
               Choisissez votre pack et composez un style qui vous <span className="text-[#E8A830]">ressemble</span>
             </h2>
             <p className="text-white/60 max-w-2xl mx-auto mb-10 m-0" style={{ fontSize: "15px", lineHeight: 1.8 }}>
-              Dans un esprit actuel, pratique et accessible. Parce que bien s'habiller ne devrait jamais &ecirc;tre un luxe.
+              Dans un esprit actuel, pratique et accessible. Parce que bien s'habiller ne devrait jamais être un luxe.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <motion.a

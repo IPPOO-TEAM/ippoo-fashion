@@ -312,8 +312,8 @@ export function Motifs() {
 
       <BannerCTA
         variant="dark"
-        title="Commandez vos tissus &agrave; motifs sur mesure"
-        subtitle="Nos artisans tisserands cr&eacute;ent des motifs exclusifs selon vos envies. Wax, bogolan, kente et plus."
+        title="Commandez vos tissus à motifs sur mesure"
+        subtitle="Nos artisans tisserands créent des motifs exclusifs selon vos envies. Wax, bogolan, kente et plus."
         buttonText="Voir les tissus"
         buttonLink="/tissus"
         secondaryText="Contacter un artisan"

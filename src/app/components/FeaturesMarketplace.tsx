@@ -11,16 +11,16 @@ import {
 const featCategories = [
   {
     id: "acheteur",
-    label: "Exp&eacute;rience Acheteur",
+    label: "Expérience Acheteur",
     color: "#D4523A",
     sections: [
       {
-        icon: Search, title: "Navigation &amp; d&eacute;couverte", color: "#0066FF",
+        icon: Search, title: "Navigation &amp; découverte", color: "#0066FF",
         features: [
-          "Parcours par cat&eacute;gories et sous-cat&eacute;gories",
-          "Recherche intelligente avec suggestions en temps r&eacute;el",
-          "Filtres avanc&eacute;s : prix, taille, &eacute;tat, style, localisation",
-          "Recommandations personnalis&eacute;es selon votre profil",
+          "Parcours par catégories et sous-catégories",
+          "Recherche intelligente avec suggestions en temps réel",
+          "Filtres avancés : prix, taille, état, style, localisation",
+          "Recommandations personnalisées selon votre profil",
           "Produits similaires et tendances du moment",
         ],
       },
@@ -29,19 +29,19 @@ const featCategories = [
         features: [
           "Ajout au panier avec sauvegarde automatique",
           "Achat direct (Buy Now) en un clic",
-          "Commande personnalis&eacute;e &agrave; un vendeur sp&eacute;cifique",
-          "Appels &agrave; commande publics : plusieurs vendeurs proposent",
-          "N&eacute;gociation et discussion avant achat",
-          "Suivi de commande en temps r&eacute;el",
+          "Commande personnalisée à un vendeur spécifique",
+          "Appels à commande publics : plusieurs vendeurs proposent",
+          "Négociation et discussion avant achat",
+          "Suivi de commande en temps réel",
         ],
       },
       {
-        icon: Users, title: "Achat group&eacute;", color: "#D4568A",
+        icon: Users, title: "Achat groupé", color: "#D4568A",
         features: [
-          "Cr&eacute;ation d'un achat group&eacute; par tout utilisateur",
-          "Invitation de participants (amis, communaut&eacute;)",
-          "Objectif de quantit&eacute; ou de prix r&eacute;duit",
-          "R&eacute;duction automatique selon le nombre de participants",
+          "Création d'un achat groupé par tout utilisateur",
+          "Invitation de participants (amis, communauté)",
+          "Objectif de quantité ou de prix réduit",
+          "Réduction automatique selon le nombre de participants",
           "Paiement individuel ou collectif",
           "Suivi de groupe et notifications",
         ],
@@ -49,36 +49,36 @@ const featCategories = [
       {
         icon: Globe, title: "Achats internationaux (diaspora)", color: "#C9A84C",
         features: [
-          "Commande depuis l'&eacute;tranger (Europe, USA, etc.)",
+          "Commande depuis l'étranger (Europe, USA, etc.)",
           "Paiement international (cartes, solutions en ligne)",
           "Livraison vers l'Afrique (famille, proches) ou l'international",
           "Conversion automatique des devises",
-          "Option &laquo;&nbsp;acheter pour quelqu'un&nbsp;&raquo;",
+          "Option &laquo; acheter pour quelqu'un &raquo;",
         ],
       },
       {
         icon: MessageSquare, title: "Communication &amp; interaction", color: "#9333EA",
         features: [
-          "Messagerie acheteur &harr; vendeur int&eacute;gr&eacute;e",
-          "Demande d'informations produit d&eacute;taill&eacute;es",
-          "N&eacute;gociation de prix en direct",
-          "Partage de photos et d&eacute;tails suppl&eacute;mentaires",
+          "Messagerie acheteur &harr; vendeur intégrée",
+          "Demande d'informations produit détaillées",
+          "Négociation de prix en direct",
+          "Partage de photos et détails supplémentaires",
         ],
       },
       {
         icon: Lightbulb, title: "Guidage &amp; assistance intelligente", color: "#F97316",
         features: [
-          "Recommandations bas&eacute;es sur le profil et pr&eacute;f&eacute;rences",
+          "Recommandations basées sur le profil et préférences",
           "Assistant de style : aide au choix tenue / look",
-          "Suggestions selon &eacute;v&eacute;nement (mariage, sport, quotidien)",
-          "Parcours guid&eacute; : &laquo;&nbsp;Je cherche une tenue pour&hellip;&nbsp;&raquo;",
+          "Suggestions selon événement (mariage, sport, quotidien)",
+          "Parcours guidé : &laquo; Je cherche une tenue pour… &raquo;",
         ],
       },
       {
         icon: Headphones, title: "Assistance &amp; accompagnement", color: "#B86B5A",
         features: [
           "Chat support en ligne",
-          "Personal shopper d&eacute;di&eacute;",
+          "Personal shopper dédié",
           "Aide en boutique / point relais",
           "Accompagnement choix et essayage",
           "Prise de rendez-vous",
@@ -96,35 +96,35 @@ const featCategories = [
         features: [
           "Choix du mode de livraison",
           "Livraison locale et internationale",
-          "Suivi en temps r&eacute;el avec notifications",
-          "Livraison group&eacute;e : co&ucirc;ts optimis&eacute;s pour achats group&eacute;s",
+          "Suivi en temps réel avec notifications",
+          "Livraison groupée : coûts optimisés pour achats groupés",
         ],
       },
       {
         icon: CreditCard, title: "Paiement", color: "#10B981",
         features: [
-          "Mobile Money (Orange Money, MTN, Wave&hellip;)",
+          "Mobile Money (Orange Money, MTN, Wave…)",
           "Carte bancaire (Visa, Mastercard)",
-          "Paiement international s&eacute;curis&eacute;",
-          "Paiement &agrave; la livraison (optionnel)",
-          "Paiement fractionn&eacute; (si applicable)",
+          "Paiement international sécurisé",
+          "Paiement à la livraison (optionnel)",
+          "Paiement fractionné (si applicable)",
         ],
       },
       {
-        icon: Heart, title: "Exp&eacute;rience utilisateur", color: "#D4568A",
+        icon: Heart, title: "Expérience utilisateur", color: "#D4568A",
         features: [
-          "Favoris (wishlist) illimit&eacute;s",
+          "Favoris (wishlist) illimités",
           "Historique complet des achats",
-          "Alertes : baisse de prix, disponibilit&eacute;",
-          "Notifications personnalis&eacute;es",
+          "Alertes : baisse de prix, disponibilité",
+          "Notifications personnalisées",
         ],
       },
       {
-        icon: Shield, title: "Confiance &amp; qualit&eacute;", color: "#C9A84C",
+        icon: Shield, title: "Confiance &amp; qualité", color: "#C9A84C",
         features: [
-          "Avis et notes produits v&eacute;rifi&eacute;s",
+          "Avis et notes produits vérifiés",
           "Notation et badges vendeurs",
-          "V&eacute;rification des vendeurs",
+          "Vérification des vendeurs",
           "Gestion transparente des litiges",
         ],
       },
@@ -132,15 +132,15 @@ const featCategories = [
   },
   {
     id: "vendeur",
-    label: "C&ocirc;t&eacute; Vendeur",
+    label: "Côté Vendeur",
     color: "#E8A830",
     sections: [
       {
         icon: BarChart3, title: "Gestion &amp; outils vendeur", color: "#0066FF",
         features: [
-          "Publication de produits simplifi&eacute;e",
-          "R&eacute;ponse aux appels &agrave; commande",
-          "Gestion compl&egrave;te des commandes",
+          "Publication de produits simplifiée",
+          "Réponse aux appels à commande",
+          "Gestion complète des commandes",
           "Communication directe avec les clients",
           "Tableau de bord et statistiques de ventes",
         ],
@@ -148,11 +148,11 @@ const featCategories = [
       {
         icon: Megaphone, title: "Marketing &amp; engagement", color: "#D4568A",
         features: [
-          "Promotions et r&eacute;ductions personnalis&eacute;es",
-          "Offres sp&eacute;ciales : achat group&eacute;, packs",
+          "Promotions et réductions personnalisées",
+          "Offres spéciales : achat groupé, packs",
           "Mise en avant produits et vendeurs",
-          "Campagnes cibl&eacute;es par segment client",
-          "Programme de fid&eacute;lit&eacute; int&eacute;gr&eacute;",
+          "Campagnes ciblées par segment client",
+          "Programme de fidélité intégré",
         ],
       },
     ],
@@ -165,16 +165,16 @@ export function FeaturesMarketplace() {
 
   return (
     <>
-      {/* Section Fonctionnalit&eacute;s */}
+      {/* Section Fonctionnalités */}
       <section className="bg-[#F5F0EB]">
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-14 lg:py-20">
           <div className="text-center mb-10">
             <span className="text-[#D4523A] uppercase tracking-[0.2em] block mb-2" style={{ fontSize: "10px", fontWeight: 700 }}>Plateforme</span>
             <h2 className="m-0 mb-3" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(22px, 3vw, 34px)", color: "#1A1A1A" }}>
-              <span dangerouslySetInnerHTML={{ __html: "Fonctionnalit&eacute;s IPPOO Marketplace" }} />
+              <span dangerouslySetInnerHTML={{ __html: "Fonctionnalités IPPOO Marketplace" }} />
             </h2>
             <p className="text-[#6B6355] max-w-xl mx-auto m-0" style={{ fontSize: "13px", lineHeight: 1.7 }}>
-              <span dangerouslySetInnerHTML={{ __html: "Une exp&eacute;rience d'achat compl&egrave;te con&ccedil;ue pour la mode africaine : de la d&eacute;couverte au paiement, de l'achat group&eacute; &agrave; la livraison internationale." }} />
+              <span dangerouslySetInnerHTML={{ __html: "Une expérience d'achat complète conçue pour la mode africaine : de la découverte au paiement, de l'achat groupé à la livraison internationale." }} />
             </p>
           </div>
 
@@ -189,7 +189,7 @@ export function FeaturesMarketplace() {
             ))}
           </div>
 
-          {/* Grille de fonctionnalit&eacute;s */}
+          {/* Grille de fonctionnalités */}
           <div key={activeTab}>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
               {activeCat.sections.map((s, i) => (
@@ -216,7 +216,7 @@ export function FeaturesMarketplace() {
         </div>
       </section>
 
-      {/* Section Strat&eacute;gies Marketing */}
+      {/* Section Stratégies Marketing */}
       <section className="bg-white border-t border-black/5">
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-14 lg:py-20">
           <div className="flex items-center gap-4 mb-10">
@@ -224,21 +224,21 @@ export function FeaturesMarketplace() {
             <div>
               <span className="text-[#E63F78] uppercase tracking-[0.2em] block mb-1" style={{ fontSize: "10px", fontWeight: 700 }}>Marketing</span>
               <h2 className="m-0" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(20px, 3vw, 28px)", color: "#1A1A1A" }}>
-                <span dangerouslySetInnerHTML={{ __html: "Strat&eacute;gies d'engagement &amp; croissance" }} />
+                <span dangerouslySetInnerHTML={{ __html: "Stratégies d'engagement &amp; croissance" }} />
               </h2>
             </div>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-10">
             {[
-              { icon: Percent, title: "Promotions flash", desc: "R&eacute;ductions limit&eacute;es dans le temps pour cr&eacute;er l'urgence et booster les conversions.", color: "#EF4444" },
-              { icon: Gift, title: "Packs &amp; offres group&eacute;es", desc: "Bundles produits avec r&eacute;duction automatique. Plus on ach&egrave;te ensemble, plus on &eacute;conomise.", color: "#10B981" },
-              { icon: Star, title: "Mise en avant premium", desc: "Produits et vendeurs sponsoris&eacute;s en haut des r&eacute;sultats et sur la page d'accueil.", color: "#C9A84C" },
-              { icon: Megaphone, title: "Campagnes cibl&eacute;es", desc: "Ciblage par localisation, style, budget et historique d'achat pour maximiser la pertinence.", color: "#0066FF" },
-              { icon: Bell, title: "Alertes personnalis&eacute;es", desc: "Notifications push pour les baisses de prix, nouveaut&eacute;s et retours en stock.", color: "#9333EA" },
-              { icon: UserCheck, title: "Programme fid&eacute;lit&eacute;", desc: "Points IPPOO cumul&eacute;s &agrave; chaque achat, convertibles en r&eacute;ductions sur la plateforme.", color: "#D4568A" },
-              { icon: Eye, title: "Social commerce", desc: "Partage de looks et favoris sur les r&eacute;seaux. Chaque partage g&eacute;n&egrave;re du trafic organique.", color: "#F97316" },
-              { icon: Calendar, title: "&Eacute;v&eacute;nements saisonniers", desc: "Campagnes Ta&iuml;ba, Ramadan, No&euml;l, rentr&eacute;e : contenus et offres adapt&eacute;s au calendrier africain.", color: "#B86B5A" },
+              { icon: Percent, title: "Promotions flash", desc: "Réductions limitées dans le temps pour créer l'urgence et booster les conversions.", color: "#EF4444" },
+              { icon: Gift, title: "Packs &amp; offres groupées", desc: "Bundles produits avec réduction automatique. Plus on achète ensemble, plus on économise.", color: "#10B981" },
+              { icon: Star, title: "Mise en avant premium", desc: "Produits et vendeurs sponsorisés en haut des résultats et sur la page d'accueil.", color: "#C9A84C" },
+              { icon: Megaphone, title: "Campagnes ciblées", desc: "Ciblage par localisation, style, budget et historique d'achat pour maximiser la pertinence.", color: "#0066FF" },
+              { icon: Bell, title: "Alertes personnalisées", desc: "Notifications push pour les baisses de prix, nouveautés et retours en stock.", color: "#9333EA" },
+              { icon: UserCheck, title: "Programme fidélité", desc: "Points IPPOO cumulés à chaque achat, convertibles en réductions sur la plateforme.", color: "#D4568A" },
+              { icon: Eye, title: "Social commerce", desc: "Partage de looks et favoris sur les réseaux. Chaque partage génère du trafic organique.", color: "#F97316" },
+              { icon: Calendar, title: "Événements saisonniers", desc: "Campagnes Taïba, Ramadan, Noël, rentrée : contenus et offres adaptés au calendrier africain.", color: "#B86B5A" },
             ].map((s, i) => (
               <div key={i}
                 className="border border-black/6 p-5 hover:shadow-md transition-all group bg-[#FAFAF8]">
@@ -251,11 +251,11 @@ export function FeaturesMarketplace() {
             ))}
           </div>
 
-          {/* R&eacute;sum&eacute; chiffr&eacute; */}
+          {/* Résumé chiffré */}
           <div className="bg-[#1A1A1A] p-6 lg:p-8">
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 text-center">
               {[
-                { value: "50+", label: "Fonctionnalit&eacute;s", icon: Zap },
+                { value: "50+", label: "Fonctionnalités", icon: Zap },
                 { value: "13", label: "Modules", icon: Package },
                 { value: "5", label: "Moyens de paiement", icon: CreditCard },
                 { value: "24/7", label: "Assistance", icon: Headphones },

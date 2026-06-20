@@ -20,7 +20,7 @@ export function RencontreEvenements() {
         <button onClick={() => navigate(-1)}><ArrowLeft size={20} color="#1A1A1A" /></button>
         <div>
           <h2 style={{ fontSize: "20px", color: "#1A1A1A", fontFamily: "'Playfair Display', serif" }}>
-            <span dangerouslySetInnerHTML={{ __html: "&Eacute;v&eacute;nements" }} />
+            <span dangerouslySetInnerHTML={{ __html: "Événements" }} />
           </h2>
           <p style={{ fontSize: "11px", color: "#9B9285" }} dangerouslySetInnerHTML={{ __html: "Rencontrez-vous en vrai" }} />
         </div>

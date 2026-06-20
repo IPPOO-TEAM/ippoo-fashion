@@ -174,7 +174,7 @@ export function Podcast() {
       </div>
 
       <StripCTA
-        text="&Eacute;coutez nos podcasts sur Spotify, Apple Podcasts et YouTube"
+        text="Écoutez nos podcasts sur Spotify, Apple Podcasts et YouTube"
         buttonText="S'abonner au podcast"
         buttonLink="/club-ippoo"
         variant="accent"
@@ -184,8 +184,8 @@ export function Podcast() {
 
       <BannerCTA
         variant="dark"
-        title="Proposez un sujet ou devenez invit&eacute;(e)"
-        subtitle="Vous avez une expertise mode, beaut&eacute; ou culture africaine ? Partagez-la dans notre podcast."
+        title="Proposez un sujet ou devenez invité(e)"
+        subtitle="Vous avez une expertise mode, beauté ou culture africaine ? Partagez-la dans notre podcast."
         buttonText="Nous contacter"
         buttonLink="/partenaires"
       />

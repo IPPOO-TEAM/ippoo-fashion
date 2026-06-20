@@ -382,7 +382,7 @@ export function Cosmetique() {
                 className="text-white uppercase tracking-[0.15em]"
                 style={{ fontSize: "9px", fontWeight: 700 }}
               >
-                <strong>5</strong> rubriques &bull; <strong>58</strong> articles
+                <strong>5</strong> rubriques • <strong>58</strong> articles
               </span>
             </div>
 
@@ -1203,8 +1203,8 @@ export function Cosmetique() {
 
       <BannerCTA
         variant="gradient"
-        title="Votre routine beaut&eacute; sur mesure"
-        subtitle="Diagnostic de peau gratuit et recommandations personnalis&eacute;es par nos experts beaut&eacute; IPPOO."
+        title="Votre routine beauté sur mesure"
+        subtitle="Diagnostic de peau gratuit et recommandations personnalisées par nos experts beauté IPPOO."
         buttonText="Commencer le diagnostic"
         buttonLink="/conseil-personnalise"
         secondaryText="Voir tous les produits"

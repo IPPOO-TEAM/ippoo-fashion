@@ -72,7 +72,7 @@ export function Lifestyle() {
           <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7 }} className="max-w-2xl">
             <div className="flex items-center gap-3 mb-5">
               <span className="px-3 py-1.5 text-white uppercase tracking-[0.15em]" style={{ fontSize: "9px", fontWeight: 700, backgroundColor: "#10B981" }}>Lifestyle</span>
-              <span className="text-white uppercase tracking-[0.15em]" style={{ fontSize: "9px", fontWeight: 700 }}><strong>53</strong> articles &bull; <strong>6</strong> rubriques</span>
+              <span className="text-white uppercase tracking-[0.15em]" style={{ fontSize: "9px", fontWeight: 700 }}><strong>53</strong> articles • <strong>6</strong> rubriques</span>
             </div>
             <h1 className="text-white uppercase m-0 mb-5" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(32px, 6vw, 56px)", letterSpacing: "0.06em", lineHeight: 1.05 }}>
               L'art de vivre a l'africaine
@@ -172,9 +172,9 @@ export function Lifestyle() {
       </section>
 
       <DualCTA
-        leftTitle="D&eacute;couvrez notre s&eacute;lection d&eacute;co"
-        leftDesc="Mobilier, objets et textiles inspir&eacute;s de l'artisanat africain pour sublimer votre int&eacute;rieur."
-        leftButton="Voir la d&eacute;co"
+        leftTitle="Découvrez notre sélection déco"
+        leftDesc="Mobilier, objets et textiles inspirés de l'artisanat africain pour sublimer votre intérieur."
+        leftButton="Voir la déco"
         leftLink="/decoration"
         rightTitle="Voyagez avec style"
         rightDesc="Nos guides fashion &amp; lifestyle pour les destinations les plus chic du continent."

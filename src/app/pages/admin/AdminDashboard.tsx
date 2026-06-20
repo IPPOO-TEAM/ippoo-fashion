@@ -74,41 +74,41 @@ const stats = [
 
 const salesData = [
   { name: "Jan", ventes: 4200000, commandes: 120 },
-  { name: "F&eacute;v", ventes: 5100000, commandes: 145 },
+  { name: "Fév", ventes: 5100000, commandes: 145 },
   { name: "Mar", ventes: 6800000, commandes: 189 },
   { name: "Avr", ventes: 5900000, commandes: 167 },
   { name: "Mai", ventes: 7200000, commandes: 198 },
   { name: "Juin", ventes: 8500000, commandes: 234 },
   { name: "Juil", ventes: 9200000, commandes: 256 },
-  { name: "Ao&ucirc;", ventes: 10100000, commandes: 278 },
+  { name: "Aoû", ventes: 10100000, commandes: 278 },
   { name: "Sep", ventes: 11300000, commandes: 301 },
   { name: "Oct", ventes: 10800000, commandes: 289 },
   { name: "Nov", ventes: 11900000, commandes: 312 },
-  { name: "D&eacute;c", ventes: 12450000, commandes: 284 },
+  { name: "Déc", ventes: 12450000, commandes: 284 },
 ];
 
 const categoryData = [
   { name: "Mode Femme", value: 4200, color: "#D4523A" },
   { name: "Mode Homme", value: 2800, color: "#0066FF" },
   { name: "Bijoux", value: 1900, color: "#E8A830" },
-  { name: "Beaut&eacute;", value: 2300, color: "#E91E8C" },
+  { name: "Beauté", value: 2300, color: "#E91E8C" },
   { name: "Accessoires", value: 1600, color: "#10B981" },
 ];
 
 const topProducts = [
-  { name: "Robe Ankara Structur&eacute;e", sales: 89, revenue: 4005000, stock: 12 },
-  { name: "S&eacute;rum Eclat Vitamine C", sales: 127, revenue: 2349500, stock: 45 },
+  { name: "Robe Ankara Structurée", sales: 89, revenue: 4005000, stock: 12 },
+  { name: "Sérum Eclat Vitamine C", sales: 127, revenue: 2349500, stock: 45 },
   { name: "Boucles Soleil d'Or", sales: 78, revenue: 2730000, stock: 8 },
-  { name: "Beurre de Karit&eacute; Pur", sales: 203, revenue: 1806700, stock: 89 },
-  { name: "Sac cuir tress&eacute; Sahel", sales: 65, revenue: 3120000, stock: 3 },
+  { name: "Beurre de Karité Pur", sales: 203, revenue: 1806700, stock: 89 },
+  { name: "Sac cuir tressé Sahel", sales: 65, revenue: 3120000, stock: 3 },
 ];
 
 const recentOrders = [
   { id: "#CMD-2847", customer: "Aminata Diallo", amount: 125000, status: "En cours", date: "Il y a 5 min" },
-  { id: "#CMD-2846", customer: "Koffi Mensah", amount: 89000, status: "Livr&eacute;", date: "Il y a 23 min" },
+  { id: "#CMD-2846", customer: "Koffi Mensah", amount: 89000, status: "Livré", date: "Il y a 23 min" },
   { id: "#CMD-2845", customer: "Fatou Ba", amount: 234000, status: "En cours", date: "Il y a 1h" },
-  { id: "#CMD-2844", customer: "Ibrahim Traor&eacute;", amount: 56000, status: "Annul&eacute;", date: "Il y a 2h" },
-  { id: "#CMD-2843", customer: "Awa Sow", amount: 178000, status: "Livr&eacute;", date: "Il y a 3h" },
+  { id: "#CMD-2844", customer: "Ibrahim Traoré", amount: 56000, status: "Annulé", date: "Il y a 2h" },
+  { id: "#CMD-2843", customer: "Awa Sow", amount: 178000, status: "Livré", date: "Il y a 3h" },
 ];
 
 export function AdminDashboard() {
@@ -185,7 +185,7 @@ export function AdminDashboard() {
         <h1 className="text-2xl font-bold text-[#1A1A1A] m-0 mb-2" style={{ fontFamily: "'Playfair Display', serif" }}>
           Dashboard
         </h1>
-        <p className="text-[#6B6355] text-sm m-0">Vue d'ensemble de votre activit&eacute;</p>
+        <p className="text-[#6B6355] text-sm m-0">Vue d'ensemble de votre activité</p>
       </div>
 
       {/* Stats Grid */}
@@ -231,7 +231,7 @@ export function AdminDashboard() {
           <div className="flex items-center justify-between mb-6">
             <div>
               <h3 className="text-lg font-bold text-[#1A1A1A] m-0 mb-1">Ventes mensuelles</h3>
-              <p className="text-sm text-[#6B6355] m-0">Ann&eacute;e 2026</p>
+              <p className="text-sm text-[#6B6355] m-0">Année 2026</p>
             </div>
             <select
               value={period}
@@ -267,7 +267,7 @@ export function AdminDashboard() {
           transition={{ delay: 0.5 }}
           className="bg-white p-6 rounded-xl border border-black/8"
         >
-          <h3 className="text-lg font-bold text-[#1A1A1A] m-0 mb-4">Ventes par cat&eacute;gorie</h3>
+          <h3 className="text-lg font-bold text-[#1A1A1A] m-0 mb-4">Ventes par catégorie</h3>
           <ResponsiveContainer width="100%" height={250}>
             <PieChart>
               <Pie
@@ -324,7 +324,7 @@ export function AdminDashboard() {
                 </div>
                 <div className="flex items-center gap-4 text-xs text-[#6B6355]">
                   <span>{product.sales} ventes</span>
-                  <span>&bull;</span>
+                  <span>•</span>
                   <span className="font-semibold text-[#1A1A1A]">{formatFCFA(product.revenue)}</span>
                 </div>
               </div>
@@ -345,7 +345,7 @@ export function AdminDashboard() {
           className="bg-white rounded-xl border border-black/8 overflow-hidden"
         >
           <div className="px-6 py-4 border-b border-black/8">
-            <h3 className="text-lg font-bold text-[#1A1A1A] m-0">Commandes r&eacute;centes</h3>
+            <h3 className="text-lg font-bold text-[#1A1A1A] m-0">Commandes récentes</h3>
           </div>
           <div className="divide-y divide-black/8">
             {recentOrders.map((order, i) => (
@@ -356,7 +356,7 @@ export function AdminDashboard() {
                     <p className="text-xs text-[#6B6355] m-0" dangerouslySetInnerHTML={{ __html: order.customer }} />
                   </div>
                   <span className={`text-xs px-2 py-1 rounded-full ${
-                    order.status === "Livr&eacute;" ? "bg-[#D1FAE5] text-[#065F46]" :
+                    order.status === "Livré" ? "bg-[#D1FAE5] text-[#065F46]" :
                     order.status === "En cours" ? "bg-[#DBEAFE] text-[#1E40AF]" :
                     "bg-[#FEE2E2] text-[#991B1B]"
                   }`} dangerouslySetInnerHTML={{ __html: order.status }}>

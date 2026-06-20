@@ -1,6 +1,7 @@
 import React from "react";
-import { Link, useParams } from "react-router";
+import { Link, useParams, useNavigate } from "react-router";
 import { motion } from "../utils/motion-shim";
+import { useCart } from "../components/CartContext";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 import {
   ArrowLeft,
@@ -24,6 +25,8 @@ import type { FriperieProduct } from "../data/friperieProducts";
 
 export function FriperieProductDetail() {
   const { id } = useParams();
+  const navigate = useNavigate();
+  const { addItem } = useCart();
   const [product, setProduct] = React.useState<FriperieProduct | null>(null);
   const [isLoading, setIsLoading] = React.useState(true);
 
@@ -113,9 +116,39 @@ export function FriperieProductDetail() {
 
   const sizes = Array.isArray(product.size) ? product.size : [product.size];
 
+  const buildCartItem = () => {
+    if (!product) return null;
+    return {
+      product,
+      quantity,
+      selectedSize: selectedSize || (Array.isArray(product.size) ? product.size[0] : product.size),
+      selectedColor: selectedColor || product.colors[0] || "",
+      selectedPattern: selectedPattern || undefined,
+      isBulkOrder,
+    };
+  };
+
   const handleAddToCart = () => {
+    const item = buildCartItem();
+    if (!item) return;
+    addItem(item);
     setAddedToCart(true);
     setTimeout(() => setAddedToCart(false), 2000);
+  };
+
+  const handleBuyNow = () => {
+    if (!product) return;
+    navigate("/checkout", {
+      state: {
+        cartItems: [{
+          name: product.name,
+          brand: product.brand || "IPPOO Friperie",
+          image: product.image,
+          qty: quantity,
+          unitPrice: finalPrice,
+        }],
+      },
+    });
   };
 
   return (
@@ -438,26 +471,37 @@ export function FriperieProductDetail() {
               </div>
 
               {/* Actions */}
-              <div className="flex gap-3">
+              <div className="space-y-3">
+                <div className="flex gap-3">
+                  <button
+                    onClick={handleAddToCart}
+                    disabled={product.stock <= 0}
+                    className="flex-1 flex items-center justify-center gap-2 bg-[#F97316] text-white px-6 py-4 hover:bg-[#e86a0f] transition-all uppercase tracking-[0.1em] disabled:opacity-40 disabled:cursor-not-allowed"
+                    style={{ fontSize: "13px", fontWeight: 700 }}
+                  >
+                    {addedToCart ? (
+                      <>
+                        <Check size={18} />
+                        Ajouté au panier
+                      </>
+                    ) : (
+                      <>
+                        <ShoppingCart size={18} />
+                        Ajouter au panier
+                      </>
+                    )}
+                  </button>
+                  <button className="p-4 border border-black/15 hover:border-[#F97316] hover:bg-[#F97316]/5 transition-all">
+                    <Share2 size={18} className="text-[#1A1A1A]" />
+                  </button>
+                </div>
                 <button
-                  onClick={handleAddToCart}
-                  className="flex-1 flex items-center justify-center gap-2 bg-[#F97316] text-white px-6 py-4 hover:bg-[#e86a0f] transition-all uppercase tracking-[0.1em]"
+                  onClick={handleBuyNow}
+                  disabled={product.stock <= 0}
+                  className="w-full bg-[#1A1A1A] text-white px-6 py-4 hover:bg-black transition-all uppercase tracking-[0.1em] disabled:opacity-40 disabled:cursor-not-allowed"
                   style={{ fontSize: "13px", fontWeight: 700 }}
                 >
-                  {addedToCart ? (
-                    <>
-                      <Check size={18} />
-                      Ajouté au panier
-                    </>
-                  ) : (
-                    <>
-                      <ShoppingCart size={18} />
-                      Ajouter au panier
-                    </>
-                  )}
-                </button>
-                <button className="p-4 border border-black/15 hover:border-[#F97316] hover:bg-[#F97316]/5 transition-all">
-                  <Share2 size={18} className="text-[#1A1A1A]" />
+                  {product.stock <= 0 ? "Rupture de stock" : "Acheter maintenant"}
                 </button>
               </div>
 

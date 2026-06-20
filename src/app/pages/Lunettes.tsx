@@ -172,7 +172,7 @@ export function Lunettes() {
               L'accessoire qui change tout
             </h1>
             <p className="text-white/45 mb-10 max-w-lg m-0" style={{ fontSize: "15px", lineHeight: 1.9 }}>
-              Choisir la bonne monture, c'est choisir comment le monde vous voit. Forme du visage, couleurs, mati&egrave;res, maquillage, budget&hellip; le guide d&eacute;finitif pour porter ses lunettes comme un accessoire de mode.
+              Choisir la bonne monture, c'est choisir comment le monde vous voit. Forme du visage, couleurs, matières, maquillage, budget… le guide définitif pour porter ses lunettes comme un accessoire de mode.
             </p>
             <div className="flex flex-wrap gap-3">
               {["Forme du visage", "Couleurs & mati\u00e8res", "Styles", "Maquillage", "Shopping"].map((s, i) => (
@@ -188,7 +188,7 @@ export function Lunettes() {
           ═══════════════════════════════════════════════════════════ */}
       <section id="section-0" className="bg-white">
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-14 lg:py-24">
-          <SectionLabel accent="#C9A84C" label="Morphologie" title="Quelle monture pour votre visage ?" subtitle="Six formes de visage, six strat&eacute;gies pour trouver l'&eacute;quilibre parfait" />
+          <SectionLabel accent="#C9A84C" label="Morphologie" title="Quelle monture pour votre visage ?" subtitle="Six formes de visage, six stratégies pour trouver l'équilibre parfait" />
 
           <div className="grid grid-cols-1 lg:grid-cols-[320px_1fr] gap-8">
             {/* Selector */}
@@ -220,7 +220,7 @@ export function Lunettes() {
                   {faceShapes[activeShape].advice}
                 </p>
                 <div className="mb-5">
-                  <span className="text-[#1A1A1A] block mb-2" style={{ fontSize: "11px", fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.1em" }}>Montures recommand&eacute;es</span>
+                  <span className="text-[#1A1A1A] block mb-2" style={{ fontSize: "11px", fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.1em" }}>Montures recommandées</span>
                   <div className="flex flex-wrap gap-2">
                     {faceShapes[activeShape].frames.map(f => (
                       <span key={f} className="px-3 py-1.5 bg-[#FAF8F5] border border-[#C9A84C]/20 text-[#1A1A1A]" style={{ fontSize: "12px", fontWeight: 600 }}>{f}</span>
@@ -228,7 +228,7 @@ export function Lunettes() {
                   </div>
                 </div>
                 <div className="p-4 bg-[#FEF2F2] border border-[#EF4444]/10">
-                  <span className="text-[#EF4444] block mb-1" style={{ fontSize: "10px", fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.1em" }}>&Agrave; &eacute;viter</span>
+                  <span className="text-[#EF4444] block mb-1" style={{ fontSize: "10px", fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.1em" }}>À éviter</span>
                   <p className="text-[#6B6355] m-0" style={{ fontSize: "12px" }}>{faceShapes[activeShape].avoid}</p>
                 </div>
               </div>
@@ -261,7 +261,7 @@ export function Lunettes() {
           ═══════════════════════════════════════════════════════════ */}
       <section id="section-1" className="bg-[#F5F0EB]">
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-14 lg:py-24">
-          <SectionLabel accent="#B86B5A" label="Mat&eacute;riaux" title="Couleurs & mati&egrave;res" subtitle="Choisir ce qui illumine votre teint et exprime votre personnalit&eacute;" />
+          <SectionLabel accent="#B86B5A" label="Matériaux" title="Couleurs & matières" subtitle="Choisir ce qui illumine votre teint et exprime votre personnalité" />
 
           {/* Mat\u00e9riaux */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 mb-16">
@@ -275,7 +275,7 @@ export function Lunettes() {
                   <span>Poids</span><span style={{ fontWeight: 700 }}>{m.weight}</span>
                 </div>
                 <div className="flex items-center justify-between text-[#6B6355] mb-2" style={{ fontSize: "11px" }}>
-                  <span>Durabilit&eacute;</span>
+                  <span>Durabilité</span>
                   <div className="flex gap-1">
                     {Array.from({ length: 5 }, (_, si) => (
                       <div key={si} className="w-3 h-3 rounded-full" style={{ backgroundColor: si < m.durability ? "#C9A84C" : "#E8E0D4" }} />
@@ -308,7 +308,7 @@ export function Lunettes() {
               <div className="mt-6 p-5 bg-white border border-[#C9A84C]/20">
                 <Lightbulb size={16} className="text-[#C9A84C] mb-2" />
                 <p className="text-[#6B6355] m-0" style={{ fontSize: "12px", lineHeight: 1.7 }}>
-                  <strong className="text-[#1A1A1A]">R&egrave;gle d'or :</strong> monture forte + look minimaliste, ou monture discr&egrave;te + personnalit&eacute; via le rouge &agrave; l&egrave;vres, les bijoux ou les accessoires. Choisissez un point focal, jamais deux qui se concurrencent.
+                  <strong className="text-[#1A1A1A]">Règle d'or :</strong> monture forte + look minimaliste, ou monture discrète + personnalité via le rouge à lèvres, les bijoux ou les accessoires. Choisissez un point focal, jamais deux qui se concurrencent.
                 </p>
               </div>
             </div>
@@ -317,7 +317,7 @@ export function Lunettes() {
               <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent" />
               <div className="absolute bottom-4 left-4 right-4 bg-white/95 backdrop-blur-sm p-3">
                 <p className="text-[#1A1A1A] m-0" style={{ fontFamily: "'Playfair Display', serif", fontSize: "12px", fontStyle: "italic" }}>
-                  L'ac&eacute;tate offre la plus grande richesse de couleurs et de textures, du noir profond &agrave; l'&eacute;caille subtile.
+                  L'acétate offre la plus grande richesse de couleurs et de textures, du noir profond à l'écaille subtile.
                 </p>
               </div>
             </div>
@@ -374,7 +374,7 @@ export function Lunettes() {
       <section id="section-3" className="bg-[#1A1A1A]">
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-14 lg:py-24">
           <div className="text-center mb-12">
-            <span className="text-[#D4B68A] uppercase tracking-[0.2em] block mb-2" style={{ fontSize: "10px", fontWeight: 700 }}>Beaut&eacute;</span>
+            <span className="text-[#D4B68A] uppercase tracking-[0.2em] block mb-2" style={{ fontSize: "10px", fontWeight: 700 }}>Beauté</span>
             <h2 className="text-white m-0 mb-2" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(22px, 3vw, 32px)" }}>Lunettes & maquillage</h2>
             <p className="text-white/40 max-w-lg mx-auto m-0" style={{ fontSize: "13px", lineHeight: 1.6 }}>
               Comment ajuster teint, regard, sourcils et bouche quand la monture entre en jeu
@@ -415,7 +415,7 @@ export function Lunettes() {
                 <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent" />
                 <div className="absolute bottom-3 left-3 right-3 bg-white/10 backdrop-blur-sm p-3 border border-white/10">
                   <p className="text-white/80 m-0" style={{ fontFamily: "'Playfair Display', serif", fontSize: "12px", fontStyle: "italic" }}>
-                    Monture forte + bouche nude, ou monture discr&egrave;te + rouge statement : la r&egrave;gle du point focal unique.
+                    Monture forte + bouche nude, ou monture discrète + rouge statement : la règle du point focal unique.
                   </p>
                 </div>
               </div>
@@ -429,7 +429,7 @@ export function Lunettes() {
           ═══════════════════════════════════════════════════════════ */}
       <section className="bg-white border-t border-black/5">
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-14 lg:py-24">
-          <SectionLabelCenter accent="#C9A84C" label="Catalogue" title="700 mod&egrave;les &agrave; d&eacute;couvrir" subtitle="7 cat&eacute;gories, 100 mod&egrave;les chacune. Cliquez pour explorer la collection compl&egrave;te." />
+          <SectionLabelCenter accent="#C9A84C" label="Catalogue" title="700 modèles à découvrir" subtitle="7 catégories, 100 modèles chacune. Cliquez pour explorer la collection complète." />
 
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 mb-12">
             {lunettesCategories.map((cat, ci) => (
@@ -438,7 +438,7 @@ export function Lunettes() {
                   <ImageWithFallback src={cat.image} alt={cat.label} className="absolute inset-0 w-full h-full object-cover opacity-55 group-hover:opacity-70 group-hover:scale-105 transition-all duration-700" />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent" />
                   <div className="absolute bottom-0 left-0 right-0 p-4">
-                    <span className="px-2 py-0.5 bg-[#C9A84C]/20 text-[#C9A84C] uppercase tracking-[0.1em] mb-2 inline-block" style={{ fontSize: "8px", fontWeight: 700 }}>100 mod&egrave;les</span>
+                    <span className="px-2 py-0.5 bg-[#C9A84C]/20 text-[#C9A84C] uppercase tracking-[0.1em] mb-2 inline-block" style={{ fontSize: "8px", fontWeight: 700 }}>100 modèles</span>
                     <h3 className="text-white m-0 mb-1 group-hover:text-[#D4B68A] transition-colors" style={{ fontFamily: "'Playfair Display', serif", fontSize: "16px" }}>{cat.label}</h3>
                     <div className="flex flex-wrap gap-1 mb-2">
                       {cat.subcategories.slice(0, 3).map(s => (
@@ -463,7 +463,7 @@ export function Lunettes() {
                 <div className="flex items-center justify-between mb-4">
                   <h3 className="m-0" style={{ fontFamily: "'Playfair Display', serif", fontSize: "18px", color: "#1A1A1A" }}>{cat.label}</h3>
                   <Link to={`/lunettes/${cat.slug}`} className="text-[#C9A84C] flex items-center gap-1 hover:underline" style={{ fontSize: "11px", fontWeight: 700 }}>
-                    Voir les 100 mod&egrave;les <ChevronRight size={12} />
+                    Voir les 100 modèles <ChevronRight size={12} />
                   </Link>
                 </div>
                 <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4">
@@ -574,14 +574,14 @@ export function Lunettes() {
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-14 text-center">
           <Glasses size={32} className="text-[#C9A84C] mx-auto mb-4" />
           <h3 className="m-0 mb-3" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(20px, 3vw, 28px)", color: "#1A1A1A" }}>
-            Pr&ecirc;te &agrave; trouver la monture parfaite ?
+            Prête à trouver la monture parfaite ?
           </h3>
           <p className="text-[#6B6355] max-w-lg mx-auto mb-6 m-0" style={{ fontSize: "13px", lineHeight: 1.7 }}>
-            Explorez notre catalogue complet de lunettes et d&eacute;couvrez les cr&eacute;ateurs africains qui r&eacute;inventent l'eyewear.
+            Explorez notre catalogue complet de lunettes et découvrez les créateurs africains qui réinventent l'eyewear.
           </p>
           <div className="flex items-center justify-center gap-4 flex-wrap">
             <Link to="/lunettes/solaires-femme" className="inline-flex items-center gap-2 bg-[#1A1A1A] text-white px-6 py-3 hover:bg-[#333] transition-colors uppercase tracking-[0.12em]" style={{ fontSize: "11px", fontWeight: 700 }}>
-              Explorer le catalogue (700 mod&egrave;les) <ArrowRight size={14} />
+              Explorer le catalogue (700 modèles) <ArrowRight size={14} />
             </Link>
             <Link to="/catalogue" className="inline-flex items-center gap-2 border border-[#B86B5A] text-[#B86B5A] px-6 py-3 hover:bg-[#B86B5A] hover:text-white transition-colors uppercase tracking-[0.12em]" style={{ fontSize: "11px", fontWeight: 700 }}>
               Catalogue <ChevronRight size={14} />
@@ -607,7 +607,7 @@ function StyleContent({ style }: { style: typeof stylesTendances[0] }) {
       </div>
       <p className="text-[#6B6355] m-0 mb-4" style={{ fontSize: "13px", lineHeight: 1.7 }}>{style.desc}</p>
       <div className="mb-3">
-        <span className="text-[#1A1A1A] block mb-1" style={{ fontSize: "10px", fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.1em" }}>Look complet sugg&eacute;r&eacute;</span>
+        <span className="text-[#1A1A1A] block mb-1" style={{ fontSize: "10px", fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.1em" }}>Look complet suggéré</span>
         <p className="text-[#6B6355] m-0" style={{ fontSize: "12px", lineHeight: 1.6, fontStyle: "italic" }}>{style.look}</p>
       </div>
       <span className="text-[#B86B5A]" style={{ fontSize: "10px", fontWeight: 700 }}>Visages : {style.morpho}</span>

@@ -8,31 +8,31 @@ const myProfile = {
   name: "Vous",
   age: 28,
   city: "Abidjan",
-  country: "C&ocirc;te d'Ivoire",
+  country: "Côte d'Ivoire",
   image: "https://images.unsplash.com/photo-1625761595359-fc2fad031dc2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxCbGFjayUyMHdvbWFuJTIwbmF0dXJhbCUyMGhhaXIlMjBwaG9uZSUyMHNtaWxpbmd8ZW58MXx8fHwxNzc0MzE2MTkxfDA&ixlib=rb-4.1.0&q=80&w=1080",
   profession: "Designer",
-  bio: "Passionn&eacute;(e) de mode africaine et de design. Toujours en qu&ecirc;te de nouvelles inspirations.",
+  bio: "Passionné(e) de mode africaine et de design. Toujours en quête de nouvelles inspirations.",
   interests: ["Mode", "Design", "Voyages", "Art", "Cuisine"],
   verified: true,
   premium: false,
 };
 
 const stats = [
-  { icon: Heart, label: "Likes re&ccedil;us", value: "34", color: accent },
+  { icon: Heart, label: "Likes reçus", value: "34", color: accent },
   { icon: Eye, label: "Visites profil", value: "128", color: gold },
   { icon: Star, label: "Super likes", value: "5", color: "#7C3AED" },
 ];
 
 const menuItems = [
-  { icon: Edit3, label: "&Eacute;diter le profil", color: accent },
-  { icon: Verify, label: "V&eacute;rification du profil", color: "#22C55E", path: "/rencontre/verification" },
+  { icon: Edit3, label: "Éditer le profil", color: accent },
+  { icon: Verify, label: "Vérification du profil", color: "#22C55E", path: "/rencontre/verification" },
   { icon: Crown, label: "Passer Premium", color: gold, path: "/rencontre/premium" },
   { icon: BarChart3, label: "Tableau de bord", color: "#3B82F6", path: "/rencontre/dashboard" },
-  { icon: Brain, label: "Tests & Affinit&eacute;s", color: "#EC4899", path: "/rencontre/questionnaires" },
+  { icon: Brain, label: "Tests & Affinités", color: "#EC4899", path: "/rencontre/questionnaires" },
   { icon: Bookmark, label: "Favoris", color: "#F59E0B", path: "/rencontre/favoris" },
   { icon: Bell, label: "Notifications", color: "#F59E0B", path: "/rencontre/notifications" },
-  { icon: Shield, label: "S&eacute;curit&eacute; & confidentialit&eacute;", color: "#22C55E", path: "/rencontre/securite" },
-  { icon: Settings, label: "Param&egrave;tres", color: "#6B6355", path: "/rencontre/parametres" },
+  { icon: Shield, label: "Sécurité & confidentialité", color: "#22C55E", path: "/rencontre/securite" },
+  { icon: Settings, label: "Paramètres", color: "#6B6355", path: "/rencontre/parametres" },
   { icon: HelpCircle, label: "Aide & Support", color: "#3B82F6", path: "/rencontre/aide" },
 ];
 
@@ -111,7 +111,7 @@ export function RencontreMonProfil() {
       {/* Interests */}
       <div className="px-4 pb-4">
         <div className="rounded-2xl p-4" style={{ backgroundColor: "#FFF", border: "1px solid #E8E2D8" }}>
-          <h3 className="mb-3" style={{ fontSize: "14px", color: "#1A1A1A", fontWeight: 600 }} dangerouslySetInnerHTML={{ __html: "Centres d'int&eacute;r&ecirc;t" }} />
+          <h3 className="mb-3" style={{ fontSize: "14px", color: "#1A1A1A", fontWeight: 600 }} dangerouslySetInnerHTML={{ __html: "Centres d'intérêt" }} />
           <div className="flex flex-wrap gap-2">
             {myProfile.interests.map((interest, i) => (
               <span key={i} className="rounded-full px-3 py-1.5" style={{ fontSize: "11px", backgroundColor: `${gold}12`, color: gold, fontWeight: 600, border: `1px solid ${gold}25` }}>{interest}</span>
@@ -127,9 +127,9 @@ export function RencontreMonProfil() {
           <div className="rounded-2xl p-4 text-center" style={{ background: `linear-gradient(135deg, #1A1A1A, #2D2D2D)`, border: `1px solid ${gold}30` }}>
             <Crown size={24} color={gold} className="mx-auto mb-2" />
             <h3 className="text-white mb-1" style={{ fontSize: "15px" }}>Passez Premium</h3>
-            <p style={{ fontSize: "11px", color: "rgba(255,255,255,0.6)", lineHeight: 1.5 }} dangerouslySetInnerHTML={{ __html: "Likes illimit&eacute;s, visibilit&eacute; prioritaire, appels vid&eacute;o et plus." }} />
+            <p style={{ fontSize: "11px", color: "rgba(255,255,255,0.6)", lineHeight: 1.5 }} dangerouslySetInnerHTML={{ __html: "Likes illimités, visibilité prioritaire, appels vidéo et plus." }} />
             <button onClick={() => navigate("/rencontre/premium")} className="rounded-full px-6 py-2 mt-3 text-white" style={{ backgroundColor: gold, fontSize: "12px", fontWeight: 700 }}>
-              <span dangerouslySetInnerHTML={{ __html: "D&eacute;couvrir les offres" }} />
+              <span dangerouslySetInnerHTML={{ __html: "Découvrir les offres" }} />
             </button>
           </div>
         </div>
@@ -154,7 +154,7 @@ export function RencontreMonProfil() {
       <div className="px-4 mt-4">
         <button onClick={() => navigate("/rencontre")} className="w-full rounded-xl py-3 flex items-center justify-center gap-2" style={{ backgroundColor: "#FEF2F2", color: "#EF4444", fontSize: "13px", fontWeight: 600 }}>
           <LogOut size={16} />
-          <span dangerouslySetInnerHTML={{ __html: "D&eacute;connexion" }} />
+          <span dangerouslySetInnerHTML={{ __html: "Déconnexion" }} />
         </button>
       </div>
     </div>

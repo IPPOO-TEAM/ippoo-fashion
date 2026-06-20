@@ -50,7 +50,7 @@ function Block({ block, accent }: { block: ServiceBlock; accent: string }) {
       <div
         className="my-10 lg:my-14 py-8 px-6 lg:px-12 border-l-4" style={{ borderColor: accent, backgroundColor: `${accent}08` }}>
         <p className="text-[#1A1A1A] m-0 italic" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(16px, 2.5vw, 22px)", lineHeight: 1.6 }} dangerouslySetInnerHTML={{ __html: `&laquo; ${block.quote} &raquo;` }} />
-        {block.quoteAuthor && <span className="block mt-4 uppercase tracking-[0.15em]" style={{ fontSize: "10px", fontWeight: 700, color: accent }} dangerouslySetInnerHTML={{ __html: `&mdash; ${block.quoteAuthor}` }} />}
+        {block.quoteAuthor && <span className="block mt-4 uppercase tracking-[0.15em]" style={{ fontSize: "10px", fontWeight: 700, color: accent }} dangerouslySetInnerHTML={{ __html: `- ${block.quoteAuthor}` }} />}
       </div>
     );
   }
@@ -157,7 +157,7 @@ export function ServicePage(props: ServicePageProps) {
                   <ul className="m-0 p-0 list-none space-y-1.5">
                     {m.items.map((it, j) => (
                       <li key={j} className="flex items-start gap-2 text-[#6B6355]" style={{ fontSize: "12px", lineHeight: 1.6 }}>
-                        <span style={{ color: props.tagColor, marginTop: "2px" }}>&bull;</span>
+                        <span style={{ color: props.tagColor, marginTop: "2px" }}>•</span>
                         <span dangerouslySetInnerHTML={{ __html: it }} />
                       </li>
                     ))}

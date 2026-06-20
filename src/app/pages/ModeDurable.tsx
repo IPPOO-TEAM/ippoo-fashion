@@ -83,7 +83,7 @@ export function ModeDurable() {
           <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7 }} className="max-w-2xl">
             <div className="flex items-center gap-3 mb-5">
               <span className="px-3 py-1.5 text-white uppercase tracking-[0.15em]" style={{ fontSize: "9px", fontWeight: 700, backgroundColor: "#10B981" }}>Mode Durable</span>
-              <span className="text-white uppercase tracking-[0.15em]" style={{ fontSize: "9px", fontWeight: 700 }}><strong>36</strong> articles &bull; <strong>12</strong> marques</span>
+              <span className="text-white uppercase tracking-[0.15em]" style={{ fontSize: "9px", fontWeight: 700 }}><strong>36</strong> articles • <strong>12</strong> marques</span>
             </div>
             <h1 className="text-white uppercase m-0 mb-5" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(32px, 6vw, 56px)", letterSpacing: "0.06em", lineHeight: 1.05 }}>
               Fashion for good
@@ -212,12 +212,12 @@ export function ModeDurable() {
       </section>
 
       <DualCTA
-        leftTitle="D&eacute;couvrez la friperie IPPOO"
-        leftDesc="Des pi&egrave;ces de seconde main s&eacute;lectionn&eacute;es, v&eacute;rifi&eacute;es et livr&eacute;es chez vous. Mode circulaire &agrave; prix doux."
+        leftTitle="Découvrez la friperie IPPOO"
+        leftDesc="Des pièces de seconde main sélectionnées, vérifiées et livrées chez vous. Mode circulaire à prix doux."
         leftButton="Explorer la friperie"
         leftLink="/friperie"
-        rightTitle="Marques &eacute;thiques &amp; durables"
-        rightDesc="D&eacute;couvrez les cr&eacute;ateurs africains engag&eacute;s dans une mode responsable et transparente."
+        rightTitle="Marques éthiques &amp; durables"
+        rightDesc="Découvrez les créateurs africains engagés dans une mode responsable et transparente."
         rightButton="Voir les marques"
         rightLink="/marques"
       />

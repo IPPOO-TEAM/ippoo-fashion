@@ -22,18 +22,18 @@ const allLinks = [
   { to: "/friperie/haut-de-gamme", label: "Friperie Haut de Gamme" },
   { to: "/daradarafo", label: "DaraDaraFo" },
   { to: "/mode-durable", label: "Mode Durable" },
-  { to: "/seduction", label: "&Eacute;rotisme et S&eacute;duction" },
-  { to: "/sexe", label: "Sexe &amp; Bien-&ecirc;tre" },
-  { to: "/nouveautes", label: "Nouveaut&eacute;s" },
+  { to: "/seduction", label: "Érotisme et Séduction" },
+  { to: "/sexe", label: "Sexe &amp; Bien-être" },
+  { to: "/nouveautes", label: "Nouveautés" },
   { to: "/mode", label: "Mode" },
   { to: "/tendances", label: "Tendances" },
   { to: "/luxe", label: "Luxe" },
   { to: "/style", label: "Style" },
-  { to: "/beaute", label: "Beaut&eacute;" },
+  { to: "/beaute", label: "Beauté" },
   { to: "/lifestyle", label: "Lifestyle" },
   { to: "/magazines", label: "Magazines" },
   { to: "/club-ippoo", label: "Club IPPOO" },
-  { to: "/vetements", label: "V&ecirc;tements" },
+  { to: "/vetements", label: "Vêtements" },
   { to: "/accessoires", label: "Accessoires" },
   { to: "/chaussures", label: "Chaussures" },
   { to: "/bijoux", label: "Bijoux" },
@@ -43,26 +43,26 @@ const allLinks = [
   { to: "/textile", label: "Textile" },
   { to: "/mercerie", label: "Mercerie" },
   { to: "/motifs", label: "Motifs" },
-  { to: "/imprimes", label: "Imprim&eacute;s" },
+  { to: "/imprimes", label: "Imprimés" },
   { to: "/couleurs", label: "Couleurs" },
   { to: "/cahier-tendances", label: "Cahier Tendances" },
   { to: "/relooking", label: "Relooking" },
   { to: "/marques", label: "Marques" },
-  { to: "/decoration", label: "D&eacute;coration" },
-  { to: "/cosmetique", label: "Cosm&eacute;tique" },
+  { to: "/decoration", label: "Décoration" },
+  { to: "/cosmetique", label: "Cosmétique" },
   { to: "/maquillage", label: "Maquillage" },
   { to: "/coiffure", label: "Coiffure" },
   { to: "/mariages", label: "Mariages" },
-  { to: "/generations", label: "G&eacute;n&eacute;rations" },
+  { to: "/generations", label: "Générations" },
   { to: "/femmes-fortes", label: "Femmes Fortes" },
   { to: "/femmes-mamans", label: "Femmes &amp; Mamans" },
   { to: "/femmes-enceintes", label: "Femmes Enceintes" },
-  { to: "/nouveau-ne", label: "Nouveau-N&eacute;" },
-  { to: "/zen", label: "Bien-&Ecirc;tre" },
+  { to: "/nouveau-ne", label: "Nouveau-Né" },
+  { to: "/zen", label: "Bien-Être" },
   { to: "/forme", label: "Forme" },
   { to: "/sport", label: "Sport" },
   { to: "/cultures", label: "Cultures" },
-  { to: "/evenements", label: "&Eacute;v&eacute;nements" },
+  { to: "/evenements", label: "Événements" },
   { to: "/musiques", label: "Musiques &amp; Mode" },
   { to: "/horoscope", label: "Horoscope" },
   { to: "/podcast", label: "Podcast" },
@@ -70,13 +70,13 @@ const allLinks = [
   { to: "/partenaires", label: "Partenaires" },
   { to: "/espace-vendeur", label: "Espace Vendeur" },
   { to: "/mouvements", label: "Mouvements" },
-  { to: "/mode-therapie", label: "Mode &amp; Th&eacute;rapie" },
+  { to: "/mode-therapie", label: "Mode &amp; Thérapie" },
   { to: "/transmission", label: "Transmission" },
-  { to: "/representation", label: "Repr&eacute;sentation" },
-  { to: "/conseil-personnalise", label: "Conseil personnalis&eacute;" },
-  { to: "/evolution-style", label: "&Eacute;volution &amp; Style" },
-  { to: "/sante-esthetique", label: "Sant&eacute; &amp; Esth&eacute;tique" },
-  { to: "/evenementiel", label: "&Eacute;v&eacute;nementiel" },
+  { to: "/representation", label: "Représentation" },
+  { to: "/conseil-personnalise", label: "Conseil personnalisé" },
+  { to: "/evolution-style", label: "Évolution &amp; Style" },
+  { to: "/sante-esthetique", label: "Santé &amp; Esthétique" },
+  { to: "/evenementiel", label: "Événementiel" },
   { to: "/traditions-dot", label: "Traditions &amp; Dot" },
   { to: "/reprise-seconde-vie", label: "Reprise &amp; Seconde vie" },
   { to: "/entretien", label: "Entretien" },
@@ -95,27 +95,27 @@ const primaryNav: { to: string; label: string; accent?: boolean }[] = [
   { to: "/friperie/haut-de-gamme", label: "Friperie Haut de Gamme" },
   { to: "/daradarafo", label: "DaraDaraFo" },
   { to: "/mode-durable", label: "Mode Durable" },
-  { to: "/seduction", label: "&Eacute;rotisme et S&eacute;duction" },
-  { to: "/sexe", label: "Sexe &amp; Bien-&ecirc;tre" },
-  { to: "/nouveautes", label: "Nouveaut&eacute;s", accent: true },
+  { to: "/seduction", label: "Érotisme et Séduction" },
+  { to: "/sexe", label: "Sexe &amp; Bien-être" },
+  { to: "/nouveautes", label: "Nouveautés", accent: true },
   { to: "/mode", label: "Mode" },
   { to: "/tendances", label: "Tendances" },
   { to: "/luxe", label: "Luxe" },
   { to: "/style", label: "Style" },
-  { to: "/beaute", label: "Beaut&eacute;" },
+  { to: "/beaute", label: "Beauté" },
   { to: "/lifestyle", label: "Lifestyle" },
   { to: "/magazines", label: "Magazines" },
   { to: "/club-ippoo", label: "Club IPPOO" },
 ];
 
-// ─── Desktop Row 2: Secondary — grouped with separators ───────────
+// ─── Desktop Row 2: Secondary - grouped with separators ───────────
 type NavGroup = { links: { to: string; label: string }[] };
 
 const secondaryGroups: NavGroup[] = [
   // Produits
   {
     links: [
-      { to: "/vetements", label: "V&ecirc;tements" },
+      { to: "/vetements", label: "Vêtements" },
       { to: "/accessoires", label: "Accessoires" },
       { to: "/chaussures", label: "Chaussures" },
       { to: "/bijoux", label: "Bijoux" },
@@ -123,14 +123,14 @@ const secondaryGroups: NavGroup[] = [
       { to: "/coffrets-chapeaux", label: "Coiffes, coffrets &amp; Chapeaux" },
     ],
   },
-  // Textiles & Mati&egrave;res
+  // Textiles & Matières
   {
     links: [
       { to: "/tissus", label: "Tissus" },
       { to: "/textile", label: "Textile" },
       { to: "/mercerie", label: "Mercerie" },
       { to: "/motifs", label: "Motifs" },
-      { to: "/imprimes", label: "Imprim&eacute;s" },
+      { to: "/imprimes", label: "Imprimés" },
       { to: "/couleurs", label: "Couleurs" },
     ],
   },
@@ -141,32 +141,32 @@ const secondaryGroups: NavGroup[] = [
       { to: "/mode-durable", label: "Mode Durable" },
       { to: "/relooking", label: "Relooking" },
       { to: "/marques", label: "Marques" },
-      { to: "/decoration", label: "D&eacute;coration" },
+      { to: "/decoration", label: "Décoration" },
     ],
   },
-  // Beaut&eacute; & Soins
+  // Beauté & Soins
   {
     links: [
-      { to: "/cosmetique", label: "Cosm&eacute;tique" },
+      { to: "/cosmetique", label: "Cosmétique" },
       { to: "/maquillage", label: "Maquillage" },
       { to: "/coiffure", label: "Coiffure" },
     ],
   },
-  // Famille & C&eacute;r&eacute;monies
+  // Famille & Cérémonies
   {
     links: [
       { to: "/mariages", label: "Mariages" },
-      { to: "/generations", label: "G&eacute;n&eacute;rations" },
+      { to: "/generations", label: "Générations" },
       { to: "/femmes-fortes", label: "Femmes Fortes" },
       { to: "/femmes-mamans", label: "Femmes &amp; Mamans" },
       { to: "/femmes-enceintes", label: "Femmes Enceintes" },
-      { to: "/nouveau-ne", label: "Nouveau-N&eacute;" },
+      { to: "/nouveau-ne", label: "Nouveau-Né" },
     ],
   },
-  // Bien-&ecirc;tre & Corps
+  // Bien-être & Corps
   {
     links: [
-      { to: "/zen", label: "Bien-&Ecirc;tre" },
+      { to: "/zen", label: "Bien-Être" },
       { to: "/forme", label: "Forme" },
       { to: "/sport", label: "Sport" },
     ],
@@ -175,25 +175,25 @@ const secondaryGroups: NavGroup[] = [
   {
     links: [
       { to: "/cultures", label: "Cultures" },
-      { to: "/evenements", label: "&Eacute;v&eacute;nements" },
+      { to: "/evenements", label: "Événements" },
       { to: "/musiques", label: "Musiques &amp; Mode" },
       { to: "/lifestyle", label: "Lifestyle" },
       { to: "/horoscope", label: "Horoscope" },
       { to: "/mouvements", label: "Mouvements" },
-      { to: "/mode-therapie", label: "Mode &amp; Th&eacute;rapie" },
+      { to: "/mode-therapie", label: "Mode &amp; Thérapie" },
       { to: "/transmission", label: "Transmission" },
-      { to: "/representation", label: "Repr&eacute;sentation" },
-      { to: "/conseil-personnalise", label: "Conseil personnalis&eacute;" },
-      { to: "/evolution-style", label: "&Eacute;volution &amp; Style" },
-      { to: "/sante-esthetique", label: "Sant&eacute; &amp; Esth&eacute;tique" },
-      { to: "/evenementiel", label: "&Eacute;v&eacute;nementiel" },
+      { to: "/representation", label: "Représentation" },
+      { to: "/conseil-personnalise", label: "Conseil personnalisé" },
+      { to: "/evolution-style", label: "Évolution &amp; Style" },
+      { to: "/sante-esthetique", label: "Santé &amp; Esthétique" },
+      { to: "/evenementiel", label: "Événementiel" },
       { to: "/traditions-dot", label: "Traditions &amp; Dot" },
       { to: "/reprise-seconde-vie", label: "Reprise &amp; Seconde vie" },
       { to: "/entretien", label: "Entretien" },
       { to: "/dimension-culturelle", label: "Dimension culturelle" },
     ],
   },
-  // M&eacute;dia & Pro
+  // Média & Pro
   {
     links: [
       { to: "/blog", label: "Blog" },
@@ -219,7 +219,7 @@ const mobileSections = [
       { to: "/friperie", label: "Friperie" },
       { to: "/friperie/haut-de-gamme", label: "Friperie Haut de Gamme" },
       { to: "/daradarafo", label: "DaraDaraFo" },
-      { to: "/nouveautes", label: "Nouveaut&eacute;s" },
+      { to: "/nouveautes", label: "Nouveautés" },
       { to: "/espace-vendeur", label: "Espace Vendeur" },
     ],
   },
@@ -239,68 +239,68 @@ const mobileSections = [
   {
     title: "Produits",
     links: [
-      { to: "/vetements", label: "V&ecirc;tements" },
+      { to: "/vetements", label: "Vêtements" },
       { to: "/accessoires", label: "Accessoires" },
       { to: "/chaussures", label: "Chaussures" },
       { to: "/bijoux", label: "Bijoux" },
       { to: "/lunettes", label: "Lunettes" },
       { to: "/coffrets-chapeaux", label: "Coiffes, coffrets &amp; Chapeaux" },
-      { to: "/decoration", label: "D&eacute;coration" },
+      { to: "/decoration", label: "Décoration" },
     ],
   },
   {
-    title: "Textiles & Mati&egrave;res",
+    title: "Textiles & Matières",
     links: [
       { to: "/tissus", label: "Tissus" },
       { to: "/textile", label: "Textile" },
       { to: "/mercerie", label: "Mercerie" },
       { to: "/motifs", label: "Motifs" },
-      { to: "/imprimes", label: "Imprim&eacute;s" },
+      { to: "/imprimes", label: "Imprimés" },
       { to: "/couleurs", label: "Couleurs" },
     ],
   },
   {
-    title: "Beaut&eacute; & Soins",
+    title: "Beauté & Soins",
     links: [
-      { to: "/beaute", label: "Beaut&eacute;" },
-      { to: "/cosmetique", label: "Cosm&eacute;tique" },
+      { to: "/beaute", label: "Beauté" },
+      { to: "/cosmetique", label: "Cosmétique" },
       { to: "/maquillage", label: "Maquillage" },
       { to: "/coiffure", label: "Coiffure" },
     ],
   },
   {
-    title: "Famille & C&eacute;r&eacute;monies",
+    title: "Famille & Cérémonies",
     links: [
       { to: "/mariages", label: "Mariages" },
-      { to: "/generations", label: "G&eacute;n&eacute;rations" },
+      { to: "/generations", label: "Générations" },
       { to: "/femmes-fortes", label: "Femmes Fortes" },
       { to: "/femmes-mamans", label: "Femmes &amp; Mamans" },
       { to: "/femmes-enceintes", label: "Femmes Enceintes" },
-      { to: "/nouveau-ne", label: "Nouveau-N&eacute;" },
+      { to: "/nouveau-ne", label: "Nouveau-Né" },
     ],
   },
   {
-    title: "Bien-&ecirc;tre & Corps",
+    title: "Bien-être & Corps",
     links: [
-      { to: "/zen", label: "Bien-&Ecirc;tre" },
+      { to: "/zen", label: "Bien-Être" },
       { to: "/forme", label: "Forme" },
       { to: "/sport", label: "Sport" },
-      { to: "/seduction", label: "&Eacute;rotisme et S&eacute;duction" },
-      { to: "/sexe", label: "Sexe &amp; Bien-&ecirc;tre" },
+      { to: "/seduction", label: "Érotisme et Séduction" },
+      { to: "/sexe", label: "Sexe &amp; Bien-être" },
     ],
   },
   {
     title: "Culture & Divertissement",
     links: [
       { to: "/cultures", label: "Cultures" },
-      { to: "/evenements", label: "&Eacute;v&eacute;nements" },
+      { to: "/evenements", label: "Événements" },
       { to: "/musiques", label: "Musiques &amp; Mode" },
       { to: "/lifestyle", label: "Lifestyle" },
       { to: "/horoscope", label: "Horoscope" },
     ],
   },
   {
-    title: "M&eacute;dia & Communaut&eacute;",
+    title: "Média & Communauté",
     links: [
       { to: "/magazines", label: "Magazines" },
       { to: "/blog", label: "Blog" },
@@ -326,24 +326,24 @@ const footerGroups = [
       { to: "/friperie", label: "Friperie" },
       { to: "/friperie/haut-de-gamme", label: "Friperie Haut de Gamme" },
       { to: "/daradarafo", label: "DaraDaraFo" },
-      { to: "/nouveautes", label: "Nouveaut&eacute;s" },
+      { to: "/nouveautes", label: "Nouveautés" },
       { to: "/espace-vendeur", label: "Espace Vendeur" },
     ],
   },
   {
-    title: "Mode & Beaut&eacute;",
+    title: "Mode & Beauté",
     links: [
       { to: "/mode", label: "Mode" },
       { to: "/tendances", label: "Tendances" },
       { to: "/luxe", label: "Luxe" },
       { to: "/style", label: "Style" },
-      { to: "/beaute", label: "Beaut&eacute;" },
+      { to: "/beaute", label: "Beauté" },
       { to: "/mariages", label: "Mariages" },
       { to: "/marques", label: "Marques" },
     ],
   },
   {
-    title: "M&eacute;dia & Plus",
+    title: "Média & Plus",
     links: [
       { to: "/magazines", label: "Magazines" },
       { to: "/blog", label: "Blog" },
@@ -395,7 +395,7 @@ export function Layout() {
       <div className="bg-[#1A1A1A] text-white/70 hidden lg:block" style={{ fontSize: "11px" }}>
         <div className="max-w-[1400px] mx-auto px-8 py-2 flex items-center justify-between">
           <div className="flex items-center gap-5">
-            <span style={{ fontWeight: 600 }}>Mode &bull; Beaut&eacute; &bull; Culture &bull; Lifestyle</span>
+            <span style={{ fontWeight: 600 }}>Mode • Beauté • Culture • Lifestyle</span>
           </div>
           <div className="flex items-center gap-4">
             <a href="https://instagram.com/ippoofashion" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors" aria-label="Instagram"><Instagram size={13} /></a>
@@ -486,7 +486,7 @@ export function Layout() {
                       onClick={() => setUserMenuOpen(false)}
                     >
                       <UserPlus size={16} className="text-[#D4523A]" />
-                      <span style={{ fontSize: "13px", fontWeight: 700 }}>S&rsquo;inscrire</span>
+                      <span style={{ fontSize: "13px", fontWeight: 700 }}>S’inscrire</span>
                     </Link>
                     <div className="border-t border-black/5 mx-4 my-1" />
                     <div className="px-4 pb-3 pt-2">
@@ -503,7 +503,7 @@ export function Layout() {
                 className="hidden sm:block bg-[#1A1A1A] text-white px-4 py-2 uppercase tracking-[0.1em] hover:bg-black transition-colors"
                 style={{ fontSize: "10px" }}
               >
-                S&rsquo;abonner
+                S’abonner
               </button>
             </div>
           </div>
@@ -512,7 +512,7 @@ export function Layout() {
         {/* ═══ Desktop navigation ═══ */}
         <nav className="border-b border-black/8 hidden lg:block">
           <div className="max-w-[1400px] mx-auto px-4">
-            {/* Row 1 — Primary destinations */}
+            {/* Row 1 - Primary destinations */}
             <div className="flex items-center justify-center flex-wrap gap-0 border-b border-black/4">
               {primaryNav.map((link, i) => {
                 // Add visual separators between logical groups
@@ -536,13 +536,13 @@ export function Layout() {
                       )}
                     </Link>
                     {showSep && (
-                      <span className="text-black/10 mx-1 select-none" style={{ fontSize: "14px" }}>&bull;</span>
+                      <span className="text-black/10 mx-1 select-none" style={{ fontSize: "14px" }}>•</span>
                     )}
                   </React.Fragment>
                 );
               })}
             </div>
-            {/* Row 2 — Secondary: grouped with separators */}
+            {/* Row 2 - Secondary: grouped with separators */}
             <div className="flex items-center justify-center flex-wrap gap-0">
               {secondaryGroups.map((group, gi) => (
                 <React.Fragment key={gi}>
@@ -692,7 +692,7 @@ export function Layout() {
                 className="flex items-center gap-3 px-4 py-3 border border-[#D4523A] text-[#D4523A] transition-colors hover:bg-[#D4523A] hover:text-white"
               >
                 <UserPlus size={16} />
-                <span className="uppercase tracking-[0.08em]" style={{ fontSize: "12px", fontWeight: 700 }}>S&rsquo;inscrire</span>
+                <span className="uppercase tracking-[0.08em]" style={{ fontSize: "12px", fontWeight: 700 }}>S’inscrire</span>
               </Link>
             </div>
 
@@ -734,8 +734,8 @@ export function Layout() {
                 IPPOO <span style={{ color: "#D4523A" }}>FASHION</span>
               </h3>
               <p className="text-white/50 max-w-sm" style={{ fontSize: "13px", lineHeight: 1.8 }}>
-                La plateforme &eacute;ditoriale fashion &amp; beaut&eacute; qui c&eacute;l&egrave;bre la cr&eacute;ativit&eacute; contemporaine
-                et les cultures d&rsquo;Afrique.
+                La plateforme éditoriale fashion &amp; beauté qui célèbre la créativité contemporaine
+                et les cultures d’Afrique.
               </p>
               <Link
                 to="/partenaires"
@@ -799,7 +799,7 @@ export function Layout() {
                   Newsletter
                 </h4>
                 <p className="text-white/40" style={{ fontSize: "12px" }}>
-                  Recevez le meilleur d&rsquo;IPPOO chaque semaine.
+                  Recevez le meilleur d’IPPOO chaque semaine.
                 </p>
               </div>
               <div className="flex gap-2 w-full sm:w-auto">
@@ -827,12 +827,12 @@ export function Layout() {
               className="text-white/30"
               style={{ fontSize: "11px" }}
               dangerouslySetInnerHTML={{
-                __html: cmsGlobal.footerText || "&copy; 2026 IPPOO FASHION. Tous droits r&eacute;serv&eacute;s.",
+                __html: cmsGlobal.footerText || "&copy; 2026 IPPOO FASHION. Tous droits réservés.",
               }}
             />
             <div className="flex items-center gap-6">
-              <a href="#" className="text-white/30 hover:text-white/60 transition-colors" style={{ fontSize: "11px" }}>Mentions l&eacute;gales</a>
-              <a href="#" className="text-white/30 hover:text-white/60 transition-colors" style={{ fontSize: "11px" }}>Confidentialit&eacute;</a>
+              <a href="#" className="text-white/30 hover:text-white/60 transition-colors" style={{ fontSize: "11px" }}>Mentions légales</a>
+              <a href="#" className="text-white/30 hover:text-white/60 transition-colors" style={{ fontSize: "11px" }}>Confidentialité</a>
               <a href="#" className="text-white/30 hover:text-white/60 transition-colors" style={{ fontSize: "11px" }}>Contact</a>
               <LanguageSwitcher />
             </div>

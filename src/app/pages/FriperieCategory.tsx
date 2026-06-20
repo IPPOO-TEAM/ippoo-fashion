@@ -67,8 +67,8 @@ export function FriperieCategory() {
   if (!catMeta || !categoryId) {
     return (
       <div className="max-w-[1400px] mx-auto px-4 py-20 text-center">
-        <h1 style={{ fontFamily: "'Playfair Display', serif", fontSize: "28px" }}>Cat&eacute;gorie introuvable</h1>
-        <Link to="/friperie" className="text-[#B86B5A] mt-4 inline-block">Retour &agrave; la friperie</Link>
+        <h1 style={{ fontFamily: "'Playfair Display', serif", fontSize: "28px" }}>Catégorie introuvable</h1>
+        <Link to="/friperie" className="text-[#B86B5A] mt-4 inline-block">Retour à la friperie</Link>
       </div>
     );
   }
@@ -104,7 +104,7 @@ export function FriperieCategory() {
             </h1>
           </div>
           <p className="text-white/50 m-0 mb-2" style={{ fontSize: "14px" }}>
-            {filtered.length} articles &bull; {formatFCFA(priceMin)} &ndash; {formatFCFA(priceMax)}
+            {filtered.length} articles • {formatFCFA(priceMin)} - {formatFCFA(priceMax)}
           </p>
           <div className="flex flex-wrap gap-2 mt-4">
             {subcategories.map(sub => (
@@ -128,14 +128,14 @@ export function FriperieCategory() {
           </div>
           <select value={selectedCondition} onChange={e => { setSelectedCondition(e.target.value); setVisibleCount(20); }}
             className="px-3 py-2 bg-white border border-black/10 text-[#1A1A1A] focus:outline-none" style={{ fontSize: "12px" }}>
-            <option value="all">&Eacute;tat : Tous</option>
+            <option value="all">État : Tous</option>
             {conditions.map(c => <option key={c} value={c}>{c}</option>)}
           </select>
           <select value={sortBy} onChange={e => setSortBy(e.target.value as typeof sortBy)}
             className="px-3 py-2 bg-white border border-black/10 text-[#1A1A1A] focus:outline-none" style={{ fontSize: "12px" }}>
             <option value="rating">Meilleures notes</option>
             <option value="price-asc">Prix croissant</option>
-            <option value="price-desc">Prix d&eacute;croissant</option>
+            <option value="price-desc">Prix décroissant</option>
           </select>
           <span className="text-[#6B6355]" style={{ fontSize: "11px" }}>{filtered.length} articles</span>
         </div>
@@ -147,7 +147,7 @@ export function FriperieCategory() {
           {filtered.length === 0 ? (
             <div className="text-center py-20">
               <ShoppingBag size={48} className="text-[#E8DCCB] mx-auto mb-4" />
-              <p className="text-[#6B6355]" style={{ fontSize: "14px" }}>Aucun article trouv&eacute;.</p>
+              <p className="text-[#6B6355]" style={{ fontSize: "14px" }}>Aucun article trouvé.</p>
             </div>
           ) : (
             <>
@@ -199,7 +199,7 @@ export function FriperieCategory() {
                     style={{ fontSize: "11px", fontWeight: 700 }}>
                     Charger plus ({Math.min(20, filtered.length - visibleCount)} articles) <ChevronDown size={14} />
                   </button>
-                  <p className="text-[#6B6355] mt-2" style={{ fontSize: "11px" }}>{visibleCount} sur {filtered.length} affich&eacute;s</p>
+                  <p className="text-[#6B6355] mt-2" style={{ fontSize: "11px" }}>{visibleCount} sur {filtered.length} affichés</p>
                 </div>
               )}
             </>

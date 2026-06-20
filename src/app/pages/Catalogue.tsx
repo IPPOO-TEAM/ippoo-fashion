@@ -424,7 +424,7 @@ export function Catalogue() {
                               <strong style={{ fontWeight: 700 }}>
                                 {cat.subcategories.length}
                               </strong>{" "}
-                              sous-cat. &bull;{" "}
+                              sous-cat. •{" "}
                               <strong style={{ fontWeight: 700 }}>
                                 {cat.subcategories.reduce(
                                   (s, sub) => s + sub.articleCount,

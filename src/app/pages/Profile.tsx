@@ -87,7 +87,7 @@ function ProfileInner() {
             style={{ fontSize: "11px", fontWeight: 700 }}
           >
             <LogOut className="w-4 h-4" />
-            D&eacute;connexion
+            Déconnexion
           </button>
         </div>
 
@@ -149,7 +149,7 @@ function ProfileInner() {
                 className="ml-2 inline-block px-2 py-0.5 bg-[#10B981]/10 text-[#10B981] uppercase tracking-[0.08em]"
                 style={{ fontSize: "9px", fontWeight: 700 }}
               >
-                V&eacute;rifi&eacute;
+                Vérifié
               </span>
             </Field>
 
@@ -185,7 +185,7 @@ function ProfileInner() {
                 />
               ) : (
                 <span className="text-[#1A1A1A]" style={{ fontSize: "14px" }}>
-                  {user.phone || <em className="text-[#6B6355]">Non renseign&eacute;</em>}
+                  {user.phone || <em className="text-[#6B6355]">Non renseigné</em>}
                 </span>
               )}
             </Field>
@@ -237,7 +237,7 @@ function ProfileInner() {
                 role="status"
                 style={{ fontSize: "12px" }}
               >
-                Modifications enregistr&eacute;es
+                Modifications enregistrées
               </p>
             )}
           </form>

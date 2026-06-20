@@ -248,25 +248,25 @@ function EspaceVendeurInner() {
               <CheckCircle size={40} className="text-[#10B981]" />
             </div>
             <h1 className="m-0 mb-3" style={{ fontFamily: "'Playfair Display', serif", fontSize: "28px", color: "#1A1A1A" }}>
-              F&eacute;licitations, {shopName}&nbsp;!
+              Félicitations, {shopName} !
             </h1>
             <p className="text-[#6B6355] m-0 mb-6" style={{ fontSize: "14px", lineHeight: 1.8 }}>
-              Votre espace vendeur a &eacute;t&eacute; cr&eacute;&eacute; avec succ&egrave;s. Notre &eacute;quipe va v&eacute;rifier vos informations
-              sous 24 &agrave; 48 heures. Vous recevrez un email de confirmation &agrave; <strong>{shopEmail}</strong>.
+              Votre espace vendeur a été créé avec succès. Notre équipe va vérifier vos informations
+              sous 24 à 48 heures. Vous recevrez un email de confirmation à <strong>{shopEmail}</strong>.
             </p>
             <div className="bg-white border border-black/5 p-5 mb-6 text-left">
-              <h3 className="m-0 mb-3 text-[#1A1A1A]" style={{ fontSize: "13px", fontWeight: 700 }}>R&eacute;capitulatif</h3>
+              <h3 className="m-0 mb-3 text-[#1A1A1A]" style={{ fontSize: "13px", fontWeight: 700 }}>Récapitulatif</h3>
               <div className="space-y-2" style={{ fontSize: "12px" }}>
                 <div className="flex justify-between text-[#6B6355]"><span>Boutique</span><span className="text-[#1A1A1A]" style={{ fontWeight: 600 }}>{shopName}</span></div>
                 <div className="flex justify-between text-[#6B6355]"><span>Type</span><span className="text-[#1A1A1A]" style={{ fontWeight: 600 }}>{shopTypes.find(t => t.id === shopType)?.label}</span></div>
                 <div className="flex justify-between text-[#6B6355]"><span>Ville</span><span className="text-[#1A1A1A]" style={{ fontWeight: 600 }}>{shopCity}, {shopCountry}</span></div>
                 <div className="flex justify-between text-[#6B6355]"><span>Plan</span><span className="text-[#1A1A1A]" style={{ fontWeight: 600 }}>{plans.find(p => p.id === selectedPlan)?.name}</span></div>
-                <div className="flex justify-between text-[#6B6355]"><span>Cat&eacute;gories</span><span className="text-[#1A1A1A]" style={{ fontWeight: 600 }}>{shopCategories.length}</span></div>
+                <div className="flex justify-between text-[#6B6355]"><span>Catégories</span><span className="text-[#1A1A1A]" style={{ fontWeight: 600 }}>{shopCategories.length}</span></div>
               </div>
             </div>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <Link to="/vendeur/dashboard" className="inline-flex items-center justify-center gap-2 bg-[#1A1A1A] text-white px-6 py-3 uppercase tracking-[0.12em] hover:bg-[#333] transition-colors" style={{ fontSize: "11px", fontWeight: 700 }}>
-                Acc&eacute;der au dashboard <ArrowRight size={14} />
+                Accéder au dashboard <ArrowRight size={14} />
               </Link>
               <Link to="/marketplace" className="inline-flex items-center justify-center gap-2 border border-black/15 text-[#1A1A1A] px-6 py-3 uppercase tracking-[0.12em] hover:border-black/30 transition-colors" style={{ fontSize: "11px", fontWeight: 700 }}>
                 Retour Marketplace
@@ -286,7 +286,7 @@ function EspaceVendeurInner() {
               <X size={16} /> Annuler
             </Link>
             <span className="text-[#1A1A1A] uppercase tracking-[0.15em]" style={{ fontSize: "11px", fontWeight: 700 }}>
-              Cr&eacute;er mon espace &mdash; &Eacute;tape {step}/5
+              Créer mon espace - Étape {step}/5
             </span>
             <div style={{ width: 60 }} />
           </div>
@@ -303,14 +303,14 @@ function EspaceVendeurInner() {
 
         <div className="max-w-[900px] mx-auto px-4 lg:px-8 pb-20">
           <AnimatePresence mode="wait">
-            {/* STEP 1 — Type de boutique */}
+            {/* STEP 1 - Type de boutique */}
             {step === 1 && (
               <motion.div key="s1" initial={{ opacity: 0, x: 20 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: -20 }}>
                 <h2 className="m-0 mb-2" style={{ fontFamily: "'Playfair Display', serif", fontSize: "26px", color: "#1A1A1A" }}>
-                  Quel type d'espace souhaitez-vous cr&eacute;er&nbsp;?
+                  Quel type d'espace souhaitez-vous créer ?
                 </h2>
                 <p className="text-[#6B6355] m-0 mb-8" style={{ fontSize: "13px" }}>
-                  Choisissez le format qui correspond le mieux &agrave; votre activit&eacute;.
+                  Choisissez le format qui correspond le mieux à votre activité.
                 </p>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   {shopTypes.map(t => {
@@ -337,7 +337,7 @@ function EspaceVendeurInner() {
               </motion.div>
             )}
 
-            {/* STEP 2 — Informations */}
+            {/* STEP 2 - Informations */}
             {step === 2 && (
               <motion.div key="s2" initial={{ opacity: 0, x: 20 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: -20 }}>
                 <h2 className="m-0 mb-2" style={{ fontFamily: "'Playfair Display', serif", fontSize: "26px", color: "#1A1A1A" }}>
@@ -376,7 +376,7 @@ function EspaceVendeurInner() {
                     </div>
                   </div>
                   <div>
-                    <label className="block text-[#1A1A1A] mb-1.5" style={{ fontSize: "12px", fontWeight: 700 }}>T&eacute;l&eacute;phone</label>
+                    <label className="block text-[#1A1A1A] mb-1.5" style={{ fontSize: "12px", fontWeight: 700 }}>Téléphone</label>
                     <div className="relative">
                       <Phone size={14} className="absolute left-3 top-1/2 -translate-y-1/2 text-[#6B6355]" />
                       <input type="tel" value={shopPhone} onChange={e => setShopPhone(e.target.value)} placeholder="+221 77 000 00 00"
@@ -414,25 +414,25 @@ function EspaceVendeurInner() {
                     <div className="border-2 border-dashed border-black/10 hover:border-[#B86B5A]/40 transition-colors p-8 text-center cursor-pointer">
                       <Upload size={24} className="text-[#6B6355]/40 mx-auto mb-2" />
                       <p className="text-[#6B6355] m-0 mb-1" style={{ fontSize: "12px" }}>Glissez une image ou cliquez pour parcourir</p>
-                      <p className="text-[#6B6355]/50 m-0" style={{ fontSize: "10px" }}>JPG, PNG ou WebP &bull; Max 5 Mo &bull; 800&times;800 px recommand&eacute;</p>
+                      <p className="text-[#6B6355]/50 m-0" style={{ fontSize: "10px" }}>JPG, PNG ou WebP • Max 5 Mo • 800×800 px recommandé</p>
                     </div>
                   </div>
                 </div>
               </motion.div>
             )}
 
-            {/* STEP 3 — Produits & Description */}
+            {/* STEP 3 - Produits & Description */}
             {step === 3 && (
               <motion.div key="s3" initial={{ opacity: 0, x: 20 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: -20 }}>
                 <h2 className="m-0 mb-2" style={{ fontFamily: "'Playfair Display', serif", fontSize: "26px", color: "#1A1A1A" }}>
-                  Vos produits &amp; sp&eacute;cialit&eacute;s
+                  Vos produits &amp; spécialités
                 </h2>
                 <p className="text-[#6B6355] m-0 mb-8" style={{ fontSize: "13px" }}>
-                  S&eacute;lectionnez vos cat&eacute;gories de produits et d&eacute;crivez votre activit&eacute;.
+                  Sélectionnez vos catégories de produits et décrivez votre activité.
                 </p>
 
                 <div className="mb-6">
-                  <label className="block text-[#1A1A1A] mb-3" style={{ fontSize: "12px", fontWeight: 700 }}>Cat&eacute;gories de produits * (min. 1)</label>
+                  <label className="block text-[#1A1A1A] mb-3" style={{ fontSize: "12px", fontWeight: 700 }}>Catégories de produits * (min. 1)</label>
                   <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
                     {productCategories.map(cat => {
                       const Icon = cat.icon;
@@ -450,32 +450,32 @@ function EspaceVendeurInner() {
                 </div>
 
                 <div className="mb-6">
-                  <label className="block text-[#1A1A1A] mb-1.5" style={{ fontSize: "12px", fontWeight: 700 }}>Description de votre espace * (min. 20 caract&egrave;res)</label>
+                  <label className="block text-[#1A1A1A] mb-1.5" style={{ fontSize: "12px", fontWeight: 700 }}>Description de votre espace * (min. 20 caractères)</label>
                   <textarea value={shopDesc} onChange={e => setShopDesc(e.target.value)}
-                    placeholder="D&eacute;crivez votre boutique, votre histoire, vos sp&eacute;cialit&eacute;s, ce qui vous rend unique..."
+                    placeholder="Décrivez votre boutique, votre histoire, vos spécialités, ce qui vous rend unique..."
                     className="w-full px-4 py-3 border border-black/10 bg-white text-[#1A1A1A] placeholder-[#6B6355]/40 focus:border-[#B86B5A] focus:outline-none resize-none"
                     rows={5} style={{ fontSize: "13px" }} />
-                  <span className="text-[#6B6355] mt-1 block" style={{ fontSize: "10px" }}>{shopDesc.length} caract&egrave;res</span>
+                  <span className="text-[#6B6355] mt-1 block" style={{ fontSize: "10px" }}>{shopDesc.length} caractères</span>
                 </div>
 
                 <div>
-                  <label className="block text-[#1A1A1A] mb-1.5" style={{ fontSize: "12px", fontWeight: 700 }}>Tags / Mots-cl&eacute;s (optionnel)</label>
+                  <label className="block text-[#1A1A1A] mb-1.5" style={{ fontSize: "12px", fontWeight: 700 }}>Tags / Mots-clés (optionnel)</label>
                   <input type="text" value={shopTags} onChange={e => setShopTags(e.target.value)}
                     placeholder="wax, ankara, sur-mesure, vintage, bio..."
                     className="w-full px-4 py-3 border border-black/10 bg-white text-[#1A1A1A] placeholder-[#6B6355]/40 focus:border-[#B86B5A] focus:outline-none" style={{ fontSize: "13px" }} />
-                  <span className="text-[#6B6355] mt-1 block" style={{ fontSize: "10px" }}>S&eacute;parez les tags par des virgules</span>
+                  <span className="text-[#6B6355] mt-1 block" style={{ fontSize: "10px" }}>Séparez les tags par des virgules</span>
                 </div>
               </motion.div>
             )}
 
-            {/* STEP 4 — Plan tarifaire */}
+            {/* STEP 4 - Plan tarifaire */}
             {step === 4 && (
               <motion.div key="s4" initial={{ opacity: 0, x: 20 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: -20 }}>
                 <h2 className="m-0 mb-2" style={{ fontFamily: "'Playfair Display', serif", fontSize: "26px", color: "#1A1A1A" }}>
                   Choisissez votre plan
                 </h2>
                 <p className="text-[#6B6355] m-0 mb-8" style={{ fontSize: "13px" }}>
-                  Vous pourrez changer de plan &agrave; tout moment depuis votre tableau de bord.
+                  Vous pourrez changer de plan à tout moment depuis votre tableau de bord.
                 </p>
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
                   {plans.map(plan => {
@@ -513,14 +513,14 @@ function EspaceVendeurInner() {
               </motion.div>
             )}
 
-            {/* STEP 5 — R\u00e9capitulatif & Validation */}
+            {/* STEP 5 - R\u00e9capitulatif & Validation */}
             {step === 5 && (
               <motion.div key="s5" initial={{ opacity: 0, x: 20 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: -20 }}>
                 <h2 className="m-0 mb-2" style={{ fontFamily: "'Playfair Display', serif", fontSize: "26px", color: "#1A1A1A" }}>
-                  R&eacute;capitulatif &amp; validation
+                  Récapitulatif &amp; validation
                 </h2>
                 <p className="text-[#6B6355] m-0 mb-8" style={{ fontSize: "13px" }}>
-                  V&eacute;rifiez vos informations avant de cr&eacute;er votre espace vendeur.
+                  Vérifiez vos informations avant de créer votre espace vendeur.
                 </p>
 
                 <div className="bg-white border border-black/5 p-6 mb-6">
@@ -529,10 +529,10 @@ function EspaceVendeurInner() {
                     <div><span className="text-[#6B6355] block" style={{ fontSize: "10px", fontWeight: 700 }}>NOM</span><span className="text-[#1A1A1A]">{shopName}</span></div>
                     <div><span className="text-[#6B6355] block" style={{ fontSize: "10px", fontWeight: 700 }}>LOCALISATION</span><span className="text-[#1A1A1A]">{shopCity}, {shopCountry}</span></div>
                     <div><span className="text-[#6B6355] block" style={{ fontSize: "10px", fontWeight: 700 }}>EMAIL</span><span className="text-[#1A1A1A]">{shopEmail}</span></div>
-                    {shopPhone && <div><span className="text-[#6B6355] block" style={{ fontSize: "10px", fontWeight: 700 }}>T&Eacute;L&Eacute;PHONE</span><span className="text-[#1A1A1A]">{shopPhone}</span></div>}
+                    {shopPhone && <div><span className="text-[#6B6355] block" style={{ fontSize: "10px", fontWeight: 700 }}>TÉLÉPHONE</span><span className="text-[#1A1A1A]">{shopPhone}</span></div>}
                     {shopInsta && <div><span className="text-[#6B6355] block" style={{ fontSize: "10px", fontWeight: 700 }}>INSTAGRAM</span><span className="text-[#1A1A1A]">{shopInsta}</span></div>}
-                    <div><span className="text-[#6B6355] block" style={{ fontSize: "10px", fontWeight: 700 }}>PLAN</span><span className="text-[#1A1A1A]">{plans.find(p => p.id === selectedPlan)?.name} &mdash; {selectedPlan === "starter" ? "Gratuit" : formatFCFA(plans.find(p => p.id === selectedPlan)?.price || 0) + "/mois"}</span></div>
-                    <div><span className="text-[#6B6355] block" style={{ fontSize: "10px", fontWeight: 700 }}>CAT&Eacute;GORIES</span><span className="text-[#1A1A1A]">{shopCategories.map(c => productCategories.find(pc => pc.id === c)?.label).join(", ")}</span></div>
+                    <div><span className="text-[#6B6355] block" style={{ fontSize: "10px", fontWeight: 700 }}>PLAN</span><span className="text-[#1A1A1A]">{plans.find(p => p.id === selectedPlan)?.name} - {selectedPlan === "starter" ? "Gratuit" : formatFCFA(plans.find(p => p.id === selectedPlan)?.price || 0) + "/mois"}</span></div>
+                    <div><span className="text-[#6B6355] block" style={{ fontSize: "10px", fontWeight: 700 }}>CATÉGORIES</span><span className="text-[#1A1A1A]">{shopCategories.map(c => productCategories.find(pc => pc.id === c)?.label).join(", ")}</span></div>
                     <div className="sm:col-span-2"><span className="text-[#6B6355] block mb-1" style={{ fontSize: "10px", fontWeight: 700 }}>DESCRIPTION</span><span className="text-[#1A1A1A]" style={{ fontSize: "12px", lineHeight: 1.6 }}>{shopDesc}</span></div>
                   </div>
                 </div>
@@ -540,7 +540,7 @@ function EspaceVendeurInner() {
                 <label className="flex items-start gap-3 cursor-pointer mb-4 p-4 border border-black/5 bg-white">
                   <input type="checkbox" checked={acceptTerms} onChange={e => setAcceptTerms(e.target.checked)} className="mt-0.5 accent-[#B86B5A]" />
                   <span className="text-[#6B6355]" style={{ fontSize: "12px", lineHeight: 1.6 }}>
-                    J'accepte les <strong className="text-[#B86B5A]">conditions g&eacute;n&eacute;rales de vente</strong> et la <strong className="text-[#B86B5A]">charte vendeur IPPOO Fashion</strong>.
+                    J'accepte les <strong className="text-[#B86B5A]">conditions générales de vente</strong> et la <strong className="text-[#B86B5A]">charte vendeur IPPOO Fashion</strong>.
                     Je certifie que toutes les informations fournies sont exactes.
                   </span>
                 </label>
@@ -553,7 +553,7 @@ function EspaceVendeurInner() {
             <button onClick={() => setStep(s => Math.max(1, s - 1) as CreateStep)} disabled={step === 1}
               className="px-6 py-3 border border-black/15 text-[#1A1A1A] uppercase tracking-[0.12em] hover:border-black/30 disabled:opacity-30 disabled:cursor-not-allowed transition-colors"
               style={{ fontSize: "11px", fontWeight: 700 }}>
-              Pr&eacute;c&eacute;dent
+              Précédent
             </button>
             {step < 5 ? (
               <button onClick={() => setStep(s => Math.min(5, s + 1) as CreateStep)} disabled={!canProceed(step)}
@@ -565,7 +565,7 @@ function EspaceVendeurInner() {
               <button onClick={handleSubmit} disabled={!canProceed(5)}
                 className="px-8 py-3 bg-[#B86B5A] text-white uppercase tracking-[0.12em] hover:bg-[#9A5548] disabled:opacity-30 disabled:cursor-not-allowed transition-colors flex items-center gap-2"
                 style={{ fontSize: "11px", fontWeight: 700 }}>
-                <CheckCircle size={14} /> Cr&eacute;er mon espace vendeur
+                <CheckCircle size={14} /> Créer mon espace vendeur
               </button>
             )}
           </div>
@@ -599,16 +599,16 @@ function EspaceVendeurInner() {
               Espace Vendeur IPPOO
             </span>
             <h1 className="text-white m-0 mb-5" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(28px, 5vw, 48px)", lineHeight: 1.1 }}>
-              Cr&eacute;ez votre boutique, atelier ou espace de vente en ligne
+              Créez votre boutique, atelier ou espace de vente en ligne
             </h1>
             <p className="text-white/50 m-0 mb-8 max-w-lg" style={{ fontSize: "15px", lineHeight: 1.8 }}>
-              Rejoignez plus de 2&nbsp;300 vendeurs africains sur la premi&egrave;re plateforme de mode africaine. Vendez vos cr&eacute;ations, g&eacute;rez vos commandes et d&eacute;veloppez votre marque.
+              Rejoignez plus de 2 300 vendeurs africains sur la première plateforme de mode africaine. Vendez vos créations, gérez vos commandes et développez votre marque.
             </p>
             <div className="flex flex-col sm:flex-row gap-3">
               <button onClick={() => { setView("create"); window.scrollTo(0, 0); }}
                 className="inline-flex items-center justify-center gap-2 bg-[#B86B5A] text-white px-8 py-4 hover:bg-[#9A5548] transition-colors uppercase tracking-[0.12em]"
                 style={{ fontSize: "12px", fontWeight: 700 }}>
-                <Store size={16} /> Cr&eacute;er mon espace gratuitement
+                <Store size={16} /> Créer mon espace gratuitement
               </button>
               <a href="#plans"
                 className="inline-flex items-center justify-center gap-2 border border-white/20 text-white px-8 py-4 hover:border-white/40 transition-colors uppercase tracking-[0.12em]"
@@ -647,7 +647,7 @@ function EspaceVendeurInner() {
               Choisissez votre type d'espace
             </h2>
             <p className="text-[#6B6355] m-0 max-w-xl mx-auto" style={{ fontSize: "14px", lineHeight: 1.7 }}>
-              Que vous soyez cr&eacute;ateur, commer&ccedil;ant, artisan ou revendeur, IPPOO a un espace adapt&eacute; &agrave; votre activit&eacute;.
+              Que vous soyez créateur, commerçant, artisan ou revendeur, IPPOO a un espace adapté à votre activité.
             </p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
@@ -666,7 +666,7 @@ function EspaceVendeurInner() {
                       <h3 className="text-white m-0 mb-2 group-hover:text-[#D4B68A] transition-colors" style={{ fontFamily: "'Playfair Display', serif", fontSize: "18px" }}>{t.label}</h3>
                       <p className="text-white/50 m-0 mb-3" style={{ fontSize: "11px", lineHeight: 1.6 }}>{t.desc}</p>
                       <div className="flex items-center gap-1 text-white/40 group-hover:text-[#D4B68A] transition-colors" style={{ fontSize: "10px", fontWeight: 700 }}>
-                        <span className="uppercase tracking-[0.1em]">Cr&eacute;er cet espace</span>
+                        <span className="uppercase tracking-[0.1em]">Créer cet espace</span>
                         <ArrowRight size={12} className="group-hover:translate-x-1 transition-transform" />
                       </div>
                     </div>
@@ -684,13 +684,13 @@ function EspaceVendeurInner() {
           <div className="text-center mb-12">
             <span className="text-[#B86B5A] uppercase tracking-[0.2em] block mb-3" style={{ fontSize: "10px", fontWeight: 700 }}>Pourquoi vendre sur IPPOO</span>
             <h2 className="m-0" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(22px, 4vw, 34px)", color: "#1A1A1A" }}>
-              Tout ce qu'il vous faut pour r&eacute;ussir
+              Tout ce qu'il vous faut pour réussir
             </h2>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {[
               { icon: TrendingUp, color: "#B86B5A", title: "Visibilit\u00e9 maximale", desc: "Acc\u00e9dez \u00e0 une communaut\u00e9 de +500 000 passionn\u00e9s de mode africaine dans 18 pays." },
-              { icon: Shield, color: "#10B981", title: "Paiements s\u00e9curis\u00e9s", desc: "Mobile Money, carte bancaire, virement — paiements prot\u00e9g\u00e9s et virements hebdomadaires." },
+              { icon: Shield, color: "#10B981", title: "Paiements s\u00e9curis\u00e9s", desc: "Mobile Money, carte bancaire, virement - paiements prot\u00e9g\u00e9s et virements hebdomadaires." },
               { icon: BarChart3, color: "#0066FF", title: "Analytics d\u00e9taill\u00e9s", desc: "Suivez vos ventes, visites, taux de conversion et produits les plus performants en temps r\u00e9el." },
               { icon: Truck, color: "#F97316", title: "Logistique simplifi\u00e9e", desc: "R\u00e9seau de partenaires logistiques dans toute l'Afrique de l'Ouest avec tarifs n\u00e9goci\u00e9s." },
               { icon: Camera, color: "#8B5CF6", title: "Shooting photo offert", desc: "Plan Premium : un shooting professionnel par an pour sublimer vos produits." },
@@ -716,9 +716,9 @@ function EspaceVendeurInner() {
       <section className="bg-white">
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-16 lg:py-24">
           <div className="text-center mb-12">
-            <span className="text-[#B86B5A] uppercase tracking-[0.2em] block mb-3" style={{ fontSize: "10px", fontWeight: 700 }}>T&eacute;moignages</span>
+            <span className="text-[#B86B5A] uppercase tracking-[0.2em] block mb-3" style={{ fontSize: "10px", fontWeight: 700 }}>Témoignages</span>
             <h2 className="m-0" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(22px, 4vw, 34px)", color: "#1A1A1A" }}>
-              Ils vendent d&eacute;j&agrave; sur IPPOO
+              Ils vendent déjà sur IPPOO
             </h2>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
@@ -729,7 +729,7 @@ function EspaceVendeurInner() {
                   {Array.from({ length: 5 }, (_, si) => (<Star key={si} size={12} className="text-[#D4B68A] fill-[#D4B68A]" />))}
                 </div>
                 <p className="text-[#1A1A1A] m-0 mb-5" style={{ fontSize: "13px", lineHeight: 1.7, fontStyle: "italic" }}>
-                  &laquo;&nbsp;{t.text}&nbsp;&raquo;
+                  &laquo; {t.text} &raquo;
                 </p>
                 <div className="flex items-center gap-3 pt-4 border-t border-black/5">
                   <div className="w-10 h-10 rounded-full overflow-hidden shrink-0">
@@ -737,7 +737,7 @@ function EspaceVendeurInner() {
                   </div>
                   <div>
                     <div className="text-[#1A1A1A]" style={{ fontSize: "12px", fontWeight: 700 }}>{t.name}</div>
-                    <div className="text-[#6B6355]" style={{ fontSize: "10px" }}>{t.shop} &bull; {t.city}</div>
+                    <div className="text-[#6B6355]" style={{ fontSize: "10px" }}>{t.shop} • {t.city}</div>
                   </div>
                   <span className="ml-auto px-2 py-0.5 bg-[#10B981]/10 text-[#10B981]" style={{ fontSize: "9px", fontWeight: 700 }}>{t.revenue}</span>
                 </div>
@@ -762,7 +762,7 @@ function EspaceVendeurInner() {
                 className={`relative p-6 border ${plan.popular ? "border-[#B86B5A] bg-white" : "border-white/10 bg-white/5"}`}>
                 {plan.popular && (
                   <span className="absolute -top-3 left-1/2 -translate-x-1/2 bg-[#B86B5A] text-white px-4 py-1 uppercase tracking-[0.12em]" style={{ fontSize: "8px", fontWeight: 700 }}>
-                    Recommand&eacute;
+                    Recommandé
                   </span>
                 )}
                 <h3 className="m-0 mb-1" style={{ fontSize: "16px", fontWeight: 700, color: plan.popular ? plan.color : "#fff" }}>{plan.name}</h3>
@@ -801,7 +801,7 @@ function EspaceVendeurInner() {
           <div className="text-center mb-12">
             <span className="text-[#B86B5A] uppercase tracking-[0.2em] block mb-3" style={{ fontSize: "10px", fontWeight: 700 }}>Simple &amp; rapide</span>
             <h2 className="m-0" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(22px, 4vw, 34px)", color: "#1A1A1A" }}>
-              Lancez-vous en 4 &eacute;tapes
+              Lancez-vous en 4 étapes
             </h2>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -831,7 +831,7 @@ function EspaceVendeurInner() {
       <section className="bg-[#FAF8F5]">
         <div className="max-w-[800px] mx-auto px-4 lg:px-8 py-16 lg:py-24">
           <div className="text-center mb-12">
-            <span className="text-[#B86B5A] uppercase tracking-[0.2em] block mb-3" style={{ fontSize: "10px", fontWeight: 700 }}>Questions fr&eacute;quentes</span>
+            <span className="text-[#B86B5A] uppercase tracking-[0.2em] block mb-3" style={{ fontSize: "10px", fontWeight: 700 }}>Questions fréquentes</span>
             <h2 className="m-0" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(22px, 4vw, 30px)", color: "#1A1A1A" }}>
               Tout savoir avant de se lancer
             </h2>
@@ -860,15 +860,15 @@ function EspaceVendeurInner() {
       <section className="bg-[#B86B5A]">
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-16 lg:py-20 text-center">
           <h2 className="text-white m-0 mb-4" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(22px, 4vw, 34px)" }}>
-            Pr&ecirc;t &agrave; lancer votre boutique&nbsp;?
+            Prêt à lancer votre boutique ?
           </h2>
           <p className="text-white/60 m-0 mb-8 max-w-md mx-auto" style={{ fontSize: "14px", lineHeight: 1.7 }}>
-            Cr&eacute;ez votre espace vendeur gratuitement en moins de 5 minutes et commencez &agrave; vendre d&egrave;s aujourd'hui.
+            Créez votre espace vendeur gratuitement en moins de 5 minutes et commencez à vendre dès aujourd'hui.
           </p>
           <button onClick={() => { setView("create"); window.scrollTo(0, 0); }}
             className="inline-flex items-center gap-2 bg-white text-[#B86B5A] px-10 py-4 hover:bg-[#FAF8F5] transition-colors uppercase tracking-[0.12em]"
             style={{ fontSize: "12px", fontWeight: 700 }}>
-            <Zap size={16} /> Cr&eacute;er mon espace maintenant
+            <Zap size={16} /> Créer mon espace maintenant
           </button>
         </div>
       </section>

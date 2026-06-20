@@ -5,20 +5,20 @@ import { ArrowLeft, BadgeCheck, Camera, FileText, Shield, CheckCircle2, Upload, 
 import { accent, gold, kenteStripe } from "./rencontreData";
 
 const verificationSteps = [
-  { id: 1, title: "Photo de v&eacute;rification", desc: "Prenez un selfie en imitant la pose demand&eacute;e pour prouver que vos photos sont authentiques.", icon: Camera, status: "completed" as const },
-  { id: 2, title: "Document d'identit&eacute;", desc: "Soumettez un document officiel (carte d'identit&eacute;, passeport) pour valider votre identit&eacute;.", icon: FileText, status: "pending" as const },
-  { id: 3, title: "V&eacute;rification email", desc: "Confirmez votre adresse email pour s&eacute;curiser votre compte.", icon: Shield, status: "completed" as const },
+  { id: 1, title: "Photo de vérification", desc: "Prenez un selfie en imitant la pose demandée pour prouver que vos photos sont authentiques.", icon: Camera, status: "completed" as const },
+  { id: 2, title: "Document d'identité", desc: "Soumettez un document officiel (carte d'identité, passeport) pour valider votre identité.", icon: FileText, status: "pending" as const },
+  { id: 3, title: "Vérification email", desc: "Confirmez votre adresse email pour sécuriser votre compte.", icon: Shield, status: "completed" as const },
 ];
 
 const badges = [
-  { name: "Profil v&eacute;rifi&eacute;", desc: "Identit&eacute; confirm&eacute;e par document officiel", icon: BadgeCheck, color: "#22C55E", earned: true },
-  { name: "Photos authentiques", desc: "Photos valid&eacute;es par selfie de v&eacute;rification", icon: Camera, color: "#3B82F6", earned: true },
-  { name: "Profil complet", desc: "100% des informations du profil renseign&eacute;es", icon: Star, color: gold, earned: false },
-  { name: "Membre actif", desc: "Actif r&eacute;guli&egrave;rement depuis plus de 30 jours", icon: Shield, color: "#7C3AED", earned: false },
+  { name: "Profil vérifié", desc: "Identité confirmée par document officiel", icon: BadgeCheck, color: "#22C55E", earned: true },
+  { name: "Photos authentiques", desc: "Photos validées par selfie de vérification", icon: Camera, color: "#3B82F6", earned: true },
+  { name: "Profil complet", desc: "100% des informations du profil renseignées", icon: Star, color: gold, earned: false },
+  { name: "Membre actif", desc: "Actif régulièrement depuis plus de 30 jours", icon: Shield, color: "#7C3AED", earned: false },
 ];
 
 const statusMap = {
-  completed: { label: "Valid&eacute;", color: "#22C55E", bg: "#22C55E10" },
+  completed: { label: "Validé", color: "#22C55E", bg: "#22C55E10" },
   pending: { label: "En attente", color: gold, bg: `${gold}10` },
   required: { label: "Requis", color: accent, bg: `${accent}10` },
 };
@@ -34,7 +34,7 @@ export function RencontreVerification() {
       <div className="px-4 pt-4 pb-3 flex items-center gap-3">
         <button onClick={() => navigate(-1)}><ArrowLeft size={20} color="#1A1A1A" /></button>
         <div>
-          <h2 style={{ fontSize: "18px", color: "#1A1A1A", fontFamily: "'Playfair Display', serif" }} dangerouslySetInnerHTML={{ __html: "V&eacute;rification du profil" }} />
+          <h2 style={{ fontSize: "18px", color: "#1A1A1A", fontFamily: "'Playfair Display', serif" }} dangerouslySetInnerHTML={{ __html: "Vérification du profil" }} />
           <p style={{ fontSize: "10px", color: "#9B9285" }} dangerouslySetInnerHTML={{ __html: "Renforcez la confiance de votre profil" }} />
         </div>
       </div>
@@ -58,14 +58,14 @@ export function RencontreVerification() {
               <span style={{ fontSize: "18px", fontWeight: 700, color: "#22C55E", fontFamily: "'Playfair Display', serif" }}>{Math.round(progress)}%</span>
             </div>
           </div>
-          <h3 style={{ fontSize: "14px", color: "#1A1A1A", fontWeight: 600 }} dangerouslySetInnerHTML={{ __html: "Niveau de v&eacute;rification" }} />
-          <p style={{ fontSize: "10px", color: "#9B9285", marginTop: "4px" }} dangerouslySetInnerHTML={{ __html: `${completedSteps} sur ${verificationSteps.length} &eacute;tapes compl&eacute;t&eacute;es` }} />
+          <h3 style={{ fontSize: "14px", color: "#1A1A1A", fontWeight: 600 }} dangerouslySetInnerHTML={{ __html: "Niveau de vérification" }} />
+          <p style={{ fontSize: "10px", color: "#9B9285", marginTop: "4px" }} dangerouslySetInnerHTML={{ __html: `${completedSteps} sur ${verificationSteps.length} étapes complétées` }} />
         </div>
       </div>
 
       {/* Steps */}
       <div className="px-4 pb-5">
-        <h3 className="mb-3" style={{ fontSize: "15px", color: "#1A1A1A", fontFamily: "'Playfair Display', serif" }} dangerouslySetInnerHTML={{ __html: "&Eacute;tapes de v&eacute;rification" }} />
+        <h3 className="mb-3" style={{ fontSize: "15px", color: "#1A1A1A", fontFamily: "'Playfair Display', serif" }} dangerouslySetInnerHTML={{ __html: "Étapes de vérification" }} />
         <div className="space-y-3">
           {verificationSteps.map((step, i) => {
             const st = statusMap[step.status];
@@ -85,7 +85,7 @@ export function RencontreVerification() {
                 </div>
                 {step.status !== "completed" && (
                   <button className="rounded-full px-3 py-1.5 mt-1" style={{ fontSize: "10px", fontWeight: 600, backgroundColor: accent, color: "#FFF" }}>
-                    <span dangerouslySetInnerHTML={{ __html: "Compl&eacute;ter" }} />
+                    <span dangerouslySetInnerHTML={{ __html: "Compléter" }} />
                   </button>
                 )}
               </motion.div>
@@ -108,7 +108,7 @@ export function RencontreVerification() {
               {b.earned ? (
                 <span className="inline-block rounded-full px-2 py-0.5 mt-2" style={{ fontSize: "8px", fontWeight: 700, backgroundColor: `${b.color}10`, color: b.color }}>Obtenu</span>
               ) : (
-                <span className="inline-block rounded-full px-2 py-0.5 mt-2" style={{ fontSize: "8px", fontWeight: 600, backgroundColor: "#FAF8F5", color: "#C4BEB4" }} dangerouslySetInnerHTML={{ __html: "&Agrave; d&eacute;bloquer" }} />
+                <span className="inline-block rounded-full px-2 py-0.5 mt-2" style={{ fontSize: "8px", fontWeight: 600, backgroundColor: "#FAF8F5", color: "#C4BEB4" }} dangerouslySetInnerHTML={{ __html: "À débloquer" }} />
               )}
             </div>
           ))}
@@ -121,8 +121,8 @@ export function RencontreVerification() {
           <div className="flex items-start gap-2">
             <AlertCircle size={16} color={gold} className="flex-shrink-0 mt-0.5" />
             <div>
-              <h4 style={{ fontSize: "12px", color: "#1A1A1A", fontWeight: 600, marginBottom: "4px" }} dangerouslySetInnerHTML={{ __html: "Pourquoi se faire v&eacute;rifier ?" }} />
-              <p style={{ fontSize: "10px", color: "#6B6355", lineHeight: 1.6 }} dangerouslySetInnerHTML={{ __html: "Les profils v&eacute;rifi&eacute;s obtiennent en moyenne <strong style='color:" + accent + "'>3x plus de visites</strong> et <strong style='color:" + accent + "'>2x plus de matchs</strong>. La v&eacute;rification renforce la confiance et am&eacute;liore votre visibilit&eacute; dans les suggestions." }} />
+              <h4 style={{ fontSize: "12px", color: "#1A1A1A", fontWeight: 600, marginBottom: "4px" }} dangerouslySetInnerHTML={{ __html: "Pourquoi se faire vérifier ?" }} />
+              <p style={{ fontSize: "10px", color: "#6B6355", lineHeight: 1.6 }} dangerouslySetInnerHTML={{ __html: "Les profils vérifiés obtiennent en moyenne <strong style='color:" + accent + "'>3x plus de visites</strong> et <strong style='color:" + accent + "'>2x plus de matchs</strong>. La vérification renforce la confiance et améliore votre visibilité dans les suggestions." }} />
             </div>
           </div>
         </div>

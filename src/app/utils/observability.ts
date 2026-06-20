@@ -39,7 +39,7 @@ export function initObservability(): Promise<void> {
         captureMessage: (msg, level) => Sentry.captureMessage(msg, level as any),
       };
     } catch {
-      // Sentry not installed — keep the no-op shim.
+      // Sentry not installed - keep the no-op shim.
     }
   })();
   return initPromise;

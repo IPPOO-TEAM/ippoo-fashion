@@ -567,7 +567,7 @@ export function AdminProduits() {
                       <Upload size={16} />
                       {image ? "Changer l'image" : "Téléverser une image"}
                     </button>
-                    <p className="text-xs text-gray-500 mt-2">PNG, JPG, WEBP — max 5 Mo. Glissez-déposez accepté.</p>
+                    <p className="text-xs text-gray-500 mt-2">PNG, JPG, WEBP - max 5 Mo. Glissez-déposez accepté.</p>
                   </div>
                 </div>
               </div>

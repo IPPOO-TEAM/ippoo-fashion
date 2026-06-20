@@ -77,8 +77,8 @@ function DefaultErrorFallback({
           className="text-[#6B6355] mb-6 max-w-md mx-auto"
           style={{ fontSize: "15px", lineHeight: 1.6 }}
         >
-          D&eacute;sol&eacute;, quelque chose s&apos;est mal pass&eacute;. Vous pouvez
-          r&eacute;essayer ou retourner &agrave; l&apos;accueil.
+          Désolé, quelque chose s&apos;est mal passé. Vous pouvez
+          réessayer ou retourner à l&apos;accueil.
         </p>
 
         {isDev && (
@@ -98,7 +98,7 @@ function DefaultErrorFallback({
             style={{ fontSize: "12px", fontWeight: 700 }}
           >
             <RotateCcw className="w-4 h-4" />
-            R&eacute;essayer
+            Réessayer
           </button>
           <a
             href="/"

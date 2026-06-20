@@ -110,13 +110,13 @@ export function AdminParametres() {
   };
 
   const tabs = [
-    { id: "general", label: "G&eacute;n&eacute;ral", icon: Settings },
+    { id: "general", label: "Général", icon: Settings },
     { id: "email", label: "Email", icon: Mail },
     { id: "notifications", label: "Notifications", icon: Bell },
-    { id: "securite", label: "S&eacute;curit&eacute;", icon: Shield },
+    { id: "securite", label: "Sécurité", icon: Shield },
     { id: "paiement", label: "Paiement", icon: CreditCard },
     { id: "livraison", label: "Livraison", icon: Truck },
-    { id: "donnees", label: "Donn&eacute;es", icon: Database },
+    { id: "donnees", label: "Données", icon: Database },
     { id: "apparence", label: "Apparence", icon: Palette },
   ];
 
@@ -126,10 +126,10 @@ export function AdminParametres() {
       <div className="flex items-start justify-between">
         <div>
           <h1 className="text-3xl font-bold text-gray-900">
-            Param&egrave;tres du syst&egrave;me
+            Paramètres du système
           </h1>
           <p className="text-gray-600 mt-1">
-            Configurez les param&egrave;tres de votre plateforme
+            Configurez les paramètres de votre plateforme
           </p>
         </div>
         <button
@@ -139,7 +139,7 @@ export function AdminParametres() {
           {saved ? (
             <>
               <CheckCircle className="w-4 h-4" />
-              Enregistr&eacute;
+              Enregistré
             </>
           ) : (
             <>
@@ -180,7 +180,7 @@ export function AdminParametres() {
           {activeTab === "general" && (
             <div className="space-y-6">
               <h2 className="text-xl font-bold text-gray-900">
-                Param&egrave;tres g&eacute;n&eacute;raux
+                Paramètres généraux
               </h2>
 
               <div className="space-y-4">
@@ -211,14 +211,14 @@ export function AdminParametres() {
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   <div>
                     <label className="block text-sm font-medium text-gray-700 mb-2">
-                      Langue par d&eacute;faut
+                      Langue par défaut
                     </label>
                     <select
                       value={settings.language}
                       onChange={(e) => updateSetting("language", e.target.value)}
                       className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#D4523A]"
                     >
-                      <option>Fran&ccedil;ais</option>
+                      <option>Français</option>
                       <option>Anglais</option>
                     </select>
                   </div>
@@ -258,7 +258,7 @@ export function AdminParametres() {
                   <div>
                     <p className="font-medium text-gray-900">Mode maintenance</p>
                     <p className="text-sm text-gray-600">
-                      D&eacute;sactiver temporairement le site
+                      Désactiver temporairement le site
                     </p>
                   </div>
                   <label className="relative inline-flex items-center cursor-pointer">
@@ -284,7 +284,7 @@ export function AdminParametres() {
               <div className="space-y-4">
                 <div>
                   <label className="block text-sm font-medium text-gray-700 mb-2">
-                    Email d'exp&eacute;diteur
+                    Email d'expéditeur
                   </label>
                   <input
                     type="email"
@@ -296,7 +296,7 @@ export function AdminParametres() {
 
                 <div>
                   <label className="block text-sm font-medium text-gray-700 mb-2">
-                    Nom d'exp&eacute;diteur
+                    Nom d'expéditeur
                   </label>
                   <input
                     type="text"
@@ -370,7 +370,7 @@ export function AdminParametres() {
                   { label: "Nouveau client", desc: "Notification lors d'une inscription", key: "notifNewClient" as keyof Settings },
                   { label: "Stock bas", desc: "Alerte quand le stock est faible", key: "notifLowStock" as keyof Settings },
                   { label: "Nouvel avis", desc: "Notification pour les nouveaux avis clients", key: "notifNewReview" as keyof Settings },
-                  { label: "Erreur syst&egrave;me", desc: "Alertes techniques et erreurs", key: "notifSystemError" as keyof Settings },
+                  { label: "Erreur système", desc: "Alertes techniques et erreurs", key: "notifSystemError" as keyof Settings },
                 ].map((item, index) => (
                   <div
                     key={index}
@@ -398,13 +398,13 @@ export function AdminParametres() {
           {activeTab === "securite" && (
             <div className="space-y-6">
               <h2 className="text-xl font-bold text-gray-900">
-                S&eacute;curit&eacute;
+                Sécurité
               </h2>
 
               <div className="space-y-4">
                 <div className="flex items-center justify-between p-4 bg-gray-50 rounded-lg">
                   <div>
-                    <p className="font-medium text-gray-900">Authentification &agrave; deux facteurs</p>
+                    <p className="font-medium text-gray-900">Authentification à deux facteurs</p>
                     <p className="text-sm text-gray-600">
                       Activer la double authentification
                     </p>
@@ -422,7 +422,7 @@ export function AdminParametres() {
 
                 <div>
                   <label className="block text-sm font-medium text-gray-700 mb-2">
-                    Dur&eacute;e de session (minutes)
+                    Durée de session (minutes)
                   </label>
                   <input
                     type="number"
@@ -449,7 +449,7 @@ export function AdminParametres() {
                   className="flex items-center gap-2 px-4 py-2 border border-gray-300 text-gray-700 rounded-lg hover:bg-gray-50 transition-colors"
                 >
                   <Key className="w-4 h-4" />
-                  R&eacute;g&eacute;n&eacute;rer cl&eacute;s API
+                  Régénérer clés API
                 </button>
               </div>
             </div>
@@ -458,7 +458,7 @@ export function AdminParametres() {
           {activeTab === "donnees" && (
             <div className="space-y-6">
               <h2 className="text-xl font-bold text-gray-900">
-                Gestion des donn&eacute;es
+                Gestion des données
               </h2>
 
               <div className="space-y-4">
@@ -467,7 +467,7 @@ export function AdminParametres() {
                     Sauvegarde automatique
                   </h3>
                   <p className="text-sm text-blue-800 mb-4">
-                    Derni&egrave;re sauvegarde: 22 Mai 2026, 03:00
+                    Dernière sauvegarde: 22 Mai 2026, 03:00
                   </p>
                   <button className="flex items-center gap-2 px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors">
                     <Database className="w-4 h-4" />
@@ -480,7 +480,7 @@ export function AdminParametres() {
                     Restauration
                   </h3>
                   <p className="text-sm text-orange-800 mb-4">
-                    Restaurer depuis une sauvegarde pr&eacute;c&eacute;dente
+                    Restaurer depuis une sauvegarde précédente
                   </p>
                   <button className="flex items-center gap-2 px-4 py-2 bg-orange-600 text-white rounded-lg hover:bg-orange-700 transition-colors">
                     <RefreshCw className="w-4 h-4" />
@@ -490,14 +490,14 @@ export function AdminParametres() {
 
                 <div className="p-4 bg-red-50 border border-red-200 rounded-lg">
                   <h3 className="font-semibold text-red-900 mb-2">
-                    R&eacute;initialisation
+                    Réinitialisation
                   </h3>
                   <p className="text-sm text-red-800 mb-4">
-                    Supprimer toutes les donn&eacute;es (irr&eacute;versible)
+                    Supprimer toutes les données (irréversible)
                   </p>
                   <button className="flex items-center gap-2 px-4 py-2 bg-red-600 text-white rounded-lg hover:bg-red-700 transition-colors">
                     <Trash2 className="w-4 h-4" />
-                    R&eacute;initialiser les donn&eacute;es
+                    Réinitialiser les données
                   </button>
                 </div>
               </div>
@@ -563,7 +563,7 @@ export function AdminParametres() {
                       onClick={() => toast.info("Fonctionnalité de téléchargement de logo à venir")}
                       className="px-4 py-2 border border-gray-300 text-gray-700 rounded-lg hover:bg-gray-50 transition-colors"
                     >
-                      T&eacute;l&eacute;charger un nouveau logo
+                      Télécharger un nouveau logo
                     </button>
                   </div>
                 </div>

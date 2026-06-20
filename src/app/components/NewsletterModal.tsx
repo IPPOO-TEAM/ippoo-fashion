@@ -22,7 +22,7 @@ export function NewsletterModal({ isOpen, onClose }: NewsletterModalProps) {
     setLoading(false);
     setSubscribed(true);
 
-    // Reset apr&egrave;s 3 secondes
+    // Reset après 3 secondes
     setTimeout(() => {
       setEmail("");
       setSubscribed(false);
@@ -90,10 +90,10 @@ export function NewsletterModal({ isOpen, onClose }: NewsletterModalProps) {
               {!subscribed ? (
                 <>
                   <h4 className="text-[#1A1A1A] mb-3" style={{ fontSize: "16px", fontWeight: 700 }}>
-                    Rejoignez notre communaut&eacute;
+                    Rejoignez notre communauté
                   </h4>
                   <p className="text-[#6B6355] mb-6" style={{ fontSize: "13px", lineHeight: 1.6 }}>
-                    Recevez chaque semaine les derni&egrave;res tendances, nos s&eacute;lections exclusives,
+                    Recevez chaque semaine les dernières tendances, nos sélections exclusives,
                     des conseils mode et les meilleures offres de nos boutiques partenaires.
                   </p>
 
@@ -126,7 +126,7 @@ export function NewsletterModal({ isOpen, onClose }: NewsletterModalProps) {
 
                     <p className="text-[#6B6355]/70 text-center" style={{ fontSize: "10px", lineHeight: 1.5 }}>
                       En vous inscrivant, vous acceptez de recevoir nos emails.
-                      Vous pouvez vous d&eacute;sinscrire &agrave; tout moment.
+                      Vous pouvez vous désinscrire à tout moment.
                     </p>
                   </form>
                 </>
@@ -139,7 +139,7 @@ export function NewsletterModal({ isOpen, onClose }: NewsletterModalProps) {
                     Merci pour votre inscription !
                   </h4>
                   <p className="text-[#6B6355]" style={{ fontSize: "13px" }}>
-                    Vous recevrez bient&ocirc;t notre prochaine newsletter.
+                    Vous recevrez bientôt notre prochaine newsletter.
                   </p>
                 </div>
               )}

@@ -1,5 +1,5 @@
 // ══════════════════════════════════════════════════════════════
-// FRIPERIE — Extension \u00e0 100 produits par cat\u00e9gorie (9 cat\u00e9gories)
+// FRIPERIE - Extension \u00e0 100 produits par cat\u00e9gorie (9 cat\u00e9gories)
 // R\u00e9utilise les produits existants et g\u00e9n\u00e8re le compl\u00e9ment
 // ══════════════════════════════════════════════════════════════
 

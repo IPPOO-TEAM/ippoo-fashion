@@ -1,5 +1,5 @@
 // ══════════════════════════════════════════════════════════════
-// MARKETPLACE — G\u00e9n\u00e9rateur proc\u00e9dural de 100 produits par cat\u00e9gorie
+// MARKETPLACE - G\u00e9n\u00e9rateur proc\u00e9dural de 100 produits par cat\u00e9gorie
 // 7 cat\u00e9gories \u00d7 100 = 700 produits
 // ══════════════════════════════════════════════════════════════
 

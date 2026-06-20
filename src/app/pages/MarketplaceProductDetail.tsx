@@ -1,6 +1,7 @@
 import React from "react";
-import { useParams, Link } from "react-router";
+import { useParams, Link, useNavigate } from "react-router";
 import { motion } from "../utils/motion-shim";
+import { useCart, toCartProduct } from "../components/CartContext";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 import {
   ArrowLeft, Star, Heart, ShoppingBag, Check, ChevronRight,
@@ -12,6 +13,8 @@ function formatFCFA(n: number) { return n.toLocaleString("fr-FR") + " FCFA"; }
 
 export function MarketplaceProductDetail() {
   const { id } = useParams<{ id: string }>();
+  const navigate = useNavigate();
+  const { addItem } = useCart();
   const product = React.useMemo(() => id ? getMarketplaceProduct(Number(id)) : undefined, [id]);
   const [selectedImage, setSelectedImage] = React.useState(0);
   const [selectedSize, setSelectedSize] = React.useState("");
@@ -32,16 +35,49 @@ export function MarketplaceProductDetail() {
       .slice(0, 4);
   }, [product, catSlug]);
 
+  const buildItem = () => {
+    if (!product) return null;
+    return {
+      product: toCartProduct({
+        id: product.id,
+        name: product.name,
+        price: product.price,
+        image: product.image,
+        brand: (product as any).brand,
+      }),
+      quantity: qty,
+      selectedSize: selectedSize || product.sizes?.[0] || "",
+      selectedColor: product.colors?.[selectedColor]?.name ?? "",
+      isBulkOrder: false,
+    };
+  };
+
   const handleAddToCart = () => {
+    const item = buildItem();
+    if (!item) return;
+    addItem(item);
     setAddedToCart(true);
     setTimeout(() => setAddedToCart(false), 2000);
+  };
+
+  const handleBuyNow = () => {
+    if (!product) return;
+    navigate("/checkout", {
+      state: {
+        productName: product.name,
+        productImage: product.image,
+        productPrice: product.price,
+        productBrand: (product as any).brand || "IPPOO Marketplace",
+        qty,
+      },
+    });
   };
 
   if (!product) {
     return (
       <div className="max-w-[1400px] mx-auto px-4 py-20 text-center">
         <h1 style={{ fontFamily: "'Playfair Display', serif", fontSize: "28px" }}>Produit introuvable</h1>
-        <Link to="/marketplace" className="text-[#B86B5A] mt-4 inline-block">Retour &agrave; la marketplace</Link>
+        <Link to="/marketplace" className="text-[#B86B5A] mt-4 inline-block">Retour à la marketplace</Link>
       </div>
     );
   }
@@ -146,7 +182,7 @@ export function MarketplaceProductDetail() {
 
             {/* Quantity */}
             <div className="mb-6">
-              <span className="text-[#1A1A1A] block mb-2" style={{ fontSize: "12px", fontWeight: 700 }}>Quantit&eacute;</span>
+              <span className="text-[#1A1A1A] block mb-2" style={{ fontSize: "12px", fontWeight: 700 }}>Quantité</span>
               <div className="flex items-center border border-black/10 w-fit">
                 <button onClick={() => setQty(q => Math.max(1, q - 1))} className="px-3 py-2 text-[#6B6355] hover:bg-[#FAF8F5]" style={{ fontSize: "16px" }}>-</button>
                 <span className="px-4 py-2 text-[#1A1A1A] border-x border-black/10" style={{ fontSize: "13px", fontWeight: 700 }}>{qty}</span>
@@ -158,12 +194,19 @@ export function MarketplaceProductDetail() {
             <button onClick={handleAddToCart}
               className={`w-full py-4 uppercase tracking-[0.15em] transition-all flex items-center justify-center gap-2 mb-4 ${addedToCart ? "bg-[#10B981] text-white" : "bg-[#1A1A1A] text-white hover:bg-[#333]"}`}
               style={{ fontSize: "12px", fontWeight: 700 }}>
-              {addedToCart ? <><Check size={16} /> Ajout&eacute; au panier</> : <><ShoppingBag size={16} /> Ajouter au panier &mdash; {formatFCFA(product.price * qty)}</>}
+              {addedToCart ? <><Check size={16} /> Ajouté au panier</> : <><ShoppingBag size={16} /> Ajouter au panier - {formatFCFA(product.price * qty)}</>}
+            </button>
+
+            {/* Buy now */}
+            <button onClick={handleBuyNow}
+              className="w-full py-4 uppercase tracking-[0.15em] transition-all border border-[#1A1A1A] text-[#1A1A1A] hover:bg-[#1A1A1A] hover:text-white mb-4"
+              style={{ fontSize: "12px", fontWeight: 700 }}>
+              Acheter maintenant
             </button>
 
             {/* Details */}
             <div className="border border-black/5 p-5 mb-5">
-              <h3 className="m-0 mb-3 text-[#1A1A1A]" style={{ fontSize: "13px", fontWeight: 700 }}>Caract&eacute;ristiques</h3>
+              <h3 className="m-0 mb-3 text-[#1A1A1A]" style={{ fontSize: "13px", fontWeight: 700 }}>Caractéristiques</h3>
               <ul className="m-0 p-0 list-none space-y-2">
                 {product.details.map((d, i) => (
                   <li key={i} className="flex items-start gap-2 text-[#6B6355]" style={{ fontSize: "12px", lineHeight: 1.6 }}>
@@ -180,7 +223,7 @@ export function MarketplaceProductDetail() {
               </div>
               <div className="flex items-center gap-2 p-3 bg-[#FAF8F5]">
                 <Shield size={14} className="text-[#10B981]" />
-                <span className="text-[#6B6355]" style={{ fontSize: "10px" }}>Paiement s&eacute;curis&eacute;</span>
+                <span className="text-[#6B6355]" style={{ fontSize: "10px" }}>Paiement sécurisé</span>
               </div>
               <div className="flex items-center gap-2 p-3 bg-[#FAF8F5]">
                 <RotateCcw size={14} className="text-[#C9A84C]" />
@@ -193,7 +236,7 @@ export function MarketplaceProductDetail() {
                 <span>Composition</span><span className="text-[#1A1A1A]" style={{ fontWeight: 600 }}>{product.composition}</span>
               </div>
               <div className="flex items-center justify-between text-[#6B6355]" style={{ fontSize: "11px" }}>
-                <span>Cat&eacute;gorie</span><span className="text-[#1A1A1A]" style={{ fontWeight: 600 }}>{product.subcategory}</span>
+                <span>Catégorie</span><span className="text-[#1A1A1A]" style={{ fontWeight: 600 }}>{product.subcategory}</span>
               </div>
             </div>
           </div>

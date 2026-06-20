@@ -28,9 +28,9 @@ export function AdminPageBuilder() {
       <div className="space-y-6">
         <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-3">
           <div>
-            <h1 className="text-[#1A1A1A] m-0">Page Builder &mdash; CMS Complet</h1>
+            <h1 className="text-[#1A1A1A] m-0">Page Builder - CMS Complet</h1>
             <p className="text-[#6B6355] m-0 text-sm">
-              {PAGE_REGISTRY.length} pages &eacute;ditables &middot; cliquez sur une page pour modifier ses sections
+              {PAGE_REGISTRY.length} pages éditables &middot; cliquez sur une page pour modifier ses sections
             </p>
           </div>
           <div className="flex gap-2">
@@ -38,13 +38,13 @@ export function AdminPageBuilder() {
               to="/admin/medias"
               className="px-4 py-2 bg-white border border-black/10 text-[#1A1A1A] rounded-lg text-sm font-semibold"
             >
-              Biblioth&egrave;que m&eacute;dias
+              Bibliothèque médias
             </Link>
             <Link
               to="/admin/page-builder/_global"
               className="px-4 py-2 bg-[#1A1A1A] text-white rounded-lg text-sm font-semibold"
             >
-              R&eacute;glages globaux
+              Réglages globaux
             </Link>
           </div>
         </div>
@@ -141,11 +141,11 @@ export function AdminPageBuilder() {
           </a>
           <button
             onClick={() => {
-              if (window.confirm("R&eacute;initialiser toutes les sections ?")) resetPage(page.id);
+              if (window.confirm("Réinitialiser toutes les sections ?")) resetPage(page.id);
             }}
             className="px-3 py-2 bg-white border border-[#EF4444] text-[#EF4444] rounded-lg text-sm font-semibold flex items-center gap-2"
           >
-            <RotateCcw size={14} /> R&eacute;initialiser la page
+            <RotateCcw size={14} /> Réinitialiser la page
           </button>
         </div>
       </div>
@@ -198,18 +198,18 @@ function SectionEditor({
         <button onClick={() => setExpanded((e) => !e)} className="flex-1 text-left">
           <p className="text-xs uppercase tracking-wider text-[#6B6355] m-0">Section</p>
           <p className="text-sm font-bold text-[#1A1A1A] m-0">
-            {slotId} {section.title ? <span className="text-[#6B6355] font-normal">&mdash; {stripHtml(section.title)}</span> : null}
+            {slotId} {section.title ? <span className="text-[#6B6355] font-normal">- {stripHtml(section.title)}</span> : null}
           </p>
         </button>
         <div className="flex items-center gap-2">
           <button
             onClick={() => onChange({ isVisible: !section.isVisible })}
             className={`p-2 rounded-lg ${section.isVisible ? "bg-[#10B981]/15 text-[#10B981]" : "bg-black/5 text-[#6B6355]"}`}
-            title={section.isVisible ? "Visible" : "Masqu&eacute;e"}
+            title={section.isVisible ? "Visible" : "Masquée"}
           >
             {section.isVisible ? <Eye size={14} /> : <EyeOff size={14} />}
           </button>
-          <button onClick={onReset} className="p-2 rounded-lg bg-black/5 text-[#6B6355]" title="R&eacute;initialiser">
+          <button onClick={onReset} className="p-2 rounded-lg bg-black/5 text-[#6B6355]" title="Réinitialiser">
             <RotateCcw size={14} />
           </button>
         </div>
@@ -300,9 +300,9 @@ function GlobalSettings({
           Pages
         </button>
         <ChevronRight size={14} className="text-[#6B6355]" />
-        <span className="text-[#1A1A1A] font-semibold">R&eacute;glages globaux</span>
+        <span className="text-[#1A1A1A] font-semibold">Réglages globaux</span>
       </div>
-      <h1 className="text-[#1A1A1A] m-0">Param&egrave;tres du site</h1>
+      <h1 className="text-[#1A1A1A] m-0">Paramètres du site</h1>
       <div className="bg-white border border-black/8 rounded-lg p-4 grid grid-cols-1 md:grid-cols-2 gap-4">
         <Field label="Nom du site" value={global.siteName} onChange={(v) => update({ siteName: v })} />
         <Field label="Tagline header" value={global.headerTagline} onChange={(v) => update({ headerTagline: v })} />
@@ -350,7 +350,7 @@ function BackupPanel({
     const r = new FileReader();
     r.onload = () => {
       const ok = importJson(String(r.result));
-      setStatus(ok ? "Import r&eacute;ussi" : "Erreur d'import");
+      setStatus(ok ? "Import réussi" : "Erreur d'import");
       setTimeout(() => setStatus(null), 2000);
     };
     r.readAsText(file);
@@ -384,11 +384,11 @@ function BackupPanel({
         />
         <button
           onClick={() => {
-            if (window.confirm("R&eacute;initialiser TOUT le CMS ?")) resetAll();
+            if (window.confirm("Réinitialiser TOUT le CMS ?")) resetAll();
           }}
           className="px-3 py-2 bg-white border border-[#EF4444] text-[#EF4444] rounded-lg text-xs font-semibold"
         >
-          R&eacute;initialiser tout
+          Réinitialiser tout
         </button>
       </div>
       <div>
@@ -402,7 +402,7 @@ function BackupPanel({
         <button
           onClick={() => {
             const ok = importJson(importText);
-            setStatus(ok ? "Import r&eacute;ussi" : "JSON invalide");
+            setStatus(ok ? "Import réussi" : "JSON invalide");
             setTimeout(() => setStatus(null), 2000);
           }}
           disabled={!importText.trim()}

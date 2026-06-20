@@ -50,34 +50,34 @@ const services = [
   {
     icon: Droplets, title: "Blanchisserie / Lavage", image: IMG.washer, color: accent,
     items: [
-      { name: "Lavage simple", desc: "V&ecirc;tements du quotidien, lin, coton." },
-      { name: "Lavage + repassage", desc: "Service complet : lavage, s&eacute;chage et repassage soign&eacute;." },
-      { name: "Lavage sp&eacute;cial", desc: "Tissus d&eacute;licats, uniformes, linge h&ocirc;telier, articles fragiles." },
+      { name: "Lavage simple", desc: "Vêtements du quotidien, lin, coton." },
+      { name: "Lavage + repassage", desc: "Service complet : lavage, séchage et repassage soigné." },
+      { name: "Lavage spécial", desc: "Tissus délicats, uniformes, linge hôtelier, articles fragiles." },
     ],
   },
   {
     icon: Wind, title: "Repassage uniquement", image: IMG.ironing, color: gold,
     items: [
       { name: "Repassage standard", desc: "Chemises, pantalons, jupes, robes du quotidien." },
-      { name: "Repassage d&eacute;licat", desc: "Soie, satin, dentelle et tissus sensibles &agrave; la chaleur." },
-      { name: "Repassage professionnel", desc: "Costumes, tailleurs et pi&egrave;ces formelles." },
+      { name: "Repassage délicat", desc: "Soie, satin, dentelle et tissus sensibles à la chaleur." },
+      { name: "Repassage professionnel", desc: "Costumes, tailleurs et pièces formelles." },
     ],
   },
   {
-    icon: Sparkles, title: "Nettoyage &agrave; sec", image: IMG.dryCleaning, color: accent,
+    icon: Sparkles, title: "Nettoyage à sec", image: IMG.dryCleaning, color: accent,
     items: [
-      { name: "V&ecirc;tements courants", desc: "Costumes, manteaux, vestes structur&eacute;es." },
-      { name: "Pi&egrave;ces d&eacute;licates", desc: "Soie, cachemire, laine fine, broderies." },
-      { name: "Articles sp&eacute;ciaux", desc: "Robes de soir&eacute;e, wax haut de gamme, tenues de c&eacute;r&eacute;monie." },
+      { name: "Vêtements courants", desc: "Costumes, manteaux, vestes structurées." },
+      { name: "Pièces délicates", desc: "Soie, cachemire, laine fine, broderies." },
+      { name: "Articles spéciaux", desc: "Robes de soirée, wax haut de gamme, tenues de cérémonie." },
     ],
   },
   {
-    icon: Scissors, title: "Entretien sp&eacute;cialis&eacute;", image: IMG.curtain, color: gold,
+    icon: Scissors, title: "Entretien spécialisé", image: IMG.curtain, color: gold,
     items: [
-      { name: "Rideaux &amp; voilages", desc: "Nettoyage, d&eacute;crochage et repose en option." },
-      { name: "Tapis &amp; moquettes", desc: "Nettoyage en profondeur, d&eacute;tachage, d&eacute;sodorisation." },
-      { name: "Cuir &amp; daim", desc: "Traitement sp&eacute;cifique, nourrissage, restauration de couleur." },
-      { name: "Costumes &amp; robes", desc: "Entretien premium pour v&ecirc;tements de valeur." },
+      { name: "Rideaux &amp; voilages", desc: "Nettoyage, décrochage et repose en option." },
+      { name: "Tapis &amp; moquettes", desc: "Nettoyage en profondeur, détachage, désodorisation." },
+      { name: "Cuir &amp; daim", desc: "Traitement spécifique, nourrissage, restauration de couleur." },
+      { name: "Costumes &amp; robes", desc: "Entretien premium pour vêtements de valeur." },
     ],
   },
 ];
@@ -87,17 +87,17 @@ const pricingItems = [
   { article: "Chemise", lavage: "500", lavageRepassage: "800", sec: "1 200" },
   { article: "Pantalon", lavage: "600", lavageRepassage: "900", sec: "1 500" },
   { article: "Robe simple", lavage: "800", lavageRepassage: "1 200", sec: "1 800" },
-  { article: "Robe de soir&eacute;e", lavage: "&mdash;", lavageRepassage: "&mdash;", sec: "3 500" },
-  { article: "Costume (2 pi&egrave;ces)", lavage: "&mdash;", lavageRepassage: "2 000", sec: "3 000" },
+  { article: "Robe de soirée", lavage: "-", lavageRepassage: "-", sec: "3 500" },
+  { article: "Costume (2 pièces)", lavage: "-", lavageRepassage: "2 000", sec: "3 000" },
   { article: "Boubou", lavage: "1 000", lavageRepassage: "1 500", sec: "2 500" },
-  { article: "Rideau (par m&egrave;tre)", lavage: "800", lavageRepassage: "1 200", sec: "2 000" },
-  { article: "Drap (lit double)", lavage: "1 000", lavageRepassage: "1 500", sec: "&mdash;" },
+  { article: "Rideau (par mètre)", lavage: "800", lavageRepassage: "1 200", sec: "2 000" },
+  { article: "Drap (lit double)", lavage: "1 000", lavageRepassage: "1 500", sec: "-" },
 ];
 
 const forfaits = [
-  { name: "Essentiel", price: "7 500", period: "/ semaine", items: ["Jusqu'&agrave; 10 pi&egrave;ces", "Lavage + repassage", "Retrait &amp; livraison inclus", "D&eacute;lai 48h"], highlight: false },
-  { name: "Confort", price: "25 000", period: "/ mois", items: ["Jusqu'&agrave; 40 pi&egrave;ces", "Lavage + repassage", "Nettoyage &agrave; sec (5 pi&egrave;ces)", "Retrait &amp; livraison inclus", "D&eacute;lai 24h", "Support prioritaire"], highlight: true },
-  { name: "Entreprise", price: "Sur devis", period: "", items: ["Volume illimit&eacute;", "Tous services inclus", "Facturation mensuelle", "Livreur d&eacute;di&eacute;", "Service express 12h", "Compte gestionnaire"], highlight: false },
+  { name: "Essentiel", price: "7 500", period: "/ semaine", items: ["Jusqu'à 10 pièces", "Lavage + repassage", "Retrait &amp; livraison inclus", "Délai 48h"], highlight: false },
+  { name: "Confort", price: "25 000", period: "/ mois", items: ["Jusqu'à 40 pièces", "Lavage + repassage", "Nettoyage à sec (5 pièces)", "Retrait &amp; livraison inclus", "Délai 24h", "Support prioritaire"], highlight: true },
+  { name: "Entreprise", price: "Sur devis", period: "", items: ["Volume illimité", "Tous services inclus", "Facturation mensuelle", "Livreur dédié", "Service express 12h", "Compte gestionnaire"], highlight: false },
 ];
 
 /* ─── Tracking steps ─── */
@@ -105,28 +105,28 @@ const trackingSteps = [
   { icon: Package, label: "En cours de collecte", color: accent, active: true },
   { icon: Droplets, label: "En lavage", color: gold, active: true },
   { icon: Wind, label: "En repassage", color: accent, active: true },
-  { icon: CheckCircle, label: "Pr&ecirc;t &agrave; livrer", color: gold, active: false },
-  { icon: Truck, label: "Livr&eacute;", color: "#22C55E", active: false },
+  { icon: CheckCircle, label: "Prêt à livrer", color: gold, active: false },
+  { icon: Truck, label: "Livré", color: "#22C55E", active: false },
 ];
 
 /* ─── Testimonials ─── */
 const testimonials = [
-  { name: "Mariam T.", city: "Abidjan", text: "DaraDaraFo a transform&eacute; ma semaine. Plus besoin de passer des heures &agrave; repasser le week-end. Service rapide, linge impeccable !", stars: 5 },
-  { name: "Ousmane K.", city: "Dakar", text: "Le nettoyage &agrave; sec de mes costumes est parfait. Livraison ponctuelle et prix tr&egrave;s comp&eacute;titifs en FCFA.", stars: 5 },
-  { name: "Aisha B.", city: "Bamako", text: "J'utilise le forfait Confort depuis 3 mois. Plus de stress le matin pour trouver une chemise bien repass&eacute;e !", stars: 4 },
+  { name: "Mariam T.", city: "Abidjan", text: "DaraDaraFo a transformé ma semaine. Plus besoin de passer des heures à repasser le week-end. Service rapide, linge impeccable !", stars: 5 },
+  { name: "Ousmane K.", city: "Dakar", text: "Le nettoyage à sec de mes costumes est parfait. Livraison ponctuelle et prix très compétitifs en FCFA.", stars: 5 },
+  { name: "Aisha B.", city: "Bamako", text: "J'utilise le forfait Confort depuis 3 mois. Plus de stress le matin pour trouver une chemise bien repassée !", stars: 4 },
 ];
 
 /* ─── Zones ─── */
-const zones = ["Abidjan", "Dakar", "Bamako", "Cotonou", "Lom&eacute;", "Ouagadougou", "Conakry", "Douala"];
+const zones = ["Abidjan", "Dakar", "Bamako", "Cotonou", "Lomé", "Ouagadougou", "Conakry", "Douala"];
 
 /* ─── FAQ ─── */
 const faqItems = [
-  { q: "Comment passer une commande ?", a: "S&eacute;lectionnez vos articles, choisissez le service souhait&eacute;, planifiez le retrait &agrave; domicile et validez. Un livreur viendra r&eacute;cup&eacute;rer votre linge &agrave; l'heure convenue." },
-  { q: "Quels sont les d&eacute;lais de traitement ?", a: "Service standard : 48h. Service express : 24h. Service ultra-express : 12h (disponible pour les abonnements Entreprise)." },
-  { q: "Comment fonctionne la livraison ?", a: "Nous proposons le retrait et la livraison &agrave; domicile dans toutes les zones desservies. Les frais d&eacute;pendent de la distance et sont affich&eacute;s avant validation." },
-  { q: "Mes v&ecirc;tements sont-ils assur&eacute;s ?", a: "Oui, chaque article est r&eacute;f&eacute;renc&eacute; et assur&eacute;. En cas de dommage, nous proposons une compensation ou un remplacement." },
-  { q: "Puis-je suivre ma commande en temps r&eacute;el ?", a: "Oui, gr&acirc;ce &agrave; notre syst&egrave;me de tracking int&eacute;gr&eacute;, vous suivez l'&eacute;tat de votre commande du retrait &agrave; la livraison." },
-  { q: "Les forfaits sont-ils sans engagement ?", a: "Oui, vous pouvez r&eacute;silier ou modifier votre forfait &agrave; tout moment. Aucun engagement de dur&eacute;e." },
+  { q: "Comment passer une commande ?", a: "Sélectionnez vos articles, choisissez le service souhaité, planifiez le retrait à domicile et validez. Un livreur viendra récupérer votre linge à l'heure convenue." },
+  { q: "Quels sont les délais de traitement ?", a: "Service standard : 48h. Service express : 24h. Service ultra-express : 12h (disponible pour les abonnements Entreprise)." },
+  { q: "Comment fonctionne la livraison ?", a: "Nous proposons le retrait et la livraison à domicile dans toutes les zones desservies. Les frais dépendent de la distance et sont affichés avant validation." },
+  { q: "Mes vêtements sont-ils assurés ?", a: "Oui, chaque article est référencé et assuré. En cas de dommage, nous proposons une compensation ou un remplacement." },
+  { q: "Puis-je suivre ma commande en temps réel ?", a: "Oui, grâce à notre système de tracking intégré, vous suivez l'état de votre commande du retrait à la livraison." },
+  { q: "Les forfaits sont-ils sans engagement ?", a: "Oui, vous pouvez résilier ou modifier votre forfait à tout moment. Aucun engagement de durée." },
 ];
 
 /* ─── Components ─── */
@@ -157,11 +157,11 @@ function OrderSystem() {
   const [address, setAddress] = React.useState("");
 
   const orderItems = [
-    { name: "Chemise", services: [{ label: "Lavage", price: 500 }, { label: "Lavage + repassage", price: 800 }, { label: "Nettoyage &agrave; sec", price: 1200 }] },
-    { name: "Pantalon", services: [{ label: "Lavage", price: 600 }, { label: "Lavage + repassage", price: 900 }, { label: "Nettoyage &agrave; sec", price: 1500 }] },
-    { name: "Robe", services: [{ label: "Lavage", price: 800 }, { label: "Lavage + repassage", price: 1200 }, { label: "Nettoyage &agrave; sec", price: 1800 }] },
-    { name: "Costume", services: [{ label: "Lavage + repassage", price: 2000 }, { label: "Nettoyage &agrave; sec", price: 3000 }] },
-    { name: "Boubou", services: [{ label: "Lavage", price: 1000 }, { label: "Lavage + repassage", price: 1500 }, { label: "Nettoyage &agrave; sec", price: 2500 }] },
+    { name: "Chemise", services: [{ label: "Lavage", price: 500 }, { label: "Lavage + repassage", price: 800 }, { label: "Nettoyage à sec", price: 1200 }] },
+    { name: "Pantalon", services: [{ label: "Lavage", price: 600 }, { label: "Lavage + repassage", price: 900 }, { label: "Nettoyage à sec", price: 1500 }] },
+    { name: "Robe", services: [{ label: "Lavage", price: 800 }, { label: "Lavage + repassage", price: 1200 }, { label: "Nettoyage à sec", price: 1800 }] },
+    { name: "Costume", services: [{ label: "Lavage + repassage", price: 2000 }, { label: "Nettoyage à sec", price: 3000 }] },
+    { name: "Boubou", services: [{ label: "Lavage", price: 1000 }, { label: "Lavage + repassage", price: 1500 }, { label: "Nettoyage à sec", price: 2500 }] },
     { name: "Drap", services: [{ label: "Lavage", price: 1000 }, { label: "Lavage + repassage", price: 1500 }] },
   ];
 
@@ -246,7 +246,7 @@ function OrderSystem() {
             {cart.length === 0 ? (
               <div className="text-center py-12" style={{ color: "#9B9285", fontSize: "14px" }}>
                 <ShoppingCart size={40} className="mx-auto mb-3 opacity-30" />
-                <p dangerouslySetInnerHTML={{ __html: "Votre panier est vide. Ajoutez des articles &agrave; l'&eacute;tape pr&eacute;c&eacute;dente." }} />
+                <p dangerouslySetInnerHTML={{ __html: "Votre panier est vide. Ajoutez des articles à l'étape précédente." }} />
               </div>
             ) : (
               <div className="space-y-3">
@@ -292,7 +292,7 @@ function OrderSystem() {
                 <input type="date" value={pickupDate} onChange={e => setPickupDate(e.target.value)} className="w-full mt-1.5 px-4 py-2.5 rounded-lg outline-none" style={{ fontSize: "13px", border: "1px solid #E8E2D8" }} />
               </div>
               <div>
-                <label style={{ fontSize: "11px", color: "#9B9285", textTransform: "uppercase" as const, letterSpacing: "0.08em" }} dangerouslySetInnerHTML={{ __html: "Cr&eacute;neau horaire" }} />
+                <label style={{ fontSize: "11px", color: "#9B9285", textTransform: "uppercase" as const, letterSpacing: "0.08em" }} dangerouslySetInnerHTML={{ __html: "Créneau horaire" }} />
                 <select value={pickupTime} onChange={e => setPickupTime(e.target.value)} className="w-full mt-1.5 px-4 py-2.5 rounded-lg outline-none" style={{ fontSize: "13px", border: "1px solid #E8E2D8" }}>
                   <option value="">Choisir un horaire</option>
                   <option value="8h-10h">08h - 10h</option>
@@ -307,7 +307,7 @@ function OrderSystem() {
                 <input type="text" value={address} onChange={e => setAddress(e.target.value)} placeholder="Votre adresse de retrait" className="w-full mt-1.5 px-4 py-2.5 rounded-lg outline-none" style={{ fontSize: "13px", border: "1px solid #E8E2D8" }} />
               </div>
               <div>
-                <label style={{ fontSize: "11px", color: "#9B9285", textTransform: "uppercase" as const, letterSpacing: "0.08em" }} dangerouslySetInnerHTML={{ __html: "T&eacute;l&eacute;phone" }} />
+                <label style={{ fontSize: "11px", color: "#9B9285", textTransform: "uppercase" as const, letterSpacing: "0.08em" }} dangerouslySetInnerHTML={{ __html: "Téléphone" }} />
                 <input type="tel" placeholder="+225 XX XX XX XX" className="w-full mt-1.5 px-4 py-2.5 rounded-lg outline-none" style={{ fontSize: "13px", border: "1px solid #E8E2D8" }} />
               </div>
             </div>
@@ -320,8 +320,8 @@ function OrderSystem() {
             <div className="rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4" style={{ backgroundColor: `${accent}12` }}>
               <CheckCircle size={32} color={accent} />
             </div>
-            <h3 className="mb-2" style={{ fontSize: "18px", color: "#1A1A1A" }} dangerouslySetInnerHTML={{ __html: "Commande confirm&eacute;e !" }} />
-            <p style={{ fontSize: "13px", color: "#6B6355", lineHeight: 1.65 }} dangerouslySetInnerHTML={{ __html: "Votre demande de retrait a &eacute;t&eacute; enregistr&eacute;e. Un livreur viendra r&eacute;cup&eacute;rer votre linge &agrave; l'heure convenue. Vous recevrez une confirmation par SMS." }} />
+            <h3 className="mb-2" style={{ fontSize: "18px", color: "#1A1A1A" }} dangerouslySetInnerHTML={{ __html: "Commande confirmée !" }} />
+            <p style={{ fontSize: "13px", color: "#6B6355", lineHeight: 1.65 }} dangerouslySetInnerHTML={{ __html: "Votre demande de retrait a été enregistrée. Un livreur viendra récupérer votre linge à l'heure convenue. Vous recevrez une confirmation par SMS." }} />
             <div className="mt-6 rounded-xl p-4" style={{ backgroundColor: "#FFFFFF", border: "1px solid #E8E2D8" }}>
               <div className="flex justify-between mb-2">
                 <span style={{ fontSize: "12px", color: "#9B9285" }}>Articles</span>
@@ -338,7 +338,7 @@ function OrderSystem() {
         {/* Navigation buttons */}
         <div className="flex justify-center gap-3 mt-8">
           {step > 1 && (
-            <button onClick={() => setStep(step - 1)} className="rounded-full px-6 py-2.5" style={{ fontSize: "12px", fontWeight: 600, border: `1px solid ${accent}`, color: accent }} dangerouslySetInnerHTML={{ __html: "Pr&eacute;c&eacute;dent" }} />
+            <button onClick={() => setStep(step - 1)} className="rounded-full px-6 py-2.5" style={{ fontSize: "12px", fontWeight: 600, border: `1px solid ${accent}`, color: accent }} dangerouslySetInnerHTML={{ __html: "Précédent" }} />
           )}
           {step < 4 && (
             <button onClick={() => setStep(step + 1)} className="rounded-full px-6 py-2.5 text-white" style={{ fontSize: "12px", fontWeight: 600, backgroundColor: accent }}>
@@ -384,14 +384,14 @@ export function DaraDaraFo() {
               <span>Votre linge, </span>
               <span style={{ color: gold }}>notre excellence</span>
             </h1>
-            <p className="text-white/80 max-w-2xl" style={{ fontSize: "clamp(14px, 2vw, 17px)", lineHeight: 1.7 }} dangerouslySetInnerHTML={{ __html: "DaraDaraFo, c'est la blanchisserie nouvelle g&eacute;n&eacute;ration par IPPOO FASHION. Lavage, repassage, nettoyage &agrave; sec, entretien sp&eacute;cialis&eacute;. Retrait et livraison &agrave; domicile. Qualit&eacute; professionnelle." }} />
+            <p className="text-white/80 max-w-2xl" style={{ fontSize: "clamp(14px, 2vw, 17px)", lineHeight: 1.7 }} dangerouslySetInnerHTML={{ __html: "DaraDaraFo, c'est la blanchisserie nouvelle génération par IPPOO FASHION. Lavage, repassage, nettoyage à sec, entretien spécialisé. Retrait et livraison à domicile. Qualité professionnelle." }} />
             <div className="flex flex-wrap gap-3 mt-6">
               <button className="inline-flex items-center gap-2 rounded-full px-6 py-3 text-white" style={{ backgroundColor: accent, fontSize: "13px", fontWeight: 600 }}>
                 <ShoppingCart size={16} />
                 Commander maintenant
               </button>
               <button className="inline-flex items-center gap-2 rounded-full px-6 py-3 text-white" style={{ fontSize: "13px", border: "1px solid rgba(255,255,255,0.3)" }}>
-                <span dangerouslySetInnerHTML={{ __html: "Cr&eacute;er un compte" }} />
+                <span dangerouslySetInnerHTML={{ __html: "Créer un compte" }} />
                 <ArrowRight size={16} />
               </button>
             </div>
@@ -404,10 +404,10 @@ export function DaraDaraFo() {
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-10 lg:py-16">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-3 lg:gap-4">
             {[
-              { src: IMG.clothesline, label: "S&eacute;chage en plein air", aspect: "aspect-[3/4]" },
+              { src: IMG.clothesline, label: "Séchage en plein air", aspect: "aspect-[3/4]" },
               { src: IMG.steamIron, label: "Repassage professionnel", aspect: "aspect-square" },
               { src: IMG.waxDrying, label: "Tissus wax au soleil", aspect: "aspect-[3/4]" },
-              { src: IMG.garmentRack, label: "Portant organis&eacute;", aspect: "aspect-square" },
+              { src: IMG.garmentRack, label: "Portant organisé", aspect: "aspect-square" },
               { src: IMG.boubou, label: "Boubous &amp; agbadas", aspect: "aspect-square" },
               { src: IMG.handwash, label: "Lavage traditionnel", aspect: "aspect-[3/4]" },
               { src: IMG.elegantMan, label: "Costumes impeccables", aspect: "aspect-square" },
@@ -430,7 +430,7 @@ export function DaraDaraFo() {
             ))}
           </div>
           <div className="text-center mt-6">
-            <p style={{ fontSize: "13px", color: "#6B6355", lineHeight: 1.7 }} dangerouslySetInnerHTML={{ __html: "De la corde &agrave; linge traditionnelle aux &eacute;quipements modernes &mdash; DaraDaraFo allie savoir-faire africain et technologie professionnelle." }} />
+            <p style={{ fontSize: "13px", color: "#6B6355", lineHeight: 1.7 }} dangerouslySetInnerHTML={{ __html: "De la corde à linge traditionnelle aux équipements modernes - DaraDaraFo allie savoir-faire africain et technologie professionnelle." }} />
           </div>
         </div>
       </section>
@@ -439,9 +439,9 @@ export function DaraDaraFo() {
       <section className="max-w-[1400px] mx-auto px-4 lg:px-8 -mt-8 relative z-20">
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
           {[
-            { icon: Zap, title: "Rapidit&eacute;", desc: "Service express 24h. Votre linge trait&eacute; et livr&eacute; rapidement.", color: accent },
-            { icon: Sparkles, title: "Qualit&eacute; professionnelle", desc: "Produits premium, &eacute;quipements modernes, finitions impeccables.", color: gold },
-            { icon: Truck, title: "Livraison &agrave; domicile", desc: "Retrait et livraison gratuits dans toutes les zones desservies.", color: accent },
+            { icon: Zap, title: "Rapidité", desc: "Service express 24h. Votre linge traité et livré rapidement.", color: accent },
+            { icon: Sparkles, title: "Qualité professionnelle", desc: "Produits premium, équipements modernes, finitions impeccables.", color: gold },
+            { icon: Truck, title: "Livraison à domicile", desc: "Retrait et livraison gratuits dans toutes les zones desservies.", color: accent },
           ].map((a, i) => (
             <motion.div key={i} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.4, delay: i * 0.1 }}
               className="rounded-2xl p-6 text-center" style={{ backgroundColor: "#FFFFFF", border: "1px solid #E8E2D8", boxShadow: "0 4px 20px rgba(0,0,0,0.05)" }}>
@@ -464,15 +464,15 @@ export function DaraDaraFo() {
           <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="text-center mb-12">
             <h2 style={{ fontSize: "clamp(22px, 3vw, 32px)", color: "#1A1A1A" }}>
               <span dangerouslySetInnerHTML={{ __html: "Comment " }} />
-              <span style={{ color: accent }} dangerouslySetInnerHTML={{ __html: "&ccedil;a marche" }} />
+              <span style={{ color: accent }} dangerouslySetInnerHTML={{ __html: "ça marche" }} />
             </h2>
           </motion.div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
-              { step: "01", title: "Commandez en ligne", desc: "S&eacute;lectionnez vos articles, le type de service souhait&eacute; et planifiez le retrait.", icon: ShoppingCart },
-              { step: "02", title: "Nous r&eacute;cup&eacute;rons", desc: "Un livreur passe chez vous &agrave; l'heure convenue pour r&eacute;cup&eacute;rer votre linge.", icon: Package },
-              { step: "03", title: "Traitement expert", desc: "Lavage, repassage ou nettoyage &agrave; sec dans nos ateliers avec des produits premium.", icon: Sparkles },
-              { step: "04", title: "Livr&eacute; chez vous", desc: "Votre linge impeccable est livr&eacute; &agrave; votre porte, soigneusement emball&eacute;.", icon: Truck },
+              { step: "01", title: "Commandez en ligne", desc: "Sélectionnez vos articles, le type de service souhaité et planifiez le retrait.", icon: ShoppingCart },
+              { step: "02", title: "Nous récupérons", desc: "Un livreur passe chez vous à l'heure convenue pour récupérer votre linge.", icon: Package },
+              { step: "03", title: "Traitement expert", desc: "Lavage, repassage ou nettoyage à sec dans nos ateliers avec des produits premium.", icon: Sparkles },
+              { step: "04", title: "Livré chez vous", desc: "Votre linge impeccable est livré à votre porte, soigneusement emballé.", icon: Truck },
             ].map((s, i) => (
               <motion.div key={i} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.1 }}
                 className="text-center">
@@ -491,7 +491,7 @@ export function DaraDaraFo() {
       {/* ── KENTE DIVIDER ── */}
       <div className="w-full" style={{ height: "4px", backgroundImage: kenteStripe, backgroundSize: "12px 4px" }} />
 
-      {/* ── BANDEAU PHOTO : AVANT / APR&Egrave;S ── */}
+      {/* ── BANDEAU PHOTO : AVANT / APRÈS ── */}
       <section className="relative overflow-hidden" style={{ minHeight: "280px" }}>
         <ImageWithFallback src={IMG.yardDrying} alt="" className="absolute inset-0 w-full h-full object-cover" />
         <div className="absolute inset-0" style={{ background: "linear-gradient(90deg, rgba(26,26,26,0.85) 0%, rgba(26,26,26,0.4) 50%, rgba(212,82,58,0.3) 100%)" }} />
@@ -499,15 +499,15 @@ export function DaraDaraFo() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
             <motion.div initial={{ opacity: 0, x: -20 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }}>
               
-              <h2 className="text-white mb-3" style={{ fontSize: "clamp(20px, 3vw, 30px)", fontFamily: "'Playfair Display', serif" }} dangerouslySetInnerHTML={{ __html: "Du lavage &agrave; la main au pressing professionnel" }} />
+              <h2 className="text-white mb-3" style={{ fontSize: "clamp(20px, 3vw, 30px)", fontFamily: "'Playfair Display', serif" }} dangerouslySetInnerHTML={{ __html: "Du lavage à la main au pressing professionnel" }} />
               <p className="text-white/70" style={{ fontSize: "14px", lineHeight: 1.7 }} dangerouslySetInnerHTML={{ __html: "En Afrique, le soin du linge est un art ancestral. DaraDaraFo modernise cette tradition en offrant un service de blanchisserie premium qui respecte chaque fibre, chaque teinture, chaque tissu." }} />
             </motion.div>
             <motion.div initial={{ opacity: 0, x: 20 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }}
               className="grid grid-cols-3 gap-3">
               {[
-                { src: IMG.waxStack, label: "Wax pli&eacute;" },
+                { src: IMG.waxStack, label: "Wax plié" },
                 { src: IMG.soap, label: "Produits premium" },
-                { src: IMG.tailor, label: "Couture &amp; r&eacute;paration" },
+                { src: IMG.tailor, label: "Couture &amp; réparation" },
               ].map((item, i) => (
                 <div key={i} className="relative overflow-hidden rounded-xl aspect-[3/4]">
                   <ImageWithFallback src={item.src} alt="" className="absolute inset-0 w-full h-full object-cover" />
@@ -602,7 +602,7 @@ export function DaraDaraFo() {
                   <th className="px-5 py-3 text-left text-white" style={{ fontSize: "11px", fontWeight: 700 }}>Article</th>
                   <th className="px-5 py-3 text-center text-white" style={{ fontSize: "11px", fontWeight: 700 }}>Lavage</th>
                   <th className="px-5 py-3 text-center text-white" style={{ fontSize: "11px", fontWeight: 700 }}>Lavage + Repass.</th>
-                  <th className="px-5 py-3 text-center text-white" style={{ fontSize: "11px", fontWeight: 700 }} dangerouslySetInnerHTML={{ __html: "Nett. &agrave; sec" }} />
+                  <th className="px-5 py-3 text-center text-white" style={{ fontSize: "11px", fontWeight: 700 }} dangerouslySetInnerHTML={{ __html: "Nett. à sec" }} />
                 </tr>
               </thead>
               <tbody>
@@ -620,7 +620,7 @@ export function DaraDaraFo() {
 
           {/* Options supplémentaires */}
           <div className="max-w-3xl mx-auto mb-12">
-            <h3 className="mb-4 text-center" style={{ fontSize: "15px", color: "#1A1A1A" }} dangerouslySetInnerHTML={{ __html: "Options suppl&eacute;mentaires" }} />
+            <h3 className="mb-4 text-center" style={{ fontSize: "15px", color: "#1A1A1A" }} dangerouslySetInnerHTML={{ __html: "Options supplémentaires" }} />
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
               {[
                 { label: "Express 24h", price: "+500 FCFA", icon: Timer },
@@ -686,7 +686,7 @@ export function DaraDaraFo() {
             
             <h2 style={{ fontSize: "clamp(22px, 3vw, 32px)", color: "#1A1A1A" }}>
               <span dangerouslySetInnerHTML={{ __html: "Le soin du linge, " }} />
-              <span style={{ color: accent }} dangerouslySetInnerHTML={{ __html: "notre fiert&eacute;" }} />
+              <span style={{ color: accent }} dangerouslySetInnerHTML={{ __html: "notre fierté" }} />
             </h2>
           </motion.div>
 
@@ -696,10 +696,10 @@ export function DaraDaraFo() {
               { src: IMG.basketHead, span: "col-span-1 row-span-2", label: "Transport traditionnel" },
               { src: IMG.washer, span: "col-span-1 row-span-1", label: "Machines modernes" },
               { src: IMG.indigoDye, span: "col-span-1 row-span-1", label: "Teinture indigo" },
-              { src: IMG.marketTextile, span: "col-span-2 row-span-1", label: "March&eacute; textile africain" },
+              { src: IMG.marketTextile, span: "col-span-2 row-span-1", label: "Marché textile africain" },
               { src: IMG.waxRolls, span: "col-span-1 row-span-2", label: "Rouleaux de wax" },
-              { src: IMG.ironing, span: "col-span-1 row-span-1", label: "Repassage soign&eacute;" },
-              { src: IMG.clothesline, span: "col-span-1 row-span-1", label: "Corde &agrave; linge" },
+              { src: IMG.ironing, span: "col-span-1 row-span-1", label: "Repassage soigné" },
+              { src: IMG.clothesline, span: "col-span-1 row-span-1", label: "Corde à linge" },
               { src: IMG.customer, span: "col-span-2 row-span-1", label: "Clientes satisfaites" },
             ].map((item, i) => (
               <motion.div
@@ -744,14 +744,14 @@ export function DaraDaraFo() {
               
               <h2 className="mb-4" style={{ fontSize: "clamp(22px, 3vw, 32px)", color: "#1A1A1A" }}>
                 <span dangerouslySetInnerHTML={{ __html: "Livraison " }} />
-                <span style={{ color: accent }} dangerouslySetInnerHTML={{ __html: "&agrave; domicile" }} />
+                <span style={{ color: accent }} dangerouslySetInnerHTML={{ __html: "à domicile" }} />
               </h2>
               <div className="space-y-4">
                 {[
-                  { icon: Truck, title: "Retrait &amp; livraison", desc: "Nous venons chercher votre linge et le ramenons propre et repass&eacute; &agrave; votre porte." },
+                  { icon: Truck, title: "Retrait &amp; livraison", desc: "Nous venons chercher votre linge et le ramenons propre et repassé à votre porte." },
                   { icon: MapPin, title: "Zones couvertes", desc: "Service disponible dans 8 grandes villes d'Afrique de l'Ouest. Extension en cours." },
-                  { icon: Clock, title: "D&eacute;lais", desc: "Standard 48h, Express 24h, Ultra-express 12h (forfait Entreprise)." },
-                  { icon: CalendarDays, title: "Frais de d&eacute;placement", desc: "Gratuit dans un rayon de 5 km. Au-del&agrave;, frais calcul&eacute;s &agrave; la commande." },
+                  { icon: Clock, title: "Délais", desc: "Standard 48h, Express 24h, Ultra-express 12h (forfait Entreprise)." },
+                  { icon: CalendarDays, title: "Frais de déplacement", desc: "Gratuit dans un rayon de 5 km. Au-delà, frais calculés à la commande." },
                 ].map((item, i) => (
                   <div key={i} className="flex gap-3">
                     <div className="rounded-lg w-9 h-9 flex items-center justify-center flex-shrink-0" style={{ backgroundColor: `${accent}10` }}>
@@ -795,7 +795,7 @@ export function DaraDaraFo() {
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-16 lg:py-24">
           <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="text-center mb-12">
             <h2 style={{ fontSize: "clamp(22px, 3vw, 32px)", color: "#1A1A1A" }}>
-              <span dangerouslySetInnerHTML={{ __html: "Ils font confiance &agrave; " }} />
+              <span dangerouslySetInnerHTML={{ __html: "Ils font confiance à " }} />
               <span style={{ color: accent }}>DaraDaraFo</span>
             </h2>
           </motion.div>
@@ -830,23 +830,23 @@ export function DaraDaraFo() {
       {/* ── KENTE DIVIDER ── */}
       <div className="w-full" style={{ height: "4px", backgroundImage: kenteStripe, backgroundSize: "12px 4px" }} />
 
-      {/* ── V&Ecirc;TEMENTS QUE NOUS ENTRETENONS ── */}
+      {/* ── VÊTEMENTS QUE NOUS ENTRETENONS ── */}
       <section style={{ backgroundColor: "#FFFFFF" }}>
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-14 lg:py-20">
           <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="text-center mb-10">
             
             <h2 style={{ fontSize: "clamp(22px, 3vw, 32px)", color: "#1A1A1A" }}>
-              <span dangerouslySetInnerHTML={{ __html: "Chaque tissu m&eacute;rite un soin " }} />
+              <span dangerouslySetInnerHTML={{ __html: "Chaque tissu mérite un soin " }} />
               <span style={{ color: accent }}>expert</span>
             </h2>
-            <p className="mt-3 max-w-xl mx-auto" style={{ color: "#6B6355", fontSize: "13px", lineHeight: 1.7 }} dangerouslySetInnerHTML={{ __html: "Du boubou en basin brod&eacute; au costume de c&eacute;r&eacute;monie, en passant par les tissus wax et les v&ecirc;tements du quotidien &mdash; nous savons comment traiter chaque pi&egrave;ce." }} />
+            <p className="mt-3 max-w-xl mx-auto" style={{ color: "#6B6355", fontSize: "13px", lineHeight: 1.7 }} dangerouslySetInnerHTML={{ __html: "Du boubou en basin brodé au costume de cérémonie, en passant par les tissus wax et les vêtements du quotidien - nous savons comment traiter chaque pièce." }} />
           </motion.div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
             {[
-              { src: IMG.boubou, title: "Boubous &amp; Agbadas", desc: "Lavage d&eacute;licat du basin, pr&eacute;servation des broderies et de l'amidon.", color: gold },
-              { src: IMG.elegantMan, title: "Costumes &amp; Tailleurs", desc: "Nettoyage &agrave; sec professionnel, repassage impeccable pour vos tenues formelles.", color: accent },
-              { src: IMG.waxDrying, title: "Tissus wax &amp; ankara", desc: "Traitement sp&eacute;cifique pour pr&eacute;server l'&eacute;clat des couleurs et la souplesse du tissu.", color: gold },
-              { src: IMG.curtain, title: "Rideaux &amp; linge de maison", desc: "D&eacute;crochage, nettoyage, repassage et repose sur demande.", color: accent },
+              { src: IMG.boubou, title: "Boubous &amp; Agbadas", desc: "Lavage délicat du basin, préservation des broderies et de l'amidon.", color: gold },
+              { src: IMG.elegantMan, title: "Costumes &amp; Tailleurs", desc: "Nettoyage à sec professionnel, repassage impeccable pour vos tenues formelles.", color: accent },
+              { src: IMG.waxDrying, title: "Tissus wax &amp; ankara", desc: "Traitement spécifique pour préserver l'éclat des couleurs et la souplesse du tissu.", color: gold },
+              { src: IMG.curtain, title: "Rideaux &amp; linge de maison", desc: "Décrochage, nettoyage, repassage et repose sur demande.", color: accent },
             ].map((item, i) => (
               <motion.div key={i} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.08 }}
                 className="group rounded-2xl overflow-hidden" style={{ backgroundColor: "#FAF8F5", border: "1px solid #E8E2D8" }}>
@@ -876,10 +876,10 @@ export function DaraDaraFo() {
           <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
             <Sparkles size={28} color={gold} className="mx-auto mb-4" />
             <h2 className="text-white mb-3" style={{ fontSize: "clamp(20px, 3vw, 30px)" }}>
-              <span dangerouslySetInnerHTML={{ __html: "La propret&eacute; a un nom : " }} />
+              <span dangerouslySetInnerHTML={{ __html: "La propreté a un nom : " }} />
               <span style={{ color: gold }}>DaraDaraFo</span>
             </h2>
-            <p className="text-white/80 max-w-xl mx-auto" style={{ fontSize: "14px", lineHeight: 1.7 }} dangerouslySetInnerHTML={{ __html: "Du lavage simple au nettoyage &agrave; sec sp&eacute;cialis&eacute;, en passant par l'entretien de vos pi&egrave;ces les plus pr&eacute;cieuses. Tout est pens&eacute; pour que vos v&ecirc;tements restent impeccables." }} />
+            <p className="text-white/80 max-w-xl mx-auto" style={{ fontSize: "14px", lineHeight: 1.7 }} dangerouslySetInnerHTML={{ __html: "Du lavage simple au nettoyage à sec spécialisé, en passant par l'entretien de vos pièces les plus précieuses. Tout est pensé pour que vos vêtements restent impeccables." }} />
           </motion.div>
         </div>
       </section>
@@ -900,7 +900,7 @@ export function DaraDaraFo() {
         <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="text-center mb-12">
           <h2 style={{ fontSize: "clamp(22px, 3vw, 32px)", color: "#1A1A1A" }}>
             <span dangerouslySetInnerHTML={{ __html: "Questions " }} />
-            <span style={{ color: accent }} dangerouslySetInnerHTML={{ __html: "fr&eacute;quentes" }} />
+            <span style={{ color: accent }} dangerouslySetInnerHTML={{ __html: "fréquentes" }} />
           </h2>
         </motion.div>
         <div className="max-w-3xl mx-auto space-y-3">
@@ -915,8 +915,8 @@ export function DaraDaraFo() {
         <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}
           className="rounded-3xl p-8 lg:p-12 text-center" style={{ backgroundColor: "#1A1A1A" }}>
           <Shirt size={28} color={gold} className="mx-auto mb-4" />
-          <h2 className="text-white mb-3" style={{ fontSize: "clamp(20px, 3vw, 28px)" }} dangerouslySetInnerHTML={{ __html: "Pr&ecirc;t(e) &agrave; confier votre linge &agrave; DaraDaraFo ?" }} />
-          <p className="mb-8 max-w-lg mx-auto" style={{ color: "rgba(255,255,255,0.7)", fontSize: "14px", lineHeight: 1.7 }} dangerouslySetInnerHTML={{ __html: "Service professionnel, tarifs transparents en FCFA, livraison &agrave; domicile. Votre linge m&eacute;rite le meilleur." }} />
+          <h2 className="text-white mb-3" style={{ fontSize: "clamp(20px, 3vw, 28px)" }} dangerouslySetInnerHTML={{ __html: "Prêt(e) à confier votre linge à DaraDaraFo ?" }} />
+          <p className="mb-8 max-w-lg mx-auto" style={{ color: "rgba(255,255,255,0.7)", fontSize: "14px", lineHeight: 1.7 }} dangerouslySetInnerHTML={{ __html: "Service professionnel, tarifs transparents en FCFA, livraison à domicile. Votre linge mérite le meilleur." }} />
           <div className="flex flex-wrap gap-3 justify-center">
             <button className="inline-flex items-center gap-2 rounded-full px-6 py-3 text-white" style={{ backgroundColor: accent, fontSize: "13px", fontWeight: 600 }}>
               <ShoppingCart size={16} />

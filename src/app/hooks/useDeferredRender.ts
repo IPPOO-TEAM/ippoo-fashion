@@ -34,6 +34,40 @@ export function useDeferredRender(delay = 0): boolean {
 }
 
 /**
+ * Hook pour monter le contenu par phases successives, une par cycle idle.
+ * Au lieu de rendre un gros bloc d'un seul coup (une Long Task de ~1s),
+ * on incrémente une phase à chaque cycle idle/timeout : chaque groupe de
+ * sections est rendu dans sa propre tâche, gardant chacune sous le seuil
+ * de Long Task (~400ms).
+ */
+export function useProgressivePhases(maxPhase: number): number {
+  const [phase, setPhase] = React.useState(0);
+
+  React.useEffect(() => {
+    if (phase >= maxPhase) return;
+
+    const ric = (window as unknown as {
+      requestIdleCallback?: (cb: () => void, opts?: { timeout: number }) => number;
+    }).requestIdleCallback;
+
+    const bump = () => setPhase((p) => Math.min(p + 1, maxPhase));
+
+    if (typeof ric === "function") {
+      const id = ric(bump, { timeout: 200 });
+      return () => {
+        const cic = (window as unknown as { cancelIdleCallback?: (id: number) => void }).cancelIdleCallback;
+        if (typeof cic === "function") cic(id);
+      };
+    }
+
+    const id = setTimeout(bump, 16);
+    return () => clearTimeout(id);
+  }, [phase, maxPhase]);
+
+  return phase;
+}
+
+/**
  * Hook pour rendre progressivement des éléments
  * Évite les Long Tasks en étalant le rendu dans le temps
  */

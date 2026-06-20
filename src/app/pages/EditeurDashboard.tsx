@@ -37,7 +37,7 @@ import {
 // Mock data
 const stats = [
   {
-    label: "Articles publi&eacute;s",
+    label: "Articles publiés",
     value: "127",
     change: "+12%",
     trend: "up",
@@ -132,7 +132,7 @@ const topArticles = [
 
 const recentContent = [
   {
-    title: "Nouveaut&eacute;s collections printemps",
+    title: "Nouveautés collections printemps",
     type: "Blog",
     status: "Brouillon",
     date: "Aujourd'hui, 14:30",
@@ -141,21 +141,21 @@ const recentContent = [
   {
     title: "Les accessoires tendance 2026",
     type: "Article",
-    status: "En r&eacute;vision",
+    status: "En révision",
     date: "Hier, 16:45",
     author: "Vous",
   },
   {
     title: "Newsletter Mai 2026",
     type: "Newsletter",
-    status: "Planifi&eacute;",
+    status: "Planifié",
     date: "25 Mai 2026, 09:00",
     author: "Vous",
   },
   {
     title: "Guide des tailles africaines",
     type: "Page",
-    status: "Publi&eacute;",
+    status: "Publié",
     date: "21 Mai 2026, 11:20",
     author: "Vous",
   },
@@ -163,7 +163,7 @@ const recentContent = [
 
 const scheduledContent = [
   { title: "Newsletter Mai", date: "25 Mai 2026, 09:00", type: "Newsletter" },
-  { title: "Article mode &eacute;t&eacute;", date: "27 Mai 2026, 14:00", type: "Article" },
+  { title: "Article mode été", date: "27 Mai 2026, 14:00", type: "Article" },
   { title: "Blog tendances", date: "30 Mai 2026, 10:00", type: "Blog" },
 ];
 
@@ -176,7 +176,7 @@ function EditeurDashboardInner() {
           <div className="flex items-center justify-between">
             <div>
               <h1 className="text-2xl font-bold text-[#1A1A1A] m-0 mb-1" style={{ fontFamily: "'Playfair Display', serif" }}>
-                Tableau de Bord &Eacute;diteur
+                Tableau de Bord Éditeur
               </h1>
               <p className="text-[#6B6355] text-sm m-0">Bienvenue, Marie Kouassi</p>
             </div>
@@ -273,7 +273,7 @@ function EditeurDashboardInner() {
             transition={{ delay: 0.5 }}
             className="bg-white p-6 rounded-xl border border-black/8"
           >
-            <h3 className="text-lg font-bold text-[#1A1A1A] m-0 mb-4">R&eacute;partition par type</h3>
+            <h3 className="text-lg font-bold text-[#1A1A1A] m-0 mb-4">Répartition par type</h3>
             <ResponsiveContainer width="100%" height={250}>
               <RechartsPie>
                 <Pie
@@ -359,7 +359,7 @@ function EditeurDashboardInner() {
               className="bg-white rounded-xl border border-black/8 overflow-hidden"
             >
               <div className="px-6 py-4 border-b border-black/8">
-                <h3 className="text-lg font-bold text-[#1A1A1A] m-0">Contenu r&eacute;cent</h3>
+                <h3 className="text-lg font-bold text-[#1A1A1A] m-0">Contenu récent</h3>
               </div>
               <div className="divide-y divide-black/8">
                 {recentContent.map((content, i) => (
@@ -367,12 +367,12 @@ function EditeurDashboardInner() {
                     <div className="flex items-start justify-between mb-2">
                       <div>
                         <p className="text-sm font-semibold text-[#1A1A1A] m-0" dangerouslySetInnerHTML={{ __html: content.title }} />
-                        <p className="text-xs text-[#6B6355] m-0 mt-1">{content.type} &bull; {content.author}</p>
+                        <p className="text-xs text-[#6B6355] m-0 mt-1">{content.type} • {content.author}</p>
                       </div>
                       <span className={`text-xs px-2 py-1 rounded-full ${
-                        content.status === "Publié" || content.status === "Publi&eacute;" ? "bg-[#D1FAE5] text-[#065F46]" :
+                        content.status === "Publié" || content.status === "Publié" ? "bg-[#D1FAE5] text-[#065F46]" :
                         content.status === "Brouillon" ? "bg-[#FEE2E2] text-[#991B1B]" :
-                        content.status === "En r&eacute;vision" ? "bg-[#DBEAFE] text-[#1E40AF]" :
+                        content.status === "En révision" ? "bg-[#DBEAFE] text-[#1E40AF]" :
                         "bg-[#FEF3C7] text-[#92400E]"
                       }`} dangerouslySetInnerHTML={{ __html: content.status }}>
                       </span>
@@ -392,7 +392,7 @@ function EditeurDashboardInner() {
             >
               <div className="px-6 py-4 border-b border-black/8 flex items-center gap-2">
                 <Calendar size={18} className="text-[#D4523A]" />
-                <h3 className="text-lg font-bold text-[#1A1A1A] m-0">Contenu planifi&eacute;</h3>
+                <h3 className="text-lg font-bold text-[#1A1A1A] m-0">Contenu planifié</h3>
               </div>
               <div className="divide-y divide-black/8">
                 {scheduledContent.map((item, i) => (
@@ -406,7 +406,7 @@ function EditeurDashboardInner() {
                         <p className="text-xs text-[#6B6355] m-0" dangerouslySetInnerHTML={{ __html: item.date }} />
                         <div className="flex items-center gap-1 text-xs text-[#E8A830] mt-1">
                           <Clock size={12} />
-                          <span>Planifi&eacute;</span>
+                          <span>Planifié</span>
                         </div>
                       </div>
                     </div>

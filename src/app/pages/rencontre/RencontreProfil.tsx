@@ -123,9 +123,9 @@ export function RencontreProfil() {
       <div className="px-4 mt-5">
         <div className="flex rounded-[20px] p-1" style={{ backgroundColor: "#FFF" }}>
           {([
-            { key: "about" as const, label: "&Agrave; propos" },
+            { key: "about" as const, label: "À propos" },
             { key: "photos" as const, label: "Photos" },
-            { key: "compat" as const, label: "Compatibilit&eacute;" },
+            { key: "compat" as const, label: "Compatibilité" },
           ]).map(tab => (
             <button key={tab.key} onClick={() => setActiveTab(tab.key)} className="flex-1 rounded-[16px] py-2.5 text-center transition-all" style={{ fontSize: "12px", fontWeight: 600, backgroundColor: activeTab === tab.key ? accent : "transparent", color: activeTab === tab.key ? "#FFF" : "#999" }}>
               <span dangerouslySetInnerHTML={{ __html: tab.label }} />
@@ -142,7 +142,7 @@ export function RencontreProfil() {
             <div className="rounded-[20px] p-5 mb-3" style={{ backgroundColor: "#FFF" }}>
               <h3 className="mb-3 flex items-center gap-2" style={{ fontSize: "15px", color: "#1A1A1A", fontWeight: 600 }}>
                 <Sparkles size={16} color={accent} />
-                <span dangerouslySetInnerHTML={{ __html: "&Agrave; propos de moi" }} />
+                <span dangerouslySetInnerHTML={{ __html: "À propos de moi" }} />
               </h3>
               <p style={{ fontSize: "13px", color: "#666", lineHeight: 1.7 }} dangerouslySetInnerHTML={{ __html: profile.bio }} />
             </div>
@@ -153,9 +153,9 @@ export function RencontreProfil() {
                 { icon: Briefcase, label: "Profession", value: profile.profession, color: accent },
                 { icon: MapPin, label: "Localisation", value: `${profile.city}, ${profile.country}`, color: "#3B82F6" },
                 { icon: Target, label: "Recherche", value: profile.lookingFor, color: gold },
-                { icon: Ruler, label: "Taille", value: profile.height || "Non renseign&eacute;", color: "#22C55E" },
-                { icon: GraduationCap, label: "&Eacute;ducation", value: profile.education || "Non renseign&eacute;", color: "#8B5CF6" },
-                { icon: Languages, label: "Langues", value: (profile.languages || ["Fran&ccedil;ais"]).join(", "), color: "#EC4899" },
+                { icon: Ruler, label: "Taille", value: profile.height || "Non renseigné", color: "#22C55E" },
+                { icon: GraduationCap, label: "Éducation", value: profile.education || "Non renseigné", color: "#8B5CF6" },
+                { icon: Languages, label: "Langues", value: (profile.languages || ["Français"]).join(", "), color: "#EC4899" },
               ].map((info, i) => (
                 <div key={i} className="rounded-[16px] p-3.5" style={{ backgroundColor: "#FFF" }}>
                   <div className="rounded-xl w-8 h-8 flex items-center justify-center mb-2" style={{ backgroundColor: `${info.color}10` }}>
@@ -169,7 +169,7 @@ export function RencontreProfil() {
 
             {/* Interests */}
             <div className="rounded-[20px] p-5 mb-3" style={{ backgroundColor: "#FFF" }}>
-              <h3 className="mb-3" style={{ fontSize: "15px", color: "#1A1A1A", fontWeight: 600 }} dangerouslySetInnerHTML={{ __html: "Centres d'int&eacute;r&ecirc;t" }} />
+              <h3 className="mb-3" style={{ fontSize: "15px", color: "#1A1A1A", fontWeight: 600 }} dangerouslySetInnerHTML={{ __html: "Centres d'intérêt" }} />
               <div className="flex flex-wrap gap-2">
                 {profile.interests.map((interest, i) => (
                   <span key={i} className="rounded-full px-4 py-2 transition-transform hover:scale-105" style={{ fontSize: "12px", backgroundColor: i % 2 === 0 ? `${accent}08` : `${gold}10`, color: i % 2 === 0 ? accent : gold, fontWeight: 600, border: `1px solid ${i % 2 === 0 ? accent : gold}20` }} dangerouslySetInnerHTML={{ __html: interest }} />
@@ -212,7 +212,7 @@ export function RencontreProfil() {
           <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }}>
             {/* Overall */}
             <div className="rounded-[20px] p-5 mb-3" style={{ backgroundColor: "#FFF" }}>
-              <h3 className="mb-4" style={{ fontSize: "15px", color: "#1A1A1A", fontWeight: 600 }} dangerouslySetInnerHTML={{ __html: "Score de compatibilit&eacute;" }} />
+              <h3 className="mb-4" style={{ fontSize: "15px", color: "#1A1A1A", fontWeight: 600 }} dangerouslySetInnerHTML={{ __html: "Score de compatibilité" }} />
               <div className="flex items-center gap-4 mb-4">
                 <div className="relative" style={{ width: "80px", height: "80px" }}>
                   <svg viewBox="0 0 36 36" className="w-full h-full" style={{ transform: "rotate(-90deg)" }}>
@@ -224,18 +224,18 @@ export function RencontreProfil() {
                   </div>
                 </div>
                 <div className="flex-1">
-                  <p style={{ fontSize: "13px", color: "#666", lineHeight: 1.6 }} dangerouslySetInnerHTML={{ __html: `Vous et <strong>${profile.name}</strong> avez une excellente compatibilit&eacute; bas&eacute;e sur vos centres d'int&eacute;r&ecirc;t et valeurs.` }} />
+                  <p style={{ fontSize: "13px", color: "#666", lineHeight: 1.6 }} dangerouslySetInnerHTML={{ __html: `Vous et <strong>${profile.name}</strong> avez une excellente compatibilité basée sur vos centres d'intérêt et valeurs.` }} />
                 </div>
               </div>
             </div>
 
             {/* Detailed scores */}
             <div className="rounded-[20px] p-5" style={{ backgroundColor: "#FFF" }}>
-              <h3 className="mb-4" style={{ fontSize: "15px", color: "#1A1A1A", fontWeight: 600 }} dangerouslySetInnerHTML={{ __html: "D&eacute;tails" }} />
+              <h3 className="mb-4" style={{ fontSize: "15px", color: "#1A1A1A", fontWeight: 600 }} dangerouslySetInnerHTML={{ __html: "Détails" }} />
               <div className="space-y-4">
                 {[
                   { label: "Valeurs & croyances", value: Math.min(100, profile.compat + 3), color: accent },
-                  { label: "Centres d'int&eacute;r&ecirc;t", value: Math.max(60, profile.compat - 5), color: gold },
+                  { label: "Centres d'intérêt", value: Math.max(60, profile.compat - 5), color: gold },
                   { label: "Style de vie", value: Math.max(65, profile.compat - 2), color: "#22C55E" },
                   { label: "Localisation", value: Math.min(100, profile.compat + 7), color: "#3B82F6" },
                   { label: "Projets de vie", value: Math.max(70, profile.compat + 1), color: "#8B5CF6" },

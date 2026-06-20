@@ -11,17 +11,17 @@ const weeklyMatches = [0, 1, 0, 2, 1, 3, 1];
 
 const topStats = [
   { icon: Eye, label: "Visites cette semaine", value: "235", change: "+18%", up: true, color: gold },
-  { icon: Heart, label: "Likes re&ccedil;us", value: "59", change: "+12%", up: true, color: accent },
+  { icon: Heart, label: "Likes reçus", value: "59", change: "+12%", up: true, color: accent },
   { icon: Star, label: "Super likes", value: "8", change: "+3", up: true, color: "#7C3AED" },
   { icon: Users, label: "Matchs", value: "8", change: "+5", up: true, color: "#22C55E" },
 ];
 
 const compatibilityBreakdown = [
-  { label: "Valeurs partag&eacute;es", value: 92 },
-  { label: "Centres d'int&eacute;r&ecirc;t", value: 85 },
+  { label: "Valeurs partagées", value: 92 },
+  { label: "Centres d'intérêt", value: 85 },
   { label: "Style de vie", value: 78 },
   { label: "Localisation", value: 94 },
-  { label: "Temp&eacute;rament", value: 81 },
+  { label: "Tempérament", value: 81 },
 ];
 
 const recentActivity = [
@@ -83,7 +83,7 @@ export function RencontreDashboard() {
           <div className="flex items-center justify-between mb-4">
             <div className="flex items-center gap-2">
               <BarChart3 size={16} color={accent} />
-              <h3 style={{ fontSize: "14px", color: "#1A1A1A", fontWeight: 600 }} dangerouslySetInnerHTML={{ __html: "Activit&eacute; hebdomadaire" }} />
+              <h3 style={{ fontSize: "14px", color: "#1A1A1A", fontWeight: 600 }} dangerouslySetInnerHTML={{ __html: "Activité hebdomadaire" }} />
             </div>
             <div className="flex items-center gap-3">
               <div className="flex items-center gap-1">
@@ -128,7 +128,7 @@ export function RencontreDashboard() {
         <div className="rounded-2xl p-4" style={{ backgroundColor: "#FFF", border: "1px solid #E8E2D8" }}>
           <div className="flex items-center gap-2 mb-4">
             <Target size={16} color={accent} />
-            <h3 style={{ fontSize: "14px", color: "#1A1A1A", fontWeight: 600 }} dangerouslySetInnerHTML={{ __html: "Score de compatibilit&eacute; moyen" }} />
+            <h3 style={{ fontSize: "14px", color: "#1A1A1A", fontWeight: 600 }} dangerouslySetInnerHTML={{ __html: "Score de compatibilité moyen" }} />
           </div>
           {/* Main score */}
           <div className="text-center mb-4">
@@ -182,7 +182,7 @@ export function RencontreDashboard() {
           <div className="grid grid-cols-3 gap-3">
             {[
               { label: "Taux de match", value: "13.5%", sub: "sur 59 likes" },
-              { label: "R&eacute;ponse msg", value: "89%", sub: "temps moyen 12min" },
+              { label: "Réponse msg", value: "89%", sub: "temps moyen 12min" },
               { label: "Profil compl.", value: "92%", sub: "8 sections" },
             ].map((m, i) => (
               <div key={i} className="text-center rounded-xl p-3" style={{ backgroundColor: "#FAF8F5" }}>
@@ -200,7 +200,7 @@ export function RencontreDashboard() {
         <div className="rounded-2xl overflow-hidden" style={{ backgroundColor: "#FFF", border: "1px solid #E8E2D8" }}>
           <div className="flex items-center gap-2 px-4 pt-4 pb-2">
             <Calendar size={16} color={accent} />
-            <h3 style={{ fontSize: "14px", color: "#1A1A1A", fontWeight: 600 }} dangerouslySetInnerHTML={{ __html: "Activit&eacute; r&eacute;cente" }} />
+            <h3 style={{ fontSize: "14px", color: "#1A1A1A", fontWeight: 600 }} dangerouslySetInnerHTML={{ __html: "Activité récente" }} />
           </div>
           {recentActivity.map((act, i) => (
             <div key={i} className="flex items-center gap-3 px-4 py-2.5" style={{ borderTop: i > 0 ? "1px solid #F0EBE4" : "none" }}>
@@ -210,7 +210,7 @@ export function RencontreDashboard() {
               <div className="flex-1">
                 <span style={{ fontSize: "12px", color: "#1A1A1A" }}>
                   <strong dangerouslySetInnerHTML={{ __html: act.name }} />
-                  <span dangerouslySetInnerHTML={{ __html: act.type === "like" ? " vous a aim&eacute;(e)" : act.type === "visit" ? " a visit&eacute; votre profil" : act.type === "super" ? " vous a envoy&eacute; un Super Like" : act.type === "match" ? " - Nouveau match !" : " vous a envoy&eacute; un message" }} />
+                  <span dangerouslySetInnerHTML={{ __html: act.type === "like" ? " vous a aimé(e)" : act.type === "visit" ? " a visité votre profil" : act.type === "super" ? " vous a envoyé un Super Like" : act.type === "match" ? " - Nouveau match !" : " vous a envoyé un message" }} />
                 </span>
               </div>
               <span style={{ fontSize: "9px", color: "#9B9285" }}>{act.time}</span>

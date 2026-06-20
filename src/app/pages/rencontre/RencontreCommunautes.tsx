@@ -9,14 +9,14 @@ import { EditableSection } from "../../components/cms/EditableSection";
 const groupImg = "https://images.unsplash.com/photo-1766407354000-54a7129f7140?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxBZnJpY2FuJTIwcGVvcGxlJTIwZ3JvdXAlMjBjZWxlYnJhdGlvbiUyMHNvY2lhbCUyMGV2ZW50fGVufDF8fHx8MTc3NDMxNzczM3ww&ixlib=rb-4.1.0&q=80&w=1080";
 
 const communities = [
-  { id: 1, name: "Passionn&eacute;s de Mode Africaine", icon: Palette, color: accent, members: 1234, posts: 89, desc: "Partagez vos looks, d&eacute;couvrez des cr&eacute;ateurs et connectez autour du wax, du kente et de la mode contemporaine.", featured: true },
-  { id: 2, name: "Amoureux de la Cuisine", icon: UtensilsCrossed, color: gold, members: 876, posts: 45, desc: "Recettes traditionnelles, restaurants &agrave; d&eacute;couvrir et astuces culinaires de toute l'Afrique.", featured: true },
-  { id: 3, name: "Voyageurs d'Afrique", icon: Globe, color: "#22C55E", members: 654, posts: 67, desc: "D&eacute;couvrez les plus belles destinations africaines, partagez vos r&eacute;cits et planifiez vos voyages.", featured: false },
-  { id: 4, name: "Melomanes & Artistes", icon: Music, color: "#7C3AED", members: 543, posts: 34, desc: "Afrobeats, highlife, mbalax, coup&eacute;-d&eacute;cal&eacute;... Partagez vos coups de c&oelig;ur musicaux.", featured: false },
-  { id: 5, name: "Club Lecture", icon: BookOpen, color: "#3B82F6", members: 321, posts: 23, desc: "Litt&eacute;rature africaine, romans, essais et po&eacute;sie. Partageons nos lectures.", featured: false },
-  { id: 6, name: "Sport & Bien-&ecirc;tre", icon: Dumbbell, color: "#EC4899", members: 432, posts: 28, desc: "Fitness, yoga, running, danse... &Eacute;changez autour du sport et du bien-&ecirc;tre.", featured: false },
-  { id: 7, name: "D&eacute;veloppement personnel", icon: Sparkles, color: gold, members: 567, posts: 41, desc: "Croissance personnelle, m&eacute;ditation, coaching et motivation pour atteindre vos objectifs.", featured: false },
-  { id: 8, name: "Entrepreneurs d'Afrique", icon: Heart, color: accent, members: 389, posts: 19, desc: "R&eacute;seautage, conseils business et partage d'exp&eacute;riences entre entrepreneurs africains.", featured: false },
+  { id: 1, name: "Passionnés de Mode Africaine", icon: Palette, color: accent, members: 1234, posts: 89, desc: "Partagez vos looks, découvrez des créateurs et connectez autour du wax, du kente et de la mode contemporaine.", featured: true },
+  { id: 2, name: "Amoureux de la Cuisine", icon: UtensilsCrossed, color: gold, members: 876, posts: 45, desc: "Recettes traditionnelles, restaurants à découvrir et astuces culinaires de toute l'Afrique.", featured: true },
+  { id: 3, name: "Voyageurs d'Afrique", icon: Globe, color: "#22C55E", members: 654, posts: 67, desc: "Découvrez les plus belles destinations africaines, partagez vos récits et planifiez vos voyages.", featured: false },
+  { id: 4, name: "Melomanes & Artistes", icon: Music, color: "#7C3AED", members: 543, posts: 34, desc: "Afrobeats, highlife, mbalax, coupé-décalé... Partagez vos coups de cœur musicaux.", featured: false },
+  { id: 5, name: "Club Lecture", icon: BookOpen, color: "#3B82F6", members: 321, posts: 23, desc: "Littérature africaine, romans, essais et poésie. Partageons nos lectures.", featured: false },
+  { id: 6, name: "Sport & Bien-être", icon: Dumbbell, color: "#EC4899", members: 432, posts: 28, desc: "Fitness, yoga, running, danse... Échangez autour du sport et du bien-être.", featured: false },
+  { id: 7, name: "Développement personnel", icon: Sparkles, color: gold, members: 567, posts: 41, desc: "Croissance personnelle, méditation, coaching et motivation pour atteindre vos objectifs.", featured: false },
+  { id: 8, name: "Entrepreneurs d'Afrique", icon: Heart, color: accent, members: 389, posts: 19, desc: "Réseautage, conseils business et partage d'expériences entre entrepreneurs africains.", featured: false },
 ];
 
 export function RencontreCommunautes() {
@@ -36,7 +36,7 @@ export function RencontreCommunautes() {
       <div className="px-4 pt-4 pb-3 flex items-center gap-3">
         <button onClick={() => navigate(-1)}><ArrowLeft size={20} color="#1A1A1A" /></button>
         <div>
-          <h2 style={{ fontSize: "18px", color: "#1A1A1A", fontFamily: "'Playfair Display', serif" }} dangerouslySetInnerHTML={{ __html: "Communaut&eacute;s" }} />
+          <h2 style={{ fontSize: "18px", color: "#1A1A1A", fontFamily: "'Playfair Display', serif" }} dangerouslySetInnerHTML={{ __html: "Communautés" }} />
           <p style={{ fontSize: "10px", color: "#9B9285" }} dangerouslySetInnerHTML={{ __html: "Retrouvez-vous autour de passions communes" }} />
         </div>
       </div>
@@ -48,14 +48,14 @@ export function RencontreCommunautes() {
         <ImageWithFallback src={groupImg} alt="" className="absolute inset-0 w-full h-full object-cover" />
         <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent" />
         <div className="absolute bottom-4 left-4 right-4 z-10">
-          <h3 className="text-white mb-1" style={{ fontSize: "16px", fontFamily: "'Playfair Display', serif" }} dangerouslySetInnerHTML={{ __html: "Connectez par centres d'int&eacute;r&ecirc;t" }} />
-          <p className="text-white/60" style={{ fontSize: "11px" }} dangerouslySetInnerHTML={{ __html: `${communities.length} communaut&eacute;s actives &bull; ${communities.reduce((a, c) => a + c.members, 0).toLocaleString()} membres` }} />
+          <h3 className="text-white mb-1" style={{ fontSize: "16px", fontFamily: "'Playfair Display', serif" }} dangerouslySetInnerHTML={{ __html: "Connectez par centres d'intérêt" }} />
+          <p className="text-white/60" style={{ fontSize: "11px" }} dangerouslySetInnerHTML={{ __html: `${communities.length} communautés actives • ${communities.reduce((a, c) => a + c.members, 0).toLocaleString()} membres` }} />
         </div>
       </div>
 
       {/* Tabs */}
       <div className="px-4 py-3 flex gap-2">
-        {([["all", "Toutes"], ["joined", "Mes communaut&eacute;s"]] as const).map(([key, label]) => (
+        {([["all", "Toutes"], ["joined", "Mes communautés"]] as const).map(([key, label]) => (
           <button key={key} onClick={() => setActiveTab(key)} className="rounded-full px-4 py-1.5" style={{ fontSize: "11px", fontWeight: 600, backgroundColor: activeTab === key ? accent : "#FFF", color: activeTab === key ? "#FFF" : "#6B6355", border: `1px solid ${activeTab === key ? accent : "#E8E2D8"}` }} dangerouslySetInnerHTML={{ __html: label }} />
         ))}
       </div>
@@ -108,8 +108,8 @@ export function RencontreCommunautes() {
       {displayed.length === 0 && (
         <div className="text-center py-12 px-4">
           <Users size={40} color="#E8E2D8" className="mx-auto mb-3" />
-          <p style={{ fontSize: "13px", color: "#9B9285" }} dangerouslySetInnerHTML={{ __html: "Vous n'avez pas encore rejoint de communaut&eacute;." }} />
-          <button onClick={() => setActiveTab("all")} className="rounded-full px-5 py-2 mt-3" style={{ fontSize: "11px", color: accent, fontWeight: 600, border: `1px solid ${accent}` }} dangerouslySetInnerHTML={{ __html: "D&eacute;couvrir les communaut&eacute;s" }} />
+          <p style={{ fontSize: "13px", color: "#9B9285" }} dangerouslySetInnerHTML={{ __html: "Vous n'avez pas encore rejoint de communauté." }} />
+          <button onClick={() => setActiveTab("all")} className="rounded-full px-5 py-2 mt-3" style={{ fontSize: "11px", color: accent, fontWeight: 600, border: `1px solid ${accent}` }} dangerouslySetInnerHTML={{ __html: "Découvrir les communautés" }} />
         </div>
       )}
     </div>

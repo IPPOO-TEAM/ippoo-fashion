@@ -10,34 +10,34 @@ import { EditableSection } from "../components/cms/EditableSection";
 const heroImg = "https://images.unsplash.com/photo-1611348524140-53c9a25263d6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxhZnJpY2FuJTIwd29tYW4lMjBhZnJvJTIwaGFpciUyMHBvd2VyZnVsJTIwcG9ydHJhaXR8ZW58MXx8fHwxNzc0MTEzNDc4fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral";
 
 const themes = [
-  { icon: Monitor, title: "M&eacute;dias & image", desc: "L'industrie de l'image a longtemps impos&eacute; des canons de beaut&eacute; excluants. Les m&eacute;dias mainstream ont valoris&eacute; certains corps, certaines textures de cheveux, certaines silhouettes, rejetant tout ce qui ne correspondait pas au mod&egrave;le occidental." },
-  { icon: Scissors, title: "Cheveux afro", desc: "Bien plus qu'une tendance esth&eacute;tique : une affirmation politique, une revendication de dignit&eacute; et de beaut&eacute; qui a travers&eacute; les d&eacute;cennies, du mouvement Black Power aux naturelles d'aujourd'hui." },
-  { icon: Crown, title: "Figures embl&eacute;matiques", desc: "Angela Davis, Miriam Makeba, Nina Simone, Lupita Nyong'o : des ic&ocirc;nes o&ugrave; le corps, la coiffure et le style deviennent des manifestes d'identit&eacute; et de fiert&eacute;." },
-  { icon: Megaphone, title: "R&eacute;appropriation", desc: "Contester les normes esth&eacute;tiques impos&eacute;es et r&eacute;habiliter la beaut&eacute; dans sa diversit&eacute;. Cr&eacute;er de nouvelles r&eacute;f&eacute;rences, inventer d'autres imaginaires." },
-  { icon: Tv, title: "Repr&eacute;sentation m&eacute;diatique", desc: "Le cin&eacute;ma, la publicit&eacute;, les magazines de mode : des espaces de visibilit&eacute; o&ugrave; la pr&eacute;sence ou l'absence des corps noirs raconte une histoire politique." },
+  { icon: Monitor, title: "Médias & image", desc: "L'industrie de l'image a longtemps imposé des canons de beauté excluants. Les médias mainstream ont valorisé certains corps, certaines textures de cheveux, certaines silhouettes, rejetant tout ce qui ne correspondait pas au modèle occidental." },
+  { icon: Scissors, title: "Cheveux afro", desc: "Bien plus qu'une tendance esthétique : une affirmation politique, une revendication de dignité et de beauté qui a traversé les décennies, du mouvement Black Power aux naturelles d'aujourd'hui." },
+  { icon: Crown, title: "Figures emblématiques", desc: "Angela Davis, Miriam Makeba, Nina Simone, Lupita Nyong'o : des icônes où le corps, la coiffure et le style deviennent des manifestes d'identité et de fierté." },
+  { icon: Megaphone, title: "Réappropriation", desc: "Contester les normes esthétiques imposées et réhabiliter la beauté dans sa diversité. Créer de nouvelles références, inventer d'autres imaginaires." },
+  { icon: Tv, title: "Représentation médiatique", desc: "Le cinéma, la publicité, les magazines de mode : des espaces de visibilité où la présence ou l'absence des corps noirs raconte une histoire politique." },
 ];
 
 const articles = [
   {
     title: "Angela Davis, Miriam Makeba : quand la coiffure devient manifeste politique",
-    cat: "Ic&ocirc;nes",
+    cat: "Icônes",
     image: "https://images.unsplash.com/photo-1713845784494-33f5d1f96d25?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxBZnJpY2FuJTIwd29tYW4lMjBuYXR1cmFsJTIwYWZybyUyMGhhaXIlMjBwb3dlcmZ1bHxlbnwxfHx8fDE3NzQzMDAyOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
     time: "15 min",
   },
   {
-    title: "La beaut&eacute; noire dans les m&eacute;dias : un si&egrave;cle d'invisibilisation et de reconqu&ecirc;te",
-    cat: "M&eacute;dias",
+    title: "La beauté noire dans les médias : un siècle d'invisibilisation et de reconquête",
+    cat: "Médias",
     image: "https://images.unsplash.com/photo-1733324961705-97bd6cd7f4ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxBZnJpY2FuJTIwZmFzaGlvbiUyMHNob3clMjBydW53YXklMjBtb2RlbCUyMHdhbGtpbmd8ZW58MXx8fHwxNzc0MzAxMTE4fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
     time: "12 min",
   },
   {
-    title: "D&eacute;frisage, locks, tresses : politique capillaire en Afrique et dans la diaspora",
+    title: "Défrisage, locks, tresses : politique capillaire en Afrique et dans la diaspora",
     cat: "Cheveux",
     image: "https://images.unsplash.com/photo-1579748506997-0fd0a0f5ab6a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxBZnJpY2FuJTIwd29tYW4lMjBicmFpZHMlMjBoYWlyc3R5bGUlMjBiZWF1dHklMjBjbG9zZSUyMHVwfGVufDF8fHx8MTc3NDMwMTExNHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
     time: "10 min",
   },
   {
-    title: "Les podiums africains qui changent les r&egrave;gles du jeu",
+    title: "Les podiums africains qui changent les règles du jeu",
     cat: "Mode",
     image: "https://images.unsplash.com/photo-1629160477511-e5e730a661ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxBZnJpY2FuJTIwd29tYW4lMjBjb2xvcmZ1bCUyMHdheCUyMHByaW50JTIwZHJlc3MlMjBwb3J0cmFpdHxlbnwxfHx8fDE3NzQzMDExMTF8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
     time: "9 min",
@@ -52,24 +52,24 @@ export function Representation() {
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-3 flex items-center gap-2 text-[#6B6355]" style={{ fontSize: "11px" }}>
           <Link to="/" className="hover:text-[#D4523A] transition-colors">Accueil</Link>
           <span>/</span>
-          <span className="text-[#1A1A1A]" style={{ fontWeight: 700 }}>Repr&eacute;sentation</span>
+          <span className="text-[#1A1A1A]" style={{ fontWeight: 700 }}>Représentation</span>
         </div>
       </div>
 
       {/* HERO */}
       <section className="relative overflow-hidden bg-[#1A1A1A]">
         <div className="absolute inset-0">
-          <ImageWithFallback src={heroImg} alt="Repr&eacute;sentation" className="w-full h-full object-cover opacity-30" />
+          <ImageWithFallback src={heroImg} alt="Représentation" className="w-full h-full object-cover opacity-30" />
           <div className="absolute inset-0 bg-gradient-to-r from-[#1A1A1A] via-[#1A1A1A]/70 to-transparent" />
         </div>
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-20 lg:py-32 relative z-10">
           <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} className="max-w-2xl">
             
             <h1 className="text-white mt-5 m-0 mb-5" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(30px, 5.5vw, 52px)", lineHeight: 1.05 }}>
-              Repr&eacute;sentation, m&eacute;dias et <span className="text-[#E8A830]">r&eacute;appropriation</span>
+              Représentation, médias et <span className="text-[#E8A830]">réappropriation</span>
             </h1>
             <p className="text-white/55 max-w-lg" style={{ fontSize: "15px", lineHeight: 1.85 }}>
-              Quand la mode entre dans le champ de la conscience, de la contestation et de la r&eacute;habilitation. L'apparence comme territoire politique, le corps comme espace de revendication.
+              Quand la mode entre dans le champ de la conscience, de la contestation et de la réhabilitation. L'apparence comme territoire politique, le corps comme espace de revendication.
             </p>
           </motion.div>
         </div>
@@ -81,7 +81,7 @@ export function Representation() {
           <div className="text-center mb-12">
             
             <h2 className="m-0 mt-3 text-[#1A1A1A]" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(22px, 3vw, 32px)" }}>
-              Les enjeux de la repr&eacute;sentation
+              Les enjeux de la représentation
             </h2>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
@@ -105,42 +105,42 @@ export function Representation() {
       {/* EDITORIAL */}
       <EditorialSection
         accentColor="#7C3AED"
-        tag="&Eacute;ditorial &mdash; Conscience et r&eacute;appropriation"
-        title="La mode d&eacute;passe la surface : conscience,"
-        titleAccent="contestation et r&eacute;habilitation"
+        tag="Éditorial - Conscience et réappropriation"
+        title="La mode dépasse la surface : conscience,"
+        titleAccent="contestation et réhabilitation"
         heroImage="https://images.unsplash.com/photo-1713845784494-33f5d1f96d25?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxBZnJpY2FuJTIwd29tYW4lMjBuYXR1cmFsJTIwYWZybyUyMGhhaXIlMjBwb3dlcmZ1bHxlbnwxfHx8fDE3NzQzMDAyOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
-        heroImageAlt="Puissance et beaut&eacute; afro"
-        subtitle="Quand le corps, la coiffure et le style deviennent des manifestes d'identit&eacute; et de fiert&eacute;."
-        topics={["M&eacute;dias", "T&eacute;l&eacute;vision", "S&eacute;gr&eacute;gation esth&eacute;tique", "Cheveux afro", "Angela Davis", "R&eacute;appropriation identitaire", "Mode comme affirmation politique", "Beaut&eacute; noire"]}
+        heroImageAlt="Puissance et beauté afro"
+        subtitle="Quand le corps, la coiffure et le style deviennent des manifestes d'identité et de fierté."
+        topics={["Médias", "Télévision", "Ségrégation esthétique", "Cheveux afro", "Angela Davis", "Réappropriation identitaire", "Mode comme affirmation politique", "Beauté noire"]}
         blocks={[
           {
             type: "image-text",
             image: "https://images.unsplash.com/photo-1733324961705-97bd6cd7f4ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxBZnJpY2FuJTIwZmFzaGlvbiUyMHNob3clMjBydW53YXklMjBtb2RlbCUyMHdhbGtpbmd8ZW58MXx8fHwxNzc0MzAxMTE4fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
-            imageAlt: "D&eacute;fil&eacute; de mode africain",
-            text: "Depuis pr&egrave;s d'un si&egrave;cle, les m&eacute;dias, la t&eacute;l&eacute;vision, l'industrie de l'image et les grandes machines culturelles ont renforc&eacute; le pouvoir du v&ecirc;tement comme marqueur social. Ils ont parfois cr&eacute;&eacute; de nouvelles formes de s&eacute;gr&eacute;gation esth&eacute;tique, en valorisant certains corps, certaines coiffures, certaines textures de cheveux, certaines silhouettes, et en rejetant d'autres. Cette hi&eacute;rarchie visuelle a eu des cons&eacute;quences profondes sur l'estime de soi de millions de femmes et d'hommes noirs &agrave; travers le monde.",
+            imageAlt: "Défilé de mode africain",
+            text: "Depuis près d'un siècle, les médias, la télévision, l'industrie de l'image et les grandes machines culturelles ont renforcé le pouvoir du vêtement comme marqueur social. Ils ont parfois créé de nouvelles formes de ségrégation esthétique, en valorisant certains corps, certaines coiffures, certaines textures de cheveux, certaines silhouettes, et en rejetant d'autres. Cette hiérarchie visuelle a eu des conséquences profondes sur l'estime de soi de millions de femmes et d'hommes noirs à travers le monde.",
           },
           {
             type: "quote",
-            quote: "Les cheveux afro n'ont pas &eacute;t&eacute; seulement une tendance esth&eacute;tique ; ils ont constitu&eacute; une affirmation politique, une mani&egrave;re de revendiquer une identit&eacute; noire dans sa dignit&eacute;, sa beaut&eacute; et sa puissance. Porter un afro, c'&eacute;tait dire au monde : je refuse votre norme, je cr&eacute;e la mienne.",
-            quoteAuthor: "IPPOO &Eacute;ditorial",
+            quote: "Les cheveux afro n'ont pas été seulement une tendance esthétique ; ils ont constitué une affirmation politique, une manière de revendiquer une identité noire dans sa dignité, sa beauté et sa puissance. Porter un afro, c'était dire au monde : je refuse votre norme, je crée la mienne.",
+            quoteAuthor: "IPPOO Éditorial",
           },
           {
             type: "full-image",
             image: "https://images.unsplash.com/photo-1629160477511-e5e730a661ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxBZnJpY2FuJTIwd29tYW4lMjBjb2xvcmZ1bCUyMHdheCUyMHByaW50JTIwZHJlc3MlMjBwb3J0cmFpdHxlbnwxfHx8fDE3NzQzMDExMTF8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
             imageAlt: "Femme en wax",
-            text: "Aujourd'hui, de Lagos &agrave; Dakar, de Johannesburg &agrave; Abidjan, une nouvelle g&eacute;n&eacute;ration de cr&eacute;ateurs impose ses r&egrave;gles et r&eacute;invente la beaut&eacute; africaine.",
+            text: "Aujourd'hui, de Lagos à Dakar, de Johannesburg à Abidjan, une nouvelle génération de créateurs impose ses règles et réinvente la beauté africaine.",
           },
           {
             type: "text-image",
             image: "https://images.unsplash.com/photo-1604325359319-a4acb8e74c40?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxBZnJpY2FuJTIwcHJvdGVzdCUyMG1hcmNoJTIwdW5pdHklMjBzb2xpZGFyaXR5fGVufDF8fHx8MTc3NDMwMDI5Nnww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
-            imageAlt: "R&eacute;sistance et fiert&eacute;",
-            text: "Des figures comme Angela Davis ont incarn&eacute; cette dimension symbolique o&ugrave; le corps, la coiffure et le style deviennent des manifestes. L&agrave; encore, la mode d&eacute;passe la surface : elle entre dans le champ de la conscience, de la contestation et de la r&eacute;habilitation. Le combat pour la repr&eacute;sentation n'est pas termin&eacute;, mais les victoires s'accumulent : mannequins noirs en couverture des plus grands magazines, designers africains dans les calendriers de la Fashion Week, coiffures naturelles c&eacute;l&eacute;br&eacute;es plut&ocirc;t que stigmatis&eacute;es.",
+            imageAlt: "Résistance et fierté",
+            text: "Des figures comme Angela Davis ont incarné cette dimension symbolique où le corps, la coiffure et le style deviennent des manifestes. Là encore, la mode dépasse la surface : elle entre dans le champ de la conscience, de la contestation et de la réhabilitation. Le combat pour la représentation n'est pas terminé, mais les victoires s'accumulent : mannequins noirs en couverture des plus grands magazines, designers africains dans les calendriers de la Fashion Week, coiffures naturelles célébrées plutôt que stigmatisées.",
           },
           {
             type: "image-text",
             image: "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=1080&q=80",
-            imageAlt: "Tresses et beaut&eacute;",
-            text: "La r&eacute;appropriation capillaire est l'un des combats les plus visibles et les plus &eacute;mouvants de cette histoire. Dans les salons de coiffure de Harlem comme de Douala, dans les tutoriels YouTube comme dans les ateliers communautaires, des millions de femmes noires r&eacute;apprennent &agrave; aimer leurs cheveux tels qu'ils sont. Ce geste, en apparence anodin, est en r&eacute;alit&eacute; un acte r&eacute;volutionnaire : il d&eacute;fie des si&egrave;cles de d&eacute;ni, de honte impos&eacute;e et de normes coloniales.",
+            imageAlt: "Tresses et beauté",
+            text: "La réappropriation capillaire est l'un des combats les plus visibles et les plus émouvants de cette histoire. Dans les salons de coiffure de Harlem comme de Douala, dans les tutoriels YouTube comme dans les ateliers communautaires, des millions de femmes noires réapprennent à aimer leurs cheveux tels qu'ils sont. Ce geste, en apparence anodin, est en réalité un acte révolutionnaire : il défie des siècles de déni, de honte imposée et de normes coloniales.",
           },
         ]}
       />
@@ -152,7 +152,7 @@ export function Representation() {
             <div>
               <span className="uppercase tracking-[0.2em] text-[#7C3AED] block mb-1" style={{ fontSize: "10px", fontWeight: 700 }}>Articles</span>
               <h2 className="m-0" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(20px, 3vw, 28px)", color: "#1A1A1A" }}>
-                Lectures recommand&eacute;es
+                Lectures recommandées
               </h2>
             </div>
             <Link to="/cultures" className="hidden sm:flex items-center gap-2 text-[#7C3AED] hover:gap-3 transition-all" style={{ fontSize: "10px", fontWeight: 700 }}>
@@ -180,21 +180,21 @@ export function Representation() {
       </section>
 
       {/* PRODUCTS */}
-      <ProductsSection seed="representation" count={8} title="Shopping fiert&eacute;" subtitle="S&eacute;lection identit&eacute;" accentColor="#7C3AED" />
+      <ProductsSection seed="representation" count={8} title="Shopping fierté" subtitle="Sélection identité" accentColor="#7C3AED" />
 
       {/* CTA */}
       <section className="bg-[#1A1A1A]">
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-14 lg:py-20 text-center">
           <Crown size={24} className="text-[#7C3AED] mx-auto mb-4" />
           <h2 className="text-white m-0 mb-4" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(20px, 3vw, 30px)" }}>
-            La beaut&eacute; n'a pas de norme. Elle a des histoires.
+            La beauté n'a pas de norme. Elle a des histoires.
           </h2>
           <p className="text-white/35 max-w-md mx-auto mb-8" style={{ fontSize: "13px", lineHeight: 1.7 }}>
-            Continuez l'exploration avec nos rubriques sur la mode et la th&eacute;rapie, ou les cultures du continent.
+            Continuez l'exploration avec nos rubriques sur la mode et la thérapie, ou les cultures du continent.
           </p>
           <div className="flex items-center justify-center gap-4 flex-wrap">
             <Link to="/mode-therapie" className="inline-flex items-center gap-2 bg-[#7C3AED] text-white px-6 py-3 hover:opacity-90 transition-opacity uppercase tracking-[0.12em]" style={{ fontSize: "11px", fontWeight: 700 }}>
-              Mode &amp; Th&eacute;rapie <ArrowRight size={14} />
+              Mode &amp; Thérapie <ArrowRight size={14} />
             </Link>
             <Link to="/cultures" className="inline-flex items-center gap-2 border border-white/20 text-white px-6 py-3 hover:bg-white/10 transition-colors uppercase tracking-[0.12em]" style={{ fontSize: "11px", fontWeight: 700 }}>
               Cultures <ArrowRight size={14} />

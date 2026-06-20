@@ -31,13 +31,13 @@ export function Jeux() {
   const [confetti, setConfetti] = React.useState(false);
 
   const segments: WheelSegment[] = [
-    { label: "5% OFF", color: "#EF4444", prize: "5% de r&eacute;duction", angle: 0 },
+    { label: "5% OFF", color: "#EF4444", prize: "5% de réduction", angle: 0 },
     { label: "CADEAU", color: "#F59E0B", prize: "Un cadeau surprise", angle: 45 },
-    { label: "10% OFF", color: "#10B981", prize: "10% de r&eacute;duction", angle: 90 },
+    { label: "10% OFF", color: "#10B981", prize: "10% de réduction", angle: 90 },
     { label: "TICKET", color: "#3B82F6", prize: "Un ticket cadeau 5000 FCFA", angle: 135 },
-    { label: "20% OFF", color: "#8B5CF6", prize: "20% de r&eacute;duction", angle: 180 },
+    { label: "20% OFF", color: "#8B5CF6", prize: "20% de réduction", angle: 180 },
     { label: "JACKPOT", color: "#D4523A", prize: "JACKPOT: 50 000 FCFA", angle: 225 },
-    { label: "15% OFF", color: "#EC4899", prize: "15% de r&eacute;duction", angle: 270 },
+    { label: "15% OFF", color: "#EC4899", prize: "15% de réduction", angle: 270 },
     { label: "BONUS", color: "#14B8A6", prize: "Points bonus x2", angle: 315 },
   ];
 
@@ -82,7 +82,7 @@ export function Jeux() {
       id: 2,
       titre: "Quiz Mode Africaine",
       description: "Testez vos connaissances sur la mode africaine et gagnez des cadeaux",
-      prix: "3 ensembles complets &agrave; gagner",
+      prix: "3 ensembles complets à gagner",
       participants: 856,
       dateFin: "25 Mai 2026",
       image: "https://images.unsplash.com/photo-1591258370814-01609b341790?w=600&q=80",
@@ -90,8 +90,8 @@ export function Jeux() {
     },
     {
       id: 3,
-      titre: "D&eacute;fil&eacute; Virtuel",
-      description: "Cr&eacute;ez votre d&eacute;fil&eacute; avec nos produits et gagnez",
+      titre: "Défilé Virtuel",
+      description: "Créez votre défilé avec nos produits et gagnez",
       prix: "Relooking complet offert",
       participants: 423,
       dateFin: "15 Juin 2026",
@@ -267,11 +267,11 @@ export function Jeux() {
                 >
                   <Trophy className="w-16 h-16 mx-auto mb-4" />
                   <h3 className="text-3xl font-bold mb-4 text-center">
-                    F&Eacute;LICITATIONS !
+                    FÉLICITATIONS !
                   </h3>
                   <p className="text-xl text-center mb-6" dangerouslySetInnerHTML={{ __html: `Vous avez gagné : <br/><strong>${won}</strong>` }} />
                   <button className="w-full bg-white text-orange-500 py-3 rounded-xl font-bold hover:bg-gray-100 transition-colors">
-                    R&eacute;clamer mon gain
+                    Réclamer mon gain
                   </button>
                 </motion.div>
               )}
@@ -292,11 +292,11 @@ export function Jeux() {
                     </li>
                     <li className="flex items-start gap-2">
                       <span className="font-bold">2.</span>
-                      <span>La roue tourne et s'arr&ecirc;te al&eacute;atoirement</span>
+                      <span>La roue tourne et s'arrête aléatoirement</span>
                     </li>
                     <li className="flex items-start gap-2">
                       <span className="font-bold">3.</span>
-                      <span>R&eacute;clamez votre r&eacute;compense !</span>
+                      <span>Réclamez votre récompense !</span>
                     </li>
                   </ol>
                 </div>
@@ -307,7 +307,7 @@ export function Jeux() {
                     Gains possibles
                   </h3>
                   <ul className="space-y-1 text-sm text-orange-800">
-                    <li>• R&eacute;ductions jusqu'&agrave; 20%</li>
+                    <li>• Réductions jusqu'à 20%</li>
                     <li>• Tickets cadeaux</li>
                     <li>• Cadeaux surprises</li>
                     <li>• JACKPOT: 50 000 FCFA</li>

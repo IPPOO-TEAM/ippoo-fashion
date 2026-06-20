@@ -126,49 +126,49 @@ export function Cultures() {
 
       <EditorialSection
         accentColor="#10B981"
-        tag="M&eacute;moire du corps"
+        tag="Mémoire du corps"
         title="Le corps comme espace de"
-        titleAccent="m&eacute;moire et de r&eacute;sistance"
+        titleAccent="mémoire et de résistance"
         heroImage="https://images.unsplash.com/photo-1749400676697-128c88cbea09?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxBZnJpY2FuJTIwdHJpYmFsJTIwc2NhcmlmaWNhdGlvbiUyMGJvZHklMjBhcnR8ZW58MXx8fHwxNzc0MzAwMjkwfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
         heroImageAlt="Scarifications et art corporel africain"
-        subtitle="Scarifications, tatouages, marques corporelles : quand le corps devient le premier espace de m&eacute;moire."
-        topics={["Scarifications", "Tatouages", "Marques corporelles", "Ornementation du corps", "Identification des peuples", "R&eacute;sistance &agrave; l'effacement culturel"]}
+        subtitle="Scarifications, tatouages, marques corporelles : quand le corps devient le premier espace de mémoire."
+        topics={["Scarifications", "Tatouages", "Marques corporelles", "Ornementation du corps", "Identification des peuples", "Résistance à l'effacement culturel"]}
         blocks={[
           {
             type: "image-text",
             image: "https://images.unsplash.com/photo-1701974833100-2c31f9b18d2c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxBZnJpY2FuJTIwdHJhZGl0aW9uYWwlMjBjZXJlbW9ueSUyMGNvbG9yZnVsJTIwY2xvdGhpbmd8ZW58MXx8fHwxNzc0MzAwMjk4fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
-            imageAlt: "C&eacute;r&eacute;monie traditionnelle africaine",
-            text: "Les scarifications, les tatouages, les marques corporelles, tout comme certaines formes d'ornementation ou de stylisation du corps, ont toujours servi &agrave; bien plus qu'&agrave; embellir l'apparence. Dans de nombreuses civilisations, elles ont &eacute;t&eacute; des signes d'appartenance, de r&eacute;sistance, de distinction sociale, de spiritualit&eacute;, de gu&eacute;rison, et parfois m&ecirc;me de survie. Ces pratiques, loin d'&ecirc;tre primitives, t&eacute;moignent d'une sophistication symbolique que l'Occident a longtemps refus&eacute; de reconna&icirc;tre.",
+            imageAlt: "Cérémonie traditionnelle africaine",
+            text: "Les scarifications, les tatouages, les marques corporelles, tout comme certaines formes d'ornementation ou de stylisation du corps, ont toujours servi à bien plus qu'à embellir l'apparence. Dans de nombreuses civilisations, elles ont été des signes d'appartenance, de résistance, de distinction sociale, de spiritualité, de guérison, et parfois même de survie. Ces pratiques, loin d'être primitives, témoignent d'une sophistication symbolique que l'Occident a longtemps refusé de reconnaître.",
           },
           {
             type: "quote",
-            quote: "Le corps est devenu l'un des premiers espaces de m&eacute;moire. Il portait les traces du pass&eacute;, les blessures de l'histoire, mais aussi les signes d'une identit&eacute; que l'on refusait d'effacer. M&ecirc;me d&eacute;racin&eacute;, le corps se souvient.",
-            quoteAuthor: "IPPOO &Eacute;ditorial",
+            quote: "Le corps est devenu l'un des premiers espaces de mémoire. Il portait les traces du passé, les blessures de l'histoire, mais aussi les signes d'une identité que l'on refusait d'effacer. Même déraciné, le corps se souvient.",
+            quoteAuthor: "IPPOO Éditorial",
           },
           {
             type: "full-image",
             image: "https://images.unsplash.com/photo-1588538861226-e39cd50040ac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxBZnJpY2FuJTIwZGFuY2VyJTIwdHJhZGl0aW9uYWwlMjBjZXJlbW9ueSUyMG1vdmVtZW50fGVufDF8fHx8MTc3NDMwMTExNHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
             imageAlt: "Danse traditionnelle africaine",
-            text: "Les gestes, les rythmes, les parures : dans la danse c&eacute;r&eacute;monielle, le corps tout entier devient le r&eacute;ceptacle d'une m&eacute;moire ancestrale.",
+            text: "Les gestes, les rythmes, les parures : dans la danse cérémonielle, le corps tout entier devient le réceptacle d'une mémoire ancestrale.",
           },
           {
             type: "text-image",
             image: "https://images.unsplash.com/photo-1604325359319-a4acb8e74c40?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxBZnJpY2FuJTIwcHJvdGVzdCUyMG1hcmNoJTIwdW5pdHklMjBzb2xpZGFyaXR5fGVufDF8fHx8MTc3NDMwMDI5Nnww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
-            imageAlt: "R&eacute;sistance et solidarit&eacute;",
-            text: "Ainsi, m&ecirc;me lorsque les hommes &eacute;taient arrach&eacute;s &agrave; leur terre, &agrave; leur langue et &agrave; leurs coutumes, ils conservaient dans leurs gestes, dans leurs chants, dans leurs rythmes corporels et dans leurs marques visibles ou invisibles, une mani&egrave;re de continuer &agrave; exister. C'est cette m&eacute;moire incarn&eacute;e qui a travers&eacute; les si&egrave;cles et qui a donn&eacute; naissance &agrave; des expressions culturelles immenses.",
+            imageAlt: "Résistance et solidarité",
+            text: "Ainsi, même lorsque les hommes étaient arrachés à leur terre, à leur langue et à leurs coutumes, ils conservaient dans leurs gestes, dans leurs chants, dans leurs rythmes corporels et dans leurs marques visibles ou invisibles, une manière de continuer à exister. C'est cette mémoire incarnée qui a traversé les siècles et qui a donné naissance à des expressions culturelles immenses.",
           },
           {
             type: "image-text",
             image: "https://images.unsplash.com/photo-1770750738012-3af3fe631a67?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxBZnJpY2FuJTIwbXVzZXVtJTIwYXJ0JTIwc2N1bHB0dXJlJTIwY3VsdHVyYWwlMjBoZXJpdGFnZXxlbnwxfHx8fDE3NzQzMDExMTd8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
-            imageAlt: "H&eacute;ritage culturel africain",
-            text: "Aujourd'hui, ces expressions culturelles trouvent un &eacute;cho renouvel&eacute; dans la mode contemporaine. Les cr&eacute;ateurs africains puisent dans ce r&eacute;servoir de signes et de symboles pour cr&eacute;er des collections qui parlent au monde entier, transformant ce qui &eacute;tait autrefois stigmatis&eacute; en source de fiert&eacute; et de cr&eacute;ativit&eacute;.",
+            imageAlt: "Héritage culturel africain",
+            text: "Aujourd'hui, ces expressions culturelles trouvent un écho renouvelé dans la mode contemporaine. Les créateurs africains puisent dans ce réservoir de signes et de symboles pour créer des collections qui parlent au monde entier, transformant ce qui était autrefois stigmatisé en source de fierté et de créativité.",
           },
         ]}
       />
 
       <StripCTA
-        text="Artisanat, tissus traditionnels et pi&egrave;ces culturelles dans notre catalogue"
-        buttonText="D&eacute;couvrir"
+        text="Artisanat, tissus traditionnels et pièces culturelles dans notre catalogue"
+        buttonText="Découvrir"
         buttonLink="/catalogue"
         variant="dark"
       />
@@ -178,7 +178,7 @@ export function Cultures() {
       <BannerCTA
         variant="terracotta"
         title="Explorez la dimension culturelle de la mode"
-        subtitle="Plongez dans nos dossiers sur les traditions textiles, les symboles et l'h&eacute;ritage vestimentaire africain."
+        subtitle="Plongez dans nos dossiers sur les traditions textiles, les symboles et l'héritage vestimentaire africain."
         buttonText="Lire nos dossiers"
         buttonLink="/dimension-culturelle"
         secondaryText="Voir les tissus"

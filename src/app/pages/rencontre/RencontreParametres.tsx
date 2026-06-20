@@ -10,9 +10,9 @@ const notifSettings: SettingToggle[] = [
   { label: "Nouveaux matchs", enabled: true },
   { label: "Messages", enabled: true },
   { label: "Visites de profil", enabled: false },
-  { label: "&Eacute;v&eacute;nements", enabled: true },
+  { label: "Événements", enabled: true },
   { label: "Suggestions", enabled: true },
-  { label: "Alertes de compatibilit&eacute;", enabled: true },
+  { label: "Alertes de compatibilité", enabled: true },
   { label: "Promotions", enabled: false },
 ];
 
@@ -27,12 +27,12 @@ const privacySettings: SettingToggle[] = [
 const menuSections = [
   { title: "Compte", items: [
     { icon: User, label: "Informations personnelles", path: "/rencontre/mon-profil", color: accent },
-    { icon: Shield, label: "S&eacute;curit&eacute; & mot de passe", path: "/rencontre/securite", color: "#22C55E" },
+    { icon: Shield, label: "Sécurité & mot de passe", path: "/rencontre/securite", color: "#22C55E" },
     { icon: CreditCard, label: "Abonnement & paiement", path: "/rencontre/premium", color: gold },
   ]},
   { title: "Application", items: [
-    { icon: Globe, label: "Langue", value: "Fran&ccedil;ais", color: "#3B82F6" },
-    { icon: Eye, label: "Pr&eacute;f&eacute;rences de recherche", path: "/rencontre/recherche", color: "#7C3AED" },
+    { icon: Globe, label: "Langue", value: "Français", color: "#3B82F6" },
+    { icon: Eye, label: "Préférences de recherche", path: "/rencontre/recherche", color: "#7C3AED" },
   ]},
 ];
 
@@ -74,7 +74,7 @@ export function RencontreParametres() {
     <div className="max-w-[600px] mx-auto pb-8">
       <div className="px-4 pt-4 pb-3 flex items-center gap-3">
         <button onClick={() => setSection("main")}><ArrowLeft size={20} color="#1A1A1A" /></button>
-        <h2 style={{ fontSize: "18px", color: "#1A1A1A", fontFamily: "'Playfair Display', serif" }} dangerouslySetInnerHTML={{ __html: "Confidentialit&eacute;" }} />
+        <h2 style={{ fontSize: "18px", color: "#1A1A1A", fontFamily: "'Playfair Display', serif" }} dangerouslySetInnerHTML={{ __html: "Confidentialité" }} />
       </div>
       <div className="w-full" style={{ height: "3px", backgroundImage: kenteStripe, backgroundSize: "12px 3px" }} />
       <div className="px-4 py-4">
@@ -91,7 +91,7 @@ export function RencontreParametres() {
     <div className="max-w-[600px] mx-auto pb-8">
       <div className="px-4 pt-4 pb-3 flex items-center gap-3">
         <button onClick={() => navigate(-1)}><ArrowLeft size={20} color="#1A1A1A" /></button>
-        <h2 style={{ fontSize: "18px", color: "#1A1A1A", fontFamily: "'Playfair Display', serif" }} dangerouslySetInnerHTML={{ __html: "Param&egrave;tres" }} />
+        <h2 style={{ fontSize: "18px", color: "#1A1A1A", fontFamily: "'Playfair Display', serif" }} dangerouslySetInnerHTML={{ __html: "Paramètres" }} />
       </div>
 
       <div className="w-full" style={{ height: "3px", backgroundImage: kenteStripe, backgroundSize: "12px 3px" }} />
@@ -117,7 +117,7 @@ export function RencontreParametres() {
 
       {/* Notifications & Privacy */}
       <div className="px-4 pt-4">
-        <h3 className="mb-2" style={{ fontSize: "12px", color: "#9B9285", fontWeight: 600 }} dangerouslySetInnerHTML={{ __html: "Pr&eacute;f&eacute;rences" }} />
+        <h3 className="mb-2" style={{ fontSize: "12px", color: "#9B9285", fontWeight: 600 }} dangerouslySetInnerHTML={{ __html: "Préférences" }} />
         <div className="rounded-2xl overflow-hidden" style={{ backgroundColor: "#FFF", border: "1px solid #E8E2D8" }}>
           <button onClick={() => setSection("notifs")} className="w-full flex items-center gap-3 px-4 py-3.5 hover:bg-[#FAF8F5]" style={{ borderBottom: "1px solid #F0EBE4" }}>
             <div className="rounded-lg w-8 h-8 flex items-center justify-center" style={{ backgroundColor: "#F59E0B10" }}><Bell size={16} color="#F59E0B" /></div>
@@ -126,7 +126,7 @@ export function RencontreParametres() {
           </button>
           <button onClick={() => setSection("privacy")} className="w-full flex items-center gap-3 px-4 py-3.5 hover:bg-[#FAF8F5]">
             <div className="rounded-lg w-8 h-8 flex items-center justify-center" style={{ backgroundColor: "#6366F110" }}><Eye size={16} color="#6366F1" /></div>
-            <span className="flex-1 text-left" style={{ fontSize: "13px", color: "#1A1A1A" }} dangerouslySetInnerHTML={{ __html: "Confidentialit&eacute;" }} />
+            <span className="flex-1 text-left" style={{ fontSize: "13px", color: "#1A1A1A" }} dangerouslySetInnerHTML={{ __html: "Confidentialité" }} />
             <ChevronRight size={16} color="#C4BEB4" />
           </button>
         </div>
@@ -138,7 +138,7 @@ export function RencontreParametres() {
         <div className="rounded-2xl overflow-hidden" style={{ backgroundColor: "#FFF", border: "1px solid #E8E2D8" }}>
           <button className="w-full flex items-center gap-3 px-4 py-3.5 hover:bg-[#FAF8F5]" style={{ borderBottom: "1px solid #F0EBE4" }}>
             <div className="rounded-lg w-8 h-8 flex items-center justify-center" style={{ backgroundColor: "#F59E0B10" }}><Moon size={16} color="#F59E0B" /></div>
-            <span className="flex-1 text-left" style={{ fontSize: "13px", color: "#1A1A1A" }} dangerouslySetInnerHTML={{ __html: "D&eacute;sactiver le compte" }} />
+            <span className="flex-1 text-left" style={{ fontSize: "13px", color: "#1A1A1A" }} dangerouslySetInnerHTML={{ __html: "Désactiver le compte" }} />
             <ChevronRight size={16} color="#C4BEB4" />
           </button>
           <button className="w-full flex items-center gap-3 px-4 py-3.5 hover:bg-[#FEF2F2]">
@@ -153,7 +153,7 @@ export function RencontreParametres() {
       <div className="px-4 mt-5">
         <button onClick={() => navigate("/rencontre")} className="w-full rounded-xl py-3 flex items-center justify-center gap-2" style={{ backgroundColor: "#FEF2F2", color: "#EF4444", fontSize: "13px", fontWeight: 600 }}>
           <LogOut size={16} />
-          <span dangerouslySetInnerHTML={{ __html: "D&eacute;connexion" }} />
+          <span dangerouslySetInnerHTML={{ __html: "Déconnexion" }} />
         </button>
       </div>
 

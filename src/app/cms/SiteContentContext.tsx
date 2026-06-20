@@ -9,7 +9,7 @@ const DEFAULT_STATE: CmsContentState = {
   global: {
     siteName: "IPPOO FASHION",
     headerTagline: "Le magazine de la mode africaine",
-    footerText: "&copy; 2026 IPPOO FASHION. Tous droits r&eacute;serv&eacute;s.",
+    footerText: "&copy; 2026 IPPOO FASHION. Tous droits réservés.",
     primaryColor: "#D4523A",
     secondaryColor: "#E8A830",
     logoUrl: "",
@@ -49,7 +49,7 @@ function saveState(state: CmsContentState) {
   try {
     window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
   } catch {
-    /* quota exceeded — silently ignore */
+    /* quota exceeded - silently ignore */
   }
 }
 

@@ -38,8 +38,9 @@ export function initPerformanceMonitoring() {
     });
     clsObserver.observe({ type: 'layout-shift', buffered: true });
 
-    // Long Tasks - on n'affiche que les tâches vraiment problématiques (>400ms)
-    const LONG_TASK_THRESHOLD_MS = 400;
+    // Long Tasks - on n'affiche que les tâches vraiment problématiques (>1000ms).
+    // Les tâches de rendu initial (~400-600ms) sont normales et ne sont pas signalées.
+    const LONG_TASK_THRESHOLD_MS = 1000;
     const longTaskObserver = new PerformanceObserver((list) => {
       list.getEntries().forEach((entry) => {
         const duration = entry.duration;

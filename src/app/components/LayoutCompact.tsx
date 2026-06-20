@@ -26,17 +26,17 @@ const mobileSections = [
   {
     title: "Mode",
     links: [
-      { to: "/nouveautes", label: "Nouveaut&eacute;s" },
+      { to: "/nouveautes", label: "Nouveautés" },
       { to: "/tendances", label: "Tendances" },
       { to: "/style", label: "Style" },
       { to: "/luxe", label: "Luxe" },
     ],
   },
   {
-    title: "Beaut&eacute;",
+    title: "Beauté",
     links: [
-      { to: "/beaute", label: "Beaut&eacute;" },
-      { to: "/cosmetique", label: "Cosm&eacute;tique" },
+      { to: "/beaute", label: "Beauté" },
+      { to: "/cosmetique", label: "Cosmétique" },
       { to: "/maquillage", label: "Maquillage" },
     ],
   },
@@ -62,16 +62,16 @@ const footerGroups = [
     ],
   },
   {
-    title: "Mode & Beaut&eacute;",
+    title: "Mode & Beauté",
     links: [
       { to: "/mode", label: "Mode" },
       { to: "/tendances", label: "Tendances" },
-      { to: "/beaute", label: "Beaut&eacute;" },
+      { to: "/beaute", label: "Beauté" },
       { to: "/style", label: "Style" },
     ],
   },
   {
-    title: "M&eacute;dia & Plus",
+    title: "Média & Plus",
     links: [
       { to: "/magazines", label: "Magazines" },
       { to: "/podcast", label: "Podcast" },
@@ -146,7 +146,7 @@ export function LayoutCompact() {
       <div className="bg-[#1A1A1A] text-white/70 hidden lg:block" style={{ fontSize: "11px" }}>
         <div className="max-w-[1400px] mx-auto px-8 py-2 flex items-center justify-between">
           <div className="flex items-center gap-5">
-            <span style={{ fontWeight: 600 }}>Mode &bull; Beaut&eacute; &bull; Culture &bull; Lifestyle</span>
+            <span style={{ fontWeight: 600 }}>Mode • Beauté • Culture • Lifestyle</span>
           </div>
           <div className="flex items-center gap-4">
             <a href="https://instagram.com/ippoofashion" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors" aria-label="Instagram"><Instagram size={13} /></a>
@@ -244,7 +244,7 @@ export function LayoutCompact() {
                       {isAuthenticated && user ? (
                         <>
                           <div className="px-4 pt-4 pb-2 border-b border-black/8">
-                            <span className="block text-[#6B6355] uppercase tracking-[0.15em]" style={{ fontSize: "9px", fontWeight: 700 }}>Connect&eacute;</span>
+                            <span className="block text-[#6B6355] uppercase tracking-[0.15em]" style={{ fontSize: "9px", fontWeight: 700 }}>Connecté</span>
                             <span className="block text-[#1A1A1A] truncate mt-1" style={{ fontSize: "13px", fontWeight: 700 }}>{user.name || user.email}</span>
                             <span className="block text-[#6B6355] uppercase tracking-[0.1em] mt-1" style={{ fontSize: "9px" }}>{user.role}</span>
                           </div>
@@ -290,7 +290,7 @@ export function LayoutCompact() {
                             className="w-full flex items-center gap-3 px-4 py-3 hover:bg-[#F5F0EB] transition-colors text-[#1A1A1A] border-t border-black/8 text-left"
                           >
                             <LogOut size={16} className="text-[#D4523A]" />
-                            <span style={{ fontSize: "13px", fontWeight: 700 }}>Se d&eacute;connecter</span>
+                            <span style={{ fontSize: "13px", fontWeight: 700 }}>Se déconnecter</span>
                           </button>
                         </>
                       ) : (
@@ -312,7 +312,7 @@ export function LayoutCompact() {
                             onClick={() => setUserMenuOpen(false)}
                           >
                             <UserPlus size={16} className="text-[#D4523A]" />
-                            <span style={{ fontSize: "13px", fontWeight: 700 }}>S&rsquo;inscrire</span>
+                            <span style={{ fontSize: "13px", fontWeight: 700 }}>S’inscrire</span>
                           </Link>
                         </>
                       )}
@@ -326,7 +326,7 @@ export function LayoutCompact() {
                 className="hidden sm:block bg-[#1A1A1A] text-white px-4 py-2 uppercase tracking-[0.1em] hover:bg-black transition-colors"
                 style={{ fontSize: "10px" }}
               >
-                S&rsquo;abonner
+                S’abonner
               </button>
             </div>
           </div>
@@ -414,7 +414,7 @@ export function LayoutCompact() {
                   className="flex items-center gap-3 px-4 py-3 border border-[#D4523A] text-[#D4523A] transition-colors hover:bg-[#D4523A] hover:text-white"
                 >
                   <UserPlus size={16} />
-                  <span className="uppercase tracking-[0.08em]" style={{ fontSize: "12px", fontWeight: 700 }}>S&rsquo;inscrire</span>
+                  <span className="uppercase tracking-[0.08em]" style={{ fontSize: "12px", fontWeight: 700 }}>S’inscrire</span>
                 </Link>
               </div>
 
@@ -456,8 +456,8 @@ export function LayoutCompact() {
                 IPPOO <span style={{ color: "#D4523A" }}>FASHION</span>
               </h3>
               <p className="text-white/50 max-w-sm" style={{ fontSize: "13px", lineHeight: 1.8 }}>
-                La plateforme &eacute;ditoriale fashion &amp; beaut&eacute; qui c&eacute;l&egrave;bre la cr&eacute;ativit&eacute; contemporaine
-                et les cultures d&rsquo;Afrique.
+                La plateforme éditoriale fashion &amp; beauté qui célèbre la créativité contemporaine
+                et les cultures d’Afrique.
               </p>
               <div className="flex gap-4 mt-6">
                 <a href="https://instagram.com/ippoofashion" target="_blank" rel="noopener noreferrer" className="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center hover:bg-[#D4523A] transition-colors" aria-label="Instagram">
@@ -505,12 +505,12 @@ export function LayoutCompact() {
               className="text-white/30"
               style={{ fontSize: "11px" }}
               dangerouslySetInnerHTML={{
-                __html: cmsGlobal.footerText || "&copy; 2026 IPPOO FASHION. Tous droits r&eacute;serv&eacute;s.",
+                __html: cmsGlobal.footerText || "&copy; 2026 IPPOO FASHION. Tous droits réservés.",
               }}
             />
             <div className="flex items-center gap-6">
-              <a href="#" className="text-white/30 hover:text-white/60 transition-colors" style={{ fontSize: "11px" }}>Mentions l&eacute;gales</a>
-              <a href="#" className="text-white/30 hover:text-white/60 transition-colors" style={{ fontSize: "11px" }}>Confidentialit&eacute;</a>
+              <a href="#" className="text-white/30 hover:text-white/60 transition-colors" style={{ fontSize: "11px" }}>Mentions légales</a>
+              <a href="#" className="text-white/30 hover:text-white/60 transition-colors" style={{ fontSize: "11px" }}>Confidentialité</a>
               <a href="#" className="text-white/30 hover:text-white/60 transition-colors" style={{ fontSize: "11px" }}>Contact</a>
               <LanguageSwitcher />
             </div>

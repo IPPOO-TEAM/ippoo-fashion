@@ -53,7 +53,7 @@ export function RencontreConnexion() {
                 </button>
                 <span style={{ fontSize: "11px", color: "#6B6355" }}>Se souvenir de moi</span>
               </label>
-              <button style={{ fontSize: "11px", color: accent, fontWeight: 600 }} dangerouslySetInnerHTML={{ __html: "Mot de passe oubli&eacute; ?" }} />
+              <button style={{ fontSize: "11px", color: accent, fontWeight: 600 }} dangerouslySetInnerHTML={{ __html: "Mot de passe oublié ?" }} />
             </div>
           </div>
 
@@ -64,7 +64,7 @@ export function RencontreConnexion() {
           {/* Security note */}
           <div className="flex items-center justify-center gap-1.5 mb-6">
             <Shield size={12} color="#22C55E" />
-            <span style={{ fontSize: "10px", color: "#9B9285" }} dangerouslySetInnerHTML={{ __html: "Connexion s&eacute;curis&eacute;e et chiffr&eacute;e" }} />
+            <span style={{ fontSize: "10px", color: "#9B9285" }} dangerouslySetInnerHTML={{ __html: "Connexion sécurisée et chiffrée" }} />
           </div>
 
           {/* Separator */}
@@ -79,9 +79,9 @@ export function RencontreConnexion() {
             <p style={{ fontSize: "12px", color: "#6B6355", marginBottom: "12px" }} dangerouslySetInnerHTML={{ __html: "Pas encore membre ?" }} />
             <button onClick={() => navigate("/rencontre/inscription")} className="w-full rounded-full py-3 flex items-center justify-center gap-2" style={{ fontSize: "13px", fontWeight: 700, color: accent, border: `2px solid ${accent}`, backgroundColor: `${accent}05` }}>
               <Heart size={16} />
-              <span dangerouslySetInnerHTML={{ __html: "Cr&eacute;er mon compte" }} />
+              <span dangerouslySetInnerHTML={{ __html: "Créer mon compte" }} />
             </button>
-            <p className="mt-3" style={{ fontSize: "10px", color: "#C4BEB4" }} dangerouslySetInnerHTML={{ __html: "Gratuit &bull; Profils v&eacute;rifi&eacute;s &bull; 12 450+ membres actifs" }} />
+            <p className="mt-3" style={{ fontSize: "10px", color: "#C4BEB4" }} dangerouslySetInnerHTML={{ __html: "Gratuit • Profils vérifiés • 12 450+ membres actifs" }} />
           </div>
         </motion.div>
       </div>

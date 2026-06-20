@@ -101,8 +101,8 @@ export function FemmesMamans() {
       </div>
 
       <StripCTA
-        text="V&ecirc;tements confortables et &eacute;l&eacute;gants pour mamans &mdash; livr&eacute;s chez vous"
-        buttonText="Voir la s&eacute;lection"
+        text="Vêtements confortables et élégants pour mamans - livrés chez vous"
+        buttonText="Voir la sélection"
         buttonLink="/marketplace"
         variant="dark"
       />
@@ -112,7 +112,7 @@ export function FemmesMamans() {
       <BannerCTA
         variant="gradient"
         title="Mamans IPPOO : style et confort au quotidien"
-        subtitle="Rejoignez notre communaut&eacute; et recevez des conseils mode adapt&eacute;s &agrave; chaque &eacute;tape de la maternit&eacute;."
+        subtitle="Rejoignez notre communauté et recevez des conseils mode adaptés à chaque étape de la maternité."
         buttonText="Rejoindre le Club IPPOO"
         buttonLink="/club-ippoo"
       />

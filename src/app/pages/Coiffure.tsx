@@ -141,7 +141,7 @@ function SectionHeader({ tag, title, subtitle }: { tag: string; title: string; s
 
 export function Coiffure() {
   const [activeTab, setActiveTab] = React.useState(0);
-  const tabs = ["Quotidien", "Coupes", "Couleur", "&Eacute;v&eacute;nements", "Soins"];
+  const tabs = ["Quotidien", "Coupes", "Couleur", "Événements", "Soins"];
 
   return (
     <div>
@@ -162,10 +162,10 @@ export function Coiffure() {
           <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} className="max-w-2xl">
             <span className="uppercase tracking-[0.25em] mb-3 block" style={{ fontSize: "11px", fontWeight: 700, color: GOLD }}>Rubrique Coiffure</span>
             <h1 className="text-white mb-5" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(32px, 6vw, 60px)", lineHeight: 1.08 }}>
-              La beaut&eacute; des cheveux,<br /><span style={{ color: GOLD }}>prolongement du style</span>
+              La beauté des cheveux,<br /><span style={{ color: GOLD }}>prolongement du style</span>
             </h1>
             <p className="text-white/75 max-w-lg mb-8" style={{ fontSize: "15px", lineHeight: 1.8 }}>
-              Id&eacute;es de coiffures rapides, coupes qui valorisent le visage, routines de soins adapt&eacute;es &agrave; chaque texture, et inspirations pour chaque occasion. Tout pour une chevelure brillante, souple et facile &agrave; coiffer.
+              Idées de coiffures rapides, coupes qui valorisent le visage, routines de soins adaptées à chaque texture, et inspirations pour chaque occasion. Tout pour une chevelure brillante, souple et facile à coiffer.
             </p>
             <div className="flex flex-wrap gap-3">
               {["Coiffures du quotidien", "Coupes & formes", "Soins capillaires"].map((t, i) => (
@@ -190,7 +190,7 @@ export function Coiffure() {
       {/* ══════ GALERIE INSPIRATION ══════ */}
       <section className="py-14 lg:py-20 bg-[#FAF8F5]">
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8">
-          <SectionHeader tag="Inspiration" title="Galerie de styles" subtitle="Une s\u00e9lection de coiffures modernes qui c\u00e9l&egrave;brent la beaut\u00e9 capillaire africaine dans toute sa diversit\u00e9." />
+          <SectionHeader tag="Inspiration" title="Galerie de styles" subtitle="Une s\u00e9lection de coiffures modernes qui c\u00e9lèbrent la beaut\u00e9 capillaire africaine dans toute sa diversit\u00e9." />
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 lg:gap-4">
             {gallery.map((item, i) => (
               <motion.div key={i} initial={{ opacity: 0, scale: 0.95 }} whileInView={{ opacity: 1, scale: 1 }} viewport={{ once: true }} transition={{ delay: i * 0.04 }} className="group relative overflow-hidden cursor-pointer" style={{ aspectRatio: i % 3 === 0 ? "3/4" : "1/1" }}>
@@ -208,7 +208,7 @@ export function Coiffure() {
       {/* ══════ COIFFURES DU QUOTIDIEN ══════ */}
       <section className="py-14 lg:py-20">
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8">
-          <SectionHeader tag="Au quotidien" title="Coiffures rapides & chic" subtitle="Des inspirations qui tiennent toute la journ&eacute;e, avec peu de mat&eacute;riel et un rendu toujours soign&eacute;." />
+          <SectionHeader tag="Au quotidien" title="Coiffures rapides & chic" subtitle="Des inspirations qui tiennent toute la journée, avec peu de matériel et un rendu toujours soigné." />
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
             {dailyStyles.map((style, i) => (
               <motion.div key={i} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.06 }} className="group cursor-pointer">
@@ -261,7 +261,7 @@ export function Coiffure() {
       {/* ══════ COUPES ET FORMES ══════ */}
       <section className="py-14 lg:py-20 bg-[#FAF8F5]">
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8">
-          <SectionHeader tag="Coupes & Formes" title="Trouver la coupe id&eacute;ale" subtitle="Comment une coupe influence les proportions du visage, cr&eacute;e du volume ou adoucit les traits. Des rep&egrave;res clairs pour parler &agrave; son coiffeur." />
+          <SectionHeader tag="Coupes & Formes" title="Trouver la coupe idéale" subtitle="Comment une coupe influence les proportions du visage, crée du volume ou adoucit les traits. Des repères clairs pour parler à son coiffeur." />
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
             {cuts.map((cut, i) => (
               <motion.div key={i} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.06 }} className="group bg-white border border-black/6 overflow-hidden hover:shadow-lg transition-shadow">
@@ -287,12 +287,12 @@ export function Coiffure() {
               <ImageWithFallback src={img.bohoLocs} alt="Couleur cheveux africaine" className="w-full object-cover" style={{ aspectRatio: "3/4" }} />
             </div>
             <div>
-              <span className="uppercase tracking-[0.25em] mb-3 block" style={{ fontSize: "10px", fontWeight: 700, color: ACCENT }}>Couleur & &eacute;clat</span>
+              <span className="uppercase tracking-[0.25em] mb-3 block" style={{ fontSize: "10px", fontWeight: 700, color: ACCENT }}>Couleur & éclat</span>
               <h2 className="text-[#1A1A1A] mb-6" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(24px, 3vw, 36px)" }}>
                 Nuances, reflets et entretien
               </h2>
               <p className="text-[#6B6355] mb-8" style={{ fontSize: "14px", lineHeight: 1.8 }}>
-                La couleur est un prolongement de la palette vestimentaire. Choisir des nuances coh&eacute;rentes avec le maquillage et la garde-robe pour un r&eacute;sultat harmonieux.
+                La couleur est un prolongement de la palette vestimentaire. Choisir des nuances cohérentes avec le maquillage et la garde-robe pour un résultat harmonieux.
               </p>
               <div className="space-y-5">
                 {colorTips.map((tip, i) => (
@@ -315,7 +315,7 @@ export function Coiffure() {
       {/* ══════ COIFFURES D'ÉVÉNEMENTS ══════ */}
       <section className="py-14 lg:py-20 bg-[#FAF8F5]">
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8">
-          <SectionHeader tag="&Eacute;v&eacute;nements" title="Coiffures de c&eacute;r&eacute;monie" subtitle="Des looks qui tiennent toute la soir&eacute;e, subliment une tenue et captent la lumi&egrave;re des photos." />
+          <SectionHeader tag="Événements" title="Coiffures de cérémonie" subtitle="Des looks qui tiennent toute la soirée, subliment une tenue et captent la lumière des photos." />
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
             {eventStyles.map((style, i) => (
               <motion.div key={i} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.06 }} className="group cursor-pointer">
@@ -346,7 +346,7 @@ export function Coiffure() {
                 Le turban, accessoire roi
               </h2>
               <p className="text-white/70 mb-0" style={{ fontSize: "14px", lineHeight: 1.7 }}>
-                Pr&eacute;parer une base coiff&eacute;e, choisir un tissu wax ou satin, et ma&icirc;triser les techniques de nouage pour un look &eacute;l&eacute;gant en 3 minutes.
+                Préparer une base coiffée, choisir un tissu wax ou satin, et maîtriser les techniques de nouage pour un look élégant en 3 minutes.
               </p>
             </motion.div>
           </div>
@@ -356,7 +356,7 @@ export function Coiffure() {
       {/* ══════ SOINS & SANTÉ DU CHEVEU ══════ */}
       <section className="py-14 lg:py-20">
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8">
-          <SectionHeader tag="Soins capillaires" title="Routine sant&eacute; du cheveu" subtitle="Une chevelure brillante et souple commence par une routine coh&eacute;rente, adapt&eacute;e &agrave; la porosit&eacute;, la densit&eacute; et la texture." />
+          <SectionHeader tag="Soins capillaires" title="Routine santé du cheveu" subtitle="Une chevelure brillante et souple commence par une routine cohérente, adaptée à la porosité, la densité et la texture." />
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 mb-14">
             {careRoutines.map((step, i) => (
               <motion.div key={i} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.06 }} className="bg-[#FAF8F5] border border-black/5 p-6 hover:shadow-md transition-shadow">
@@ -394,7 +394,7 @@ export function Coiffure() {
       {/* ══════ ARTICLES & TUTORIELS ══════ */}
       <section className="py-14 lg:py-20 bg-[#FAF8F5]">
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8">
-          <SectionHeader tag="Articles & tutoriels" title="Lire, apprendre, appliquer" subtitle="Tendances, guides pas &agrave; pas, histoire culturelle et s&eacute;lections produits pour enrichir sa pratique." />
+          <SectionHeader tag="Articles & tutoriels" title="Lire, apprendre, appliquer" subtitle="Tendances, guides pas à pas, histoire culturelle et sélections produits pour enrichir sa pratique." />
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
             {articles.map((a, i) => (
               <motion.div key={a.id} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.06 }} className="group cursor-pointer bg-white border border-black/5 overflow-hidden hover:shadow-md transition-shadow">
@@ -428,8 +428,8 @@ export function Coiffure() {
 
       <BannerCTA
         variant="gradient"
-        title="R&eacute;servez votre coiffure en ligne"
-        subtitle="Tresses, locks, coupe afro et coiffures de c&eacute;r&eacute;monie &mdash; trouvez votre coiffeuse et r&eacute;servez en quelques clics."
+        title="Réservez votre coiffure en ligne"
+        subtitle="Tresses, locks, coupe afro et coiffures de cérémonie - trouvez votre coiffeuse et réservez en quelques clics."
         buttonText="Prendre rendez-vous"
         buttonLink="/conseil-personnalise"
         secondaryText="Voir les salons"

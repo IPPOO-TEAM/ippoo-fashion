@@ -40,35 +40,35 @@ const IMG = {
   prodLinen: "https://images.unsplash.com/photo-1617969485919-5791a03a75b9?w=400&q=80",
 };
 
-// ─── Cat&eacute;gories ──────────────────────────────────────────────────
+// ─── Catégories ──────────────────────────────────────────────────
 
 const categories = [
-  { icon: Shirt, label: "Vestes & Blazers", desc: "Coupes structur&eacute;es, mati&egrave;res nobles", image: IMG.blazer },
-  { icon: Crown, label: "Sacs & Maroquinerie", desc: "Pi&egrave;ces de caract&egrave;re, cuir et finitions", image: IMG.handbag },
-  { icon: Eye, label: "Lunettes & Accessoires", desc: "D&eacute;tails qui font la diff&eacute;rence", image: IMG.sunglasses },
-  { icon: Gem, label: "Chaussures Premium", desc: "Cuir, daim, finitions soign&eacute;es", image: IMG.shoes },
-  { icon: Sparkles, label: "Robes & Pi&egrave;ces f&eacute;minines", desc: "Coupes &eacute;l&eacute;gantes, tissus raffin&eacute;s", image: IMG.vintage },
-  { icon: Layers, label: "Manteaux & Pardessus", desc: "Silhouettes affirm&eacute;es, pr&eacute;sence forte", image: IMG.coat },
+  { icon: Shirt, label: "Vestes & Blazers", desc: "Coupes structurées, matières nobles", image: IMG.blazer },
+  { icon: Crown, label: "Sacs & Maroquinerie", desc: "Pièces de caractère, cuir et finitions", image: IMG.handbag },
+  { icon: Eye, label: "Lunettes & Accessoires", desc: "Détails qui font la différence", image: IMG.sunglasses },
+  { icon: Gem, label: "Chaussures Premium", desc: "Cuir, daim, finitions soignées", image: IMG.shoes },
+  { icon: Sparkles, label: "Robes & Pièces féminines", desc: "Coupes élégantes, tissus raffinés", image: IMG.vintage },
+  { icon: Layers, label: "Manteaux & Pardessus", desc: "Silhouettes affirmées, présence forte", image: IMG.coat },
 ];
 
 // ─── Provenances ────────────────────────────────────────────────────
 
 const provenances = [
-  { country: "Italie", flag: "IT", desc: "Cuir, coupes taill&eacute;es, finitions de haute facture" },
-  { country: "France", flag: "FR", desc: "Chic parisien, mati&egrave;res nobles, &eacute;l&eacute;gance discr&egrave;te" },
-  { country: "Europe", flag: "EU", desc: "Labels reconnus, qualit&eacute; textile sup&eacute;rieure" },
-  { country: "Asie", flag: "AS", desc: "S&eacute;lection pointue, finitions d&eacute;taill&eacute;es" },
+  { country: "Italie", flag: "IT", desc: "Cuir, coupes taillées, finitions de haute facture" },
+  { country: "France", flag: "FR", desc: "Chic parisien, matières nobles, élégance discrète" },
+  { country: "Europe", flag: "EU", desc: "Labels reconnus, qualité textile supérieure" },
+  { country: "Asie", flag: "AS", desc: "Sélection pointue, finitions détaillées" },
 ];
 
 // ─── Engagements ────────────────────────────────────────────────────
 
 const engagements = [
-  { icon: Shield, title: "S&eacute;lection exigeante", desc: "Chaque pi&egrave;ce est retenue pour sa qualit&eacute;, sa coupe, sa finition et son potentiel de valorisation." },
-  { icon: Globe, title: "Provenances reconnues", desc: "Des circuits v&eacute;rifi&eacute;s en Italie, France, Europe et Asie, pour un niveau sup&eacute;rieur de qualit&eacute;." },
-  { icon: Award, title: "Valeur stylistique", desc: "Des pi&egrave;ces &agrave; forte pr&eacute;sence visuelle, adapt&eacute;es &agrave; une garde-robe affirm&eacute;e ou &agrave; la revente s&eacute;lective." },
-  { icon: TrendingUp, title: "Accessibilit&eacute; avantageuse", desc: "Des tarifs plus avantageux que les circuits classiques du neuf, sans concession sur l'image et le style." },
-  { icon: Star, title: "Raret&eacute; relative", desc: "Des pi&egrave;ces plus rares, plus soign&eacute;es et plus valorisantes, introuvables dans le circuit courant." },
-  { icon: Heart, title: "Pour amateurs & pros", desc: "S'adresse aux amateurs de belles pi&egrave;ces, revendeurs sp&eacute;cialis&eacute;s, stylistes et cr&eacute;ateurs d'image." },
+  { icon: Shield, title: "Sélection exigeante", desc: "Chaque pièce est retenue pour sa qualité, sa coupe, sa finition et son potentiel de valorisation." },
+  { icon: Globe, title: "Provenances reconnues", desc: "Des circuits vérifiés en Italie, France, Europe et Asie, pour un niveau supérieur de qualité." },
+  { icon: Award, title: "Valeur stylistique", desc: "Des pièces à forte présence visuelle, adaptées à une garde-robe affirmée ou à la revente sélective." },
+  { icon: TrendingUp, title: "Accessibilité avantageuse", desc: "Des tarifs plus avantageux que les circuits classiques du neuf, sans concession sur l'image et le style." },
+  { icon: Star, title: "Rareté relative", desc: "Des pièces plus rares, plus soignées et plus valorisantes, introuvables dans le circuit courant." },
+  { icon: Heart, title: "Pour amateurs & pros", desc: "S'adresse aux amateurs de belles pièces, revendeurs spécialisés, stylistes et créateurs d'image." },
 ];
 
 // ─── Articles / Produits ────────────────────────────────────────────
@@ -77,51 +77,51 @@ const catalogueFilters = ["Tous", "Manteaux", "Maroquinerie", "Chaussures", "Acc
 
 const products = [
   { id: "fhg-01", name: "Trench-coat camel coupe longue", brand: "MAX&MARA", origin: "Italie", cat: "Manteaux", price: 18500, oldPrice: 45000, image: IMG.prodTrench, badge: "Premium", rating: 4.8, reviews: 24, etat: "Excellent" },
-  { id: "fhg-02", name: "Pochette cuir grain&eacute; noir", brand: "Furla", origin: "France", cat: "Maroquinerie", price: 8200, oldPrice: 22000, image: IMG.prodClutch, badge: "Rare", rating: 4.6, reviews: 18, etat: "Tr&egrave;s bon" },
+  { id: "fhg-02", name: "Pochette cuir grainé noir", brand: "Furla", origin: "France", cat: "Maroquinerie", price: 8200, oldPrice: 22000, image: IMG.prodClutch, badge: "Rare", rating: 4.6, reviews: 18, etat: "Très bon" },
   { id: "fhg-03", name: "Escarpins cuir verni talon 8cm", brand: "Massimo Dutti", origin: "Italie", cat: "Chaussures", price: 12900, oldPrice: 35000, image: IMG.prodHeels, badge: null, rating: 4.5, reviews: 31, etat: "Excellent" },
-  { id: "fhg-04", name: "Lunettes aviator monture dor&eacute;e", brand: "Calvin Klein", origin: "Europe", cat: "Accessoires", price: 6800, oldPrice: 18500, image: IMG.prodAviator, badge: "Tendance", rating: 4.7, reviews: 42, etat: "Neuf" },
-  { id: "fhg-05", name: "Foulard soie imprim&eacute; floral", brand: "Sandro", origin: "France", cat: "Accessoires", price: 5400, oldPrice: 14000, image: IMG.prodScarf, badge: null, rating: 4.4, reviews: 15, etat: "Tr&egrave;s bon" },
-  { id: "fhg-06", name: "Chino taill&eacute; coton premium", brand: "Hugo Boss", origin: "Europe", cat: "Pantalons", price: 9700, oldPrice: 26000, image: IMG.prodChino, badge: "Bestseller", rating: 4.9, reviews: 56, etat: "Excellent" },
-  { id: "fhg-07", name: "Robe cocktail satin&eacute;e noire", brand: "Maje", origin: "Italie", cat: "Robes", price: 14500, oldPrice: 38000, image: IMG.prodDress, badge: "Premium", rating: 4.8, reviews: 29, etat: "Excellent" },
+  { id: "fhg-04", name: "Lunettes aviator monture dorée", brand: "Calvin Klein", origin: "Europe", cat: "Accessoires", price: 6800, oldPrice: 18500, image: IMG.prodAviator, badge: "Tendance", rating: 4.7, reviews: 42, etat: "Neuf" },
+  { id: "fhg-05", name: "Foulard soie imprimé floral", brand: "Sandro", origin: "France", cat: "Accessoires", price: 5400, oldPrice: 14000, image: IMG.prodScarf, badge: null, rating: 4.4, reviews: 15, etat: "Très bon" },
+  { id: "fhg-06", name: "Chino taillé coton premium", brand: "Hugo Boss", origin: "Europe", cat: "Pantalons", price: 9700, oldPrice: 26000, image: IMG.prodChino, badge: "Bestseller", rating: 4.9, reviews: 56, etat: "Excellent" },
+  { id: "fhg-07", name: "Robe cocktail satinée noire", brand: "Maje", origin: "Italie", cat: "Robes", price: 14500, oldPrice: 38000, image: IMG.prodDress, badge: "Premium", rating: 4.8, reviews: 29, etat: "Excellent" },
   { id: "fhg-08", name: "Ceinture cuir pleine fleur", brand: "Reiss", origin: "Italie", cat: "Accessoires", price: 4900, oldPrice: 12500, image: IMG.prodBelt, badge: null, rating: 4.3, reviews: 22, etat: "Bon" },
   { id: "fhg-09", name: "Pull cachemire col rond beige", brand: "COS", origin: "Europe", cat: "Hauts", price: 11200, oldPrice: 32000, image: IMG.prodSweater, badge: "Premium", rating: 4.7, reviews: 37, etat: "Excellent" },
-  { id: "fhg-10", name: "Montre automatique acier bross&eacute;", brand: "Tommy Hilfiger", origin: "Europe", cat: "Accessoires", price: 22800, oldPrice: 55000, image: IMG.prodWatch, badge: "Rare", rating: 4.9, reviews: 14, etat: "Tr&egrave;s bon" },
+  { id: "fhg-10", name: "Montre automatique acier brossé", brand: "Tommy Hilfiger", origin: "Europe", cat: "Accessoires", price: 22800, oldPrice: 55000, image: IMG.prodWatch, badge: "Rare", rating: 4.9, reviews: 14, etat: "Très bon" },
   { id: "fhg-11", name: "Jupe crayon laine stretch", brand: "Claudie Pierlot", origin: "France", cat: "Robes", price: 7600, oldPrice: 19500, image: IMG.prodSkirt, badge: null, rating: 4.5, reviews: 20, etat: "Excellent" },
-  { id: "fhg-12", name: "Polo pima coton ajust&eacute;", brand: "Ted Baker", origin: "Royaume-Uni", cat: "Hauts", price: 6200, oldPrice: 16000, image: IMG.prodPolo, badge: "Tendance", rating: 4.6, reviews: 33, etat: "Neuf" },
+  { id: "fhg-12", name: "Polo pima coton ajusté", brand: "Ted Baker", origin: "Royaume-Uni", cat: "Hauts", price: 6200, oldPrice: 16000, image: IMG.prodPolo, badge: "Tendance", rating: 4.6, reviews: 33, etat: "Neuf" },
   { id: "fhg-13", name: "Mocassins cuir souple cognac", brand: "Massimo Dutti", origin: "Italie", cat: "Chaussures", price: 15400, oldPrice: 38000, image: IMG.prodLoafers, badge: "Bestseller", rating: 4.8, reviews: 47, etat: "Excellent" },
-  { id: "fhg-14", name: "Chemise lin premium coupe ample", brand: "Sandro", origin: "France", cat: "Hauts", price: 8900, oldPrice: 24000, image: IMG.prodLinen, badge: null, rating: 4.4, reviews: 26, etat: "Tr&egrave;s bon" },
-  { id: "fhg-15", name: "Blazer crois&eacute; laine vierge", brand: "Hugo Boss", origin: "Italie", cat: "Vestes", price: 19800, oldPrice: 52000, image: IMG.blazer, badge: "Premium", rating: 4.9, reviews: 38, etat: "Excellent" },
+  { id: "fhg-14", name: "Chemise lin premium coupe ample", brand: "Sandro", origin: "France", cat: "Hauts", price: 8900, oldPrice: 24000, image: IMG.prodLinen, badge: null, rating: 4.4, reviews: 26, etat: "Très bon" },
+  { id: "fhg-15", name: "Blazer croisé laine vierge", brand: "Hugo Boss", origin: "Italie", cat: "Vestes", price: 19800, oldPrice: 52000, image: IMG.blazer, badge: "Premium", rating: 4.9, reviews: 38, etat: "Excellent" },
   { id: "fhg-16", name: "Pardessus droit cachemire gris", brand: "MAX&MARA", origin: "Italie", cat: "Manteaux", price: 24500, oldPrice: 65000, image: IMG.coat, badge: "Rare", rating: 4.8, reviews: 12, etat: "Excellent" },
 ];
 
 const formatFCFA = (n: number) => n.toString().replace(/\B(?=(\d{3})+(?!\d))/g, " ");
 
-// ─── Marques r&eacute;f&eacute;renc&eacute;es ──────────────────────────────────────
+// ─── Marques référencées ──────────────────────────────────────
 
 const marques = [
-  { name: "Massimo Dutti", origin: "Espagne", segment: "Pr&ecirc;t-&agrave;-porter &eacute;l&eacute;gant" },
-  { name: "COS", origin: "Su&egrave;de", segment: "Minimalisme contemporain" },
+  { name: "Massimo Dutti", origin: "Espagne", segment: "Prêt-à-porter élégant" },
+  { name: "COS", origin: "Suède", segment: "Minimalisme contemporain" },
   { name: "Sandro", origin: "France", segment: "Casual chic parisien" },
-  { name: "Maje", origin: "France", segment: "F&eacute;minin sophistiqu&eacute;" },
-  { name: "Hugo Boss", origin: "Allemagne", segment: "Tailoring & pr&ecirc;t-&agrave;-porter" },
-  { name: "Ted Baker", origin: "Royaume-Uni", segment: "Style britannique raffin&eacute;" },
-  { name: "MAX&MARA", origin: "Italie", segment: "Manteaux & coupes structur&eacute;es" },
+  { name: "Maje", origin: "France", segment: "Féminin sophistiqué" },
+  { name: "Hugo Boss", origin: "Allemagne", segment: "Tailoring & prêt-à-porter" },
+  { name: "Ted Baker", origin: "Royaume-Uni", segment: "Style britannique raffiné" },
+  { name: "MAX&MARA", origin: "Italie", segment: "Manteaux & coupes structurées" },
   { name: "Reiss", origin: "Royaume-Uni", segment: "Mode urbaine premium" },
   { name: "Furla", origin: "Italie", segment: "Maroquinerie & accessoires" },
-  { name: "Claudie Pierlot", origin: "France", segment: "Chic d&eacute;contract&eacute;" },
-  { name: "Tommy Hilfiger", origin: "&Eacute;tats-Unis", segment: "Sportswear premium" },
-  { name: "Calvin Klein", origin: "&Eacute;tats-Unis", segment: "Minimalisme moderne" },
+  { name: "Claudie Pierlot", origin: "France", segment: "Chic décontracté" },
+  { name: "Tommy Hilfiger", origin: "États-Unis", segment: "Sportswear premium" },
+  { name: "Calvin Klein", origin: "États-Unis", segment: "Minimalisme moderne" },
 ];
 
 // ─── Enseignes partenaires ──────────────────────────────────────────
 
 const enseignes = [
-  { name: "Vestiaire Collective", location: "Paris, France", type: "Plateforme seconde main luxe", desc: "Leader europ&eacute;en de la revente de pi&egrave;ces de cr&eacute;ateurs et marques premium v&eacute;rifi&eacute;es." },
-  { name: "Kilo Shop", location: "Paris & Milan", type: "Friperie au kilo premium", desc: "S&eacute;lection tri&eacute;e au poids, avec un segment haut de gamme tri&eacute; et pr&eacute;sent&eacute; avec soin." },
-  { name: "Episode", location: "Amsterdam, Pays-Bas", type: "Vintage haut de gamme", desc: "R&eacute;f&eacute;rence europ&eacute;enne du vintage s&eacute;lectionn&eacute;, avec des pi&egrave;ces des ann&eacute;es 70 &agrave; 2000." },
-  { name: "Beyond Retro", location: "Londres, Royaume-Uni", type: "Vintage curated", desc: "Friperie londonienne reconnue pour ses pi&egrave;ces vintage tri&eacute;es et ses collaborations mode." },
-  { name: "Humana Vintage", location: "Berlin, Allemagne", type: "Seconde main &eacute;thique", desc: "Cha&icirc;ne europ&eacute;enne &agrave; vocation sociale avec un segment premium soigneusement s&eacute;lectionn&eacute;." },
-  { name: "East Market Milano", location: "Milan, Italie", type: "March&eacute; vintage italien", desc: "March&eacute; mensuel milanais r&eacute;unissant les meilleures pi&egrave;ces vintage italiennes et europ&eacute;ennes." },
+  { name: "Vestiaire Collective", location: "Paris, France", type: "Plateforme seconde main luxe", desc: "Leader européen de la revente de pièces de créateurs et marques premium vérifiées." },
+  { name: "Kilo Shop", location: "Paris & Milan", type: "Friperie au kilo premium", desc: "Sélection triée au poids, avec un segment haut de gamme trié et présenté avec soin." },
+  { name: "Episode", location: "Amsterdam, Pays-Bas", type: "Vintage haut de gamme", desc: "Référence européenne du vintage sélectionné, avec des pièces des années 70 à 2000." },
+  { name: "Beyond Retro", location: "Londres, Royaume-Uni", type: "Vintage curated", desc: "Friperie londonienne reconnue pour ses pièces vintage triées et ses collaborations mode." },
+  { name: "Humana Vintage", location: "Berlin, Allemagne", type: "Seconde main éthique", desc: "Chaîne européenne à vocation sociale avec un segment premium soigneusement sélectionné." },
+  { name: "East Market Milano", location: "Milan, Italie", type: "Marché vintage italien", desc: "Marché mensuel milanais réunissant les meilleures pièces vintage italiennes et européennes." },
 ];
 
 // ─── Component ──────────────────────────────────────────────────────
@@ -186,10 +186,10 @@ export function FriperieHautDeGamme() {
             
             <h1 className="text-white mb-5" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(30px, 5.5vw, 56px)", lineHeight: 1.05 }}>
               La friperie haut de gamme,{" "}
-              <span className="text-[#E8A830]">s&eacute;lectionn&eacute;e &agrave; la source</span>
+              <span className="text-[#E8A830]">sélectionnée à la source</span>
             </h1>
             <p className="text-white/65 max-w-xl mb-10 m-0" style={{ fontSize: "15.5px", lineHeight: 1.85 }}>
-              Des pi&egrave;ces choisies avec exigence, issues de circuits reconnus et pens&eacute;es pour une allure plus distinctive, plus soign&eacute;e et plus affirm&eacute;e.
+              Des pièces choisies avec exigence, issues de circuits reconnus et pensées pour une allure plus distinctive, plus soignée et plus affirmée.
             </p>
             <div className="flex flex-col sm:flex-row gap-3">
               <motion.a
@@ -200,7 +200,7 @@ export function FriperieHautDeGamme() {
                 style={{ fontSize: "11px", fontWeight: 700 }}
               >
                 <Gem size={15} />
-                D&eacute;couvrir la s&eacute;lection
+                Découvrir la sélection
               </motion.a>
               <motion.a
                 href="#argumentaire"
@@ -221,17 +221,17 @@ export function FriperieHautDeGamme() {
         <div className="max-w-[1400px] mx-auto px-5 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             <motion.div initial={{ opacity: 0, x: -30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }}>
-              <span className="inline-block text-[#E8A830] uppercase tracking-[0.2em] mb-4" style={{ fontSize: "10px", fontWeight: 700 }}>L'exigence de la s&eacute;lection</span>
+              <span className="inline-block text-[#E8A830] uppercase tracking-[0.2em] mb-4" style={{ fontSize: "10px", fontWeight: 700 }}>L'exigence de la sélection</span>
               <h2 className="text-[#1A1A1A] mb-6" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(24px, 3.5vw, 38px)", lineHeight: 1.15 }}>
-                Quand la seconde main atteint un <span className="text-[#D4523A]">niveau sup&eacute;rieur</span>
+                Quand la seconde main atteint un <span className="text-[#D4523A]">niveau supérieur</span>
               </h2>
               <div className="text-[#6B6355] space-y-4" style={{ fontSize: "14.5px", lineHeight: 1.85 }}>
                 <p className="m-0">
-                  La friperie haut de gamme r&eacute;v&egrave;le toute la valeur d'un v&ecirc;tement de seconde vie lorsque la s&eacute;lection, la provenance, la qualit&eacute; des mati&egrave;res et la pr&eacute;sentation sont trait&eacute;es avec exigence. Cette rubrique met en avant des pi&egrave;ces issues de circuits reconnus en Italie, en France, en Europe ou en Asie, o&ugrave; le pr&ecirc;t-&agrave;-porter, les accessoires et certaines finitions atteignent un niveau sup&eacute;rieur en mati&egrave;re de coupe, de tenue, de style et d'image.
+                  La friperie haut de gamme révèle toute la valeur d'un vêtement de seconde vie lorsque la sélection, la provenance, la qualité des matières et la présentation sont traitées avec exigence. Cette rubrique met en avant des pièces issues de circuits reconnus en Italie, en France, en Europe ou en Asie, où le prêt-à-porter, les accessoires et certaines finitions atteignent un niveau supérieur en matière de coupe, de tenue, de style et d'image.
                 </p>
                 
                 <p className="m-0">
-                  Cette s&eacute;lection s'adresse aux amateurs de belles pi&egrave;ces, aux revendeurs sp&eacute;cialis&eacute;s, aux stylistes, aux cr&eacute;ateurs d'image et &agrave; toutes les personnes qui souhaitent acc&eacute;der &agrave; une friperie plus raffin&eacute;e, plus expressive et plus forte visuellement. Elle permet d'inscrire la seconde main dans un registre o&ugrave; la qualit&eacute;, la singularit&eacute; et la valeur stylistique prennent une place centrale.
+                  Cette sélection s'adresse aux amateurs de belles pièces, aux revendeurs spécialisés, aux stylistes, aux créateurs d'image et à toutes les personnes qui souhaitent accéder à une friperie plus raffinée, plus expressive et plus forte visuellement. Elle permet d'inscrire la seconde main dans un registre où la qualité, la singularité et la valeur stylistique prennent une place centrale.
                 </p>
               </div>
             </motion.div>
@@ -250,7 +250,7 @@ export function FriperieHautDeGamme() {
                     <ImageWithFallback src={IMG.sunglasses} alt="Lunettes premium" className="w-full object-cover hover:scale-105 transition-transform duration-700" style={{ aspectRatio: "4/3" }} />
                   </div>
                   <div className="overflow-hidden">
-                    <ImageWithFallback src={IMG.coat} alt="Manteau &eacute;l&eacute;gant" className="w-full object-cover hover:scale-105 transition-transform duration-700" style={{ aspectRatio: "3/4" }} />
+                    <ImageWithFallback src={IMG.coat} alt="Manteau élégant" className="w-full object-cover hover:scale-105 transition-transform duration-700" style={{ aspectRatio: "3/4" }} />
                   </div>
                 </div>
               </div>
@@ -267,16 +267,16 @@ export function FriperieHautDeGamme() {
         </div>
       </section>
 
-      {/* ═══ CAT&Eacute;GORIES ═══ */}
+      {/* ═══ CATÉGORIES ═══ */}
       <section id="categories" className="py-20 lg:py-28 bg-[#FAF8F5] scroll-mt-10">
         <div className="max-w-[1400px] mx-auto px-5 lg:px-8">
           <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="text-center mb-14">
             
             <h2 className="text-[#1A1A1A] mb-4" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(24px, 4vw, 38px)", lineHeight: 1.15 }}>
-              Des pi&egrave;ces &agrave; forte <span className="text-[#D4523A]">pr&eacute;sence visuelle</span>
+              Des pièces à forte <span className="text-[#D4523A]">présence visuelle</span>
             </h2>
             <p className="text-[#6B6355] max-w-2xl mx-auto m-0" style={{ fontSize: "14.5px", lineHeight: 1.8 }}>
-              Vestes, sacs, lunettes, chaussures, robes et manteaux, s&eacute;lectionn&eacute;s pour leur coupe, leurs mati&egrave;res et leur potentiel de valorisation.
+              Vestes, sacs, lunettes, chaussures, robes et manteaux, sélectionnés pour leur coupe, leurs matières et leur potentiel de valorisation.
             </p>
           </motion.div>
 
@@ -333,7 +333,7 @@ export function FriperieHautDeGamme() {
             <motion.div initial={{ opacity: 0, x: 20 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }}>
               
               <h2 className="text-[#1A1A1A] mb-6" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(24px, 3.5vw, 36px)", lineHeight: 1.15 }}>
-                Des circuits <span className="text-[#D4523A]">reconnus</span> et v&eacute;rifi&eacute;s
+                Des circuits <span className="text-[#D4523A]">reconnus</span> et vérifiés
               </h2>
               <div className="space-y-4">
                 {provenances.map((p, i) => (
@@ -372,7 +372,7 @@ export function FriperieHautDeGamme() {
               className="absolute bottom-10 left-8 bg-white/10 backdrop-blur-md px-5 py-4 max-w-[280px]"
             >
               <span className="text-white" style={{ fontSize: "13px", lineHeight: 1.6 }}>
-                L'&eacute;l&eacute;gance, la qualit&eacute; per&ccedil;ue, la raret&eacute; relative et une accessibilit&eacute; plus avantageuse.
+                L'élégance, la qualité perçue, la rareté relative et une accessibilité plus avantageuse.
               </span>
             </motion.div>
           </div>
@@ -380,14 +380,14 @@ export function FriperieHautDeGamme() {
             <motion.div initial={{ opacity: 0, x: 20 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }}>
               
               <h2 className="text-white mb-6" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(22px, 3.5vw, 34px)", lineHeight: 1.2 }}>
-                Une offre plus <span className="text-[#E8A830]">rare</span>, plus soign&eacute;e, plus <span className="text-[#E8A830]">valorisante</span>
+                Une offre plus <span className="text-[#E8A830]">rare</span>, plus soignée, plus <span className="text-[#E8A830]">valorisante</span>
               </h2>
               <div className="text-white/60 space-y-4" style={{ fontSize: "14px", lineHeight: 1.85 }}>
                 <p className="m-0">
-                  Cette s&eacute;lection repose sur des provenances reconnues et sur des pi&egrave;ces retenues pour leur qualit&eacute;, leur coupe, leur finition et leur potentiel de valorisation. Elle rassemble des articles &agrave; forte pr&eacute;sence visuelle, adapt&eacute;s aussi bien &agrave; une garde-robe plus affirm&eacute;e qu'&agrave; une revente s&eacute;lective.
+                  Cette sélection repose sur des provenances reconnues et sur des pièces retenues pour leur qualité, leur coupe, leur finition et leur potentiel de valorisation. Elle rassemble des articles à forte présence visuelle, adaptés aussi bien à une garde-robe plus affirmée qu'à une revente sélective.
                 </p>
                 <p className="m-0">
-                  L'ensemble permet d'associer l'&eacute;l&eacute;gance, la qualit&eacute; per&ccedil;ue, la raret&eacute; relative et une accessibilit&eacute; plus avantageuse que les circuits classiques du neuf, tout en conservant une exigence forte sur l'image et le style.
+                  L'ensemble permet d'associer l'élégance, la qualité perçue, la rareté relative et une accessibilité plus avantageuse que les circuits classiques du neuf, tout en conservant une exigence forte sur l'image et le style.
                 </p>
               </div>
               <div className="mt-8 grid grid-cols-3 gap-4">
@@ -447,7 +447,7 @@ export function FriperieHautDeGamme() {
               Nos <span className="text-[#D4523A]">articles</span> haut de gamme
             </h2>
             <p className="text-[#6B6355] max-w-2xl mx-auto m-0" style={{ fontSize: "14.5px", lineHeight: 1.8 }}>
-              {filteredProducts.length} pi&egrave;ce{filteredProducts.length > 1 ? "s" : ""} tri&eacute;e{filteredProducts.length > 1 ? "s" : ""} sur le volet, avec provenance v&eacute;rifi&eacute;e et prix en FCFA.
+              {filteredProducts.length} pièce{filteredProducts.length > 1 ? "s" : ""} triée{filteredProducts.length > 1 ? "s" : ""} sur le volet, avec provenance vérifiée et prix en FCFA.
             </p>
           </motion.div>
 
@@ -471,7 +471,7 @@ export function FriperieHautDeGamme() {
             </div>
           </div>
 
-          {/* Filtres cat&eacute;gories */}
+          {/* Filtres catégories */}
           <div className="flex flex-wrap justify-center gap-2 mb-10">
             <div className="flex items-center gap-1.5 mr-2 text-[#6B6355]">
               <SlidersHorizontal size={13} />
@@ -540,7 +540,7 @@ export function FriperieHautDeGamme() {
                         <Globe size={10} className="text-[#E8A830]" />
                         <span className="text-[#1A1A1A]" style={{ fontSize: "9px", fontWeight: 700 }}>{prod.origin}</span>
                       </div>
-                      {/* &Eacute;tat */}
+                      {/* État */}
                       <div className="absolute bottom-3 right-3 bg-white/90 backdrop-blur-sm px-2.5 py-1">
                         <span className="text-[#6B6355]" style={{ fontSize: "9px", fontWeight: 700 }} dangerouslySetInnerHTML={{ __html: prod.etat }} />
                       </div>
@@ -550,7 +550,7 @@ export function FriperieHautDeGamme() {
                     <div className="p-4 lg:p-5">
                       <div className="flex items-center gap-2 mb-1.5">
                         <span className="text-[#6B6355] uppercase tracking-[0.1em]" style={{ fontSize: "9px" }}>{prod.brand}</span>
-                        <span className="text-[#6B6355]" style={{ fontSize: "8px" }}>&bull;</span>
+                        <span className="text-[#6B6355]" style={{ fontSize: "8px" }}>•</span>
                         <span className="text-[#E8A830] uppercase tracking-[0.1em]" style={{ fontSize: "8px", fontWeight: 700 }} dangerouslySetInnerHTML={{ __html: prod.cat }} />
                       </div>
                       <h3 className="text-[#1A1A1A] m-0 mb-2 group-hover:text-[#D4523A] transition-colors" style={{ fontFamily: "'Playfair Display', serif", fontSize: "15px", lineHeight: 1.3 }} dangerouslySetInnerHTML={{ __html: prod.name }} />
@@ -576,7 +576,7 @@ export function FriperieHautDeGamme() {
                       <div className="mt-3 pt-3 border-t border-black/5 flex items-center justify-between">
                         <div className="flex items-center gap-1.5">
                           <CheckCircle size={11} className="text-[#22C55E]" />
-                          <span className="text-[#6B6355]" style={{ fontSize: "10px" }}>Seconde main v&eacute;rifi&eacute;e</span>
+                          <span className="text-[#6B6355]" style={{ fontSize: "10px" }}>Seconde main vérifiée</span>
                         </div>
                         <button className="flex items-center gap-1.5 text-[#E8A830] hover:text-[#D49A20] transition-colors uppercase tracking-[0.1em]" style={{ fontSize: "10px", fontWeight: 700 }}>
                           Voir <ChevronRight size={12} />
@@ -590,9 +590,9 @@ export function FriperieHautDeGamme() {
           ) : (
             <div className="text-center py-16">
               <Search size={40} className="mx-auto text-[#E8DCCB] mb-4" />
-              <p className="text-[#6B6355] m-0" style={{ fontSize: "14px" }}>Aucun article ne correspond &agrave; votre recherche.</p>
+              <p className="text-[#6B6355] m-0" style={{ fontSize: "14px" }}>Aucun article ne correspond à votre recherche.</p>
               <button onClick={() => { setActiveFilter("Tous"); setSearchQuery(""); }} className="mt-4 text-[#E8A830] hover:text-[#D49A20] uppercase tracking-[0.1em] transition-colors" style={{ fontSize: "11px", fontWeight: 700 }}>
-                R&eacute;initialiser les filtres
+                Réinitialiser les filtres
               </button>
             </div>
           )}
@@ -611,11 +611,11 @@ export function FriperieHautDeGamme() {
             </div>
           )}
 
-          {/* Stats r&eacute;sum&eacute; */}
+          {/* Stats résumé */}
           <div className="mt-12 grid grid-cols-2 sm:grid-cols-4 gap-4">
             {[
               { value: String(products.length), label: "Articles" },
-              { value: String(catalogueFilters.length - 1), label: "Cat&eacute;gories" },
+              { value: String(catalogueFilters.length - 1), label: "Catégories" },
               { value: "12", label: "Marques" },
               { value: "-60%", label: "Vs. prix neuf" },
             ].map((s, i) => (
@@ -634,10 +634,10 @@ export function FriperieHautDeGamme() {
           <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="text-center mb-14">
             
             <h2 className="text-[#1A1A1A] mb-4" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(24px, 4vw, 38px)", lineHeight: 1.15 }}>
-              Nos <span className="text-[#E8A830]">marques</span> r&eacute;f&eacute;renc&eacute;es
+              Nos <span className="text-[#E8A830]">marques</span> référencées
             </h2>
             <p className="text-[#6B6355] max-w-2xl mx-auto m-0" style={{ fontSize: "14.5px", lineHeight: 1.8 }}>
-              Des labels reconnus pour leur qualit&eacute;, leur coupe et leur positionnement premium dans le pr&ecirc;t-&agrave;-porter international.
+              Des labels reconnus pour leur qualité, leur coupe et leur positionnement premium dans le prêt-à-porter international.
             </p>
           </motion.div>
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
@@ -673,7 +673,7 @@ export function FriperieHautDeGamme() {
               Enseignes <span className="text-[#E8A830]">partenaires</span>
             </h2>
             <p className="text-white/50 max-w-2xl mx-auto m-0" style={{ fontSize: "14.5px", lineHeight: 1.8 }}>
-              Les circuits d'approvisionnement et plateformes avec lesquelles nous collaborons pour garantir la qualit&eacute; et l'authenticit&eacute; de chaque pi&egrave;ce.
+              Les circuits d'approvisionnement et plateformes avec lesquelles nous collaborons pour garantir la qualité et l'authenticité de chaque pièce.
             </p>
           </motion.div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
@@ -752,10 +752,10 @@ export function FriperieHautDeGamme() {
               
             </div>
             <h2 className="text-white mb-6 mx-auto" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(24px, 4.5vw, 44px)", lineHeight: 1.1, maxWidth: "750px" }}>
-              D&eacute;couvrez une s&eacute;lection haut de gamme pens&eacute;e pour aller plus loin dans le <span className="text-[#E8A830]">style</span>, la <span className="text-[#E8A830]">qualit&eacute;</span> et la <span className="text-[#E8A830]">distinction</span>
+              Découvrez une sélection haut de gamme pensée pour aller plus loin dans le <span className="text-[#E8A830]">style</span>, la <span className="text-[#E8A830]">qualité</span> et la <span className="text-[#E8A830]">distinction</span>
             </h2>
             <p className="text-white/55 max-w-2xl mx-auto mb-10 m-0" style={{ fontSize: "15px", lineHeight: 1.8 }}>
-              Parce que la seconde main, quand elle est trait&eacute;e avec exigence, peut produire une allure de niveau sup&eacute;rieur.
+              Parce que la seconde main, quand elle est traitée avec exigence, peut produire une allure de niveau supérieur.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <motion.a
@@ -766,7 +766,7 @@ export function FriperieHautDeGamme() {
                 style={{ fontSize: "11px", fontWeight: 700 }}
               >
                 <Gem size={15} />
-                Explorer la s&eacute;lection
+                Explorer la sélection
               </motion.a>
               <Link
                 to="/friperie"
@@ -774,7 +774,7 @@ export function FriperieHautDeGamme() {
                 style={{ fontSize: "11px", fontWeight: 700 }}
               >
                 <ArrowRight size={15} />
-                Retour &agrave; la Friperie
+                Retour à la Friperie
               </Link>
             </div>
           </motion.div>

@@ -137,7 +137,7 @@ export function Couleurs() {
       </div>
 
       <StripCTA
-        text="D&eacute;couvrez nos pi&egrave;ces class&eacute;es par couleur dans le catalogue"
+        text="Découvrez nos pièces classées par couleur dans le catalogue"
         buttonText="Explorer par couleur"
         buttonLink="/catalogue"
         variant="accent"
@@ -147,9 +147,9 @@ export function Couleurs() {
 
       <BannerCTA
         variant="terracotta"
-        title="Trouvez votre palette id&eacute;ale"
-        subtitle="Notre guide colorim&eacute;trique vous aide &agrave; identifier les couleurs qui subliment votre teint."
-        buttonText="Conseil personnalis&eacute;"
+        title="Trouvez votre palette idéale"
+        subtitle="Notre guide colorimétrique vous aide à identifier les couleurs qui subliment votre teint."
+        buttonText="Conseil personnalisé"
         buttonLink="/conseil-personnalise"
       />
     </div>

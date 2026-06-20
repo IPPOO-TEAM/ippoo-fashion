@@ -188,7 +188,7 @@ export function CahierTendances() {
               Le radar des tendances
             </h1>
             <p className="text-white/50 mb-8 max-w-lg" style={{ fontSize: "15px", lineHeight: 1.8 }}>
-              Veille, analyse et traduction des mouvements de la mode en id&eacute;es r&eacute;ellement exploitables. Tendances de saison, palettes couleurs, silhouettes, mati&egrave;res et directions beaut&eacute; : tout pour construire une allure actuelle sans perdre son identit&eacute;.
+              Veille, analyse et traduction des mouvements de la mode en idées réellement exploitables. Tendances de saison, palettes couleurs, silhouettes, matières et directions beauté : tout pour construire une allure actuelle sans perdre son identité.
             </p>
             <div className="flex items-center gap-8 lg:gap-12">
               {[
@@ -218,7 +218,7 @@ export function CahierTendances() {
                   </div>
                   <div>
                     <h3 className="m-0 text-[#1A1A1A]" style={{ fontFamily: "'Playfair Display', serif", fontSize: "22px" }}>{s.saison}</h3>
-                    <span className="text-[#6B6355]" style={{ fontSize: "11px" }}>{s.tendances.length} tendances identifi&eacute;es</span>
+                    <span className="text-[#6B6355]" style={{ fontSize: "11px" }}>{s.tendances.length} tendances identifiées</span>
                   </div>
                 </div>
                 <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-5 gap-4">
@@ -296,7 +296,7 @@ export function CahierTendances() {
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-14 lg:py-24">
           <div className="mb-10 lg:mb-14">
             <div className="flex items-center gap-4 mb-3"><div className="w-10 h-[2px] bg-[#D4B68A]" /><span className="text-[#D4B68A] uppercase tracking-[0.2em]" style={{ fontSize: "10px", fontWeight: 700 }}>Silhouettes</span></div>
-            <h2 className="text-white m-0 mb-3" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(22px, 3.5vw, 34px)", letterSpacing: "0.03em" }}>L'&eacute;volution des volumes et des lignes</h2>
+            <h2 className="text-white m-0 mb-3" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(22px, 3.5vw, 34px)", letterSpacing: "0.03em" }}>L'évolution des volumes et des lignes</h2>
             <p className="text-white/40 m-0 max-w-2xl" style={{ fontSize: "14px", lineHeight: 1.8 }}>Les silhouettes changent. Voici les directions qui comptent et comment les adapter selon votre morphologie.</p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
@@ -349,7 +349,7 @@ export function CahierTendances() {
                     <div>
                       <div className="flex items-center gap-2 mb-1">
                         <span className="text-[#6B6355] uppercase tracking-[0.1em]" style={{ fontSize: "8px", fontWeight: 700 }}>{b.categorie}</span>
-                        <span className="text-[#6B6355]" style={{ fontSize: "8px" }}>&bull;</span>
+                        <span className="text-[#6B6355]" style={{ fontSize: "8px" }}>•</span>
                         <span className="text-[#1A1A1A]" style={{ fontSize: "12px", fontWeight: 700 }}>{b.tendance}</span>
                       </div>
                       <p className="text-[#6B6355] m-0" style={{ fontSize: "11px", lineHeight: 1.6 }}>{b.desc}</p>
@@ -369,8 +369,8 @@ export function CahierTendances() {
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-14 lg:py-24">
           <div className="text-center mb-12">
             <span className="text-[#C9A84C] uppercase tracking-[0.2em] block mb-2" style={{ fontSize: "10px", fontWeight: 700 }}>Inspirations</span>
-            <h2 className="m-0 mb-3" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(22px, 3.5vw, 34px)", color: "#1A1A1A" }}>Moodboards &eacute;ditoriaux</h2>
-            <p className="text-[#6B6355] m-0 max-w-lg mx-auto" style={{ fontSize: "13px", lineHeight: 1.7 }}>Quatre univers stylistiques &agrave; explorer selon votre humeur, votre occasion et votre personnalit&eacute;.</p>
+            <h2 className="m-0 mb-3" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(22px, 3.5vw, 34px)", color: "#1A1A1A" }}>Moodboards éditoriaux</h2>
+            <p className="text-[#6B6355] m-0 max-w-lg mx-auto" style={{ fontSize: "13px", lineHeight: 1.7 }}>Quatre univers stylistiques à explorer selon votre humeur, votre occasion et votre personnalité.</p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {moodboards.map((m, i) => (
@@ -450,8 +450,8 @@ export function CahierTendances() {
       <section className="bg-[#1A1A1A]">
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-14 lg:py-20">
           <div className="text-center mb-12">
-            <span className="text-[#EF4444] uppercase tracking-[0.2em] block mb-2" style={{ fontSize: "10px", fontWeight: 700 }}>Pi&egrave;ges &agrave; &eacute;viter</span>
-            <h2 className="text-white m-0 mb-3" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(22px, 3vw, 30px)" }}>Les faux pas de proportion et de mati&egrave;re</h2>
+            <span className="text-[#EF4444] uppercase tracking-[0.2em] block mb-2" style={{ fontSize: "10px", fontWeight: 700 }}>Pièges à éviter</span>
+            <h2 className="text-white m-0 mb-3" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(22px, 3vw, 30px)" }}>Les faux pas de proportion et de matière</h2>
             <p className="text-white/40 m-0 max-w-lg mx-auto" style={{ fontSize: "13px", lineHeight: 1.7 }}>Les erreurs les plus courantes et comment les corriger pour une allure toujours juste.</p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
@@ -532,8 +532,8 @@ export function CahierTendances() {
       <section className="bg-[#F5F0EB] border-t border-black/5">
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-14 text-center">
           <TrendingUp size={32} className="text-[#F97316] mx-auto mb-4" />
-          <h3 className="m-0 mb-3" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(20px, 3vw, 28px)", color: "#1A1A1A" }}>Une garde-robe qui &eacute;volue avec le temps</h3>
-          <p className="text-[#6B6355] m-0 mb-8 max-w-md mx-auto" style={{ fontSize: "13px", lineHeight: 1.7 }}>Une allure moderne, une relation &agrave; la tendance libre, ma&icirc;tris&eacute;e et personnelle.</p>
+          <h3 className="m-0 mb-3" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(20px, 3vw, 28px)", color: "#1A1A1A" }}>Une garde-robe qui évolue avec le temps</h3>
+          <p className="text-[#6B6355] m-0 mb-8 max-w-md mx-auto" style={{ fontSize: "13px", lineHeight: 1.7 }}>Une allure moderne, une relation à la tendance libre, maîtrisée et personnelle.</p>
           <div className="flex items-center justify-center gap-4 flex-wrap">
             <Link to="/tendances" className="inline-flex items-center gap-2 bg-[#1A1A1A] text-white px-6 py-3 hover:bg-[#333] transition-colors uppercase tracking-[0.12em]" style={{ fontSize: "11px", fontWeight: 700 }}>Tendances <ArrowRight size={14} /></Link>
             <Link to="/couleurs" className="inline-flex items-center gap-2 border border-[#B86B5A] text-[#B86B5A] px-6 py-3 hover:bg-[#B86B5A] hover:text-white transition-colors uppercase tracking-[0.12em]" style={{ fontSize: "11px", fontWeight: 700 }}>Couleurs <Palette size={14} /></Link>

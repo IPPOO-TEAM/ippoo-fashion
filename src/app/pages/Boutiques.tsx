@@ -569,24 +569,24 @@ export function Boutiques() {
         </div>
       </div>
 
-      {/* Cr&eacute;er ma Boutique / Rejoindre l'&eacute;cosyst&egrave;me */}
+      {/* Créer ma Boutique / Rejoindre l'écosystème */}
       <section className="bg-[#1A1A1A] relative overflow-hidden">
         <div className="absolute inset-0 opacity-[0.03]" style={{ backgroundImage: "url(\"data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E\")" }} />
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-12 lg:py-16 relative z-10">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
-            {/* Left — Text */}
+            {/* Left - Text */}
             <div>
               <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
                 <span className="inline-flex items-center gap-2 bg-[#E8A830]/15 text-[#E8A830] px-4 py-1.5 mb-5 uppercase tracking-[0.15em]" style={{ fontSize: "10px" }}>
                   <Store size={13} /> Espace Vendeur
                 </span>
                 <h2 className="text-white mb-4" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(28px, 4vw, 40px)", lineHeight: 1.15, letterSpacing: "0.03em" }}>
-                  Cr&eacute;er ma Boutique<br />
-                  <span className="text-[#E8A830]">Rejoindre l&rsquo;&eacute;cosyst&egrave;me</span>
+                  Créer ma Boutique<br />
+                  <span className="text-[#E8A830]">Rejoindre l’écosystème</span>
                 </h2>
                 <p className="text-white/60 max-w-lg mb-6" style={{ fontSize: "14px", lineHeight: 1.7 }}>
-                  Vous &ecirc;tes cr&eacute;ateur, artisan ou commer&ccedil;ant&nbsp;? Rejoignez la premi&egrave;re plateforme d&eacute;di&eacute;e &agrave; la mode africaine.
-                  B&eacute;n&eacute;ficiez d&rsquo;une vitrine digitale premium, d&rsquo;outils de gestion complets et d&rsquo;une communaut&eacute; de passionn&eacute;s.
+                  Vous êtes créateur, artisan ou commerçant ? Rejoignez la première plateforme dédiée à la mode africaine.
+                  Bénéficiez d’une vitrine digitale premium, d’outils de gestion complets et d’une communauté de passionnés.
                 </p>
 
                 {/* Benefits */}
@@ -616,7 +616,7 @@ export function Boutiques() {
                     className="inline-flex items-center justify-center gap-2 bg-[#E8A830] text-[#1A1A1A] px-7 py-3.5 hover:bg-[#D4A017] transition-colors uppercase tracking-[0.12em] group"
                     style={{ fontSize: "12px", fontWeight: 700 }}>
                     <Store size={16} />
-                    Cr&eacute;er ma boutique
+                    Créer ma boutique
                     <ArrowRight size={15} className="transition-transform group-hover:translate-x-1" />
                   </Link>
                   <Link to="/espace-vendeur"
@@ -628,7 +628,7 @@ export function Boutiques() {
               </motion.div>
             </div>
 
-            {/* Right — Stats + Highlights */}
+            {/* Right - Stats + Highlights */}
             <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.2 }}>
               {/* Stats */}
               <div className="grid grid-cols-3 gap-3 mb-6">
@@ -647,7 +647,7 @@ export function Boutiques() {
               {/* Process steps */}
               <div className="bg-white/[0.04] border border-white/[0.06] p-5 lg:p-6">
                 <h4 className="text-[#E8A830] uppercase tracking-[0.12em] mb-4 pb-3 border-b border-white/[0.08]" style={{ fontSize: "11px" }}>
-                  Comment &ccedil;a marche
+                  Comment ça marche
                 </h4>
                 <div className="space-y-4">
                   {[
@@ -669,7 +669,7 @@ export function Boutiques() {
                 </div>
                 <div className="mt-5 pt-4 border-t border-white/[0.08] flex items-center gap-2 text-[#E8A830]">
                   <CheckCircle size={14} />
-                  <span style={{ fontSize: "11px" }}>Inscription gratuite &mdash; Aucun frais fixe &mdash; Commission uniquement sur les ventes</span>
+                  <span style={{ fontSize: "11px" }}>Inscription gratuite - Aucun frais fixe - Commission uniquement sur les ventes</span>
                 </div>
               </div>
             </motion.div>

@@ -44,7 +44,7 @@ export function LunettesCategory() {
   if (!catMeta || !category) {
     return (
       <div className="max-w-[1400px] mx-auto px-4 py-20 text-center">
-        <h1 style={{ fontFamily: "'Playfair Display', serif", fontSize: "28px" }}>Cat&eacute;gorie introuvable</h1>
+        <h1 style={{ fontFamily: "'Playfair Display', serif", fontSize: "28px" }}>Catégorie introuvable</h1>
         <Link to="/lunettes" className="text-[#C9A84C] mt-4 inline-block">Retour aux lunettes</Link>
       </div>
     );
@@ -74,7 +74,7 @@ export function LunettesCategory() {
           <div className="flex items-center gap-3 mb-3">
             <Glasses size={20} className="text-[#C9A84C]" />
             <span className="px-3 py-1 bg-[#C9A84C]/20 text-[#C9A84C] uppercase tracking-[0.12em]" style={{ fontSize: "9px", fontWeight: 700 }}>
-              {allProducts.length} mod&egrave;les
+              {allProducts.length} modèles
             </span>
           </div>
           <h1 className="text-white m-0 mb-3" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(28px, 5vw, 42px)" }}>
@@ -99,7 +99,7 @@ export function LunettesCategory() {
           <div className="flex-1 min-w-[200px] relative">
             <Search size={14} className="absolute left-3 top-1/2 -translate-y-1/2 text-[#6B6355]" />
             <input type="text" value={search} onChange={e => { setSearch(e.target.value); setVisibleCount(20); }}
-              placeholder="Rechercher un mod&egrave;le, une marque, un mat&eacute;riau..."
+              placeholder="Rechercher un modèle, une marque, un matériau..."
               className="w-full pl-9 pr-4 py-2 bg-white border border-black/10 text-[#1A1A1A] placeholder-[#6B6355]/50 focus:border-[#C9A84C] focus:outline-none transition-colors"
               style={{ fontSize: "12px" }} />
           </div>
@@ -107,9 +107,9 @@ export function LunettesCategory() {
             className="px-3 py-2 bg-white border border-black/10 text-[#1A1A1A] focus:outline-none" style={{ fontSize: "12px" }}>
             <option value="rating">Meilleures notes</option>
             <option value="price-asc">Prix croissant</option>
-            <option value="price-desc">Prix d&eacute;croissant</option>
+            <option value="price-desc">Prix décroissant</option>
           </select>
-          <span className="text-[#6B6355]" style={{ fontSize: "11px" }}>{filtered.length} r&eacute;sultats</span>
+          <span className="text-[#6B6355]" style={{ fontSize: "11px" }}>{filtered.length} résultats</span>
         </div>
       </div>
 
@@ -119,9 +119,9 @@ export function LunettesCategory() {
           {filtered.length === 0 ? (
             <div className="text-center py-20">
               <Glasses size={48} className="text-[#E8DCCB] mx-auto mb-4" />
-              <p className="text-[#6B6355]" style={{ fontSize: "14px" }}>Aucun produit trouv&eacute; pour cette recherche.</p>
+              <p className="text-[#6B6355]" style={{ fontSize: "14px" }}>Aucun produit trouvé pour cette recherche.</p>
               <button onClick={() => { setSearch(""); setSelectedSub("all"); }} className="text-[#C9A84C] mt-2" style={{ fontSize: "13px" }}>
-                R&eacute;initialiser les filtres
+                Réinitialiser les filtres
               </button>
             </div>
           ) : (
@@ -148,7 +148,7 @@ export function LunettesCategory() {
                       <div className="p-3">
                         <div className="flex items-center gap-2 mb-0.5">
                           <span className="text-[#6B6355] uppercase tracking-[0.1em]" style={{ fontSize: "8px" }}>{item.brand}</span>
-                          <span className="text-[#6B6355]" style={{ fontSize: "8px" }}>&bull;</span>
+                          <span className="text-[#6B6355]" style={{ fontSize: "8px" }}>•</span>
                           <span className="text-[#6B6355]" style={{ fontSize: "8px" }}>{item.subcategory}</span>
                         </div>
                         <h3 className="text-[#1A1A1A] m-0 mb-1.5 group-hover:text-[#C9A84C] transition-colors" style={{ fontSize: "13px", lineHeight: 1.3 }}>
@@ -156,7 +156,7 @@ export function LunettesCategory() {
                         </h3>
                         <div className="flex items-center gap-2 mb-1">
                           <span className="text-[#6B6355]" style={{ fontSize: "9px" }}>{item.protection}</span>
-                          <span className="text-[#6B6355]" style={{ fontSize: "9px" }}>&bull;</span>
+                          <span className="text-[#6B6355]" style={{ fontSize: "9px" }}>•</span>
                           <span className="text-[#6B6355]" style={{ fontSize: "9px" }}>{item.weight}</span>
                         </div>
                         <div className="flex items-center gap-1 mb-1.5">
@@ -186,10 +186,10 @@ export function LunettesCategory() {
                   <button onClick={() => setVisibleCount(v => v + 20)}
                     className="inline-flex items-center gap-2 bg-[#1A1A1A] text-white px-8 py-3 hover:bg-[#333] transition-colors uppercase tracking-[0.12em]"
                     style={{ fontSize: "11px", fontWeight: 700 }}>
-                    Charger plus ({Math.min(20, filtered.length - visibleCount)} mod&egrave;les) <ChevronDown size={14} />
+                    Charger plus ({Math.min(20, filtered.length - visibleCount)} modèles) <ChevronDown size={14} />
                   </button>
                   <p className="text-[#6B6355] mt-2" style={{ fontSize: "11px" }}>
-                    {visibleCount} sur {filtered.length} affich&eacute;s
+                    {visibleCount} sur {filtered.length} affichés
                   </p>
                 </div>
               )}
@@ -201,7 +201,7 @@ export function LunettesCategory() {
       {/* Browse other categories */}
       <section className="bg-[#FAF8F5] border-t border-black/5">
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-8">
-          <h3 className="m-0 mb-4 text-center" style={{ fontSize: "14px", fontWeight: 700, color: "#1A1A1A" }}>Autres cat&eacute;gories</h3>
+          <h3 className="m-0 mb-4 text-center" style={{ fontSize: "14px", fontWeight: 700, color: "#1A1A1A" }}>Autres catégories</h3>
           <div className="flex flex-wrap items-center justify-center gap-2">
             {lunettesCategories.filter(c => c.slug !== category).map(c => (
               <Link key={c.slug} to={`/lunettes/${c.slug}`}

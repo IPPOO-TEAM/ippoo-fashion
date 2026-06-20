@@ -1,5 +1,5 @@
 // ═══════════════════════════════════════════════════════════
-// UNIFIED SHOP PRODUCTS — 14 shops × 7 categories × 100 products = 9800 products
+// UNIFIED SHOP PRODUCTS - 14 shops × 7 categories × 100 products = 9800 products
 // ═══════════════════════════════════════════════════════════
 
 import { getAfricanImage, type ImageCategory } from "../utils/africanImages";
@@ -137,7 +137,7 @@ function generateProducts(
 }
 
 // ═══════════════════════════════════════════════════════════
-// SHOP CONFIGURATIONS — per-category images
+// SHOP CONFIGURATIONS - per-category images
 // ═══════════════════════════════════════════════════════════
 type CatDef = { slug: string; label: string; images: string[]; subs: string[] };
 type ShopDef = { shopSlug: string; shopLabel: string; backUrl: string; accent: string; cats: CatDef[]; brands: string[]; materials: string[]; nameTemplates: string[]; sizes?: string[]; priceRange: [number, number] };

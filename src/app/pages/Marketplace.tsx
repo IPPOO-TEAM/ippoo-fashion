@@ -15,7 +15,7 @@ function formatFCFA(n: number) {
   return n.toLocaleString("fr-FR") + " FCFA";
 }
 
-// ── Cat&eacute;gory metadata ──
+// ── Catégory metadata ──
 const categoryMeta: Record<string, { icon: React.ElementType; color: string; desc: string }> = {
   "mode-femme": { icon: Shirt, color: "#D4568A", desc: "Robes, jupes, tops, pantalons, vestes et ensembles" },
   "mode-homme": { icon: Shirt, color: "#0066FF", desc: "Chemises, t-shirts, pantalons, vestes et costumes" },
@@ -83,14 +83,14 @@ export function Marketplace() {
             <div className="flex items-center gap-3 mb-4">
               <span className="px-3 py-1.5 text-white uppercase tracking-[0.15em]" style={{ fontSize: "9px", fontWeight: 700, backgroundColor: "#B86B5A" }}>Marketplace IPPOO</span>
               <span className="text-white/40 uppercase tracking-[0.12em]" style={{ fontSize: "9px", fontWeight: 700 }}>
-                <strong className="text-white" style={{ fontWeight: 700 }}>{totalProducts}</strong> produits &bull; 7 cat&eacute;gories
+                <strong className="text-white" style={{ fontWeight: 700 }}>{totalProducts}</strong> produits • 7 catégories
               </span>
             </div>
             <h1 className="text-white uppercase m-0 mb-4" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(28px, 5vw, 48px)", letterSpacing: "0.05em", lineHeight: 1.08, fontWeight: 700 }}>
               La plus grande vitrine de mode africaine
             </h1>
             <p className="text-white/45 mb-8 max-w-lg" style={{ fontSize: "14px", lineHeight: 1.8 }}>
-              700 produits authentiques &agrave; travers 7 univers : mode femme &amp; homme, bijoux, beaut&eacute;, accessoires, chaussures et s&eacute;duction. Chaque pi&egrave;ce raconte l'Afrique.
+              700 produits authentiques à travers 7 univers : mode femme &amp; homme, bijoux, beauté, accessoires, chaussures et séduction. Chaque pièce raconte l'Afrique.
             </p>
 
             {/* Search */}
@@ -128,7 +128,7 @@ export function Marketplace() {
           <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-6">
             <div className="flex items-center justify-between mb-4">
               <h2 className="m-0 text-[#1A1A1A]" style={{ fontSize: "16px", fontWeight: 700 }}>
-                {searchResults.length} r&eacute;sultat{searchResults.length > 1 ? "s" : ""} pour &laquo;&nbsp;{searchQuery}&nbsp;&raquo;
+                {searchResults.length} résultat{searchResults.length > 1 ? "s" : ""} pour &laquo; {searchQuery} &raquo;
               </h2>
               <button onClick={() => setSearchQuery("")} className="text-[#6B6355] flex items-center gap-1 hover:text-[#B86B5A]" style={{ fontSize: "11px" }}>
                 <X size={12} /> Fermer
@@ -182,12 +182,12 @@ export function Marketplace() {
       <section className="bg-[#FAF8F5]">
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-10 lg:py-16">
           <div className="text-center mb-10">
-            <span className="text-[#B86B5A] uppercase tracking-[0.2em] block mb-3" style={{ fontSize: "10px", fontWeight: 700 }}>7 univers &bull; 700 produits</span>
+            <span className="text-[#B86B5A] uppercase tracking-[0.2em] block mb-3" style={{ fontSize: "10px", fontWeight: 700 }}>7 univers • 700 produits</span>
             <h2 className="m-0 mb-3" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(22px, 4vw, 34px)", color: "#1A1A1A" }}>
-              Parcourez nos cat&eacute;gories
+              Parcourez nos catégories
             </h2>
             <p className="text-[#6B6355] m-0 max-w-lg mx-auto" style={{ fontSize: "13px", lineHeight: 1.7 }}>
-              Chaque cat&eacute;gorie propose 100 produits soigneusement s&eacute;lectionn&eacute;s. Cliquez pour d&eacute;couvrir l'int&eacute;gralit&eacute; de la collection.
+              Chaque catégorie propose 100 produits soigneusement sélectionnés. Cliquez pour découvrir l'intégralité de la collection.
             </p>
           </div>
 
@@ -318,7 +318,7 @@ export function Marketplace() {
             <span className="hidden sm:inline text-white/20">|</span>
             <Link to="/espace-vendeur" className="group flex items-center gap-2 text-white hover:text-[#B86B5A] transition-colors">
               <Sparkles size={16} className="text-white/30 group-hover:text-[#B86B5A]" />
-              <span className="uppercase tracking-[0.15em]" style={{ fontSize: "11px", fontWeight: 700 }}>Cr&eacute;er ma Boutique</span>
+              <span className="uppercase tracking-[0.15em]" style={{ fontSize: "11px", fontWeight: 700 }}>Créer ma Boutique</span>
               <ChevronRight size={14} className="group-hover:translate-x-1 transition-transform" />
             </Link>
           </div>

@@ -116,7 +116,7 @@ export function AdminImport() {
       label: "Produits",
       icon: Package,
       color: "#D4523A",
-      description: "Importer des produits avec prix, stock, images et cat&eacute;gories",
+      description: "Importer des produits avec prix, stock, images et catégories",
     },
     {
       type: "commandes" as ImportType,
@@ -130,7 +130,7 @@ export function AdminImport() {
       label: "Clients",
       icon: Users,
       color: "#10B981",
-      description: "Importer les donn&eacute;es clients (noms, emails, t&eacute;l&eacute;phones)",
+      description: "Importer les données clients (noms, emails, téléphones)",
     },
     {
       type: "boutiques" as ImportType,
@@ -143,7 +143,7 @@ export function AdminImport() {
 
   const stats = [
     {
-      label: "Imports r&eacute;ussis",
+      label: "Imports réussis",
       value: history.filter((h) => h.status === "Terminé").length,
       icon: CheckCircle,
       color: "text-green-600",
@@ -257,7 +257,7 @@ export function AdminImport() {
 
         if (validation.valid.length === 0) {
           result.success = false;
-          result.errors.push("Aucune donn&eacute;e valide trouv&eacute;e dans le fichier");
+          result.errors.push("Aucune donnée valide trouvée dans le fichier");
         }
       }
 
@@ -345,9 +345,9 @@ export function AdminImport() {
     <div className="p-6 space-y-6">
       {/* En-tête */}
       <div>
-        <h1 className="text-3xl font-bold text-gray-900">Import de donn&eacute;es</h1>
+        <h1 className="text-3xl font-bold text-gray-900">Import de données</h1>
         <p className="text-gray-600 mt-1">
-          Importez vos donn&eacute;es depuis des fichiers CSV ou JSON
+          Importez vos données depuis des fichiers CSV ou JSON
         </p>
       </div>
 
@@ -414,14 +414,14 @@ export function AdminImport() {
       <div className="bg-white rounded-xl border border-gray-200 p-6">
         <div className="flex items-center justify-between mb-4">
           <h2 className="text-lg font-semibold text-gray-900">
-            Fichier &agrave; importer
+            Fichier à importer
           </h2>
           <button
             onClick={() => handleDownloadTemplate(selectedType)}
             className="flex items-center gap-2 px-4 py-2 text-[#D4523A] border border-[#D4523A] rounded-lg hover:bg-[#D4523A]/5 transition-colors"
           >
             <Download className="w-4 h-4" />
-            T&eacute;l&eacute;charger le mod&egrave;le
+            Télécharger le modèle
           </button>
         </div>
 
@@ -477,10 +477,10 @@ export function AdminImport() {
             <>
               <Upload className="w-16 h-16 text-gray-400 mx-auto mb-4" />
               <p className="text-lg font-semibold text-gray-900 mb-2">
-                Glissez-d&eacute;posez votre fichier ici
+                Glissez-déposez votre fichier ici
               </p>
               <p className="text-sm text-gray-600 mb-4">
-                ou cliquez pour s&eacute;lectionner un fichier
+                ou cliquez pour sélectionner un fichier
               </p>
               <input
                 type="file"
@@ -493,10 +493,10 @@ export function AdminImport() {
                 htmlFor="file-input"
                 className="inline-block px-6 py-3 bg-[#D4523A] text-white rounded-lg hover:bg-[#B8401F] transition-colors cursor-pointer"
               >
-                S&eacute;lectionner un fichier
+                Sélectionner un fichier
               </label>
               <p className="text-xs text-gray-500 mt-4">
-                Formats accept&eacute;s : CSV, JSON (max 10 MB)
+                Formats acceptés : CSV, JSON (max 10 MB)
               </p>
             </>
           )}
@@ -595,7 +595,7 @@ export function AdminImport() {
           >
             <div className="px-6 py-4 border-b border-gray-200 flex items-center justify-between">
               <h2 className="text-xl font-bold text-gray-900">
-                R&eacute;sultat de l'import
+                Résultat de l'import
               </h2>
               <button
                 onClick={() => setShowResultModal(false)}
@@ -625,8 +625,8 @@ export function AdminImport() {
                       }`}
                     >
                       {importResult.success
-                        ? "Import r&eacute;ussi"
-                        : "&Eacute;chec de l'import"}
+                        ? "Import réussi"
+                        : "Échec de l'import"}
                     </p>
                     <p
                       className={`text-sm ${
@@ -634,7 +634,7 @@ export function AdminImport() {
                       }`}
                     >
                       {importResult.stats.validRows} enregistrement
-                      {importResult.stats.validRows > 1 ? "s" : ""} import&eacute;
+                      {importResult.stats.validRows > 1 ? "s" : ""} importé
                       {importResult.stats.validRows > 1 ? "s" : ""}
                       {importResult.stats.invalidRows > 0 &&
                         `, ${importResult.stats.invalidRows} erreur${
@@ -712,7 +712,7 @@ export function AdminImport() {
                 <div>
                   <h3 className="flex items-center gap-2 text-sm font-semibold text-gray-900 mb-3">
                     <Info className="w-4 h-4" />
-                    Aper&ccedil;u des donn&eacute;es (5 premi&egrave;res lignes)
+                    Aperçu des données (5 premières lignes)
                   </h3>
                   <div className="overflow-x-auto border border-gray-200 rounded-lg">
                     <table className="w-full text-xs">

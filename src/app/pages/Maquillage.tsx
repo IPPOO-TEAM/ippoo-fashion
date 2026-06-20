@@ -84,7 +84,7 @@ export function Maquillage() {
           <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7 }} className="max-w-2xl">
             <div className="flex items-center gap-3 mb-5">
               <span className="px-3 py-1.5 text-white uppercase tracking-[0.15em]" style={{ fontSize: "9px", fontWeight: 700, backgroundColor: "#E91E8C" }}>Maquillage</span>
-              <span className="text-white uppercase tracking-[0.15em]" style={{ fontSize: "9px", fontWeight: 700 }}><strong>42</strong> articles &bull; <strong>18</strong> tutoriels</span>
+              <span className="text-white uppercase tracking-[0.15em]" style={{ fontSize: "9px", fontWeight: 700 }}><strong>42</strong> articles • <strong>18</strong> tutoriels</span>
             </div>
             <h1 className="text-white uppercase m-0 mb-5" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(32px, 6vw, 56px)", letterSpacing: "0.06em", lineHeight: 1.05 }}>
               L'art du maquillage
@@ -246,11 +246,11 @@ export function Maquillage() {
 
       <BannerCTA
         variant="terracotta"
-        title="Achetez vos produits maquillage pr&eacute;f&eacute;r&eacute;s"
-        subtitle="Fonds de teint, rouges &agrave; l&egrave;vres, palettes et pinceaux &mdash; livr&eacute;s chez vous en 48h."
-        buttonText="Voir la boutique beaut&eacute;"
+        title="Achetez vos produits maquillage préférés"
+        subtitle="Fonds de teint, rouges à lèvres, palettes et pinceaux - livrés chez vous en 48h."
+        buttonText="Voir la boutique beauté"
         buttonLink="/marketplace"
-        secondaryText="Conseils personnalis&eacute;s"
+        secondaryText="Conseils personnalisés"
         secondaryLink="/conseil-personnalise"
       />
     </div>

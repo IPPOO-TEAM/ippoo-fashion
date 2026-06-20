@@ -46,8 +46,8 @@ export function ShopCategory() {
   if (!config || !catMeta || !shopSlug) {
     return (
       <div className="max-w-[1400px] mx-auto px-4 py-20 text-center">
-        <h1 style={{ fontFamily: "'Playfair Display', serif", fontSize: "28px" }}>Cat&eacute;gorie introuvable</h1>
-        <Link to="/" className="text-[#C9A84C] mt-4 inline-block">Retour &agrave; l'accueil</Link>
+        <h1 style={{ fontFamily: "'Playfair Display', serif", fontSize: "28px" }}>Catégorie introuvable</h1>
+        <Link to="/" className="text-[#C9A84C] mt-4 inline-block">Retour à l'accueil</Link>
       </div>
     );
   }
@@ -109,9 +109,9 @@ export function ShopCategory() {
             className="px-3 py-2 bg-white border border-black/10 text-[#1A1A1A] focus:outline-none" style={{ fontSize: "12px" }}>
             <option value="rating">Meilleures notes</option>
             <option value="price-asc">Prix croissant</option>
-            <option value="price-desc">Prix d&eacute;croissant</option>
+            <option value="price-desc">Prix décroissant</option>
           </select>
-          <span className="text-[#6B6355]" style={{ fontSize: "11px" }}>{filtered.length} r&eacute;sultats</span>
+          <span className="text-[#6B6355]" style={{ fontSize: "11px" }}>{filtered.length} résultats</span>
         </div>
       </div>
 
@@ -121,8 +121,8 @@ export function ShopCategory() {
           {filtered.length === 0 ? (
             <div className="text-center py-20">
               <Package size={48} className="text-[#E8DCCB] mx-auto mb-4" />
-              <p className="text-[#6B6355]" style={{ fontSize: "14px" }}>Aucun produit trouv&eacute;.</p>
-              <button onClick={() => { setSearch(""); setSelectedSub("all"); }} style={{ color: accent, fontSize: "13px" }}>R&eacute;initialiser</button>
+              <p className="text-[#6B6355]" style={{ fontSize: "14px" }}>Aucun produit trouvé.</p>
+              <button onClick={() => { setSearch(""); setSelectedSub("all"); }} style={{ color: accent, fontSize: "13px" }}>Réinitialiser</button>
             </div>
           ) : (
             <>
@@ -148,7 +148,7 @@ export function ShopCategory() {
                       <div className="p-3">
                         <div className="flex items-center gap-2 mb-0.5">
                           <span className="text-[#6B6355] uppercase tracking-[0.1em]" style={{ fontSize: "8px" }}>{item.brand}</span>
-                          <span className="text-[#6B6355]" style={{ fontSize: "8px" }}>&bull;</span>
+                          <span className="text-[#6B6355]" style={{ fontSize: "8px" }}>•</span>
                           <span className="text-[#6B6355]" style={{ fontSize: "8px" }}>{item.subcategory}</span>
                         </div>
                         <h3 className="text-[#1A1A1A] m-0 mb-1.5 transition-colors" style={{ fontSize: "13px", lineHeight: 1.3, color: undefined }}>
@@ -196,7 +196,7 @@ export function ShopCategory() {
       {/* Other categories */}
       <section className="bg-[#FAF8F5] border-t border-black/5">
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-8">
-          <h3 className="m-0 mb-4 text-center" style={{ fontSize: "14px", fontWeight: 700, color: "#1A1A1A" }}>Autres cat&eacute;gories</h3>
+          <h3 className="m-0 mb-4 text-center" style={{ fontSize: "14px", fontWeight: 700, color: "#1A1A1A" }}>Autres catégories</h3>
           <div className="flex flex-wrap items-center justify-center gap-2">
             {getShopCategories(shopSlug!).filter(c => c.slug !== category).map(c => (
               <Link key={c.slug} to={`/shop/${shopSlug}/${c.slug}`}

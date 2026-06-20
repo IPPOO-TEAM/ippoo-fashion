@@ -1,5 +1,5 @@
 // ══════════════════════════════════════════════════════════════════
-// Produits Friperie supplémentaires — IPPOO FASHION
+// Produits Friperie supplémentaires - IPPOO FASHION
 // Vêtements Homme, Chaussures, Accessoires, Vintage Premium, Lots
 // ══════════════════════════════════════════════════════════════════
 import type { FriperieProduct } from "./friperieProducts";

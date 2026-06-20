@@ -41,9 +41,9 @@ export function RencontreMatching() {
       <div className="max-w-[600px] mx-auto px-4 py-16 text-center">
         <EditableSection pageId="rencontre-matching" slotId="hero" />
         <SlidersHorizontal size={40} color="#DDD" className="mx-auto mb-4" />
-        <h3 style={{ fontSize: "16px", color: "#999" }} dangerouslySetInnerHTML={{ __html: "Aucun profil ne correspond &agrave; vos filtres" }} />
+        <h3 style={{ fontSize: "16px", color: "#999" }} dangerouslySetInnerHTML={{ __html: "Aucun profil ne correspond à vos filtres" }} />
         <button onClick={() => setFilters({ minAge: 18, maxAge: 40, minCompat: 70 })} className="mt-4 rounded-full px-5 py-2.5" style={{ backgroundColor: accent, color: "#FFF", fontSize: "13px", fontWeight: 600 }}>
-          <span dangerouslySetInnerHTML={{ __html: "R&eacute;initialiser les filtres" }} />
+          <span dangerouslySetInnerHTML={{ __html: "Réinitialiser les filtres" }} />
         </button>
       </div>
     );
@@ -68,7 +68,7 @@ export function RencontreMatching() {
           <div className="rounded-[20px] p-4 space-y-4" style={{ backgroundColor: "#FFF" }}>
             <div>
               <div className="flex justify-between mb-2">
-                <span style={{ fontSize: "12px", color: "#666" }} dangerouslySetInnerHTML={{ __html: "&Acirc;ge" }} />
+                <span style={{ fontSize: "12px", color: "#666" }} dangerouslySetInnerHTML={{ __html: "ge" }} />
                 <span style={{ fontSize: "12px", color: accent, fontWeight: 600 }}>{filters.minAge} - {filters.maxAge} ans</span>
               </div>
               <div className="flex gap-3">
@@ -78,7 +78,7 @@ export function RencontreMatching() {
             </div>
             <div>
               <div className="flex justify-between mb-2">
-                <span style={{ fontSize: "12px", color: "#666" }} dangerouslySetInnerHTML={{ __html: "Compatibilit&eacute; minimum" }} />
+                <span style={{ fontSize: "12px", color: "#666" }} dangerouslySetInnerHTML={{ __html: "Compatibilité minimum" }} />
                 <span style={{ fontSize: "12px", color: accent, fontWeight: 600 }}>{filters.minCompat}%</span>
               </div>
               <input type="range" min={50} max={100} value={filters.minCompat} onChange={e => setFilters(f => ({ ...f, minCompat: +e.target.value }))} className="w-full" style={{ accentColor: accent }} />
@@ -100,7 +100,7 @@ export function RencontreMatching() {
               It's a <span style={{ color: accent }}>Match !</span>
             </h2>
             <p className="mb-6" style={{ fontSize: "13px", color: "#999" }}>
-              <span dangerouslySetInnerHTML={{ __html: `Vous et <strong style="color: ${accent}">${profile.name}</strong> vous &ecirc;tes mutuellement aim&eacute;(e)s` }} />
+              <span dangerouslySetInnerHTML={{ __html: `Vous et <strong style="color: ${accent}">${profile.name}</strong> vous êtes mutuellement aimé(e)s` }} />
             </p>
             <div className="flex items-center justify-center gap-3 mb-3">
               <div className="rounded-full overflow-hidden" style={{ width: "56px", height: "56px", border: `3px solid ${accent}` }}>
@@ -226,7 +226,7 @@ export function RencontreMatching() {
           <div>
             <div className="p-5" style={{ backgroundColor: "#FFF", borderTop: "1px solid #F0F0F0" }}>
               <h4 className="mb-2 flex items-center gap-2" style={{ fontSize: "14px", color: "#1A1A1A", fontWeight: 600 }}>
-                <span dangerouslySetInnerHTML={{ __html: "&Agrave; propos" }} />
+                <span dangerouslySetInnerHTML={{ __html: "À propos" }} />
               </h4>
               <p style={{ fontSize: "13px", color: "#666", lineHeight: 1.7 }} dangerouslySetInnerHTML={{ __html: profile.bio }} />
               <div className="flex gap-2 mt-3">

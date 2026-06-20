@@ -230,14 +230,14 @@ export function Sport() {
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-20 lg:py-36 relative z-10">
           <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} className="max-w-2xl">
             <div className="flex items-center gap-3 mb-6">
-              <span className="px-3 py-1.5 text-white uppercase tracking-[0.15em]" style={{ fontSize: "9px", fontWeight: 700, backgroundColor: "#10B981" }}>Sport & Bien-&ecirc;tre</span>
+              <span className="px-3 py-1.5 text-white uppercase tracking-[0.15em]" style={{ fontSize: "9px", fontWeight: 700, backgroundColor: "#10B981" }}>Sport & Bien-être</span>
               <span className="px-3 py-1.5 text-white/50 uppercase tracking-[0.15em] border border-white/10" style={{ fontSize: "9px", fontWeight: 700 }}>Guide complet</span>
             </div>
             <h1 className="text-white uppercase m-0 mb-6" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(30px, 6vw, 54px)", letterSpacing: "0.06em", lineHeight: 1.05 }}>
               Performance, confort & allure
             </h1>
             <p className="text-white/45 mb-10 max-w-lg m-0" style={{ fontSize: "15px", lineHeight: 1.9 }}>
-              Tenues techniques, chaussures adapt&eacute;es, soins peau et cheveux, looks athleisure&hellip; tout pour que le sport devienne un rituel qui soutient votre &eacute;nergie, votre posture et votre confiance.
+              Tenues techniques, chaussures adaptées, soins peau et cheveux, looks athleisure… tout pour que le sport devienne un rituel qui soutient votre énergie, votre posture et votre confiance.
             </p>
             <div className="flex flex-wrap gap-3">
               {["Tenues", "Chaussures", "Beaut\u00e9 & soin", "Athleisure", "Organisation", "Catalogue"].map((s, i) => (
@@ -253,7 +253,7 @@ export function Sport() {
           ═══════════════════════════════════════════════════════════ */}
       <section id="sport-0" className="bg-white">
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-14 lg:py-24">
-          <SectionLabel accent="#10B981" label="Tenues" title="Choisir les bonnes pi&egrave;ces" subtitle="Coupes, mati&egrave;res, maintien et respirabilit&eacute; selon l'activit&eacute;" />
+          <SectionLabel accent="#10B981" label="Tenues" title="Choisir les bonnes pièces" subtitle="Coupes, matières, maintien et respirabilité selon l'activité" />
 
           <div className="grid grid-cols-1 lg:grid-cols-[280px_1fr] gap-8 mb-16">
             {/* Selector */}
@@ -306,7 +306,7 @@ export function Sport() {
 
           {/* Couleurs & silhouette */}
           <div className="pt-12 border-t border-black/5">
-            <h3 className="m-0 mb-6" style={{ fontFamily: "'Playfair Display', serif", fontSize: "22px", color: "#1A1A1A" }}>Couleurs, imprim&eacute;s & silhouette</h3>
+            <h3 className="m-0 mb-6" style={{ fontFamily: "'Playfair Display', serif", fontSize: "22px", color: "#1A1A1A" }}>Couleurs, imprimés & silhouette</h3>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
               {colorSilhouette.map((cs, i) => (
                 <motion.div key={cs.rule} initial={{ opacity: 0, y: 15 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.06 }}
@@ -326,11 +326,11 @@ export function Sport() {
           ═══════════════════════════════════════════════════════════ */}
       <section id="sport-1" className="bg-[#F5F0EB]">
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-14 lg:py-24">
-          <SectionLabel accent="#B86B5A" label="&Eacute;quipement" title="Chaussures & accessoires essentiels" subtitle="Choisir la bonne paire et les indispensables qui changent l'exp&eacute;rience" />
+          <SectionLabel accent="#B86B5A" label="Équipement" title="Chaussures & accessoires essentiels" subtitle="Choisir la bonne paire et les indispensables qui changent l'expérience" />
 
           <div className="grid grid-cols-1 lg:grid-cols-[1fr_340px] gap-8 mb-16">
             <div>
-              <h3 className="m-0 mb-5" style={{ fontFamily: "'Playfair Display', serif", fontSize: "20px", color: "#1A1A1A" }}>Guide chaussures par activit&eacute;</h3>
+              <h3 className="m-0 mb-5" style={{ fontFamily: "'Playfair Display', serif", fontSize: "20px", color: "#1A1A1A" }}>Guide chaussures par activité</h3>
               <div className="space-y-3">
                 {shoeGuide.map((s, i) => (
                   <motion.div key={s.activity} initial={{ opacity: 0, y: 15 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.06 }}
@@ -350,7 +350,7 @@ export function Sport() {
               <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent" />
               <div className="absolute bottom-4 left-4 right-4 bg-white/95 backdrop-blur-sm p-3">
                 <p className="text-[#1A1A1A] m-0" style={{ fontFamily: "'Playfair Display', serif", fontSize: "12px", fontStyle: "italic" }}>
-                  Une paire adapt&eacute;e &agrave; votre activit&eacute; prot&egrave;ge vos articulations et am&eacute;liore la performance de 15 &agrave; 20%.
+                  Une paire adaptée à votre activité protège vos articulations et améliore la performance de 15 à 20%.
                 </p>
               </div>
             </div>
@@ -375,7 +375,7 @@ export function Sport() {
           {/* Organisation */}
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
             <div>
-              <h3 className="m-0 mb-5" style={{ fontFamily: "'Playfair Display', serif", fontSize: "20px", color: "#1A1A1A" }}>Mini garde-robe sport id&eacute;ale</h3>
+              <h3 className="m-0 mb-5" style={{ fontFamily: "'Playfair Display', serif", fontSize: "20px", color: "#1A1A1A" }}>Mini garde-robe sport idéale</h3>
               <div className="space-y-2">
                 {miniGardeRobe.map((g, i) => (
                   <div key={g.piece} className="flex items-start gap-3 p-3 bg-white border border-black/5">
@@ -414,10 +414,10 @@ export function Sport() {
       <section id="sport-2" className="bg-[#1A1A1A]">
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-14 lg:py-24">
           <div className="text-center mb-12">
-            <span className="text-[#D4B68A] uppercase tracking-[0.2em] block mb-2" style={{ fontSize: "10px", fontWeight: 700 }}>Beaut&eacute; & Soin</span>
+            <span className="text-[#D4B68A] uppercase tracking-[0.2em] block mb-2" style={{ fontSize: "10px", fontWeight: 700 }}>Beauté & Soin</span>
             <h2 className="text-white m-0 mb-2" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(22px, 3vw, 32px)" }}>Peau, cheveux & maquillage sport</h2>
             <p className="text-white/40 max-w-xl mx-auto m-0" style={{ fontSize: "13px", lineHeight: 1.6 }}>
-              Routines adapt&eacute;es &agrave; l'effort, protection, r&eacute;cup&eacute;ration et coiffures pratiques
+              Routines adaptées à l'effort, protection, récupération et coiffures pratiques
             </p>
           </div>
 
@@ -426,7 +426,7 @@ export function Sport() {
             <div>
               <div className="flex items-center gap-2 mb-5">
                 <Timer size={16} className="text-[#10B981]" />
-                <h3 className="m-0 text-white" style={{ fontSize: "16px", fontWeight: 700 }}>Routine pr&eacute;-entra&icirc;nement</h3>
+                <h3 className="m-0 text-white" style={{ fontSize: "16px", fontWeight: 700 }}>Routine pré-entraînement</h3>
               </div>
               <div className="space-y-3">
                 {routinePre.map((r, i) => (
@@ -446,7 +446,7 @@ export function Sport() {
             <div>
               <div className="flex items-center gap-2 mb-5">
                 <Sparkles size={16} className="text-[#D4B68A]" />
-                <h3 className="m-0 text-white" style={{ fontSize: "16px", fontWeight: 700 }}>Routine post-entra&icirc;nement</h3>
+                <h3 className="m-0 text-white" style={{ fontSize: "16px", fontWeight: 700 }}>Routine post-entraînement</h3>
               </div>
               <div className="space-y-3">
                 {routinePost.map((r, i) => (
@@ -468,7 +468,7 @@ export function Sport() {
           {/* Maquillage sport */}
           <div className="grid grid-cols-1 lg:grid-cols-[1fr_300px] gap-8 mb-12">
             <div>
-              <h3 className="m-0 mb-5 text-white" style={{ fontSize: "16px", fontWeight: 700 }}>Maquillage discret adapt&eacute; &agrave; l'effort</h3>
+              <h3 className="m-0 mb-5 text-white" style={{ fontSize: "16px", fontWeight: 700 }}>Maquillage discret adapté à l'effort</h3>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                 {makeupSport.map((m) => (
                   <div key={m.zone} className="bg-white/5 border border-white/10 p-4">
@@ -513,7 +513,7 @@ export function Sport() {
           ═══════════════════════════════════════════════════════════ */}
       <section id="sport-3" className="bg-white">
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-14 lg:py-24">
-          <SectionCenter accent="#C9A84C" label="Athleisure" title="Du studio &agrave; la ville" subtitle="Comment transformer une tenue sportive en look urbain &eacute;l&eacute;gant" />
+          <SectionCenter accent="#C9A84C" label="Athleisure" title="Du studio à la ville" subtitle="Comment transformer une tenue sportive en look urbain élégant" />
 
           <div className="grid grid-cols-1 lg:grid-cols-[1fr_380px] gap-8 mb-16">
             <div className="space-y-4">
@@ -535,7 +535,7 @@ export function Sport() {
                 <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent" />
                 <div className="absolute bottom-3 left-3 right-3 bg-white/95 backdrop-blur-sm p-3">
                   <p className="text-[#1A1A1A] m-0" style={{ fontFamily: "'Playfair Display', serif", fontSize: "12px", fontStyle: "italic" }}>
-                    L'athleisure n'est pas du sport &laquo; d&eacute;guis&eacute; &raquo; : c'est un vrai style qui emprunte au sportswear sa fonctionnalit&eacute; et l'&eacute;l&egrave;ve avec des pi&egrave;ces structur&eacute;es.
+                    L'athleisure n'est pas du sport &laquo; déguisé &raquo; : c'est un vrai style qui emprunte au sportswear sa fonctionnalité et l'élève avec des pièces structurées.
                   </p>
                 </div>
               </div>
@@ -547,7 +547,7 @@ export function Sport() {
 
           {/* Marques */}
           <div className="pt-12 border-t border-black/5" id="sport-4">
-            <h3 className="m-0 mb-6" style={{ fontFamily: "'Playfair Display', serif", fontSize: "22px", color: "#1A1A1A" }}>D&eacute;cryptage marques & qualit&eacute;/prix</h3>
+            <h3 className="m-0 mb-6" style={{ fontFamily: "'Playfair Display', serif", fontSize: "22px", color: "#1A1A1A" }}>Décryptage marques & qualité/prix</h3>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
               {marquesDecryptage.map((m, i) => (
                 <motion.div key={m.name} initial={{ opacity: 0, y: 15 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.06 }}
@@ -564,11 +564,11 @@ export function Sport() {
       </section>
 
       {/* ═══════════════════════════════════════════════════════════
-          5 · CATALOGUE SPORT — 13 CAT\u00c9GORIES
+          5 · CATALOGUE SPORT - 13 CAT\u00c9GORIES
           ═══════════════════════════════════════════════════════════ */}
       <section id="sport-5" className="bg-[#FAF8F5]">
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-14 lg:py-24">
-          <SectionCenter accent="#10B981" label="Catalogue" title="13 cat&eacute;gories sport" subtitle="V&ecirc;tements, chaussures, &eacute;quipements, bien-&ecirc;tre, combat, outdoor et plus encore" />
+          <SectionCenter accent="#10B981" label="Catalogue" title="13 catégories sport" subtitle="Vêtements, chaussures, équipements, bien-être, combat, outdoor et plus encore" />
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 mb-16">
             {sportCategories.map((cat, i) => (
@@ -594,7 +594,7 @@ export function Sport() {
           </div>
 
           {/* Produits phares */}
-          <SectionCenter accent="#C9A84C" label="S&eacute;lection" title="Nos mod&egrave;les phares" subtitle="Les pi&egrave;ces sport s&eacute;lectionn&eacute;es par la r&eacute;daction IPPOO" />
+          <SectionCenter accent="#C9A84C" label="Sélection" title="Nos modèles phares" subtitle="Les pièces sport sélectionnées par la rédaction IPPOO" />
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
             {featuredSportProducts.map((item, i) => (
               <motion.div key={item.id} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.06 }}
@@ -630,10 +630,10 @@ export function Sport() {
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-14 text-center">
           <Dumbbell size={32} className="text-[#10B981] mx-auto mb-4" />
           <h3 className="m-0 mb-3" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(20px, 3vw, 28px)", color: "#1A1A1A" }}>
-            Pr&ecirc;te &agrave; bouger avec style ?
+            Prête à bouger avec style ?
           </h3>
           <p className="text-[#6B6355] max-w-lg mx-auto mb-6 m-0" style={{ fontSize: "13px", lineHeight: 1.7 }}>
-            D&eacute;couvrez notre s&eacute;lection de tenues techniques et d'accessoires sport dans le catalogue IPPOO.
+            Découvrez notre sélection de tenues techniques et d'accessoires sport dans le catalogue IPPOO.
           </p>
           <div className="flex items-center justify-center gap-4 flex-wrap">
             <Link to="/catalogue" className="inline-flex items-center gap-2 bg-[#1A1A1A] text-white px-6 py-3 hover:bg-[#333] transition-colors uppercase tracking-[0.12em]" style={{ fontSize: "11px", fontWeight: 700 }}>
@@ -647,7 +647,7 @@ export function Sport() {
       </section>
 
       <StripCTA
-        text="Sportswear africain &mdash; leggings, brassi&egrave;res, sneakers et accessoires"
+        text="Sportswear africain - leggings, brassières, sneakers et accessoires"
         buttonText="Voir la collection"
         buttonLink="/catalogue"
         variant="accent"
@@ -657,9 +657,9 @@ export function Sport() {
 
       <BannerCTA
         variant="dark"
-        title="Votre programme sport &amp; style personnalis&eacute;"
-        subtitle="Tenues d'entra&icirc;nement, looks athleisure et conseils nutrition &mdash; tout pour une femme active et &eacute;l&eacute;gante."
-        buttonText="D&eacute;couvrir nos guides"
+        title="Votre programme sport &amp; style personnalisé"
+        subtitle="Tenues d'entraînement, looks athleisure et conseils nutrition - tout pour une femme active et élégante."
+        buttonText="Découvrir nos guides"
         buttonLink="/blog"
         secondaryText="Voir le catalogue sport"
         secondaryLink="/catalogue"

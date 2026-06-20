@@ -1,10 +1,26 @@
 import React from "react";
 import { useNavigate } from "react-router";
 import { useTranslation } from "react-i18next";
-import type { FriperieProduct } from "../data/friperieProducts";
+
+/**
+ * Forme minimale d'un produit acceptée par le panier. Tout type de produit de
+ * la plateforme (friperie, marketplace, boutique, lunettes...) est compatible
+ * tant qu'il fournit ces champs. Utiliser `toCartProduct` pour normaliser.
+ */
+export type CartProduct = {
+  id: number | string;
+  name: string;
+  price: number;
+  image: string;
+  stock?: number;
+  oldPrice?: number;
+  brand?: string;
+  canBulkOrder?: boolean;
+  bulkDiscount?: number;
+};
 
 export type CartItem = {
-  product: FriperieProduct;
+  product: CartProduct;
   quantity: number;
   selectedSize: string;
   selectedColor: string;
@@ -12,11 +28,39 @@ export type CartItem = {
   isBulkOrder: boolean;
 };
 
+/** Stock par défaut quand le produit n'en déclare pas. */
+const DEFAULT_STOCK = 99;
+
+/** Normalise n'importe quel produit en CartProduct pour le panier. */
+export function toCartProduct(p: {
+  id: number | string;
+  name: string;
+  price: number;
+  image: string;
+  stock?: number;
+  oldPrice?: number;
+  brand?: string;
+  canBulkOrder?: boolean;
+  bulkDiscount?: number;
+}): CartProduct {
+  return {
+    id: p.id,
+    name: p.name,
+    price: p.price,
+    image: p.image,
+    stock: typeof p.stock === "number" ? p.stock : DEFAULT_STOCK,
+    oldPrice: p.oldPrice,
+    brand: p.brand,
+    canBulkOrder: p.canBulkOrder,
+    bulkDiscount: p.bulkDiscount,
+  };
+}
+
 type CartContextType = {
   items: CartItem[];
   addItem: (item: CartItem) => void;
-  removeItem: (productId: number) => void;
-  updateQuantity: (productId: number, quantity: number) => void;
+  removeItem: (productId: number | string) => void;
+  updateQuantity: (productId: number | string, quantity: number) => void;
   clearCart: () => void;
   totalItems: number;
   totalPrice: number;
@@ -56,7 +100,7 @@ function loadPersistedCart(): CartItem[] {
         i &&
         typeof i === "object" &&
         i.product &&
-        typeof i.product.id === "number" &&
+        (typeof i.product.id === "number" || typeof i.product.id === "string") &&
         typeof i.quantity === "number"
     );
   } catch {
@@ -73,7 +117,7 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
     try {
       window.localStorage.setItem(CART_STORAGE_KEY, JSON.stringify(items));
     } catch {
-      // quota exceeded or storage disabled — fail silently
+      // quota exceeded or storage disabled - fail silently
     }
   }, [items]);
 
@@ -98,7 +142,7 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
       if (existingIndex >= 0) {
         const updated = [...prev];
         const combined = updated[existingIndex].quantity + newItem.quantity;
-        const maxStock = newItem.product.stock;
+        const maxStock = newItem.product.stock ?? DEFAULT_STOCK;
         updated[existingIndex] = {
           ...updated[existingIndex],
           quantity: Math.min(combined, maxStock),
@@ -112,12 +156,12 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
     setIsOpen(true);
   }, []);
 
-  const removeItem = React.useCallback((productId: number) => {
+  const removeItem = React.useCallback((productId: number | string) => {
     setItems((prev) => prev.filter((i) => i.product.id !== productId));
   }, []);
 
   const updateQuantity = React.useCallback(
-    (productId: number, quantity: number) => {
+    (productId: number | string, quantity: number) => {
       setItems((prev) =>
         prev.map((item) => {
           if (item.product.id === productId) {
@@ -212,7 +256,7 @@ export function CartDrawer() {
             onClick={() => setIsOpen(false)}
             className="w-8 h-8 flex items-center justify-center hover:bg-[#F5F0EB] transition-colors"
           >
-            <span style={{ fontSize: "18px", fontWeight: 300 }}>&times;</span>
+            <span style={{ fontSize: "18px", fontWeight: 300 }}>×</span>
           </button>
         </div>
 
@@ -251,7 +295,7 @@ export function CartDrawer() {
                       className="text-[#6B6355] mb-2"
                       style={{ fontSize: "10px" }}
                     >
-                      {item.selectedSize} &bull; {item.selectedColor}
+                      {item.selectedSize} • {item.selectedColor}
                       {item.selectedPattern && ` \u2022 ${item.selectedPattern}`}
                     </div>
                     {item.isBulkOrder && (
@@ -289,7 +333,7 @@ export function CartDrawer() {
                             updateQuantity(
                               item.product.id,
                               Math.min(
-                                item.product.stock,
+                                item.product.stock ?? DEFAULT_STOCK,
                                 item.quantity + 1
                               )
                             )
@@ -314,7 +358,7 @@ export function CartDrawer() {
                     className="self-start text-[#6B6355] hover:text-[#EF4444] transition-colors"
                     style={{ fontSize: "16px", lineHeight: 1 }}
                   >
-                    &times;
+                    ×
                   </button>
                 </div>
               );

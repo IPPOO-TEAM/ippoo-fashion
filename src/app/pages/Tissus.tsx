@@ -666,7 +666,7 @@ export function Tissus() {
       <BannerCTA
         variant="gradient"
         title="Achetez vos tissus africains en ligne"
-        subtitle="Wax, bogolan, kente, basin et aso-oke &mdash; livr&eacute;s au m&egrave;tre ou en coupon partout en Afrique."
+        subtitle="Wax, bogolan, kente, basin et aso-oke - livrés au mètre ou en coupon partout en Afrique."
         buttonText="Voir le catalogue tissus"
         buttonLink="/catalogue"
         secondaryText="Trouver un tailleur"

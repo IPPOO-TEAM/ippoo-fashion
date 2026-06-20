@@ -134,9 +134,9 @@ export function Beaute() {
 
             {/* CTA Sidebar */}
             <CardCTA
-              title="Conseil beaut&eacute; personnalis&eacute;"
-              desc="Recevez des recommandations adapt&eacute;es &agrave; votre type de peau et votre style."
-              buttonText="D&eacute;couvrir"
+              title="Conseil beauté personnalisé"
+              desc="Recevez des recommandations adaptées à votre type de peau et votre style."
+              buttonText="Découvrir"
               buttonLink="/conseil-personnalise"
               variant="filled"
             />
@@ -164,7 +164,7 @@ export function Beaute() {
       </div>
 
       <StripCTA
-        text="Produits de beaut&eacute; naturels, soins capillaires et maquillage &mdash; livraison partout en Afrique"
+        text="Produits de beauté naturels, soins capillaires et maquillage - livraison partout en Afrique"
         buttonText="Explorer la boutique"
         buttonLink="/marketplace"
         variant="dark"
@@ -174,8 +174,8 @@ export function Beaute() {
 
       <BannerCTA
         variant="gradient"
-        title="Rejoignez la communaut&eacute; IPPOO Beaut&eacute;"
-        subtitle="Conseils exclusifs, tutoriels vid&eacute;o et acc&egrave;s aux ventes priv&eacute;es beaut&eacute;. Inscrivez-vous gratuitement."
+        title="Rejoignez la communauté IPPOO Beauté"
+        subtitle="Conseils exclusifs, tutoriels vidéo et accès aux ventes privées beauté. Inscrivez-vous gratuitement."
         buttonText="S'inscrire maintenant"
         buttonLink="/club-ippoo"
         secondaryText="En savoir plus"

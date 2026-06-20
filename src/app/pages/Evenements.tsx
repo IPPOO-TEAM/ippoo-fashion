@@ -119,7 +119,7 @@ export function Evenements() {
       <div className="border-b border-black/5">
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-3 flex items-center gap-2 text-[#6B6355]" style={{ fontSize: "11px" }}>
           <Link to="/" className="hover:text-[#D4523A] transition-colors">Accueil</Link><span>/</span>
-          <span className="text-[#1A1A1A]" style={{ fontWeight: 700 }}>&Eacute;v&eacute;nements</span>
+          <span className="text-[#1A1A1A]" style={{ fontWeight: 700 }}>Événements</span>
         </div>
       </div>
 
@@ -133,7 +133,7 @@ export function Evenements() {
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-20 lg:py-32 relative z-10">
           <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7 }} className="max-w-2xl">
             <div className="flex items-center gap-3 mb-5 flex-wrap">
-              <span className="px-3 py-1.5 text-white uppercase tracking-[0.15em]" style={{ fontSize: "9px", fontWeight: 700, backgroundColor: "#D4523A" }}>&Eacute;v&eacute;nements</span>
+              <span className="px-3 py-1.5 text-white uppercase tracking-[0.15em]" style={{ fontSize: "9px", fontWeight: 700, backgroundColor: "#D4523A" }}>Événements</span>
               <span className="px-3 py-1.5 text-white/60 uppercase tracking-[0.15em] border border-white/15" style={{ fontSize: "9px", fontWeight: 700 }}>Fashion Days</span>
               <span className="px-3 py-1.5 text-white/60 uppercase tracking-[0.15em] border border-white/15" style={{ fontSize: "9px", fontWeight: 700 }}>Shopping Week-End</span>
             </div>
@@ -141,7 +141,7 @@ export function Evenements() {
               Des rendez-vous qui font vivre la mode
             </h1>
             <p className="text-white/50 mb-8 max-w-lg" style={{ fontSize: "15px", lineHeight: 1.8 }}>
-              Fashion days, s\u00e9lections th\u00e9matiques et Shopping Week-End Afternoon rythment la plateforme tout au long de l&rsquo;ann\u00e9e &agrave; travers des temps forts pens\u00e9s pour faire circuler l&rsquo;envie, la d\u00e9couverte et l&rsquo;achat.
+              Fashion days, s\u00e9lections th\u00e9matiques et Shopping Week-End Afternoon rythment la plateforme tout au long de l’ann\u00e9e à travers des temps forts pens\u00e9s pour faire circuler l’envie, la d\u00e9couverte et l’achat.
             </p>
             <div className="flex items-center gap-8 flex-wrap">
               {stats.map((s) => (
@@ -161,8 +161,8 @@ export function Evenements() {
           <div className="flex items-center gap-4 mb-10">
             <div className="w-10 h-[2px] bg-[#D4523A]" />
             <div>
-              <span className="text-[#D4523A] uppercase tracking-[0.2em] block mb-1" style={{ fontSize: "10px", fontWeight: 700 }}>Cat&eacute;gories</span>
-              <h2 className="m-0" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(20px, 3vw, 28px)", color: "#1A1A1A" }}>Nos types d&rsquo;&eacute;v&eacute;nements</h2>
+              <span className="text-[#D4523A] uppercase tracking-[0.2em] block mb-1" style={{ fontSize: "10px", fontWeight: 700 }}>Catégories</span>
+              <h2 className="m-0" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(20px, 3vw, 28px)", color: "#1A1A1A" }}>Nos types d’événements</h2>
             </div>
           </div>
           <div className="grid grid-cols-2 lg:grid-cols-3 gap-4">
@@ -174,7 +174,7 @@ export function Evenements() {
                 </div>
                 <h4 className="text-[#1A1A1A] m-0 mb-1" style={{ fontFamily: "'Playfair Display', serif", fontSize: "14px" }}>{c.name}</h4>
                 <p className="text-[#6B6355] m-0 mb-2" style={{ fontSize: "11px", lineHeight: 1.5 }}>{c.desc}</p>
-                <span className="text-[#6B6355]" style={{ fontSize: "10px", fontWeight: 700 }}>{c.count} &eacute;v&eacute;nements</span>
+                <span className="text-[#6B6355]" style={{ fontSize: "10px", fontWeight: 700 }}>{c.count} événements</span>
               </motion.div>
             ))}
           </div>
@@ -186,7 +186,7 @@ export function Evenements() {
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-12 lg:py-20">
           <div className="text-center mb-10">
             <span className="text-[#D4523A] uppercase tracking-[0.2em] block mb-2" style={{ fontSize: "10px", fontWeight: 700 }}>Agenda</span>
-            <h2 className="m-0" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(22px, 3vw, 32px)", color: "#1A1A1A" }}>&Eacute;v&eacute;nements &agrave; venir</h2>
+            <h2 className="m-0" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(22px, 3vw, 32px)", color: "#1A1A1A" }}>Événements à venir</h2>
           </div>
 
           {/* Featured event (SWEA) */}
@@ -211,7 +211,7 @@ export function Evenements() {
                     ))}
                   </div>
                   <button className="self-start text-white px-5 py-2.5 flex items-center gap-2 hover:opacity-90 transition-opacity" style={{ fontSize: "11px", fontWeight: 700, backgroundColor: "#D4523A" }}>
-                    D&eacute;couvrir <ArrowRight size={14} />
+                    Découvrir <ArrowRight size={14} />
                   </button>
                 </div>
               </div>
@@ -254,13 +254,13 @@ export function Evenements() {
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-14 lg:py-24 relative z-10">
           <div className="text-center mb-12">
             <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-[#E8A830]/40 text-[#E8A830] uppercase tracking-[0.2em] mb-5" style={{ fontSize: "9px", fontWeight: 700 }}>
-              <PartyPopper size={13} /> &Eacute;v&eacute;nement phare
+              <PartyPopper size={13} /> Événement phare
             </span>
             <h2 className="text-white m-0 mb-3" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(24px, 4vw, 40px)" }}>
               Shopping Week-End Afternoon
             </h2>
             <p className="text-white/40 max-w-2xl mx-auto" style={{ fontSize: "14px", lineHeight: 1.8 }}>
-              Un rendez-vous r&eacute;current qui concentre l&rsquo;attention sur des offres, des s&eacute;lections et des d&eacute;couvertes pens&eacute;es pour le temps du week-end, dans une ambiance plus attractive et plus &eacute;v&eacute;nementielle.
+              Un rendez-vous récurrent qui concentre l’attention sur des offres, des sélections et des découvertes pensées pour le temps du week-end, dans une ambiance plus attractive et plus événementielle.
             </p>
           </div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
@@ -297,10 +297,10 @@ export function Evenements() {
             <span className="text-[#D4523A] uppercase tracking-[0.2em]" style={{ fontSize: "10px", fontWeight: 700 }}>Notre vision</span>
           </div>
           <p className="text-[#6B6355] m-0 mb-5" style={{ fontSize: "14px", lineHeight: 1.9 }}>
-            La plateforme s&rsquo;anime autour d&rsquo;&eacute;v&eacute;nements commerciaux et &eacute;ditoriaux con&ccedil;us comme de v&eacute;ritables moments de mise en avant, de visibilit&eacute; et de mouvement. Inspir&eacute;s des grands rendez-vous de la mode tout en affirmant une identit&eacute; visuelle propre, ces temps forts mettent &agrave; l&rsquo;honneur la friperie premium, le luxe, les accessoires, les tissus, les jeunes cr&eacute;ateurs, la s&eacute;duction, les bons plans et les s&eacute;lections saisonni&egrave;res dans une logique plus vivante et plus rythm&eacute;e.
+            La plateforme s’anime autour d’événements commerciaux et éditoriaux conçus comme de véritables moments de mise en avant, de visibilité et de mouvement. Inspirés des grands rendez-vous de la mode tout en affirmant une identité visuelle propre, ces temps forts mettent à l’honneur la friperie premium, le luxe, les accessoires, les tissus, les jeunes créateurs, la séduction, les bons plans et les sélections saisonnières dans une logique plus vivante et plus rythmée.
           </p>
           <p className="text-[#6B6355] m-0" style={{ fontSize: "14px", lineHeight: 1.9 }}>
-            Ces &eacute;v&eacute;nements permettent de cr&eacute;er de l&rsquo;attente, de donner une exposition renforc&eacute;e &agrave; certaines cat&eacute;gories et d&rsquo;installer autour de la plateforme une dynamique r&eacute;currente, capable de renouveler l&rsquo;attention du public et d&rsquo;accompagner l&rsquo;&eacute;volution des envies selon les p&eacute;riodes.
+            Ces événements permettent de créer de l’attente, de donner une exposition renforcée à certaines catégories et d’installer autour de la plateforme une dynamique récurrente, capable de renouveler l’attention du public et d’accompagner l’évolution des envies selon les périodes.
           </p>
         </div>
       </section>
@@ -310,9 +310,9 @@ export function Evenements() {
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-12 lg:py-20">
           <div className="grid lg:grid-cols-2 gap-10 items-center">
             <div>
-              <span className="text-[#D4523A] uppercase tracking-[0.2em] block mb-2" style={{ fontSize: "10px", fontWeight: 700 }}>Pourquoi nos &eacute;v&eacute;nements</span>
+              <span className="text-[#D4523A] uppercase tracking-[0.2em] block mb-2" style={{ fontSize: "10px", fontWeight: 700 }}>Pourquoi nos événements</span>
               <h2 className="m-0 mb-6" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(20px, 3vw, 28px)", color: "#1A1A1A" }}>
-                Une dynamique qui profite &agrave; tous
+                Une dynamique qui profite à tous
               </h2>
               <div className="space-y-3">
                 {argumentPoints.map((pt, i) => (
@@ -340,7 +340,7 @@ export function Evenements() {
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-12 lg:py-20">
           <div className="text-center mb-10">
             <span className="text-[#D4523A] uppercase tracking-[0.2em] block mb-2" style={{ fontSize: "10px", fontWeight: 700 }}>Magazine</span>
-            <h2 className="m-0" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(22px, 3vw, 32px)", color: "#1A1A1A" }}>Autour des &eacute;v&eacute;nements</h2>
+            <h2 className="m-0" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(22px, 3vw, 32px)", color: "#1A1A1A" }}>Autour des événements</h2>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
             {articles.map((a, i) => (
@@ -365,7 +365,7 @@ export function Evenements() {
       </section>
 
       {/* PRODUCTS */}
-      <ProductsSection seed="evenements" count={8} title="Shopping &eacute;v&eacute;nements" subtitle="S&eacute;lection du moment" accentColor="#D4523A" />
+      <ProductsSection seed="evenements" count={8} title="Shopping événements" subtitle="Sélection du moment" accentColor="#D4523A" />
 
       {/* CTA */}
       <section className="bg-[#1A1A1A]">
@@ -375,11 +375,11 @@ export function Evenements() {
             Vivez la plateforme au rythme de ses temps forts
           </h2>
           <p className="text-white/35 max-w-lg mx-auto mb-8" style={{ fontSize: "13px", lineHeight: 1.7 }}>
-            Consultez nos &eacute;v&eacute;nements en cours et suivez nos prochaines s&eacute;lections exclusives.
+            Consultez nos événements en cours et suivez nos prochaines sélections exclusives.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
             <input type="email" placeholder="Votre adresse email" className="flex-1 bg-white/8 border border-white/15 px-5 py-3 text-white placeholder-white/25 text-[13px]" />
-            <button className="text-white px-6 py-3 uppercase tracking-[0.12em] hover:opacity-90 transition-opacity" style={{ fontSize: "11px", fontWeight: 700, backgroundColor: "#D4523A" }}>S&rsquo;abonner</button>
+            <button className="text-white px-6 py-3 uppercase tracking-[0.12em] hover:opacity-90 transition-opacity" style={{ fontSize: "11px", fontWeight: 700, backgroundColor: "#D4523A" }}>S’abonner</button>
           </div>
         </div>
       </section>

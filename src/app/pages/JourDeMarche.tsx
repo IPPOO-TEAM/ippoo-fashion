@@ -127,31 +127,31 @@ export function JourDeMarche() {
     {
       id: 1,
       titre: "Vente Flash Mode",
-      description: "50% sur une s&eacute;lection de robes",
+      description: "50% sur une sélection de robes",
       heure: "09:00 - 11:00",
       type: "flash",
       produits: 45,
     },
     {
       id: 2,
-      titre: "Happy Hour Beaut&eacute;",
-      description: "30% sur tous les produits beaut&eacute;",
+      titre: "Happy Hour Beauté",
+      description: "30% sur tous les produits beauté",
       heure: "11:00 - 13:00",
       type: "special",
       produits: 67,
     },
     {
       id: 3,
-      titre: "Bo&icirc;te Surprise",
-      description: "Ouvrez une bo&icirc;te myst&egrave;re et gagnez jusqu'&agrave; -70%",
+      titre: "Boîte Surprise",
+      description: "Ouvrez une boîte mystère et gagnez jusqu'à -70%",
       heure: "13:00 - 15:00",
       type: "surprise",
       produits: 30,
     },
     {
       id: 4,
-      titre: "Fin de Journ&eacute;e Choc",
-      description: "Derni&egrave;res offres avec jusqu'&agrave; -60%",
+      titre: "Fin de Journée Choc",
+      description: "Dernières offres avec jusqu'à -60%",
       heure: "17:00 - 19:00",
       type: "flash",
       produits: 89,
@@ -191,10 +191,10 @@ export function JourDeMarche() {
             </div>
 
             <h1 className="text-4xl md:text-6xl font-bold mb-4">
-              JOUR DE MARCH&Eacute;
+              JOUR DE MARCHÉ
             </h1>
             <p className="text-xl md:text-2xl text-white/90 mb-8">
-              Des offres flash toute la journ&eacute;e • Jusqu'&agrave; -70%
+              Des offres flash toute la journée • Jusqu'à -70%
             </p>
 
             {/* Compte à rebours */}
@@ -235,7 +235,7 @@ export function JourDeMarche() {
           className="bg-white rounded-2xl shadow-2xl p-6"
         >
           <h3 className="text-xl font-bold text-gray-900 mb-4 text-center">
-            Programme de la journ&eacute;e
+            Programme de la journée
           </h3>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
@@ -297,7 +297,7 @@ export function JourDeMarche() {
             Ne Ratez Pas Ces Offres
           </h2>
           <p className="text-xl text-gray-600">
-            Stock limit&eacute; • Valable 2 heures seulement
+            Stock limité • Valable 2 heures seulement
           </p>
         </motion.div>
 
@@ -379,7 +379,7 @@ export function JourDeMarche() {
                         : "bg-gray-200 text-gray-500 cursor-not-allowed"
                     }`}
                   >
-                    {deal.actif ? "Acheter Maintenant" : `Bient&ocirc;t ${deal.heureDebut}`}
+                    {deal.actif ? "Acheter Maintenant" : `Bientôt ${deal.heureDebut}`}
                   </button>
                 </div>
               </motion.div>
@@ -407,13 +407,13 @@ export function JourDeMarche() {
             {[
               {
                 icon: TrendingDown,
-                titre: "R&eacute;ductions Exceptionnelles",
-                desc: "Jusqu'&agrave; -70% sur vos produits pr&eacute;f&eacute;r&eacute;s",
+                titre: "Réductions Exceptionnelles",
+                desc: "Jusqu'à -70% sur vos produits préférés",
               },
               {
                 icon: Zap,
                 titre: "Nouvelles Offres Toutes les 2h",
-                desc: "Des surprises tout au long de la journ&eacute;e",
+                desc: "Des surprises tout au long de la journée",
               },
               {
                 icon: Gift,
@@ -451,10 +451,10 @@ export function JourDeMarche() {
           viewport={{ once: true }}
         >
           <h2 className="text-3xl font-bold text-gray-900 mb-4">
-            Ne Manquez Plus Aucun Jour de March&eacute;
+            Ne Manquez Plus Aucun Jour de Marché
           </h2>
           <p className="text-xl text-gray-600 mb-8">
-            Recevez une notification la veille de chaque &eacute;v&eacute;nement
+            Recevez une notification la veille de chaque événement
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 max-w-md mx-auto">

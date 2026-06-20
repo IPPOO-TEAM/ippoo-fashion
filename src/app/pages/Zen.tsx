@@ -121,7 +121,7 @@ export function Zen() {
       </div>
 
       <StripCTA
-        text="Soins naturels, huiles essentielles et accessoires bien-&ecirc;tre africains"
+        text="Soins naturels, huiles essentielles et accessoires bien-être africains"
         buttonText="Explorer"
         buttonLink="/marketplace"
         variant="accent"
@@ -131,9 +131,9 @@ export function Zen() {
 
       <BannerCTA
         variant="dark"
-        title="Offrez-vous un moment de s&eacute;r&eacute;nit&eacute;"
-        subtitle="D&eacute;couvrez nos rituels bien-&ecirc;tre inspir&eacute;s des traditions africaines et nos produits 100% naturels."
-        buttonText="D&eacute;couvrir les soins"
+        title="Offrez-vous un moment de sérénité"
+        subtitle="Découvrez nos rituels bien-être inspirés des traditions africaines et nos produits 100% naturels."
+        buttonText="Découvrir les soins"
         buttonLink="/cosmetique"
         secondaryText="Lire nos guides"
         secondaryLink="/blog"

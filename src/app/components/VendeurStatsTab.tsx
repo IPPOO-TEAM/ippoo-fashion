@@ -48,7 +48,7 @@ export const VendeurStatsTab = React.memo(({
 
         {/* Top categories */}
         <div className="bg-white p-6 border border-black/5">
-          <h3 className="m-0 mb-5 text-[#1A1A1A]" style={{ fontSize: "14px", fontWeight: 700 }}>Ventes par cat&eacute;gorie</h3>
+          <h3 className="m-0 mb-5 text-[#1A1A1A]" style={{ fontSize: "14px", fontWeight: 700 }}>Ventes par catégorie</h3>
           <div className="space-y-4">
             {[
               { name: "Mode Femme", sales: 67, percent: 43, color: "#D4568A" },
@@ -72,7 +72,7 @@ export const VendeurStatsTab = React.memo(({
 
         {/* Performance metrics */}
         <div className="bg-white p-6 border border-black/5">
-          <h3 className="m-0 mb-5 text-[#1A1A1A]" style={{ fontSize: "14px", fontWeight: 700 }}>M&eacute;triques cl&eacute;s</h3>
+          <h3 className="m-0 mb-5 text-[#1A1A1A]" style={{ fontSize: "14px", fontWeight: 700 }}>Métriques clés</h3>
           <div className="space-y-4">
             {[
               { label: "Panier moyen", value: formatFCFA(18250), change: "+5%", up: true },

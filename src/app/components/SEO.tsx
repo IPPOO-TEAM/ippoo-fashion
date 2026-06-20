@@ -25,7 +25,7 @@ export function SEO({
   noindex = false,
   jsonLd,
 }: SEOProps) {
-  const fullTitle = title ? `${title} — ${SITE_NAME}` : `${SITE_NAME} — Mode africaine`;
+  const fullTitle = title ? `${title} - ${SITE_NAME}` : `${SITE_NAME} - Mode africaine`;
   const canonical = url
     ? url.startsWith("http")
       ? url

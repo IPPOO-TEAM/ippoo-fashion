@@ -177,7 +177,7 @@ export function Blog() {
       </div>
 
       <StripCTA
-        text="Ne manquez aucun article &mdash; abonnez-vous &agrave; la newsletter IPPOO"
+        text="Ne manquez aucun article - abonnez-vous à la newsletter IPPOO"
         buttonText="S'abonner"
         buttonLink="/club-ippoo"
         variant="dark"
@@ -188,7 +188,7 @@ export function Blog() {
       <BannerCTA
         variant="terracotta"
         title="Envie de contribuer au magazine ?"
-        subtitle="Vous &ecirc;tes blogueuse mode, styliste ou passionn&eacute;e de culture africaine ? Proposez votre article."
+        subtitle="Vous êtes blogueuse mode, styliste ou passionnée de culture africaine ? Proposez votre article."
         buttonText="Devenir contributrice"
         buttonLink="/club-ippoo"
         secondaryText="Lire les conditions"

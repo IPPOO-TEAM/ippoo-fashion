@@ -127,7 +127,7 @@ export function Mariages() {
       </div>
 
       <StripCTA
-        text="Robes de mari&eacute;e, costumes de c&eacute;r&eacute;monie et accessoires &mdash; tout pour le grand jour"
+        text="Robes de mariée, costumes de cérémonie et accessoires - tout pour le grand jour"
         buttonText="Voir la collection"
         buttonLink="/catalogue"
         variant="accent"
@@ -138,7 +138,7 @@ export function Mariages() {
       <BannerCTA
         variant="dark"
         title="Planifiez votre mariage avec IPPOO"
-        subtitle="Conseil styling mari&eacute;e, coordination de tenues pour le cortège et guide des dress codes africains."
+        subtitle="Conseil styling mariée, coordination de tenues pour le cortège et guide des dress codes africains."
         buttonText="Prendre rendez-vous"
         buttonLink="/conseil-personnalise"
         secondaryText="Explorer les boutiques"

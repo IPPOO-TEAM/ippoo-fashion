@@ -6,14 +6,14 @@ import { ArrowLeft, Search, MapPin, BadgeCheck, Heart, SlidersHorizontal, X, Che
 import { accent, gold, kenteStripe, mockProfiles } from "./rencontreData";
 
 const filterCategories = [
-  { key: "age", label: "&Acirc;ge", options: ["18-24", "25-30", "31-35", "36-40", "40+"] },
-  { key: "city", label: "Ville", options: ["Abidjan", "Dakar", "Bamako", "Accra", "Conakry", "Ouagadougou", "Lom&eacute;"] },
-  { key: "country", label: "Pays", options: ["C&ocirc;te d'Ivoire", "S&eacute;n&eacute;gal", "Mali", "Ghana", "Guin&eacute;e", "Burkina Faso", "Togo"] },
-  { key: "interest", label: "Int&eacute;r&ecirc;ts", options: ["Mode", "Cuisine", "Voyages", "Musique", "Art", "Sport", "Lecture", "Cin&eacute;ma", "Tech", "Yoga"] },
-  { key: "goal", label: "Objectif", options: ["Relation s&eacute;rieuse", "D&eacute;couvrir", "Amiti&eacute;", "Coup de c&oelig;ur"] },
-  { key: "values", label: "Valeurs", options: ["Famille", "Foi", "Ambition", "Libert&eacute;", "Respect", "Loyaut&eacute;", "Culture"] },
-  { key: "lifestyle", label: "Mode de vie", options: ["Sportif", "Casanier", "Aventurier", "Social", "Cr&eacute;atif", "Studieux"] },
-  { key: "verified", label: "Profil", options: ["V&eacute;rifi&eacute; uniquement", "Avec photos", "En ligne", "Premium"] },
+  { key: "age", label: "ge", options: ["18-24", "25-30", "31-35", "36-40", "40+"] },
+  { key: "city", label: "Ville", options: ["Abidjan", "Dakar", "Bamako", "Accra", "Conakry", "Ouagadougou", "Lomé"] },
+  { key: "country", label: "Pays", options: ["Côte d'Ivoire", "Sénégal", "Mali", "Ghana", "Guinée", "Burkina Faso", "Togo"] },
+  { key: "interest", label: "Intérêts", options: ["Mode", "Cuisine", "Voyages", "Musique", "Art", "Sport", "Lecture", "Cinéma", "Tech", "Yoga"] },
+  { key: "goal", label: "Objectif", options: ["Relation sérieuse", "Découvrir", "Amitié", "Coup de cœur"] },
+  { key: "values", label: "Valeurs", options: ["Famille", "Foi", "Ambition", "Liberté", "Respect", "Loyauté", "Culture"] },
+  { key: "lifestyle", label: "Mode de vie", options: ["Sportif", "Casanier", "Aventurier", "Social", "Créatif", "Studieux"] },
+  { key: "verified", label: "Profil", options: ["Vérifié uniquement", "Avec photos", "En ligne", "Premium"] },
 ];
 
 export function RencontreRecherche() {
@@ -46,7 +46,7 @@ export function RencontreRecherche() {
       <div className="px-4 pt-4 pb-3 flex items-center gap-3">
         <button onClick={() => navigate(-1)}><ArrowLeft size={20} color="#1A1A1A" /></button>
         <div className="flex-1">
-          <h2 style={{ fontSize: "18px", color: "#1A1A1A", fontFamily: "'Playfair Display', serif" }} dangerouslySetInnerHTML={{ __html: "Recherche avanc&eacute;e" }} />
+          <h2 style={{ fontSize: "18px", color: "#1A1A1A", fontFamily: "'Playfair Display', serif" }} dangerouslySetInnerHTML={{ __html: "Recherche avancée" }} />
           <p style={{ fontSize: "10px", color: "#9B9285" }}>{results.length} profils disponibles</p>
         </div>
       </div>
@@ -72,9 +72,9 @@ export function RencontreRecherche() {
         <div className="flex items-center gap-1">
           <span style={{ fontSize: "10px", color: "#9B9285" }}>Trier par :</span>
           <select value={sortBy} onChange={e => setSortBy(e.target.value)} className="outline-none bg-transparent" style={{ fontSize: "10px", color: accent, fontWeight: 600 }}>
-            <option value="compat">Compatibilit&eacute;</option>
-            <option value="age">&Acirc;ge</option>
-            <option value="recent">R&eacute;cent</option>
+            <option value="compat">Compatibilité</option>
+            <option value="age">ge</option>
+            <option value="recent">Récent</option>
           </select>
         </div>
       </div>

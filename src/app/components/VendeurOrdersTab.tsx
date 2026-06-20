@@ -66,7 +66,7 @@ export const VendeurOrdersTab = React.memo(({
                     {order.id}
                     <span className="px-1.5 py-0.5 uppercase tracking-[0.08em]" style={{ fontSize: "7px", fontWeight: 700, color: st.color, backgroundColor: st.bg }}>{st.label}</span>
                   </div>
-                  <div className="text-[#6B6355]" style={{ fontSize: "10px" }}>{order.customer} &bull; {order.items} article{order.items > 1 ? "s" : ""} &bull; {order.date}</div>
+                  <div className="text-[#6B6355]" style={{ fontSize: "10px" }}>{order.customer} • {order.items} article{order.items > 1 ? "s" : ""} • {order.date}</div>
                 </div>
               </div>
               <div className="flex items-center gap-4 pl-11 sm:pl-0">

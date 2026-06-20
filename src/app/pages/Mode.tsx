@@ -185,7 +185,7 @@ export function Mode() {
         </div>
       </div>
 
-      {/* Editorial banner — Group of women */}
+      {/* Editorial banner - Group of women */}
       <section className="relative overflow-hidden bg-[#1A1A1A]">
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-0 items-center">
@@ -224,7 +224,7 @@ export function Mode() {
       </section>
 
       <StripCTA
-        text="Explorez notre catalogue de plus de 2 000 pi&egrave;ces mode africaine"
+        text="Explorez notre catalogue de plus de 2 000 pièces mode africaine"
         buttonText="Voir le catalogue"
         buttonLink="/catalogue"
         variant="accent"
@@ -233,54 +233,54 @@ export function Mode() {
       <ProductsSection seed="mode" accentColor="#B86B5A" title="Shopping mode" subtitle="Nos coups de coeur" />
 
       <DualCTA
-        leftTitle="Conseil personnalis&eacute;"
-        leftDesc="Un styliste IPPOO vous accompagne pour cr&eacute;er votre garde-robe id&eacute;ale, adapt&eacute;e &agrave; votre style et votre morphologie."
+        leftTitle="Conseil personnalisé"
+        leftDesc="Un styliste IPPOO vous accompagne pour créer votre garde-robe idéale, adaptée à votre style et votre morphologie."
         leftButton="Prendre rendez-vous"
         leftLink="/conseil-personnalise"
         rightTitle="Devenir vendeur IPPOO"
-        rightDesc="Vous &ecirc;tes cr&eacute;ateur ou artisan ? Rejoignez notre marketplace et touchez des milliers de clientes."
+        rightDesc="Vous êtes créateur ou artisan ? Rejoignez notre marketplace et touchez des milliers de clientes."
         rightButton="Ouvrir ma boutique"
         rightLink="/espace-vendeur"
       />
 
       <EditorialSection
         accentColor="#B86B5A"
-        tag="H&eacute;ritage culturel"
-        title="Le v&ecirc;tement comme langage, comme"
-        titleAccent="m&eacute;moire visible, comme trace de civilisation"
+        tag="Héritage culturel"
+        title="Le vêtement comme langage, comme"
+        titleAccent="mémoire visible, comme trace de civilisation"
         heroImage="https://images.unsplash.com/photo-1700912679829-bd525d1724a8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxBZnJpY2FuJTIwZmFzaGlvbiUyMGRlc2lnbmVyJTIwZmFicmljJTIwdGV4dGlsZXxlbnwxfHx8fDE3NzQzMDAyOTF8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
         heroImageAlt="Designer africain et textiles"
-        subtitle="Le v&ecirc;tement n'est pas seulement utilitaire : il est langage, m&eacute;moire visible, trace de civilisation."
-        topics={["V&ecirc;tement comme langage", "M&eacute;moire visible", "Trace de civilisation", "Lien musique-mode", "Disco", "Rock", "Punk", "Hip-hop", "Soul", "Funk", "Afrobeat", "RnB"]}
+        subtitle="Le vêtement n'est pas seulement utilitaire : il est langage, mémoire visible, trace de civilisation."
+        topics={["Vêtement comme langage", "Mémoire visible", "Trace de civilisation", "Lien musique-mode", "Disco", "Rock", "Punk", "Hip-hop", "Soul", "Funk", "Afrobeat", "RnB"]}
         blocks={[
           {
             type: "image-text",
             image: "https://images.unsplash.com/photo-1701974833100-2c31f9b18d2c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxBZnJpY2FuJTIwdHJhZGl0aW9uYWwlMjBjZXJlbW9ueSUyMGNvbG9yZnVsJTIwY2xvdGhpbmd8ZW58MXx8fHwxNzc0MzAwMjk4fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
-            imageAlt: "C&eacute;r&eacute;monie traditionnelle",
-            text: "Cette histoire musicale est ins&eacute;parable de l'histoire vestimentaire. Le v&ecirc;tement n'est pas seulement un objet utilitaire destin&eacute; &agrave; couvrir le corps ; il est aussi un langage, un outil d'identification, une m&eacute;moire visible, une trace de civilisation. &Agrave; travers les &eacute;poques, la mode a accompagn&eacute; les mouvements sociaux, les r&eacute;volutions culturelles, les luttes politiques, les appartenances communautaires et les transformations des sensibilit&eacute;s. Chaque tissu raconte un combat, chaque motif porte une parole ancestrale.",
+            imageAlt: "Cérémonie traditionnelle",
+            text: "Cette histoire musicale est inséparable de l'histoire vestimentaire. Le vêtement n'est pas seulement un objet utilitaire destiné à couvrir le corps ; il est aussi un langage, un outil d'identification, une mémoire visible, une trace de civilisation. À travers les époques, la mode a accompagné les mouvements sociaux, les révolutions culturelles, les luttes politiques, les appartenances communautaires et les transformations des sensibilités. Chaque tissu raconte un combat, chaque motif porte une parole ancestrale.",
           },
           {
             type: "quote",
-            quote: "Chaque g&eacute;n&eacute;ration a produit une musique, mais aussi une mani&egrave;re de se pr&eacute;senter au monde. Le disco, le rock, le punk, le hip-hop, la soul, le funk, l'afrobeat ou encore le RnB n'ont pas seulement cr&eacute;&eacute; des sons : ils ont impos&eacute; des silhouettes, des mati&egrave;res, des couleurs, des coupes, des gestes et des attitudes.",
-            quoteAuthor: "IPPOO &Eacute;ditorial",
+            quote: "Chaque génération a produit une musique, mais aussi une manière de se présenter au monde. Le disco, le rock, le punk, le hip-hop, la soul, le funk, l'afrobeat ou encore le RnB n'ont pas seulement créé des sons : ils ont imposé des silhouettes, des matières, des couleurs, des coupes, des gestes et des attitudes.",
+            quoteAuthor: "IPPOO Éditorial",
           },
           {
             type: "full-image",
             image: "https://images.unsplash.com/photo-1733324961705-97bd6cd7f4ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxBZnJpY2FuJTIwZmFzaGlvbiUyMHNob3clMjBydW53YXklMjBtb2RlbCUyMHdhbGtpbmd8ZW58MXx8fHwxNzc0MzAxMTE4fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
-            imageAlt: "D&eacute;fil&eacute; de mode africain",
-            text: "Sur les podiums africains, une nouvelle g&eacute;n&eacute;ration de cr&eacute;ateurs r&eacute;invente les codes et impose sa vision au monde.",
+            imageAlt: "Défilé de mode africain",
+            text: "Sur les podiums africains, une nouvelle génération de créateurs réinvente les codes et impose sa vision au monde.",
           },
           {
             type: "text-image",
             image: "https://images.unsplash.com/photo-1767036840849-4e8f68fa58ad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxoaXAlMjBob3AlMjBzdHJlZXR3ZWFyJTIwdXJiYW4lMjBmYXNoaW9uJTIwYmxhY2t8ZW58MXx8fHwxNzc0MzAwMjk3fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
             imageAlt: "Streetwear urbain",
-            text: "Un style vestimentaire devient alors le prolongement d'une ambiance, d'une revendication ou d'une m&eacute;moire collective. Il ne s'agit donc pas seulement d'esth&eacute;tique, mais de signification. Le v&ecirc;tement devient la trace concr&egrave;te d'un moment historique et l'expression de ceux qui ont voulu marquer leur passage dans le temps. Du wax au streetwear, du boubou au costume, chaque pi&egrave;ce est un manifeste silencieux.",
+            text: "Un style vestimentaire devient alors le prolongement d'une ambiance, d'une revendication ou d'une mémoire collective. Il ne s'agit donc pas seulement d'esthétique, mais de signification. Le vêtement devient la trace concrète d'un moment historique et l'expression de ceux qui ont voulu marquer leur passage dans le temps. Du wax au streetwear, du boubou au costume, chaque pièce est un manifeste silencieux.",
           },
           {
             type: "image-text",
             image: "https://images.unsplash.com/photo-1629160477511-e5e730a661ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxBZnJpY2FuJTIwd29tYW4lMjBjb2xvcmZ1bCUyMHdheCUyMHByaW50JTIwZHJlc3MlMjBwb3J0cmFpdHxlbnwxfHx8fDE3NzQzMDExMTF8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
             imageAlt: "Femme en robe wax",
-            text: "La mode africaine contemporaine puise dans cet h&eacute;ritage immense pour cr&eacute;er des pi&egrave;ces qui parlent &agrave; la fois au pass&eacute; et au futur. Les cr&eacute;ateurs du continent ne copient pas les tendances occidentales : ils proposent une autre vision de l'&eacute;l&eacute;gance, ancr&eacute;e dans la richesse de leurs cultures, la puissance de leurs couleurs et la noblesse de leurs mati&egrave;res.",
+            text: "La mode africaine contemporaine puise dans cet héritage immense pour créer des pièces qui parlent à la fois au passé et au futur. Les créateurs du continent ne copient pas les tendances occidentales : ils proposent une autre vision de l'élégance, ancrée dans la richesse de leurs cultures, la puissance de leurs couleurs et la noblesse de leurs matières.",
           },
         ]}
       />

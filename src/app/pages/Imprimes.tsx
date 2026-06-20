@@ -326,7 +326,7 @@ export function Imprimes() {
       </section>
 
       <StripCTA
-        text="Commandez vos tissus imprim&eacute;s africains &mdash; wax, ankara, bogolan et plus"
+        text="Commandez vos tissus imprimés africains - wax, ankara, bogolan et plus"
         buttonText="Commander"
         buttonLink="/marketplace"
         variant="accent"

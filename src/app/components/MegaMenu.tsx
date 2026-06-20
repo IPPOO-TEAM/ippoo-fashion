@@ -47,7 +47,7 @@ export const megaMenuConfig: MegaMenuCategory[] = [
       {
         title: "Produits",
         items: [
-          { to: "/vetements", label: "V&ecirc;tements" },
+          { to: "/vetements", label: "Vêtements" },
           { to: "/accessoires", label: "Accessoires" },
           { to: "/chaussures", label: "Chaussures" },
           { to: "/bijoux", label: "Bijoux" },
@@ -64,7 +64,7 @@ export const megaMenuConfig: MegaMenuCategory[] = [
       {
         title: "Tendances",
         items: [
-          { to: "/nouveautes", label: "Nouveaut&eacute;s", badge: "NEW" },
+          { to: "/nouveautes", label: "Nouveautés", badge: "NEW" },
           { to: "/tendances", label: "Tendances" },
           { to: "/style", label: "Style" },
           { to: "/luxe", label: "Luxe" },
@@ -72,7 +72,7 @@ export const megaMenuConfig: MegaMenuCategory[] = [
         ],
       },
       {
-        title: "Sp&eacute;cialis&eacute;",
+        title: "Spécialisé",
         items: [
           { to: "/mode-jeune", label: "Mode Jeune" },
           { to: "/mode-durable", label: "Mode Durable" },
@@ -84,39 +84,39 @@ export const megaMenuConfig: MegaMenuCategory[] = [
       {
         title: "Services",
         items: [
-          { to: "/conseil-personnalise", label: "Conseil personnalis&eacute;" },
-          { to: "/evolution-style", label: "&Eacute;volution & Style" },
+          { to: "/conseil-personnalise", label: "Conseil personnalisé" },
+          { to: "/evolution-style", label: "Évolution & Style" },
         ],
       },
     ],
   },
   {
     id: "beaute",
-    label: "Beaut&eacute;",
+    label: "Beauté",
     columns: [
       {
-        title: "Cosm&eacute;tique & Soins",
+        title: "Cosmétique & Soins",
         items: [
-          { to: "/beaute", label: "Beaut&eacute;" },
-          { to: "/cosmetique", label: "Cosm&eacute;tique" },
+          { to: "/beaute", label: "Beauté" },
+          { to: "/cosmetique", label: "Cosmétique" },
           { to: "/maquillage", label: "Maquillage" },
           { to: "/coiffure", label: "Coiffure" },
         ],
       },
       {
-        title: "Bien-&ecirc;tre",
+        title: "Bien-être",
         items: [
-          { to: "/zen", label: "Bien-&Ecirc;tre" },
+          { to: "/zen", label: "Bien-Être" },
           { to: "/forme", label: "Forme" },
           { to: "/sport", label: "Sport" },
-          { to: "/sante-esthetique", label: "Sant&eacute; & Esth&eacute;tique" },
+          { to: "/sante-esthetique", label: "Santé & Esthétique" },
         ],
       },
       {
-        title: "Sp&eacute;cialis&eacute;",
+        title: "Spécialisé",
         items: [
-          { to: "/seduction", label: "&Eacute;rotisme & S&eacute;duction" },
-          { to: "/sexe", label: "Sexe & Bien-&ecirc;tre" },
+          { to: "/seduction", label: "Érotisme & Séduction" },
+          { to: "/sexe", label: "Sexe & Bien-être" },
         ],
       },
     ],
@@ -126,7 +126,7 @@ export const megaMenuConfig: MegaMenuCategory[] = [
     label: "Textile",
     columns: [
       {
-        title: "Mati&egrave;res",
+        title: "Matières",
         items: [
           { to: "/tissus", label: "Tissus" },
           { to: "/textile", label: "Textile" },
@@ -137,14 +137,14 @@ export const megaMenuConfig: MegaMenuCategory[] = [
         title: "Design",
         items: [
           { to: "/motifs", label: "Motifs" },
-          { to: "/imprimes", label: "Imprim&eacute;s" },
+          { to: "/imprimes", label: "Imprimés" },
           { to: "/couleurs", label: "Couleurs" },
         ],
       },
       {
-        title: "Cr&eacute;ation",
+        title: "Création",
         items: [
-          { to: "/decoration", label: "D&eacute;coration" },
+          { to: "/decoration", label: "Décoration" },
           { to: "/formation-stylisme", label: "Formation Stylisme" },
         ],
       },
@@ -155,31 +155,31 @@ export const megaMenuConfig: MegaMenuCategory[] = [
     label: "Culture",
     columns: [
       {
-        title: "G&eacute;n&eacute;rations",
+        title: "Générations",
         items: [
-          { to: "/generations", label: "G&eacute;n&eacute;rations" },
+          { to: "/generations", label: "Générations" },
           { to: "/femmes-fortes", label: "Femmes Fortes" },
           { to: "/femmes-mamans", label: "Femmes & Mamans" },
           { to: "/femmes-enceintes", label: "Femmes Enceintes" },
-          { to: "/nouveau-ne", label: "Nouveau-N&eacute;" },
+          { to: "/nouveau-ne", label: "Nouveau-Né" },
         ],
       },
       {
-        title: "&Eacute;v&eacute;nements",
+        title: "Événements",
         items: [
           { to: "/mariages", label: "Mariages" },
-          { to: "/evenements", label: "&Eacute;v&eacute;nements" },
-          { to: "/evenementiel", label: "&Eacute;v&eacute;nementiel" },
+          { to: "/evenements", label: "Événements" },
+          { to: "/evenementiel", label: "Événementiel" },
           { to: "/traditions-dot", label: "Traditions & Dot" },
         ],
       },
       {
-        title: "H&eacute;ritage",
+        title: "Héritage",
         items: [
           { to: "/cultures", label: "Cultures" },
           { to: "/dimension-culturelle", label: "Dimension Culturelle" },
           { to: "/transmission", label: "Transmission" },
-          { to: "/representation", label: "Repr&eacute;sentation" },
+          { to: "/representation", label: "Représentation" },
         ],
       },
     ],
@@ -199,8 +199,8 @@ export const megaMenuConfig: MegaMenuCategory[] = [
       {
         title: "Accompagnement",
         items: [
-          { to: "/conseil-personnalise", label: "Conseil personnalis&eacute;" },
-          { to: "/mode-therapie", label: "Mode & Th&eacute;rapie" },
+          { to: "/conseil-personnalise", label: "Conseil personnalisé" },
+          { to: "/mode-therapie", label: "Mode & Thérapie" },
           { to: "/entretien", label: "Entretien" },
         ],
       },
@@ -211,7 +211,7 @@ export const megaMenuConfig: MegaMenuCategory[] = [
     label: "Plus",
     columns: [
       {
-        title: "Communaut&eacute;",
+        title: "Communauté",
         items: [
           { to: "/rencontre", label: "Rencontre" },
           { to: "/club-ippoo", label: "Club IPPOO" },

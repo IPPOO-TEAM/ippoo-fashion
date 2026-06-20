@@ -1,4 +1,4 @@
-// Lunettes Products — 7 categories x 100 products each = 700 products
+// Lunettes Products - 7 categories x 100 products each = 700 products
 
 export type LunetteProduct = {
   id: number;

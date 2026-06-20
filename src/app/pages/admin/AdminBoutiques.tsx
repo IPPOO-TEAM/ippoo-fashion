@@ -52,11 +52,11 @@ const initialBoutiques: Boutique[] = [
     {
       id: 2,
       nom: "IPPOO Cocody",
-      adresse: "Angr&eacute; 8&egrave;me Tranche",
+      adresse: "Angré 8ème Tranche",
       ville: "Abidjan",
       telephone: "+225 27 20 45 67 89",
       email: "cocody@ippoo.com",
-      gerant: "Jean-Baptiste Traor&eacute;",
+      gerant: "Jean-Baptiste Traoré",
       horaires: "Lun-Sam 10h-20h",
       statut: "Actif",
       ventes: 18900000,
@@ -84,7 +84,7 @@ const initialBoutiques: Boutique[] = [
       ville: "Abidjan",
       telephone: "+225 27 20 34 56 78",
       email: "yopougon@ippoo.com",
-      gerant: "Amadou Kon&eacute;",
+      gerant: "Amadou Koné",
       horaires: "Lun-Dim 10h-21h",
       statut: "Actif",
       ventes: 9800000,
@@ -93,7 +93,7 @@ const initialBoutiques: Boutique[] = [
     },
     {
       id: 5,
-      nom: "IPPOO Bouak&eacute;",
+      nom: "IPPOO Bouaké",
       adresse: "Centre-Ville, Avenue Ferkessedougou",
       ville: "Bouaké",
       telephone: "+225 27 21 12 34 56",
@@ -112,7 +112,7 @@ const initialBoutiques: Boutique[] = [
       ville: "Yamoussoukro",
       telephone: "+225 27 22 45 67 89",
       email: "yamoussoukro@ippoo.com",
-      gerant: "Ibrahim Sangar&eacute;",
+      gerant: "Ibrahim Sangaré",
       horaires: "Lun-Sam 9h-18h",
       statut: "Inactif",
       ventes: 3200000,
@@ -288,7 +288,7 @@ export function AdminBoutiques() {
             Gestion des Boutiques
           </h1>
           <p className="text-gray-600 mt-1">
-            G&eacute;rez vos boutiques partenaires et points de vente
+            Gérez vos boutiques partenaires et points de vente
           </p>
         </div>
         <button
@@ -384,7 +384,7 @@ export function AdminBoutiques() {
                     {boutique.nom}
                   </h3>
                   <p className="text-sm text-gray-600 mt-1">
-                    G&eacute;rant: {boutique.gerant}
+                    Gérant: {boutique.gerant}
                   </p>
                 </div>
                 <span
@@ -451,7 +451,7 @@ export function AdminBoutiques() {
                   className="flex-1 flex items-center justify-center gap-2 px-3 py-2 bg-[#D4523A] text-white rounded-lg hover:bg-[#B8401F] transition-colors"
                 >
                   <Edit className="w-4 h-4" />
-                  &Eacute;diter
+                  Éditer
                 </button>
                 <button
                   onClick={() => handleDeleteBoutique(boutique)}
@@ -470,7 +470,7 @@ export function AdminBoutiques() {
         <div className="text-center py-12 bg-white rounded-xl border border-gray-200">
           <Store className="w-12 h-12 text-gray-400 mx-auto mb-4" />
           <p className="text-gray-600">
-            Aucune boutique ne correspond aux filtres s&eacute;lectionn&eacute;s
+            Aucune boutique ne correspond aux filtres sélectionnés
           </p>
         </div>
       )}
@@ -676,7 +676,7 @@ export function AdminBoutiques() {
                     {selectedBoutique.nom}
                   </h3>
                   <p className="text-gray-600 mt-1">
-                    G&eacute;rant: {selectedBoutique.gerant}
+                    Gérant: {selectedBoutique.gerant}
                   </p>
                 </div>
                 <span
