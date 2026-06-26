@@ -1,5 +1,5 @@
 import React from "react";
-import { Outlet, Link, useLocation, useNavigate } from "react-router";
+import { Outlet, Link, useLocation, useNavigate, ScrollRestoration } from "react-router";
 import {
   LayoutDashboard,
   Package,
@@ -13,6 +13,7 @@ import {
   Settings,
   Layers,
   Image as ImageIcon,
+  Megaphone,
   LogOut,
   Menu,
   X,
@@ -31,6 +32,7 @@ const adminLinks = [
   { to: "/admin/contenu", label: "Contenu", icon: FileText },
   { to: "/admin/page-builder", label: "Page Builder", icon: Layers },
   { to: "/admin/medias", label: "Médias", icon: ImageIcon },
+  { to: "/admin/publicite", label: "Publicité", icon: Megaphone },
   { to: "/admin/import", label: "Import", icon: Upload },
   { to: "/admin/audit", label: "Audit", icon: Activity },
   { to: "/admin/analytics", label: "Analytics", icon: BarChart3 },
@@ -55,6 +57,7 @@ export function AdminLayout() {
 
   return (
     <div className="min-h-screen bg-[#F8F9FA]">
+      <ScrollRestoration />
       {/* Top bar */}
       <header className="bg-white border-b border-black/8 sticky top-0 z-40">
         <div className="px-4 lg:px-6 py-3 flex items-center justify-between">

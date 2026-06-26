@@ -11,7 +11,7 @@ import { CartProvider } from "./components/CartContext";
 import { useWelcomeReward, WelcomeModal } from "./hooks/useWelcomeReward";
 import { InstallAppPrompt } from "./components/InstallAppPrompt";
 import { ErrorBoundary } from "./components/ErrorBoundary";
-import { SEO, organizationJsonLd } from "./components/SEO";
+import { SEO, organizationJsonLd, websiteJsonLd } from "./components/SEO";
 import { initObservability } from "./utils/observability";
 import { initPerformanceOptimizations } from "./utils/preloadRoutes";
 import { initPerformanceMonitoring } from "./utils/performanceMonitor";
@@ -62,7 +62,7 @@ export default function App() {
   return (
     <HelmetProvider>
       <ErrorBoundary>
-        <SEO jsonLd={organizationJsonLd()} />
+        <SEO jsonLd={[organizationJsonLd(), websiteJsonLd()]} />
         <AuthProvider>
           <CartProvider>
             <ToastProvider>

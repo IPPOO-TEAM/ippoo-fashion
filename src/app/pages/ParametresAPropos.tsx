@@ -146,7 +146,7 @@ export function ParametresAPropos() {
 
         {/* Liens légaux */}
         <div className="space-y-3">
-          <Link to="#" className="flex items-center gap-4 p-5 bg-white border border-black/10 hover:bg-[#FAF8F5] transition-colors">
+          <Link to="/a-propos" className="flex items-center gap-4 p-5 bg-white border border-black/10 hover:bg-[#FAF8F5] transition-colors">
             <FileText size={20} className="text-[#D4523A]" />
             <div className="flex-1">
               <div className="text-[#1A1A1A]" style={{ fontSize: "14px", fontWeight: 700 }}>Conditions d'utilisation</div>
@@ -157,7 +157,7 @@ export function ParametresAPropos() {
             </svg>
           </Link>
 
-          <Link to="#" className="flex items-center gap-4 p-5 bg-white border border-black/10 hover:bg-[#FAF8F5] transition-colors">
+          <Link to="/a-propos" className="flex items-center gap-4 p-5 bg-white border border-black/10 hover:bg-[#FAF8F5] transition-colors">
             <Shield size={20} className="text-[#D4523A]" />
             <div className="flex-1">
               <div className="text-[#1A1A1A]" style={{ fontSize: "14px", fontWeight: 700 }}>Politique de confidentialité</div>
@@ -168,7 +168,7 @@ export function ParametresAPropos() {
             </svg>
           </Link>
 
-          <Link to="#" className="flex items-center gap-4 p-5 bg-white border border-black/10 hover:bg-[#FAF8F5] transition-colors">
+          <Link to="/a-propos" className="flex items-center gap-4 p-5 bg-white border border-black/10 hover:bg-[#FAF8F5] transition-colors">
             <Info size={20} className="text-[#D4523A]" />
             <div className="flex-1">
               <div className="text-[#1A1A1A]" style={{ fontSize: "14px", fontWeight: 700 }}>Licences open source</div>

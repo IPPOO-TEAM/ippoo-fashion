@@ -79,6 +79,7 @@ const AdminAnalyticsLazy = withRetry(() => import("./pages/admin/AdminAnalytics"
 const AdminParametresLazy = withRetry(() => import("./pages/admin/AdminParametres").then(m => ({ Component: m.AdminParametres })));
 const AdminPageBuilderLazy = withRetry(() => import("./pages/admin/AdminPageBuilder").then(m => ({ Component: m.AdminPageBuilder })));
 const AdminMediaLibraryLazy = withRetry(() => import("./pages/admin/AdminMediaLibrary").then(m => ({ Component: m.AdminMediaLibrary })));
+const AdminPubliciteLazy = withRetry(() => import("./pages/admin/AdminPublicite").then(m => ({ Component: m.AdminPublicite })));
 const MarketplaceLazy = withRetry(() => import("./pages/Marketplace").then(m => ({ Component: m.Marketplace })));
 const RelookingLazy = withRetry(() => import("./pages/Relooking").then(m => ({ Component: m.Relooking })));
 const MusiquesLazy = withRetry(() => import("./pages/Musiques").then(m => ({ Component: m.Musiques })));
@@ -397,6 +398,7 @@ export const router = createBrowserRouter([
       { path: "page-builder", lazy: AdminPageBuilderLazy },
       { path: "page-builder/:pageId", lazy: AdminPageBuilderLazy },
       { path: "medias", lazy: AdminMediaLibraryLazy },
+      { path: "publicite", lazy: AdminPubliciteLazy },
     ],
   },
 ]);

@@ -377,7 +377,7 @@ export function BoutiqueDetail() {
                   <ExternalLink size={16} className="text-[#B86B5A] mt-0.5 shrink-0" />
                   <div>
                     <span className="text-[#6B6355] uppercase tracking-wider block mb-0.5" style={{ fontSize: "9px" }}>Site Web</span>
-                    <a href="#" className="text-[#B86B5A] hover:text-[#9A5548] transition-colors" style={{ fontSize: "13px" }}>{boutique.website}</a>
+                    <a href={boutique.website.startsWith("http") ? boutique.website : `https://${boutique.website}`} target="_blank" rel="noopener noreferrer" className="text-[#B86B5A] hover:text-[#9A5548] transition-colors" style={{ fontSize: "13px" }}>{boutique.website}</a>
                   </div>
                 </div>
               </div>
@@ -385,7 +385,7 @@ export function BoutiqueDetail() {
               {/* Social */}
               <div className="border-t border-black/8 mt-4 pt-4 flex gap-3">
                 {boutique.social.instagram && (
-                  <a href="#" className="flex items-center gap-1.5 text-[#6B6355] hover:text-[#B86B5A] transition-colors" style={{ fontSize: "12px" }}>
+                  <a href={`https://instagram.com/${boutique.social.instagram.replace(/^@/, "")}`} target="_blank" rel="noopener noreferrer" className="flex items-center gap-1.5 text-[#6B6355] hover:text-[#B86B5A] transition-colors" style={{ fontSize: "12px" }}>
                     <Instagram size={14} /> {boutique.social.instagram}
                   </a>
                 )}

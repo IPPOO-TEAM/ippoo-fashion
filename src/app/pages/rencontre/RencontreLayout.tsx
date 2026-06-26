@@ -1,5 +1,5 @@
 import React from "react";
-import { Outlet, useLocation, useNavigate } from "react-router";
+import { Outlet, useLocation, useNavigate, ScrollRestoration } from "react-router";
 import { Heart, Search, MessageCircle, CalendarHeart, User } from "lucide-react";
 import { ArrowLeft } from "lucide-react";
 import { RequireAuth } from "../../contexts/AuthContext";
@@ -24,6 +24,7 @@ function RencontreLayoutInner() {
 
   return (
     <div style={{ backgroundColor: "#FFFFFF", minHeight: "100vh", paddingBottom: "70px" }}>
+      <ScrollRestoration />
       {/* Top bar */}
       <div className="sticky top-0 z-40" style={{ backgroundColor: "#FFFFFF", borderBottom: "1px solid #F5F5F5", boxShadow: "0 1px 3px rgba(0,0,0,0.05)" }}>
         <div className="max-w-[600px] mx-auto px-4 py-3 flex items-center justify-between">

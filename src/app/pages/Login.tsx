@@ -247,7 +247,7 @@ export function Login() {
               Mode • Beaute • Culture
             </span>
             <div className="flex items-center gap-3">
-              <a href="#" className="text-white/30 hover:text-white/60 transition-colors">
+              <a href="/a-propos" className="text-white/30 hover:text-white/60 transition-colors">
                 <Instagram size={14} />
               </a>
             </div>
@@ -531,11 +531,11 @@ export function Login() {
                           style={{ fontSize: "12px", lineHeight: 1.5 }}
                         >
                           J'accepte les{" "}
-                          <a href="#" className="text-[#B86B5A] underline">
+                          <a href="/a-propos" className="text-[#B86B5A] underline">
                             conditions d'utilisation
                           </a>{" "}
                           et la{" "}
-                          <a href="#" className="text-[#B86B5A] underline">
+                          <a href="/a-propos" className="text-[#B86B5A] underline">
                             politique de confidentialite
                           </a>
                         </label>
@@ -681,13 +681,13 @@ export function Login() {
             &copy; 2026 IPPOO Fashion
           </span>
           <div className="flex gap-4">
-            <a href="#" className="text-[#6B6355]/30 hover:text-[#6B6355] transition-colors" style={{ fontSize: "10px" }}>
+            <a href="/a-propos" className="text-[#6B6355]/30 hover:text-[#6B6355] transition-colors" style={{ fontSize: "10px" }}>
               Aide
             </a>
-            <a href="#" className="text-[#6B6355]/30 hover:text-[#6B6355] transition-colors" style={{ fontSize: "10px" }}>
+            <a href="/a-propos" className="text-[#6B6355]/30 hover:text-[#6B6355] transition-colors" style={{ fontSize: "10px" }}>
               Confidentialite
             </a>
-            <a href="#" className="text-[#6B6355]/30 hover:text-[#6B6355] transition-colors" style={{ fontSize: "10px" }}>
+            <a href="/a-propos" className="text-[#6B6355]/30 hover:text-[#6B6355] transition-colors" style={{ fontSize: "10px" }}>
               Conditions
             </a>
           </div>

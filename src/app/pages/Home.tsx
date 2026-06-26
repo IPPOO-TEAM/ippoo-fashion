@@ -7,6 +7,7 @@ import { VirtualizedStories } from "../components/VirtualizedStories";
 import { DeferredSection } from "../components/DeferredSection";
 import { OptimizedSection } from "../components/OptimizedSection";
 import { HeroCarousel } from "../components/HeroCarousel";
+import { AdSlot } from "../components/AdCarousel";
 import { OptimizedPillarGrid } from "../components/OptimizedPillarGrid";
 import { OptimizedArticleGrid } from "../components/OptimizedArticleGrid";
 import { motion, AnimatePresence } from "../utils/motion-shim";
@@ -510,6 +511,9 @@ export function Home() {
 
       {/* ═══ HERO - A LA UNE ═══ */}
       <HeroCarousel slides={heroSlides} decorativeImage={figLuxuryBags} />
+
+      {/* ═══ CARROUSEL PUBLICITAIRE (éditable depuis l'admin) ═══ */}
+      <AdSlot placement="home-hero" />
 
       {phase >= 1 && <>
       {/* ═══ L'UNIVERS IPPOO FASHION - Manifeste éditorial ═══ */}

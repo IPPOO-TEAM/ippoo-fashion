@@ -1,5 +1,5 @@
 import React from "react";
-import { Outlet, Link, useLocation } from "react-router";
+import { Outlet, Link, useLocation, ScrollRestoration } from "react-router";
 import { Menu, X, Search, Instagram, Youtube, Mail, Twitter, Facebook, Linkedin, User, LogIn, LogOut, UserPlus, ArrowRight, ChevronRight, LayoutDashboard, Store, ShoppingBag, Settings, Heart, MapPin, Lock } from "lucide-react";
 import { useAuth } from "../contexts/AuthContext";
 import figTwoWomen from "figma:asset/9191ce9de5efb1813bbc422666f3cba5208ad70f.png";
@@ -169,6 +169,8 @@ export function LayoutCompact() {
 
   return (
     <div className="min-h-screen flex flex-col bg-white">
+      {/* Haut de page à chaque navigation ; position restaurée au retour (back/forward) */}
+      <ScrollRestoration />
       {/* Top bar */}
       <div className="bg-[#1A1A1A] text-white/70 hidden lg:block" style={{ fontSize: "11px" }}>
         <div className="max-w-[1400px] mx-auto px-8 py-2 flex items-center justify-between">
@@ -555,9 +557,9 @@ export function LayoutCompact() {
               }}
             />
             <div className="flex items-center gap-6">
-              <a href="#" className="text-white/30 hover:text-white/60 transition-colors" style={{ fontSize: "11px" }}>Mentions légales</a>
-              <a href="#" className="text-white/30 hover:text-white/60 transition-colors" style={{ fontSize: "11px" }}>Confidentialité</a>
-              <a href="#" className="text-white/30 hover:text-white/60 transition-colors" style={{ fontSize: "11px" }}>Contact</a>
+              <Link to="/a-propos" className="text-white/30 hover:text-white/60 transition-colors" style={{ fontSize: "11px" }}>Mentions légales</Link>
+              <Link to="/a-propos" className="text-white/30 hover:text-white/60 transition-colors" style={{ fontSize: "11px" }}>Confidentialité</Link>
+              <a href="mailto:ippooz.up.2@gmail.com" className="text-white/30 hover:text-white/60 transition-colors" style={{ fontSize: "11px" }}>Contact</a>
               <LanguageSwitcher />
             </div>
           </div>

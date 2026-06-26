@@ -494,7 +494,7 @@ export function Boutiques() {
                             style={{ fontSize: "11px" }}>
                             Voir la boutique <ChevronRight size={13} />
                           </Link>
-                          <a href="#" className="text-[#6B6355]/50 hover:text-[#6B6355] transition-colors flex items-center gap-1" style={{ fontSize: "11px" }}>
+                          <a href={b.website.startsWith("http") ? b.website : `https://${b.website}`} target="_blank" rel="noopener noreferrer" className="text-[#6B6355]/50 hover:text-[#6B6355] transition-colors flex items-center gap-1" style={{ fontSize: "11px" }}>
                             <ExternalLink size={11} /> {b.website}
                           </a>
                         </div>
