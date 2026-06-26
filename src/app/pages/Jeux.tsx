@@ -1,18 +1,6 @@
 import React from "react";
 import { motion, AnimatePresence } from "../utils/motion-shim";
-import {
-  Trophy,
-  Gift,
-  Zap,
-  Star,
-  Sparkles,
-  Award,
-  Target,
-  Ticket,
-  Clock,
-  Users,
-  TrendingUp,
-} from "lucide-react";
+import { Trophy, Gift, Zap, Sparkles, Award, Target, Ticket, Clock, Users, TrendingUp } from "lucide-react";
 import { EditableSection } from "../components/cms/EditableSection";
 
 interface WheelSegment {

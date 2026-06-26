@@ -2,14 +2,7 @@ import React from "react";
 import { Link } from "react-router";
 import { motion, AnimatePresence } from "../utils/motion-shim";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
-import {
-  Crown, Star, Gift, Users, Sparkles, ArrowRight, Check, Lock,
-  ChevronRight, Heart, ShieldCheck, Zap, BookOpen, Calendar,
-  Target, Palette, Scissors, Eye, ShoppingBag, Gem,
-  Shirt, Sun, Glasses, Brush, Play, Download, MessageCircle,
-  ChevronDown, X, Award, Clock, TrendingUp, Layers, Coffee,
-  CheckCircle, Feather, Flame, Lightbulb, ArrowDown
-} from "lucide-react";
+import { Crown, Sparkles, Gift, Users, ArrowRight, Check, Lock, ChevronRight, Heart, ShieldCheck, Zap, BookOpen, Calendar, Target, Palette, Scissors, Eye, ShoppingBag, Gem, Shirt, Sun, Glasses, Brush, Play, Download, MessageCircle, ChevronDown, X, Award, Clock, TrendingUp, Layers, Coffee, CheckCircle, Feather, Flame, Lightbulb, ArrowDown } from "lucide-react";
 import { EditableSection } from "../components/cms/EditableSection";
 
 const img = {
@@ -574,7 +567,7 @@ export function ClubIPPOO() {
               <motion.div key={t.name} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.1 }}
                 className="bg-white p-6 border border-black/5">
                 <div className="flex items-center gap-0.5 mb-4">
-                  {Array.from({ length: 5 }, (_, si) => <Star key={si} size={12} className="text-[#C9A84C] fill-[#C9A84C]" />)}
+                  {Array.from({ length: 5 }, (_, si) => <Sparkles key={si} size={12} className="text-[#C9A84C] fill-[#C9A84C]" />)}
                 </div>
                 <p className="text-[#1A1A1A] m-0 mb-5" style={{ fontSize: "14px", lineHeight: 1.8, fontStyle: "italic" }}>
                   &laquo; {t.text} &raquo;

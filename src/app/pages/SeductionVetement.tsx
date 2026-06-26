@@ -2,7 +2,7 @@ import React from "react";
 import { Link } from "react-router";
 import { motion } from "../utils/motion-shim";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
-import { Feather, ArrowRight, Check, ChevronRight, Star, Eye, Clock, Shirt, Sparkles, Heart, Scissors } from "lucide-react";
+import { Feather, ArrowRight, Check, ChevronRight, Sparkles, Eye, Clock, Shirt, Heart, Scissors } from "lucide-react";
 import { ProductsSection } from "../components/ProductsSection";
 import { EditableSection } from "../components/cms/EditableSection";
 
@@ -23,7 +23,7 @@ const matieres = [
   { nom: "Soie & Satin", effet: "Captent la lumi\u00e8re, effleurent la peau, cr\u00e9ent un mouvement fluide et sensuel.", icon: Sparkles },
   { nom: "Cr\u00eape & Jersey", effet: "Tombent avec gr\u00e2ce, \u00e9pousent les formes sans coller. Le confort de l'\u00e9l\u00e9gance.", icon: Feather },
   { nom: "Dentelle & Tulle", effet: "R\u00e9v\u00e8lent par transparence, jouent avec l'imaginaire. Le charme du d\u00e9voilement subtil.", icon: Heart },
-  { nom: "Cuir & Velours", effet: "Affirment la pr\u00e9sence, ajoutent de la texture et du caract\u00e8re. Pour une s\u00e9duction assumée.", icon: Star },
+  { nom: "Cuir & Velours", effet: "Affirment la pr\u00e9sence, ajoutent de la texture et du caract\u00e8re. Pour une s\u00e9duction assumée.", icon: Sparkles },
 ];
 
 const articles = [

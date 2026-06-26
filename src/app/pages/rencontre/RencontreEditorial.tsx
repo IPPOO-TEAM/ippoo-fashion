@@ -2,7 +2,7 @@ import React from "react";
 import { useNavigate } from "react-router";
 import { motion } from "../../utils/motion-shim";
 import { ImageWithFallback } from "../../components/figma/ImageWithFallback";
-import { ArrowLeft, BookOpen, Clock, Heart, Star, ChevronRight, Bookmark, Share2, TrendingUp } from "lucide-react";
+import { ArrowLeft, BookOpen, Clock, Heart, Sparkles, ChevronRight, Bookmark, Share2, TrendingUp } from "lucide-react";
 import { accent, gold, kenteStripe, mockProfiles } from "./rencontreData";
 import { EditableSection } from "../../components/cms/EditableSection";
 

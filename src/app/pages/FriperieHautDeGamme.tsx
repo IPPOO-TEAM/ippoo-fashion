@@ -1,11 +1,7 @@
 import React from "react";
 import { Link } from "react-router";
 import { motion } from "../utils/motion-shim";
-import {
-  ArrowRight, Star, Shield, Eye, Gem, Crown, Sparkles,
-  CheckCircle, Globe, Award, TrendingUp, Heart, Package,
-  ChevronRight, Shirt, ShoppingBag, Layers, MapPin, ExternalLink, Building2, Tag, SlidersHorizontal, Search, ChevronDown
-} from "lucide-react";
+import { ArrowRight, Sparkles, Shield, Eye, Gem, Crown, CheckCircle, Globe, Award, TrendingUp, Heart, Package, ChevronRight, Shirt, ShoppingBag, Layers, MapPin, ExternalLink, Building2, Tag, SlidersHorizontal, Search, ChevronDown } from "lucide-react";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 import { EditableSection } from "../components/cms/EditableSection";
 
@@ -67,7 +63,7 @@ const engagements = [
   { icon: Globe, title: "Provenances reconnues", desc: "Des circuits vérifiés en Italie, France, Europe et Asie, pour un niveau supérieur de qualité." },
   { icon: Award, title: "Valeur stylistique", desc: "Des pièces à forte présence visuelle, adaptées à une garde-robe affirmée ou à la revente sélective." },
   { icon: TrendingUp, title: "Accessibilité avantageuse", desc: "Des tarifs plus avantageux que les circuits classiques du neuf, sans concession sur l'image et le style." },
-  { icon: Star, title: "Rareté relative", desc: "Des pièces plus rares, plus soignées et plus valorisantes, introuvables dans le circuit courant." },
+  { icon: Sparkles, title: "Rareté relative", desc: "Des pièces plus rares, plus soignées et plus valorisantes, introuvables dans le circuit courant." },
   { icon: Heart, title: "Pour amateurs & pros", desc: "S'adresse aux amateurs de belles pièces, revendeurs spécialisés, stylistes et créateurs d'image." },
 ];
 
@@ -558,7 +554,7 @@ export function FriperieHautDeGamme() {
                       <div className="flex items-center gap-2 mb-3">
                         <div className="flex items-center gap-0.5">
                           {Array.from({ length: 5 }, (_, si) => (
-                            <Star key={si} size={10} className={si < Math.floor(prod.rating) ? "text-[#E8A830] fill-[#E8A830]" : "text-[#E8DCCB]"} />
+                            <Sparkles key={si} size={10} className={si < Math.floor(prod.rating) ? "text-[#E8A830] fill-[#E8A830]" : "text-[#E8DCCB]"} />
                           ))}
                         </div>
                         <span className="text-[#6B6355]" style={{ fontSize: "10px", fontWeight: 700 }}>{prod.rating} ({prod.reviews})</span>

@@ -1,7 +1,7 @@
 import React from "react";
 import { useNavigate } from "react-router";
 import { ImageWithFallback } from "../../components/figma/ImageWithFallback";
-import { Camera, Edit3, MapPin, BadgeCheck, Settings, Crown, Heart, Eye, Star, LogOut, ChevronRight, Bell, Shield, Palette, BarChart3, Bookmark, HelpCircle, BadgeCheck as Verify, Brain } from "lucide-react";
+import { Camera, Edit3, MapPin, BadgeCheck, Settings, Crown, Heart, Eye, Sparkles, LogOut, ChevronRight, Bell, Shield, Palette, BarChart3, Bookmark, HelpCircle, BadgeCheck as Verify, Brain } from "lucide-react";
 import { accent, gold } from "./rencontreData";
 
 const myProfile = {
@@ -20,7 +20,7 @@ const myProfile = {
 const stats = [
   { icon: Heart, label: "Likes reçus", value: "34", color: accent },
   { icon: Eye, label: "Visites profil", value: "128", color: gold },
-  { icon: Star, label: "Super likes", value: "5", color: "#7C3AED" },
+  { icon: Sparkles, label: "Super likes", value: "5", color: "#7C3AED" },
 ];
 
 const menuItems = [

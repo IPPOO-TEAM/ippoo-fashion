@@ -2,7 +2,7 @@ import React from "react";
 import { Link } from "react-router";
 import { motion } from "../utils/motion-shim";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
-import { MapPin, Clock, Star, Phone, ExternalLink, Search, Filter, Heart, ChevronRight, Sparkles, Tag, Store, ArrowRight, CheckCircle, Users, TrendingUp, Globe } from "lucide-react";
+import { MapPin, Clock, Sparkles, Phone, ExternalLink, Search, Filter, Heart, ChevronRight, Tag, Store, ArrowRight, CheckCircle, Users, TrendingUp, Globe } from "lucide-react";
 import { ProductsSection } from "../components/ProductsSection";
 import { FeaturesMarketplace } from "../components/FeaturesMarketplace";
 import figLuxuryBags from "figma:asset/c1dc9400f81183975c1e070d77f14e446e0d6207.png";
@@ -238,7 +238,7 @@ function StarRating({ rating }: { rating: number }) {
   return (
     <div className="flex items-center gap-0.5">
       {Array.from({ length: 5 }).map((_, i) => (
-        <Star key={i} size={12} className={i < Math.floor(rating) ? "text-[#E8A830] fill-[#E8A830]" : i < rating ? "text-[#E8A830] fill-[#E8A830]/50" : "text-[#E8DCCB]"} />
+        <Sparkles key={i} size={12} className={i < Math.floor(rating) ? "text-[#E8A830] fill-[#E8A830]" : i < rating ? "text-[#E8A830] fill-[#E8A830]/50" : "text-[#E8DCCB]"} />
       ))}
     </div>
   );

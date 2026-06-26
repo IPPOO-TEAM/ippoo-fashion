@@ -3,7 +3,7 @@ import { Link } from "react-router";
 import { motion } from "../utils/motion-shim";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 import { EditorialSection } from "../components/EditorialSection";
-import { ArrowRight, Music, Headphones, Mic, Play, Star, Clock, TrendingUp, Heart, Eye, Lightbulb, ChevronRight } from "lucide-react";
+import { ArrowRight, Music, Headphones, Mic, Play, Sparkles, Clock, TrendingUp, Heart, Eye, Lightbulb, ChevronRight } from "lucide-react";
 import { EditableSection } from "../components/cms/EditableSection";
 
 const img = {

@@ -2,10 +2,7 @@ import React from "react";
 import { useParams, Link } from "react-router";
 import { motion } from "../utils/motion-shim";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
-import {
-  ArrowLeft, Star, Heart, ShoppingBag, ChevronDown, Filter,
-  Search, SlidersHorizontal, X, ChevronRight
-} from "lucide-react";
+import { ArrowLeft, Sparkles, Heart, ShoppingBag, ChevronDown, Filter, Search, SlidersHorizontal, X, ChevronRight } from "lucide-react";
 import { getMarketplaceProductsByCategory, marketplaceCategories, type MarketplaceProd } from "../data/marketplaceProducts";
 
 function formatFCFA(n: number) { return n.toLocaleString("fr-FR") + " FCFA"; }
@@ -147,7 +144,7 @@ export function MarketplaceCategory() {
                         </h3>
                         <div className="flex items-center gap-1 mb-1.5">
                           {Array.from({ length: 5 }, (_, si) => (
-                            <Star key={si} size={8} className={si < Math.floor(item.rating) ? "text-[#D4B68A] fill-[#D4B68A]" : "text-[#E8DCCB]"} />
+                            <Sparkles key={si} size={8} className={si < Math.floor(item.rating) ? "text-[#D4B68A] fill-[#D4B68A]" : "text-[#E8DCCB]"} />
                           ))}
                           <span className="text-[#6B6355] ml-0.5" style={{ fontSize: "9px" }}>({item.reviews})</span>
                         </div>

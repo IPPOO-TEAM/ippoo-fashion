@@ -2,7 +2,7 @@ import React from "react";
 import { Link } from "react-router";
 import { motion } from "../utils/motion-shim";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
-import { Heart, Clock, Eye, Star, Sparkles, Droplets, Wind, Flower2 } from "lucide-react";
+import { Heart, Clock, Eye, Sparkles, Droplets, Wind, Flower2 } from "lucide-react";
 import { ProductsSection } from "../components/ProductsSection";
 import { EditableSection } from "../components/cms/EditableSection";
 
@@ -13,7 +13,7 @@ const img = {
 const familles = [
   { nom: "Orientales & Ambrées", desc: "Vanille, ambre, musc, bois de santal. Des parfums enveloppants et sensuels, id\u00e9aux pour le soir et les moments intimes.", teintes: ["#92400E", "#D4B68A", "#B86B5A"], icon: Sparkles, occasion: "Soir\u00e9e, rendez-vous, hiver", signature: "Myst\u00e8re, chaleur, profondeur" },
   { nom: "Florales Intenses", desc: "Rose, jasmin, tubéreuse, pivoine. Des fleurs puissantes qui marquent la présence sans être envahissantes.", teintes: ["#D4568A", "#8B2252", "#F5D0C5"], icon: Flower2, occasion: "Printemps, mariage, brunch", signature: "F\u00e9minit\u00e9, romance, \u00e9l\u00e9gance" },
-  { nom: "Bois\u00e9es & \u00c9pic\u00e9es", desc: "C\u00e8dre, v\u00e9tiver, poivre, cardamome. Des notes qui affirment le caract\u00e8re et cr\u00e9ent une aura d'autorit\u00e9.", teintes: ["#1A1A1A", "#6B4A8A", "#2F4F4F"], icon: Star, occasion: "Bureau, conf\u00e9rence, automne", signature: "Caract\u00e8re, assurance, force" },
+  { nom: "Bois\u00e9es & \u00c9pic\u00e9es", desc: "C\u00e8dre, v\u00e9tiver, poivre, cardamome. Des notes qui affirment le caract\u00e8re et cr\u00e9ent une aura d'autorit\u00e9.", teintes: ["#1A1A1A", "#6B4A8A", "#2F4F4F"], icon: Sparkles, occasion: "Bureau, conf\u00e9rence, automne", signature: "Caract\u00e8re, assurance, force" },
   { nom: "Fra\u00eeches & Agrumes", desc: "Bergamote, citron, n\u00e9roli, mandarine. La l\u00e9g\u00e8ret\u00e9 lumineuse pour une s\u00e9duction solaire et d\u00e9contract\u00e9e.", teintes: ["#10B981", "#FDE68A", "#A7F3D0"], icon: Wind, occasion: "\u00c9t\u00e9, journ\u00e9e, sport chic", signature: "\u00c9nergie, fra\u00eecheur, vitalit\u00e9" },
 ];
 
@@ -95,7 +95,7 @@ export function SeductionParfum() {
                   <p className="text-[#6B6355] m-0 mb-4" style={{ fontSize: "13px", lineHeight: 1.7 }}>{f.desc}</p>
                   <div className="flex flex-wrap gap-3">
                     <div className="flex items-center gap-1.5">
-                      <Star size={11} className="text-[#C9A84C]" />
+                      <Sparkles size={11} className="text-[#C9A84C]" />
                       <span className="text-[#6B6355]" style={{ fontSize: "11px" }}>{f.occasion}</span>
                     </div>
                     <div className="flex items-center gap-1.5">

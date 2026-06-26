@@ -2,11 +2,7 @@ import React from "react";
 import { Link } from "react-router";
 import { motion, AnimatePresence } from "../utils/motion-shim";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
-import {
-  ArrowRight, GraduationCap, Scissors, Palette, Ruler, BookOpen, Users, Award, Clock, Star,
-  CheckCircle, ChevronDown, ChevronRight, Shirt, Sparkles, Heart, Flame, ShoppingBag, Eye,
-  Calendar, Target, FileText, Video, Headphones, Download, Layers, Shield,
-} from "lucide-react";
+import { ArrowRight, GraduationCap, Scissors, Palette, Ruler, BookOpen, Users, Award, Clock, Sparkles, CheckCircle, ChevronDown, ChevronRight, Shirt, Heart, Flame, ShoppingBag, Eye, Calendar, Target, FileText, Video, Headphones, Download, Layers, Shield } from "lucide-react";
 import { EditableSection } from "../components/cms/EditableSection";
 
 const img = {
@@ -192,7 +188,7 @@ const formations: Formation[] = [
   },
   {
     id: "evenements",
-    icon: Star,
+    icon: Sparkles,
     title: "Événements, Mariage & Tenues Élégantes",
     subtitle: "Briller dans les moments où l'image devient très visible",
     color: "#D4568A",

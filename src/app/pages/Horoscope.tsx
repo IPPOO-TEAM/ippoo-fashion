@@ -1,10 +1,7 @@
 import React from "react";
 import { Link } from "react-router";
 import { motion } from "../utils/motion-shim";
-import {
-  Sparkles, ArrowRight, Moon, Star, Heart, Flame, Droplets, Wind, Mountain,
-  Calendar, ChevronRight,
-} from "lucide-react";
+import { Sparkles, ArrowRight, Moon, Heart, Flame, Droplets, Wind, Mountain, Calendar, ChevronRight } from "lucide-react";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 import { allSigns, horoscopeImages, elementImages } from "../data/horoscopeData";
 import { ZodiacIcon } from "../components/ZodiacIcon";
@@ -373,7 +370,7 @@ export function Horoscope() {
               viewport={{ once: true }}
             >
               <div className="inline-flex items-center gap-2 bg-white/5 border border-white/10 rounded-full px-4 py-1.5 mb-5">
-                <Star size={12} className="text-[#D4B68A]" />
+                <Sparkles size={12} className="text-[#D4B68A]" />
                 <span className="text-[#D4B68A] uppercase tracking-[0.25em]" style={{ fontSize: "9px", fontWeight: 700 }}>
                   Insight cosmique
                 </span>

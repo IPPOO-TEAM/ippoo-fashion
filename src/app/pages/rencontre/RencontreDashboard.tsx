@@ -1,7 +1,7 @@
 import React from "react";
 import { useNavigate } from "react-router";
 import { motion } from "../../utils/motion-shim";
-import { ArrowLeft, Heart, Eye, Star, MessageCircle, Users, TrendingUp, TrendingDown, BarChart3, Target, Zap, Crown, Calendar } from "lucide-react";
+import { ArrowLeft, Heart, Eye, Sparkles, MessageCircle, Users, TrendingUp, TrendingDown, BarChart3, Target, Zap, Crown, Calendar } from "lucide-react";
 import { accent, gold, kenteStripe } from "./rencontreData";
 
 const weekDays = ["Lun", "Mar", "Mer", "Jeu", "Ven", "Sam", "Dim"];
@@ -12,7 +12,7 @@ const weeklyMatches = [0, 1, 0, 2, 1, 3, 1];
 const topStats = [
   { icon: Eye, label: "Visites cette semaine", value: "235", change: "+18%", up: true, color: gold },
   { icon: Heart, label: "Likes reçus", value: "59", change: "+12%", up: true, color: accent },
-  { icon: Star, label: "Super likes", value: "8", change: "+3", up: true, color: "#7C3AED" },
+  { icon: Sparkles, label: "Super likes", value: "8", change: "+3", up: true, color: "#7C3AED" },
   { icon: Users, label: "Matchs", value: "8", change: "+5", up: true, color: "#22C55E" },
 ];
 
@@ -27,7 +27,7 @@ const compatibilityBreakdown = [
 const recentActivity = [
   { type: "like", name: "Aminata", time: "Il y a 2h", icon: Heart, color: accent },
   { type: "visit", name: "Kwame", time: "Il y a 3h", icon: Eye, color: gold },
-  { type: "super", name: "Aissatou", time: "Il y a 5h", icon: Star, color: "#7C3AED" },
+  { type: "super", name: "Aissatou", time: "Il y a 5h", icon: Sparkles, color: "#7C3AED" },
   { type: "match", name: "Ibrahim", time: "Il y a 8h", icon: Users, color: "#22C55E" },
   { type: "message", name: "Nadia", time: "Il y a 12h", icon: MessageCircle, color: "#3B82F6" },
   { type: "like", name: "Moussa", time: "Hier", icon: Heart, color: accent },

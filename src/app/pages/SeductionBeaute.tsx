@@ -2,7 +2,7 @@ import React from "react";
 import { Link } from "react-router";
 import { motion } from "../utils/motion-shim";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
-import { Sparkles, Clock, Eye, Heart, Star, Droplets, Sun, Palette } from "lucide-react";
+import { Sparkles, Clock, Eye, Heart, Droplets, Sun, Palette } from "lucide-react";
 import { ProductsSection } from "../components/ProductsSection";
 import { EditableSection } from "../components/cms/EditableSection";
 
@@ -85,7 +85,7 @@ export function SeductionBeaute() {
                 <div className="space-y-1.5">
                   {p.tips.map((t, ti) => (
                     <div key={ti} className="flex items-start gap-2">
-                      <Star size={10} className="mt-1 shrink-0" style={{ color: p.color }} />
+                      <Sparkles size={10} className="mt-1 shrink-0" style={{ color: p.color }} />
                       <span className="text-[#6B6355]" style={{ fontSize: "11px" }}>{t}</span>
                     </div>
                   ))}

@@ -1,7 +1,7 @@
 import React from "react";
 import { useNavigate } from "react-router";
 import { ImageWithFallback } from "../../components/figma/ImageWithFallback";
-import { Heart, X, Star, MapPin, BadgeCheck, RefreshCw, Zap, ChevronDown, SlidersHorizontal, Eye, Briefcase, Ruler } from "lucide-react";
+import { Heart, X, Sparkles, MapPin, BadgeCheck, RefreshCw, Zap, ChevronDown, SlidersHorizontal, Eye, Briefcase, Ruler } from "lucide-react";
 import { accent, gold, mockProfiles } from "./rencontreData";
 import { EditableSection } from "../../components/cms/EditableSection";
 
@@ -165,7 +165,7 @@ export function RencontreMatching() {
           )}
           {action === "super" && (
             <div className="absolute top-1/3 left-1/2 -translate-x-1/2">
-              <Star size={70} color={gold} fill={gold} />
+              <Sparkles size={70} color={gold} fill={gold} />
             </div>
           )}
 
@@ -253,7 +253,7 @@ export function RencontreMatching() {
             <Heart size={28} color="#FFF" />
           </button>
           <button onClick={() => handleAction("super")} className="rounded-full flex items-center justify-center transition-all hover:scale-110" style={{ width: "40px", height: "40px", border: `2px solid ${gold}30`, backgroundColor: `${gold}05` }}>
-            <Star size={16} color={gold} />
+            <Sparkles size={16} color={gold} />
           </button>
           <button onClick={() => navigate("/rencontre/premium")} className="rounded-full flex items-center justify-center transition-all hover:scale-110" style={{ width: "52px", height: "52px", backgroundColor: "#3B82F6", boxShadow: "0 6px 20px rgba(59,130,246,0.3)" }}>
             <Zap size={22} color="#FFF" />

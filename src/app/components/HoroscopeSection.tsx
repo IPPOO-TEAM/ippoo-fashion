@@ -1,6 +1,6 @@
 import React from "react";
 import { Link } from "react-router";
-import { Sparkles, ChevronLeft, ChevronRight, Heart, Palette, Star, ArrowRight } from "lucide-react";
+import { Sparkles, ChevronLeft, ChevronRight, Heart, Palette, ArrowRight } from "lucide-react";
 import { allSigns } from "../data/horoscopeData";
 import { ZodiacIcon } from "./ZodiacIcon";
 

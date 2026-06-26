@@ -1,7 +1,7 @@
 import React from "react";
 import { useNavigate } from "react-router";
 import { motion } from "../../utils/motion-shim";
-import { ArrowLeft, MessageCircle, Heart, Sparkles, Shuffle, ChevronRight, Play, Lightbulb, Users, Coffee, Star, Flame } from "lucide-react";
+import { ArrowLeft, MessageCircle, Heart, Sparkles, Shuffle, ChevronRight, Play, Lightbulb, Users, Coffee, Flame } from "lucide-react";
 import { accent, gold, kenteStripe } from "./rencontreData";
 
 const conversationStarters = [
@@ -17,7 +17,7 @@ const conversationStarters = [
     "Comment définirais-tu la loyauté ?",
     "Quel est ton modèle de couple idéal ?",
   ]},
-  { cat: "Culture & passions", icon: Star, color: gold, prompts: [
+  { cat: "Culture & passions", icon: Sparkles, color: gold, prompts: [
     "Quelle tradition africaine te tient le plus à cœur ?",
     "Quel est le dernier livre, film ou série qui t'a touché(e) ?",
     "Si tu devais apprendre un nouvel instrument, ce serait lequel ?",

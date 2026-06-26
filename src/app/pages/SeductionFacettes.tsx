@@ -2,7 +2,7 @@ import React from "react";
 import { Link } from "react-router";
 import { motion } from "../utils/motion-shim";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
-import { Star, Clock, Eye, Heart, Sparkles, Sun, Moon, Flame, Feather, Zap } from "lucide-react";
+import { Sparkles, Clock, Eye, Heart, Sun, Moon, Flame, Feather, Zap } from "lucide-react";
 import { ProductsSection } from "../components/ProductsSection";
 import { EditableSection } from "../components/cms/EditableSection";
 
@@ -49,7 +49,7 @@ export function SeductionFacettes() {
           <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} className="max-w-2xl">
             <div className="flex items-center gap-3 mb-5">
               <span className="px-3 py-1.5 text-white uppercase tracking-[0.15em]" style={{ fontSize: "9px", fontWeight: 700, backgroundColor: "#1A1A1A", border: "1px solid rgba(255,255,255,0.3)" }}>Dimension 6</span>
-              <Star size={16} className="text-[#C9A84C]" />
+              <Sparkles size={16} className="text-[#C9A84C]" />
             </div>
             <h1 className="text-white uppercase m-0 mb-5" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(32px, 6vw, 52px)", letterSpacing: "0.06em", lineHeight: 1.05 }}>
               Toutes les Facettes
@@ -64,7 +64,7 @@ export function SeductionFacettes() {
       {/* INTRO */}
       <section className="py-14 lg:py-20 bg-[#FAF8F5]">
         <div className="max-w-[900px] mx-auto px-5 lg:px-8 text-center">
-          <Star size={24} className="text-[#C9A84C] mx-auto mb-4" />
+          <Sparkles size={24} className="text-[#C9A84C] mx-auto mb-4" />
           <h2 className="text-[#1A1A1A] mb-5" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(22px, 3vw, 32px)" }}>
             {"Vous n'\u00eates pas un seul style"}
           </h2>
@@ -191,7 +191,7 @@ export function SeductionFacettes() {
 
       <section className="bg-[#1A1A1A]">
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-14 text-center">
-          <Star size={24} className="text-[#C9A84C] mx-auto mb-4" />
+          <Sparkles size={24} className="text-[#C9A84C] mx-auto mb-4" />
           <h2 className="text-white m-0 mb-4" style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(20px, 3vw, 28px)" }}>{"Explorer les autres dimensions"}</h2>
           <div className="flex flex-wrap justify-center gap-3 mt-6">
             <Link to="/seduction/vetement" className="px-5 py-2.5 border border-white/20 text-white hover:bg-white/10 transition-colors uppercase tracking-[0.1em]" style={{ fontSize: "10px", fontWeight: 700 }}>{"V\u00eatement"}</Link>

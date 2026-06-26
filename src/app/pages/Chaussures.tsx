@@ -1,7 +1,7 @@
 import React from "react";
 import { Link } from "react-router";
 import { motion } from "../utils/motion-shim";
-import { Clock, Footprints, Star, Heart, Sparkles, Crown, Zap } from "lucide-react";
+import { Clock, Footprints, Sparkles, Heart, Crown, Zap } from "lucide-react";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 import { ShopCatalogSection } from "../components/ShopCatalogSection";
 import { BannerCTA, StripCTA } from "../components/CTASection";
@@ -20,7 +20,7 @@ const categories = [
   { icon: Crown, name: "Escarpins & Talons", desc: "Le pouvoir du talon : escarpins classiques, mules sculptées, sandales à talons. Élégance et stature.", count: 35, color: "#B86B5A" },
   { icon: Footprints, name: "Sandales & Mules", desc: "Sandales plates, tongs en cuir, mules confort. La liberté du pied en toute saison.", count: 42, color: "#C9A84C" },
   { icon: Sparkles, name: "Sneakers & Sport", desc: "Baskets tendance, sneakers de créateurs, chaussures de ville sport-chic. Le casual élégant.", count: 28, color: "#D4568A" },
-  { icon: Star, name: "Boots & Bottines", desc: "Bottines western, chelsea boots, cuissardes. La chaussure statement de la saison fraîche.", count: 22, color: "#1A1A1A" },
+  { icon: Sparkles, name: "Boots & Bottines", desc: "Bottines western, chelsea boots, cuissardes. La chaussure statement de la saison fraîche.", count: 22, color: "#1A1A1A" },
   { icon: Zap, name: "Chaussures Artisanales", desc: "Babouches marocaines, sandales massaï, mocassins en cuir tressé. L'artisanat chaussant africain.", count: 18, color: "#8B6B4A" },
   { icon: Heart, name: "Chaussures de Cérémonie", desc: "Modèles de mariage, soirée, gala. Strass, satin, dorures pour les grandes occasions.", count: 15, color: "#6B4A8A" },
 ];

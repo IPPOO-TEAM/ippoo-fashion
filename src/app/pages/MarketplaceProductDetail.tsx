@@ -3,10 +3,7 @@ import { useParams, Link, useNavigate } from "react-router";
 import { motion } from "../utils/motion-shim";
 import { useCart, toCartProduct } from "../components/CartContext";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
-import {
-  ArrowLeft, Star, Heart, ShoppingBag, Check, ChevronRight,
-  Truck, Shield, RotateCcw, Package
-} from "lucide-react";
+import { ArrowLeft, Sparkles, Heart, ShoppingBag, Check, ChevronRight, Truck, Shield, RotateCcw, Package } from "lucide-react";
 import { getMarketplaceProduct, getMarketplaceProductsByCategory, marketplaceCategories, type MarketplaceProd } from "../data/marketplaceProducts";
 
 function formatFCFA(n: number) { return n.toLocaleString("fr-FR") + " FCFA"; }
@@ -130,7 +127,7 @@ export function MarketplaceProductDetail() {
             <div className="flex items-center gap-2 mb-4">
               <div className="flex items-center gap-0.5">
                 {Array.from({ length: 5 }, (_, i) => (
-                  <Star key={i} size={12} className={i < Math.floor(product.rating) ? "text-[#D4B68A] fill-[#D4B68A]" : "text-[#E8DCCB]"} />
+                  <Sparkles key={i} size={12} className={i < Math.floor(product.rating) ? "text-[#D4B68A] fill-[#D4B68A]" : "text-[#E8DCCB]"} />
                 ))}
               </div>
               <span className="text-[#6B6355]" style={{ fontSize: "12px" }}>{product.rating} ({product.reviews} avis)</span>

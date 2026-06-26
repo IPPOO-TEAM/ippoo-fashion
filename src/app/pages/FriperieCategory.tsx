@@ -2,9 +2,7 @@ import React from "react";
 import { useParams, Link } from "react-router";
 import { motion } from "../utils/motion-shim";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
-import {
-  ArrowLeft, Star, Heart, ShoppingBag, ChevronDown, Search, Tag, Recycle
-} from "lucide-react";
+import { ArrowLeft, Sparkles, Heart, ShoppingBag, ChevronDown, Search, Tag, Recycle } from "lucide-react";
 import { getFriperieByCategory, friperieCategories } from "../data/friperieProductsFull";
 import type { FriperieProduct } from "../data/friperieProducts";
 
@@ -174,7 +172,7 @@ export function FriperieCategory() {
                         <h3 className="text-[#1A1A1A] m-0 mb-1 group-hover:text-[#B86B5A] transition-colors" style={{ fontSize: "11px", lineHeight: 1.3 }}>{item.name}</h3>
                         <div className="flex items-center gap-1 mb-1">
                           {Array.from({ length: 5 }, (_, si) => (
-                            <Star key={si} size={7} className={si < Math.floor(item.rating) ? "text-[#D4B68A] fill-[#D4B68A]" : "text-[#E8DCCB]"} />
+                            <Sparkles key={si} size={7} className={si < Math.floor(item.rating) ? "text-[#D4B68A] fill-[#D4B68A]" : "text-[#E8DCCB]"} />
                           ))}
                           <span className="text-[#6B6355] ml-0.5" style={{ fontSize: "8px" }}>({item.reviews})</span>
                         </div>

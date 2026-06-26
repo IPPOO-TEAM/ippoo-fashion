@@ -23,7 +23,7 @@ function formatFCFA(n: number) {
 
 type PaymentMethod = "ippoo-cash" | "mobile-money" | "qr-code" | "visa" | "mastercard";
 
-// Mobile Money Operators for Benin
+// Opérateurs Mobile Money (panafricain)
 const mobileMoneyOperators = [
   { id: "moov", name: "MOOV MONEY", color: "#0066CC", bgColor: "#E6F2FF", Logo: MoovLogo },
   { id: "mtn", name: "MTN MONEY", color: "#FFCB05", bgColor: "#FFF9E6", textColor: "#1A1A1A", Logo: MtnLogo },
@@ -45,7 +45,7 @@ const paymentMethods: { id: PaymentMethod; name: string; desc: string; icon: Rea
   {
     id: "mobile-money",
     name: "Mobile Money",
-    desc: "MOOV, MTN, CELTIS, WAVE, ORANGE - Tous operateurs beninois acceptes.",
+    desc: "MOOV, MTN, CELTIS, WAVE, ORANGE - Tous les opérateurs africains acceptés.",
     icon: <Smartphone size={22} />,
     color: "#F97316",
     fees: "Gratuit",

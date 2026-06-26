@@ -2,12 +2,7 @@ import React from "react";
 import { useNavigate } from "react-router";
 import { motion } from "../../utils/motion-shim";
 import { ImageWithFallback } from "../../components/figma/ImageWithFallback";
-import {
-  Heart, Star, MapPin, BadgeCheck, Sparkles, CalendarHeart, Crown, Users,
-  ArrowRight, Eye, Bell, BarChart3, Camera, Shield, MessageCircle, Zap,
-  Search, ChevronRight, CheckCircle2, Play, Flame, Globe, Lock, Award,
-  BookOpen, Brain, Palette, Headphones, Bookmark, HelpCircle
-} from "lucide-react";
+import { Heart, Sparkles, MapPin, BadgeCheck, CalendarHeart, Crown, Users, ArrowRight, Eye, Bell, BarChart3, Camera, Shield, MessageCircle, Zap, Search, ChevronRight, CheckCircle2, Play, Flame, Globe, Lock, Award, BookOpen, Brain, Palette, Headphones, Bookmark, HelpCircle } from "lucide-react";
 import { accent, gold, mockProfiles, mockEvents, kenteStripe } from "./rencontreData";
 
 const heroImg = "https://images.unsplash.com/photo-1596662678434-186ae19d2879?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxBZnJpY2FuJTIwY291cGxlJTIwZWxlZ2FudCUyMGZhc2hpb24lMjBldmVuaW5nJTIwbG92ZXxlbnwxfHx8fDE3NzQzMjI5Nzl8MA&ixlib=rb-4.1.0&q=80&w=1080";
@@ -385,7 +380,7 @@ export function RencontreHome() {
                     <span style={{ fontSize: "9px", color: "#9B9285" }} dangerouslySetInnerHTML={{ __html: `• ${t.city}` }} />
                   </div>
                   <div className="flex gap-0.5 mb-1.5">
-                    {[...Array(5)].map((_, s) => <Star key={s} size={10} color={gold} fill={gold} />)}
+                    {[...Array(5)].map((_, s) => <Sparkles key={s} size={10} color={gold} fill={gold} />)}
                   </div>
                   <p style={{ fontSize: "11px", color: "#6B6355", lineHeight: 1.6 }} dangerouslySetInnerHTML={{ __html: t.text }} />
                 </div>

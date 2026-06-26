@@ -1,11 +1,7 @@
 import React from "react";
 import { Link } from "react-router";
 import { motion } from "../utils/motion-shim";
-import {
-  Package, Shirt, CreditCard, ArrowRight, ChevronRight, Star,
-  Zap, Shield, TrendingUp, Clock, Heart, ShoppingBag, Users,
-  CheckCircle, Layers, Eye, RefreshCw, Wallet
-} from "lucide-react";
+import { Package, Shirt, CreditCard, ArrowRight, ChevronRight, Sparkles, Zap, Shield, TrendingUp, Clock, Heart, ShoppingBag, Users, CheckCircle, Layers, Eye, RefreshCw, Wallet } from "lucide-react";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 import { EditableSection } from "../components/cms/EditableSection";
 
@@ -376,7 +372,7 @@ export function ModeJeune() {
                     />
                     {pack.popular && (
                       <div className="absolute top-3 right-3 w-8 h-8 rounded-full bg-[#E8A830] flex items-center justify-center">
-                        <Star size={14} className="text-white" fill="white" />
+                        <Sparkles size={14} className="text-white" fill="white" />
                       </div>
                     )}
                     {/* Price overlay */}

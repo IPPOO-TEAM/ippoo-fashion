@@ -2,7 +2,7 @@ import React from "react";
 import { Link } from "react-router";
 import { motion } from "../utils/motion-shim";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
-import { Sun, Clock, Eye, Palette, Sparkles, Heart, Star, Droplets } from "lucide-react";
+import { Sun, Clock, Eye, Palette, Sparkles, Heart, Droplets } from "lucide-react";
 import { ProductsSection } from "../components/ProductsSection";
 import { EditableSection } from "../components/cms/EditableSection";
 
@@ -100,7 +100,7 @@ export function SeductionCouleur() {
                   <h3 className="m-0 mb-2" style={{ fontFamily: "'Playfair Display', serif", fontSize: "18px", color: p.hex }}>{p.nom}</h3>
                   <p className="text-[#6B6355] m-0 mb-3" style={{ fontSize: "13px", lineHeight: 1.7 }}>{p.desc}</p>
                   <div className="flex items-center gap-2">
-                    <Star size={12} className="text-[#C9A84C]" />
+                    <Sparkles size={12} className="text-[#C9A84C]" />
                     <span className="text-[#6B6355]" style={{ fontSize: "11px", fontWeight: 700 }}>{p.occasion}</span>
                   </div>
                 </div>

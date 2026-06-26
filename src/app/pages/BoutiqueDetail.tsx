@@ -2,7 +2,7 @@ import React from "react";
 import { Link, useParams } from "react-router";
 import { motion } from "../utils/motion-shim";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
-import { MapPin, Clock, Star, Phone, ExternalLink, Heart, Share2, ChevronLeft, Navigation, Mail, Instagram, CheckCircle, Tag, ShoppingBag } from "lucide-react";
+import { MapPin, Clock, Sparkles, Phone, ExternalLink, Heart, Share2, ChevronLeft, Navigation, Mail, Instagram, CheckCircle, Tag, ShoppingBag } from "lucide-react";
 import { SEO } from "../components/SEO";
 
 const img = {
@@ -128,7 +128,7 @@ function StarRating({ rating, size = 14 }: { rating: number; size?: number }) {
   return (
     <div className="flex items-center gap-0.5">
       {Array.from({ length: 5 }).map((_, i) => (
-        <Star key={i} size={size} className={i < Math.floor(rating) ? "text-[#D4B68A] fill-[#D4B68A]" : "text-[#E8DCCB]"} />
+        <Sparkles key={i} size={size} className={i < Math.floor(rating) ? "text-[#D4B68A] fill-[#D4B68A]" : "text-[#E8DCCB]"} />
       ))}
     </div>
   );

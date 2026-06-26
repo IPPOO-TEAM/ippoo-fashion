@@ -1,14 +1,7 @@
 import React from "react";
 import { Link } from "react-router";
 import { motion, AnimatePresence } from "../utils/motion-shim";
-import {
-  ArrowRight, Heart, Sparkles, Feather, Sun, Star, Clock, Flame,
-  ShoppingBag, BookOpen, Lightbulb, Check, ChevronRight, Tag, Filter,
-  Bookmark, Share2, MessageCircle, ThumbsUp, Eye, Gift, Minus, Plus,
-  Shirt, Droplets, Flower2, Zap, Wine, Footprints, Palette,
-  MapPin, Calendar, Users, Coffee, Music, Utensils,
-  Gem, Crown, Orbit, Layers,
-} from "lucide-react";
+import { ArrowRight, Heart, Sparkles, Feather, Sun, Clock, Flame, ShoppingBag, BookOpen, Lightbulb, Check, ChevronRight, Tag, Filter, Bookmark, Share2, MessageCircle, ThumbsUp, Eye, Gift, Minus, Plus, Shirt, Droplets, Flower2, Zap, Wine, Footprints, Palette, MapPin, Calendar, Users, Coffee, Music, Utensils, Gem, Crown, Orbit, Layers } from "lucide-react";
 import { EditableSection } from "../components/cms/EditableSection";
 
 const seductionIconMap: Record<string, React.ElementType> = {
@@ -161,7 +154,7 @@ const themes = [
   { icon: Sparkles, title: "Beauté & Charme Naturel", subtitle: "Teint velours, glow maîtrisé", desc: "L'art d'un teint velours, d'un regard intensifié sans surcharge, d'une bouche dessinée avec élégance et d'un parfum choisi comme une signature.", image: images.glow, color: "#D4568A", slug: "/seduction/beaute" },
   { icon: Flame, title: "L'Attitude Magnétique", subtitle: "Posture, mouvement, présence", desc: "La séduction se construit dans la posture, le mouvement, la façon de regarder et d'occuper l'espace. Des rituels qui renforcent l'assurance.", image: images.posture, color: "#C9A84C", slug: "/seduction/attitude" },
   { icon: Heart, title: "Parfum & Signature", subtitle: "L'invisible qui marque les esprits", desc: "Un parfum choisi comme une empreinte personnelle. Comment sélectionner, appliquer et faire durer une fragrance qui devient votre signature.", image: images.perfume, color: "#6B4A8A", slug: "/seduction/parfum" },
-  { icon: Star, title: "Toutes les Facettes", subtitle: "Minimaliste, glamour, mystérieuse, solaire", desc: "Chaque femme explore ce qui la rend unique et crée sa propre signature de charme naturel et de sophistication.", image: images.lipstick, color: "#1A1A1A", slug: "/seduction/facettes" },
+  { icon: Sparkles, title: "Toutes les Facettes", subtitle: "Minimaliste, glamour, mystérieuse, solaire", desc: "Chaque femme explore ce qui la rend unique et crée sa propre signature de charme naturel et de sophistication.", image: images.lipstick, color: "#1A1A1A", slug: "/seduction/facettes" },
 ];
 
 // ─��─ Boutique Séduction - Produits personnalisables ────────────
@@ -258,7 +251,7 @@ const rencontreTypes = [
   { icon: MapPin, title: "Balade en Ville", desc: "Explorer un quartier, d\u00e9couvrir des lieux insolites, marcher c\u00f4te \u00e0 c\u00f4te. La rencontre au rythme de vos pas.", image: rencontreImages.walk, tips: ["Chaussures confortables chic", "Pr\u00e9voir un plan B en cas de pluie", "Laisser place \u00e0 l'improvisation"], color: "#10B981" },
   { icon: Users, title: "Speed Dating IPPOO", desc: "Nos soir\u00e9es exclusives de rencontres organis\u00e9es dans des lieux \u00e9l\u00e9gants. 7 minutes pour charmer.", image: rencontreImages.social, tips: ["Pr\u00e9parer un pitch personnel", "Sourire et contact visuel", "\u00catre authentique"], color: "#D4568A" },
   { icon: Music, title: "Soir\u00e9e Dansante", desc: "La musique rapproche les corps et les \u00e2mes. Afrobeats, salsa, kizomba : danser est une d\u00e9claration.", image: rencontreImages.dance, tips: ["Tenue qui permet de bouger", "Oser inviter", "Profiter du moment"], color: "#C9A84C" },
-  { icon: Star, title: "Profil & Pr\u00e9sentation", desc: "Cr\u00e9er un profil de rencontre authentique et captivant. Photos, bio, premi\u00e8re approche : tout compte.", image: rencontreImages.selfie, tips: ["Photos naturelles et r\u00e9centes", "Bio courte et percutante", "Montrer sa personnalit\u00e9"], color: "#0066FF" },
+  { icon: Sparkles, title: "Profil & Pr\u00e9sentation", desc: "Cr\u00e9er un profil de rencontre authentique et captivant. Photos, bio, premi\u00e8re approche : tout compte.", image: rencontreImages.selfie, tips: ["Photos naturelles et r\u00e9centes", "Bio courte et percutante", "Montrer sa personnalit\u00e9"], color: "#0066FF" },
 ];
 
 const rencontreEvents = [
@@ -1130,10 +1123,10 @@ export function Seduction() {
           {/* Responsabilit\u00e9, Communication, Rituels, Culture */}
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 mb-14">
             {[
-              { icon: Star, color: "#0066FF", titre: "Responsabilit\u00e9 & Respect", texte: "S\u00e9duire tout en restant responsable. Le d\u00e9sir ne donne pas tous les droits et la libert\u00e9 de l'autre doit rester intacte. La dignit\u00e9 n'est pas n\u00e9gociable. Les cl\u00e9s : respect, consentement, protection et communication." },
+              { icon: Sparkles, color: "#0066FF", titre: "Responsabilit\u00e9 & Respect", texte: "S\u00e9duire tout en restant responsable. Le d\u00e9sir ne donne pas tous les droits et la libert\u00e9 de l'autre doit rester intacte. La dignit\u00e9 n'est pas n\u00e9gociable. Les cl\u00e9s : respect, consentement, protection et communication." },
               { icon: MessageCircle, color: "#10B981", titre: "Communication \u00e9motionnelle", texte: "\u00catre compatibles ne signifie pas \u00eatre identiques, mais \u00eatre capables d'\u00e9couter, de comprendre et d'ajuster. La parole douce, la capacit\u00e9 de demander, de dire non, et la r\u00e9paration nourrissent l'intimit\u00e9." },
               { icon: Feather, color: "#C9A84C", titre: "Rituels d'apaisement", texte: "Marcher ensemble, se concentrer sur la respiration, s'accorder un silence partag\u00e9 : des pratiques simples qui aident \u00e0 revenir au calme et \u00e0 retrouver une pr\u00e9sence plus profonde dans le couple." },
-              { icon: Star, color: "#D4523A", titre: "Dimension culturelle", texte: "L'amour n'a pas une seule forme. Les 54 pays africains offrent autant de mani\u00e8res de courtiser, de c\u00e9l\u00e9brer et de vivre le d\u00e9sir. La culture inspire sans obliger." },
+              { icon: Sparkles, color: "#D4523A", titre: "Dimension culturelle", texte: "L'amour n'a pas une seule forme. Les 54 pays africains offrent autant de mani\u00e8res de courtiser, de c\u00e9l\u00e9brer et de vivre le d\u00e9sir. La culture inspire sans obliger." },
             ].map((item, i) => (
               <motion.div key={i} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.08 }}
                 className="bg-white border border-black/5 p-6">

@@ -3,23 +3,7 @@ import { Link, useParams, useNavigate } from "react-router";
 import { motion } from "../utils/motion-shim";
 import { useCart } from "../components/CartContext";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
-import {
-  ArrowLeft,
-  Heart,
-  Share2,
-  Star,
-  MapPin,
-  Tag,
-  Package,
-  ShoppingCart,
-  Plus,
-  Minus,
-  Check,
-  Info,
-  Recycle,
-  Award,
-  TrendingUp,
-} from "lucide-react";
+import { ArrowLeft, Heart, Share2, Sparkles, MapPin, Tag, Package, ShoppingCart, Plus, Minus, Check, Info, Recycle, Award, TrendingUp } from "lucide-react";
 import { loadAllProducts } from "../data/friperieProductsLazy";
 import type { FriperieProduct } from "../data/friperieProducts";
 
@@ -268,7 +252,7 @@ export function FriperieProductDetail() {
                 <div className="flex items-center gap-3 mb-4">
                   <div className="flex items-center gap-1">
                     {Array.from({ length: 5 }, (_, i) => (
-                      <Star
+                      <Sparkles
                         key={i}
                         size={14}
                         className={i < Math.floor(product.rating) ? "text-[#D4B68A] fill-[#D4B68A]" : "text-[#E8DCCB]"}

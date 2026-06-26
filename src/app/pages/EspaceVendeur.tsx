@@ -3,13 +3,7 @@ import { Link, useNavigate } from "react-router";
 import { motion, AnimatePresence } from "../utils/motion-shim";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 import { RequireVendeur } from "../contexts/AuthContext";
-import {
-  Store, Scissors, Palette, ShoppingBag, ArrowRight, Check, Star, Users,
-  TrendingUp, Shield, Package, Truck, BarChart3, Camera, MapPin, Phone,
-  Mail, Instagram, Globe, Upload, Plus, X, ChevronRight, Heart, Eye,
-  Sparkles, Award, Zap, Clock, CreditCard, CheckCircle, ChevronDown,
-  Shirt, Gem, Footprints, Brush, Sofa, Briefcase
-} from "lucide-react";
+import { Store, Scissors, Palette, ShoppingBag, ArrowRight, Check, Sparkles, Users, TrendingUp, Shield, Package, Truck, BarChart3, Camera, MapPin, Phone, Mail, Instagram, Globe, Upload, Plus, X, ChevronRight, Heart, Eye, Award, Zap, Clock, CreditCard, CheckCircle, ChevronDown, Shirt, Gem, Footprints, Brush, Sofa, Briefcase } from "lucide-react";
 import { EditableSection } from "../components/cms/EditableSection";
 
 const img = {
@@ -726,7 +720,7 @@ function EspaceVendeurInner() {
               <motion.div key={t.name} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.1 }}
                 className="bg-[#FAF8F5] p-6 border border-black/5 relative">
                 <div className="flex items-center gap-0.5 mb-4">
-                  {Array.from({ length: 5 }, (_, si) => (<Star key={si} size={12} className="text-[#D4B68A] fill-[#D4B68A]" />))}
+                  {Array.from({ length: 5 }, (_, si) => (<Sparkles key={si} size={12} className="text-[#D4B68A] fill-[#D4B68A]" />))}
                 </div>
                 <p className="text-[#1A1A1A] m-0 mb-5" style={{ fontSize: "13px", lineHeight: 1.7, fontStyle: "italic" }}>
                   &laquo; {t.text} &raquo;

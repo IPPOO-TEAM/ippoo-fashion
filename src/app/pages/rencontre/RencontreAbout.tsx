@@ -2,11 +2,7 @@ import React from "react";
 import { useNavigate } from "react-router";
 import { motion } from "../../utils/motion-shim";
 import { ImageWithFallback } from "../../components/figma/ImageWithFallback";
-import {
-  ArrowLeft, Heart, Shield, Search, Users, MessageCircle, Star,
-  Sparkles, BadgeCheck, Eye, Target, Award, Globe, Zap, CheckCircle2,
-  CalendarHeart, Crown, BookOpen, Palette, Lock, ArrowRight
-} from "lucide-react";
+import { ArrowLeft, Heart, Shield, Search, Users, MessageCircle, Sparkles, BadgeCheck, Eye, Target, Award, Globe, Zap, CheckCircle2, CalendarHeart, Crown, BookOpen, Palette, Lock, ArrowRight } from "lucide-react";
 import { accent, gold, kenteStripe, waxPattern } from "./rencontreData";
 
 const heroImg = "https://images.unsplash.com/photo-1685575002758-9d01a2027f9d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxBZnJpY2FuJTIwY291cGxlJTIwY29mZmVlJTIwY29udmVyc2F0aW9uJTIwZWxlZ2FudHxlbnwxfHx8fDE3NzQzMTc3MzJ8MA&ixlib=rb-4.1.0&q=80&w=1080";

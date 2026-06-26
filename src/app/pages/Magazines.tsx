@@ -2,11 +2,7 @@ import React from "react";
 import { Link } from "react-router";
 import { motion } from "../utils/motion-shim";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
-import {
-  ArrowRight, BookOpen, Clock, Eye, Star, Download, ChevronRight,
-  Bookmark, Users, Camera, Mic, ShoppingBag, Mail, Sparkles, Heart,
-  TrendingUp, Palette, Scissors, Crown, Gem,
-} from "lucide-react";
+import { ArrowRight, BookOpen, Clock, Eye, Sparkles, Download, ChevronRight, Bookmark, Users, Camera, Mic, ShoppingBag, Mail, Heart, TrendingUp, Palette, Scissors, Crown, Gem } from "lucide-react";
 import { EditableSection } from "../components/cms/EditableSection";
 
 /* ═══════════════════════════════════════════════════════════════

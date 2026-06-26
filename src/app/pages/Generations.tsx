@@ -2,12 +2,7 @@ import React from "react";
 import { Link } from "react-router";
 import { motion } from "../utils/motion-shim";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
-import {
-  ArrowRight, Users, Clock, Star, TrendingUp, Heart, Sparkles, Eye,
-  Lightbulb, ChevronRight, Crown, Gem, Shirt, Palette, Scissors,
-  Sun, Briefcase, Baby, Dumbbell, RefreshCw, Layers, CheckCircle,
-  Zap, Target, BookOpen, Flower2, Shield,
-} from "lucide-react";
+import { ArrowRight, Users, Clock, Sparkles, TrendingUp, Heart, Eye, Lightbulb, ChevronRight, Crown, Gem, Shirt, Palette, Scissors, Sun, Briefcase, Baby, Dumbbell, RefreshCw, Layers, CheckCircle, Zap, Target, BookOpen, Flower2, Shield } from "lucide-react";
 import { EditableSection } from "../components/cms/EditableSection";
 
 /* ═══════════════════════════════════════════════════════════════

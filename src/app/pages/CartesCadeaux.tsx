@@ -1,19 +1,6 @@
 import React from "react";
 import { motion } from "../utils/motion-shim";
-import {
-  Gift,
-  CreditCard,
-  Heart,
-  Star,
-  Sparkles,
-  Check,
-  Mail,
-  Calendar,
-  User,
-  MessageSquare,
-  Download,
-  Share2,
-} from "lucide-react";
+import { Gift, CreditCard, Heart, Sparkles, Check, Mail, Calendar, User, MessageSquare, Download, Share2 } from "lucide-react";
 import { EditableSection } from "../components/cms/EditableSection";
 
 interface CardDesign {

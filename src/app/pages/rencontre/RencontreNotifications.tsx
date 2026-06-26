@@ -2,7 +2,7 @@ import React from "react";
 import { useNavigate } from "react-router";
 import { motion } from "../../utils/motion-shim";
 import { ImageWithFallback } from "../../components/figma/ImageWithFallback";
-import { ArrowLeft, Heart, Eye, Star, MessageCircle, Users, Bell, BellOff, Check, CheckCheck, CalendarHeart, Crown, Trash2, Settings } from "lucide-react";
+import { ArrowLeft, Heart, Eye, Sparkles, MessageCircle, Users, Bell, BellOff, Check, CheckCheck, CalendarHeart, Crown, Trash2, Settings } from "lucide-react";
 import { accent, gold, mockProfiles, kenteStripe } from "./rencontreData";
 
 interface Notification {
@@ -32,7 +32,7 @@ const mockNotifications: Notification[] = [
 const getIcon = (type: string) => {
   switch (type) {
     case "like": return { icon: Heart, color: accent };
-    case "superlike": return { icon: Star, color: "#7C3AED" };
+    case "superlike": return { icon: Sparkles, color: "#7C3AED" };
     case "match": return { icon: Users, color: "#22C55E" };
     case "message": return { icon: MessageCircle, color: "#3B82F6" };
     case "visit": return { icon: Eye, color: gold };

@@ -1,10 +1,7 @@
 import React from "react";
 import { Link } from "react-router";
 import { motion } from "../utils/motion-shim";
-import {
-  Clock, Scissors, Heart, Sparkles, Star, Crown, Flower2, Zap, Droplets,
-  Shield, Moon, Leaf, ChevronRight, Eye, Play, ArrowRight, Check, Sun
-} from "lucide-react";
+import { Clock, Scissors, Heart, Sparkles, Crown, Flower2, Zap, Droplets, Shield, Moon, Leaf, ChevronRight, Eye, Play, ArrowRight, Check, Sun } from "lucide-react";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 import { ShopCatalogSection } from "../components/ShopCatalogSection";
 import { BannerCTA, StripCTA } from "../components/CTASection";
@@ -80,7 +77,7 @@ const careRoutines = [
   { step: "03", title: "Nutrition", desc: "Masques \u00e0 l'avocat, au karit\u00e9 ou au baobab. Laisser poser 30 min sous chaleur douce pour une p\u00e9n\u00e9tration profonde.", icon: Leaf },
   { step: "04", title: "Protection", desc: "S\u00e9rum thermique avant tout outil chauffant. Bonnet en satin la nuit. Tresses pas trop serr\u00e9es sur la ligne frontale.", icon: Shield },
   { step: "05", title: "D\u00e9m\u00ealage", desc: "Toujours sur cheveux humides et avec un apr\u00e8s-shampoing. Commencer par les pointes, remonter vers les racines.", icon: Scissors },
-  { step: "06", title: "Coupe r\u00e9guli\u00e8re", desc: "Toutes les 8 \u00e0 12 semaines, couper les pointes pour \u00e9liminer les fourches et favoriser une pousse saine.", icon: Star },
+  { step: "06", title: "Coupe r\u00e9guli\u00e8re", desc: "Toutes les 8 \u00e0 12 semaines, couper les pointes pour \u00e9liminer les fourches et favoriser une pousse saine.", icon: Sparkles },
 ];
 
 const productGuides = [

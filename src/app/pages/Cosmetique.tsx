@@ -3,27 +3,7 @@ import { Link } from "react-router";
 import { motion } from "../utils/motion-shim";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 import { BannerCTA } from "../components/CTASection";
-import {
-  Clock,
-  Star,
-  Heart,
-  ArrowRight,
-  Sparkles,
-  Droplets,
-  Leaf,
-  Sun,
-  ShieldCheck,
-  ChevronRight,
-  Bookmark,
-  Eye,
-  Gift,
-  TrendingUp,
-  TreePine,
-  Mountain,
-  CircleDot,
-  Flower2,
-  Bath,
-} from "lucide-react";
+import { Clock, Sparkles, Heart, ArrowRight, Droplets, Leaf, Sun, ShieldCheck, ChevronRight, Bookmark, Eye, Gift, TrendingUp, TreePine, Mountain, CircleDot, Flower2, Bath } from "lucide-react";
 import figGoldenSunglasses from "figma:asset/fed50f3caa586447f07113c1e72d61a4b59d06be.png";
 import figTwoWomen from "figma:asset/9191ce9de5efb1813bbc422666f3cba5208ad70f.png";
 import { EditableSection } from "../components/cms/EditableSection";
@@ -620,7 +600,7 @@ export function Cosmetique() {
                   <div className="flex items-center gap-2 mb-3">
                     <div className="flex items-center gap-0.5">
                       {Array.from({ length: 5 }, (_, i) => (
-                        <Star
+                        <Sparkles
                           key={i}
                           size={11}
                           className={

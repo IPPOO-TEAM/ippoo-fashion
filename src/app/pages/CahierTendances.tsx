@@ -2,12 +2,7 @@ import React from "react";
 import { Link } from "react-router";
 import { motion } from "../utils/motion-shim";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
-import {
-  ArrowRight, TrendingUp, Palette, Eye, BookOpen, Star, Sparkles, Clock,
-  ChevronRight, Lightbulb, Shirt, Scissors, Droplets, Sun, Moon, Gem,
-  Heart, Layers, Target, Check, X, ArrowUpRight, Ruler, Zap, Crown,
-  Brush, CircleDot, Triangle, Square, Hexagon, Flame, Leaf, Wind,
-} from "lucide-react";
+import { ArrowRight, TrendingUp, Palette, Eye, BookOpen, Sparkles, Clock, ChevronRight, Lightbulb, Shirt, Scissors, Droplets, Sun, Moon, Gem, Heart, Layers, Target, Check, X, ArrowUpRight, Ruler, Zap, Crown, Brush, CircleDot, Triangle, Square, Hexagon, Flame, Leaf, Wind } from "lucide-react";
 import { EditableSection } from "../components/cms/EditableSection";
 
 const img = {
@@ -141,7 +136,7 @@ const piecesInvestissement = [
   { piece: "Un sac en cuir de qualit\u00e9", prix: "20 000 - 50 000 FCFA", duree: "10+ ans", icon: Gem },
   { piece: "Une paire de boucles en or", prix: "8 000 - 25 000 FCFA", duree: "Intemporel", icon: Sparkles },
   { piece: "Un pantalon tailleur noir", prix: "10 000 - 25 000 FCFA", duree: "5+ saisons", icon: Scissors },
-  { piece: "Une paire de chaussures cuir", prix: "15 000 - 40 000 FCFA", duree: "5+ ans", icon: Star },
+  { piece: "Une paire de chaussures cuir", prix: "15 000 - 40 000 FCFA", duree: "5+ ans", icon: Sparkles },
   { piece: "Un foulard en soie", prix: "5 000 - 15 000 FCFA", duree: "Intemporel", icon: Wind },
 ];
 

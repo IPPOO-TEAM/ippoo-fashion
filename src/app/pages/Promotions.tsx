@@ -1,17 +1,6 @@
 import React from "react";
 import { motion } from "../utils/motion-shim";
-import {
-  Tag,
-  Clock,
-  Gift,
-  Zap,
-  TrendingDown,
-  Calendar,
-  Star,
-  Heart,
-  ShoppingBag,
-  ChevronRight,
-} from "lucide-react";
+import { Tag, Clock, Gift, Zap, TrendingDown, Calendar, Sparkles, Heart, ShoppingBag, ChevronRight } from "lucide-react";
 import { Link } from "react-router";
 import { getAfricanImage } from "../utils/africanImages";
 import { EditableSection } from "../components/cms/EditableSection";
@@ -119,7 +108,7 @@ export function Promotions() {
     { id: "flash", label: "Ventes Flash", icon: Zap },
     { id: "pourcentage", label: "Pourcentages", icon: TrendingDown },
     { id: "cadeau", label: "Cadeaux", icon: Gift },
-    { id: "special", label: "Spéciales", icon: Star },
+    { id: "special", label: "Spéciales", icon: Sparkles },
   ];
 
   const filteredPromotions = filter === "all"

@@ -2,7 +2,7 @@ import React from "react";
 import { Link } from "react-router";
 import { motion } from "../utils/motion-shim";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
-import { ArrowRight, Heart, MessageCircle, BookOpen, Shield, Sparkles, Users, Lock, Star, Clock, Eye, Lightbulb, ChevronRight, ShoppingBag, Check, Gift, Minus, Plus, Flame, Droplets, Flower2, Moon, Wine, MapPin, Calendar, Coffee, Utensils, Handshake } from "lucide-react";
+import { ArrowRight, Heart, MessageCircle, BookOpen, Shield, Sparkles, Users, Lock, Clock, Eye, Lightbulb, ChevronRight, ShoppingBag, Check, Gift, Minus, Plus, Flame, Droplets, Flower2, Moon, Wine, MapPin, Calendar, Coffee, Utensils, Handshake } from "lucide-react";
 import { EditableSection } from "../components/cms/EditableSection";
 
 const img = {
@@ -668,7 +668,7 @@ export function Sexe() {
                   "L'enjeu n'est pas d'impressionner mais de cr\u00e9er du bien-\u00eatre",
                 ].map((t, i) => (
                   <div key={i} className="flex items-start gap-2">
-                    <Star size={11} className="text-[#B86B5A] mt-1 shrink-0" />
+                    <Sparkles size={11} className="text-[#B86B5A] mt-1 shrink-0" />
                     <span className="text-[#6B6355]" style={{ fontSize: "12px" }}>{t}</span>
                   </div>
                 ))}

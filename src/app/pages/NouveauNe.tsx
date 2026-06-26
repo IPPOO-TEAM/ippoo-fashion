@@ -3,7 +3,7 @@ import { Link } from "react-router";
 import { motion } from "../utils/motion-shim";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 import { ShopCatalogSection } from "../components/ShopCatalogSection";
-import { ArrowRight, Baby, Heart, Star, Shield, Leaf, Gift, Clock, Eye, Lightbulb, ChevronRight, CheckCircle } from "lucide-react";
+import { ArrowRight, Baby, Heart, Sparkles, Shield, Leaf, Gift, Clock, Eye, Lightbulb, ChevronRight, CheckCircle } from "lucide-react";
 import { EditableSection } from "../components/cms/EditableSection";
 
 const img = {
@@ -34,7 +34,7 @@ const conseils = [
   { title: "Les matières idéales", desc: "Privilégiez le coton bio, le bambou et le lin pour la peau sensible de bébé. Évitez les synthétiques.", icon: Leaf },
   { title: "Tailles & croissance", desc: "Achetez une taille au-dessus : bébé grandit vite ! Préférez les systèmes de boutons-pression évolutifs.", icon: Baby },
   { title: "Entretien délicat", desc: "Lavez les vêtements neufs avant utilisation. Utilisez une lessive hypoallergénique sans parfum.", icon: Shield },
-  { title: "Style africain bébé", desc: "Mini boubous, ensembles en wax doux, bonnets en bogolan : initiez bébé à la mode du continent.", icon: Star },
+  { title: "Style africain bébé", desc: "Mini boubous, ensembles en wax doux, bonnets en bogolan : initiez bébé à la mode du continent.", icon: Sparkles },
   { title: "Économiser malin", desc: "Friperie bébé, échanges entre mamans, location de vêtements : des options durables et économiques.", icon: Gift },
   { title: "La sécurité avant tout", desc: "Pas de cordons, pas de petits boutons, pas de capuche avant 12 mois. Privilégiez les fermetures éclair.", icon: Shield },
 ];

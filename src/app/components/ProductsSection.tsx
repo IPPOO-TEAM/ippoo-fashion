@@ -1,7 +1,7 @@
 import React from "react";
 import { Link } from "react-router";
 import { ImageWithFallback } from "./figma/ImageWithFallback";
-import { Star, Heart, ArrowRight } from "lucide-react";
+import { Sparkles, Heart, ArrowRight } from "lucide-react";
 import { motion } from "../utils/motion-shim";
 
 export type Product = {
@@ -174,7 +174,7 @@ export function ProductsSection({
                   <div className="flex items-center gap-1 mb-1.5">
                     <div className="flex items-center gap-0.5">
                       {Array.from({ length: 5 }, (_, i) => (
-                        <Star
+                        <Sparkles
                           key={i}
                           size={9}
                           className={i < Math.floor(p.rating) ? "text-[#E8A830] fill-[#E8A830]" : "text-[#E8DCCB]"}

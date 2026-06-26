@@ -3,17 +3,7 @@ import { Link } from "react-router";
 import { motion } from "../utils/motion-shim";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 import { EditorialSection } from "../components/EditorialSection";
-import {
-  Heart, Shield, Search, Sparkles, Users, MessageCircle, Eye, Star,
-  CalendarHeart, Lock, Compass, UserCheck, ChevronRight, ArrowRight,
-  Quote, CheckCircle, MapPin, Wine, Palette, BookHeart, ChevronDown,
-  Mail, Phone, KeyRound, Fingerprint, BadgeCheck, Camera, Image,
-  Mic, Video, SlidersHorizontal, Target, Zap, Crown, Gem, Bell,
-  BarChart3, History, Settings, ShieldCheck, Ban, Flag, EyeOff,
-  Headphones, BookOpen, Ticket, CreditCard, Rocket, MonitorSmartphone,
-  Globe, MessageSquare, ThumbsUp, HeartHandshake, Smile, UserPlus,
-  Gauge, FileCheck, RefreshCw
-} from "lucide-react";
+import { Heart, Shield, Search, Sparkles, Users, MessageCircle, Eye, CalendarHeart, Lock, Compass, UserCheck, ChevronRight, ArrowRight, Quote, CheckCircle, MapPin, Wine, Palette, BookHeart, ChevronDown, Mail, Phone, KeyRound, Fingerprint, BadgeCheck, Camera, Image, Mic, Video, SlidersHorizontal, Target, Zap, Crown, Gem, Bell, BarChart3, History, Settings, ShieldCheck, Ban, Flag, EyeOff, Headphones, BookOpen, Ticket, CreditCard, Rocket, MonitorSmartphone, Globe, MessageSquare, ThumbsUp, HeartHandshake, Smile, UserPlus, Gauge, FileCheck, RefreshCw } from "lucide-react";
 import { EditableSection } from "../components/cms/EditableSection";
 
 const heroImg = "https://images.unsplash.com/photo-1661332306744-70f9ed1a7f40?w=400&q=80";
@@ -432,7 +422,7 @@ const highlights = [
 /* ─── Profile features ─── */
 const profileFeatures = [
   { icon: Eye, label: "Personnalité &amp; valeurs" },
-  { icon: Star, label: "Style de vie &amp; goûts" },
+  { icon: Sparkles, label: "Style de vie &amp; goûts" },
   { icon: Compass, label: "Vision de l'engagement" },
   { icon: Camera, label: "Galerie photos &amp; vidéos" },
   { icon: Mic, label: "Capsule audio" },
@@ -1246,7 +1236,7 @@ export function Rencontre() {
                     <Zap size={20} color={gold} />
                   </button>
                   <button className="rounded-full w-12 h-12 flex items-center justify-center" style={{ border: "2px solid #E8E2D8" }}>
-                    <Star size={20} color="#3B82F6" />
+                    <Sparkles size={20} color="#3B82F6" />
                   </button>
                 </div>
               </div>
@@ -1502,7 +1492,7 @@ export function Rencontre() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
-              { icon: Star, title: "Horoscope &amp; Compatibilité", desc: "Découvrez votre compatibilité astrologique avec vos matchs. Un regard ludique et culturel sur vos affinités célestes.", color: gold, tag: "Gratuit" },
+              { icon: Sparkles, title: "Horoscope &amp; Compatibilité", desc: "Découvrez votre compatibilité astrologique avec vos matchs. Un regard ludique et culturel sur vos affinités célestes.", color: gold, tag: "Gratuit" },
               { icon: Sparkles, title: "Quiz de personnalité", desc: "Tests approfondis pour mieux comprendre votre tempérament, vos valeurs et votre façon d'aimer. Résultats partageables.", color: accent, tag: "Gratuit" },
               { icon: BookOpen, title: "Conseils amoureux", desc: "Articles, guides et contenus éducatifs sur la communication en couple, la gestion des émotions et la présentation de soi.", color: gold, tag: "Blog" },
               { icon: HeartHandshake, title: "Coach relationnel", desc: "Accompagnement personnalisé par des spécialistes de la relation. Tests approfondis, conseils de communication et suivi.", color: accent, tag: "Premium" },

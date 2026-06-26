@@ -1,7 +1,7 @@
 import React from "react";
 import { useNavigate } from "react-router";
 import { motion } from "../../utils/motion-shim";
-import { ArrowLeft, BadgeCheck, Camera, FileText, Shield, CheckCircle2, Upload, AlertCircle, Star, ChevronRight } from "lucide-react";
+import { ArrowLeft, BadgeCheck, Camera, FileText, Shield, CheckCircle2, Upload, AlertCircle, Sparkles, ChevronRight } from "lucide-react";
 import { accent, gold, kenteStripe } from "./rencontreData";
 
 const verificationSteps = [
@@ -13,7 +13,7 @@ const verificationSteps = [
 const badges = [
   { name: "Profil vérifié", desc: "Identité confirmée par document officiel", icon: BadgeCheck, color: "#22C55E", earned: true },
   { name: "Photos authentiques", desc: "Photos validées par selfie de vérification", icon: Camera, color: "#3B82F6", earned: true },
-  { name: "Profil complet", desc: "100% des informations du profil renseignées", icon: Star, color: gold, earned: false },
+  { name: "Profil complet", desc: "100% des informations du profil renseignées", icon: Sparkles, color: gold, earned: false },
   { name: "Membre actif", desc: "Actif régulièrement depuis plus de 30 jours", icon: Shield, color: "#7C3AED", earned: false },
 ];
 

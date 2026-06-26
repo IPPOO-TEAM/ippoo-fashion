@@ -2,11 +2,7 @@ import React from "react";
 import { Link } from "react-router";
 import { motion } from "../utils/motion-shim";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
-import {
-  Clock, Star, Heart, ArrowRight, Eye, Gem, ShoppingBag, Watch,
-  Sparkles, Award, Focus, Crown, Glasses, Shirt, Smartphone,
-  Palette, Dumbbell, Gift, Briefcase, ChevronDown,
-} from "lucide-react";
+import { Clock, Sparkles, Heart, ArrowRight, Eye, Gem, ShoppingBag, Watch, Award, Focus, Crown, Glasses, Shirt, Smartphone, Palette, Dumbbell, Gift, Briefcase, ChevronDown } from "lucide-react";
 import figGeometric from "figma:asset/4d2d9782d05c2d5c1f820f7a785317f0290728d8.png";
 import figLuxuryBags from "figma:asset/c1dc9400f81183975c1e070d77f14e446e0d6207.png";
 import { DualCTA } from "../components/CTASection";
@@ -405,7 +401,7 @@ export function Accessoires() {
                   <h3 className="text-[#1A1A1A] m-0 mb-2 group-hover:text-[#F97316] transition-colors" style={{ fontFamily: "'Playfair Display', serif", fontSize: "16px", lineHeight: 1.3 }}>{item.name}</h3>
                   <div className="flex items-center gap-2 mb-2">
                     <div className="flex items-center gap-0.5">
-                      {Array.from({ length: 5 }, (_, si) => (<Star key={si} size={10} className={si < Math.floor(item.rating) ? "text-[#D4B68A] fill-[#D4B68A]" : "text-[#E8DCCB]"} />))}
+                      {Array.from({ length: 5 }, (_, si) => (<Sparkles key={si} size={10} className={si < Math.floor(item.rating) ? "text-[#D4B68A] fill-[#D4B68A]" : "text-[#E8DCCB]"} />))}
                     </div>
                     <span className="text-[#6B6355]" style={{ fontSize: "10px", fontWeight: 700 }}>{item.rating} ({item.reviews})</span>
                   </div>

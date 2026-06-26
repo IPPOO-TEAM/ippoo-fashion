@@ -1,11 +1,7 @@
 import React from "react";
 import { Link, useParams, useNavigate } from "react-router";
 import { motion, AnimatePresence } from "../utils/motion-shim";
-import {
-  ArrowLeft, ArrowRight, Sparkles, Star, Heart, Palette, Calendar, Moon,
-  ChevronLeft, ChevronRight, Flame, Droplets, Wind, Mountain, Gem, Briefcase,
-  Shirt, Share2, BookmarkPlus,
-} from "lucide-react";
+import { ArrowLeft, ArrowRight, Sparkles, Heart, Palette, Calendar, Moon, ChevronLeft, ChevronRight, Flame, Droplets, Wind, Mountain, Gem, Briefcase, Shirt, Share2, BookmarkPlus } from "lucide-react";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 import { allSigns, elementImages, horoscopeImages } from "../data/horoscopeData";
 import type { HoroscopeSign as SignType } from "../data/horoscopeData";
@@ -176,7 +172,7 @@ export function HoroscopeSign() {
               {/* Affirmation */}
               <div className="rounded-xl p-5 mb-6" style={{ background: "rgba(212,182,138,0.06)", border: "1px solid rgba(212,182,138,0.15)" }}>
                 <div className="flex items-center gap-2 mb-2">
-                  <Star size={14} className="text-[#D4B68A]" />
+                  <Sparkles size={14} className="text-[#D4B68A]" />
                   <span className="text-[#D4B68A] uppercase tracking-[0.15em]" style={{ fontSize: "9px", fontWeight: 700 }}>
                     Affirmation de la semaine
                   </span>
@@ -386,7 +382,7 @@ export function HoroscopeSign() {
                   <div className="flex items-center gap-2 mt-2">
                     <div className="flex gap-0.5">
                       {Array.from({ length: 5 }).map((_, j) => (
-                        <Star key={j} size={12} className={j < sign.moodScore ? "text-white" : "text-white/30"} fill={j < sign.moodScore ? "white" : "none"} />
+                        <Sparkles key={j} size={12} className={j < sign.moodScore ? "text-white" : "text-white/30"} fill={j < sign.moodScore ? "white" : "none"} />
                       ))}
                     </div>
                   </div>

@@ -3,11 +3,7 @@ import { Link } from "react-router";
 import { motion } from "../utils/motion-shim";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 import { ProductsSection } from "../components/ProductsSection";
-import {
-  ArrowRight, Calendar, Clock, Eye, Star, Sparkles, Gift, Tag,
-  ShoppingBag, Sun, Gem, Shirt, Heart, Zap, TrendingUp, CheckCircle,
-  ChevronRight, Crown, Flame, PartyPopper, Timer, Users,
-} from "lucide-react";
+import { ArrowRight, Calendar, Clock, Eye, Sparkles, Gift, Tag, ShoppingBag, Sun, Gem, Shirt, Heart, Zap, TrendingUp, CheckCircle, ChevronRight, Crown, Flame, PartyPopper, Timer, Users } from "lucide-react";
 import { EditableSection } from "../components/cms/EditableSection";
 
 const img = {
@@ -71,7 +67,7 @@ const upcomingEvents = [
 
 /* ── EVENT CATEGORIES ── */
 const eventCategories = [
-  { name: "Fashion Days", count: 12, icon: Star, color: "#D4523A", desc: "Temps forts mode et d\u00e9fil\u00e9s" },
+  { name: "Fashion Days", count: 12, icon: Sparkles, color: "#D4523A", desc: "Temps forts mode et d\u00e9fil\u00e9s" },
   { name: "Shopping Week-End", count: 48, icon: ShoppingBag, color: "#E8A830", desc: "Rendez-vous hebdomadaires" },
   { name: "S\u00e9lections Th\u00e9matiques", count: 24, icon: Gem, color: "#D4568A", desc: "Univers curators exclusifs" },
   { name: "Bons Plans & Promos", count: 36, icon: Tag, color: "#10B981", desc: "Offres limit\u00e9es et r\u00e9ductions" },

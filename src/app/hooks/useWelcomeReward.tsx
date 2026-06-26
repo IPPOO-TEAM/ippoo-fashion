@@ -1,7 +1,7 @@
 import React from "react";
 import { useNotifications } from "../context/NotificationContext";
 import { RewardNotification } from "../components/RewardNotification";
-import { Gift, ShoppingBag, Star, Calendar, Zap } from "lucide-react";
+import { Gift, ShoppingBag, Sparkles, Calendar, Zap } from "lucide-react";
 
 interface WelcomeRewardState {
   showWelcomeModal: boolean;

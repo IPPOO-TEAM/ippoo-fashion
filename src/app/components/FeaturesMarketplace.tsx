@@ -1,12 +1,6 @@
 import React from "react";
 import { Link } from "react-router";
-import {
-  Search, ShoppingCart, Users, Globe, MessageSquare, Lightbulb,
-  Headphones, Truck, CreditCard, Heart, Shield, BarChart3,
-  Megaphone, Zap, Gift, UserCheck, MapPin, Smartphone, ArrowRight,
-  CheckCircle, ChevronDown, Sparkles, Package, HandCoins, Eye,
-  Calendar, Star, Percent, Bell,
-} from "lucide-react";
+import { Search, ShoppingCart, Users, Globe, MessageSquare, Lightbulb, Headphones, Truck, CreditCard, Heart, Shield, BarChart3, Megaphone, Zap, Gift, UserCheck, MapPin, Smartphone, ArrowRight, CheckCircle, ChevronDown, Sparkles, Package, HandCoins, Eye, Calendar, Percent, Bell } from "lucide-react";
 
 const featCategories = [
   {
@@ -233,7 +227,7 @@ export function FeaturesMarketplace() {
             {[
               { icon: Percent, title: "Promotions flash", desc: "Réductions limitées dans le temps pour créer l'urgence et booster les conversions.", color: "#EF4444" },
               { icon: Gift, title: "Packs &amp; offres groupées", desc: "Bundles produits avec réduction automatique. Plus on achète ensemble, plus on économise.", color: "#10B981" },
-              { icon: Star, title: "Mise en avant premium", desc: "Produits et vendeurs sponsorisés en haut des résultats et sur la page d'accueil.", color: "#C9A84C" },
+              { icon: Sparkles, title: "Mise en avant premium", desc: "Produits et vendeurs sponsorisés en haut des résultats et sur la page d'accueil.", color: "#C9A84C" },
               { icon: Megaphone, title: "Campagnes ciblées", desc: "Ciblage par localisation, style, budget et historique d'achat pour maximiser la pertinence.", color: "#0066FF" },
               { icon: Bell, title: "Alertes personnalisées", desc: "Notifications push pour les baisses de prix, nouveautés et retours en stock.", color: "#9333EA" },
               { icon: UserCheck, title: "Programme fidélité", desc: "Points IPPOO cumulés à chaque achat, convertibles en réductions sur la plateforme.", color: "#D4568A" },

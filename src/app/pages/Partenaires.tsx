@@ -2,10 +2,7 @@ import React from "react";
 import { Link } from "react-router";
 import { motion } from "../utils/motion-shim";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
-import {
-  Handshake, Crown, ShoppingBag, Footprints, Smartphone, Tv, Landmark,
-  ArrowRight, Mail, ChevronRight, Star, Globe, Users, TrendingUp,
-} from "lucide-react";
+import { Handshake, Crown, ShoppingBag, Footprints, Smartphone, Tv, Landmark, ArrowRight, Mail, ChevronRight, Sparkles, Globe, Users, TrendingUp } from "lucide-react";
 import { EditableSection } from "../components/cms/EditableSection";
 
 const heroImg = "https://images.unsplash.com/photo-1733322987002-2d20ff6a527a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxhZnJpY2FuJTIwZmFzaGlvbiUyMGluZHVzdHJ5JTIwY29sbGFib3JhdGlvbiUyMG1vZGVybnxlbnwxfHx8fDE3NzM2MTczNzJ8MA&ixlib=rb-4.1.0&q=80&w=1080";
@@ -102,7 +99,7 @@ const stats = [
   { value: "22", label: "Partenaires mondiaux", icon: <Globe size={18} /> },
   { value: "6", label: "Secteurs representes", icon: <TrendingUp size={18} /> },
   { value: "54", label: "Pays couverts en Afrique", icon: <Users size={18} /> },
-  { value: "10M+", label: "Audience combinee", icon: <Star size={18} /> },
+  { value: "10M+", label: "Audience combinee", icon: <Sparkles size={18} /> },
 ];
 
 const advantages = [

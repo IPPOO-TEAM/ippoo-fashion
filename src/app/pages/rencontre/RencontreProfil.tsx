@@ -2,7 +2,7 @@ import React from "react";
 import { useNavigate, useParams } from "react-router";
 import { motion } from "../../utils/motion-shim";
 import { ImageWithFallback } from "../../components/figma/ImageWithFallback";
-import { ArrowLeft, Heart, MessageCircle, MapPin, BadgeCheck, Star, Briefcase, Target, Share2, Flag, Ban, Ruler, GraduationCap, Languages, Sparkles, ChevronLeft, ChevronRight, Camera, Circle } from "lucide-react";
+import { ArrowLeft, Heart, MessageCircle, MapPin, BadgeCheck, Sparkles, Briefcase, Target, Share2, Flag, Ban, Ruler, GraduationCap, Languages, ChevronLeft, ChevronRight, Camera, Circle } from "lucide-react";
 import { accent, gold, mockProfiles } from "./rencontreData";
 
 export function RencontreProfil() {
@@ -111,7 +111,7 @@ export function RencontreProfil() {
             <Heart size={24} color={liked ? "#FFF" : accent} fill={liked ? "#FFF" : "none"} />
           </button>
           <button className="rounded-full w-11 h-11 flex items-center justify-center transition-transform hover:scale-110" style={{ backgroundColor: `${gold}10`, border: `2px solid ${gold}25` }}>
-            <Star size={18} color={gold} />
+            <Sparkles size={18} color={gold} />
           </button>
           <button onClick={() => navigate(`/rencontre/chat/${profile.id}`)} className="rounded-full w-14 h-14 flex items-center justify-center transition-all hover:scale-110" style={{ backgroundColor: accent, boxShadow: `0 6px 20px ${accent}40` }}>
             <MessageCircle size={24} color="#FFF" />

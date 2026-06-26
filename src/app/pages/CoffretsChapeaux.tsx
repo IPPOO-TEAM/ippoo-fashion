@@ -1,7 +1,7 @@
 import React from "react";
 import { Link } from "react-router";
 import { motion } from "../utils/motion-shim";
-import { Clock, Gift, Crown, Star, Sun, Heart, Sparkles } from "lucide-react";
+import { Clock, Gift, Crown, Sparkles, Sun, Heart } from "lucide-react";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 import { ShopCatalogSection } from "../components/ShopCatalogSection";
 import { EditableSection } from "../components/cms/EditableSection";

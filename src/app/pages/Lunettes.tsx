@@ -2,7 +2,7 @@ import React from "react";
 import { Link } from "react-router";
 import { motion } from "../utils/motion-shim";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
-import { ArrowRight, Eye, Sun, Shield, Star, Glasses, Heart, ChevronRight, Clock, Lightbulb, ChevronDown, Gem, Palette, ShoppingBag, Check, Droplets, Sparkles, CircleDot, Ruler, Paintbrush } from "lucide-react";
+import { ArrowRight, Eye, Sun, Shield, Sparkles, Glasses, Heart, ChevronRight, Clock, Lightbulb, ChevronDown, Gem, Palette, ShoppingBag, Check, Droplets, CircleDot, Ruler, Paintbrush } from "lucide-react";
 import { lunettesCategories, getLunettesProductsByCategory } from "../data/lunettesProducts";
 import { EditableSection } from "../components/cms/EditableSection";
 
@@ -483,7 +483,7 @@ export function Lunettes() {
                           <span className="text-[#6B6355] uppercase tracking-[0.1em] block mb-0.5" style={{ fontSize: "8px" }}>{item.brand}</span>
                           <h4 className="text-[#1A1A1A] m-0 mb-1 group-hover:text-[#C9A84C] transition-colors" style={{ fontSize: "12px", lineHeight: 1.3 }}>{item.name}</h4>
                           <div className="flex items-center gap-1 mb-1">
-                            {Array.from({ length: 5 }, (_, si) => (<Star key={si} size={8} className={si < Math.floor(item.rating) ? "text-[#C9A84C] fill-[#C9A84C]" : "text-[#E8DCCB]"} />))}
+                            {Array.from({ length: 5 }, (_, si) => (<Sparkles key={si} size={8} className={si < Math.floor(item.rating) ? "text-[#C9A84C] fill-[#C9A84C]" : "text-[#E8DCCB]"} />))}
                             <span className="text-[#6B6355] ml-0.5" style={{ fontSize: "9px" }}>({item.reviews})</span>
                           </div>
                           <div className="flex items-center gap-2">

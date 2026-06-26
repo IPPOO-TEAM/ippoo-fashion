@@ -2,7 +2,7 @@ import React from "react";
 import { useNavigate } from "react-router";
 import { motion } from "../../utils/motion-shim";
 import { ImageWithFallback } from "../../components/figma/ImageWithFallback";
-import { ArrowLeft, Search, MapPin, BadgeCheck, Heart, SlidersHorizontal, X, ChevronDown, Users, Star } from "lucide-react";
+import { ArrowLeft, Search, MapPin, BadgeCheck, Heart, SlidersHorizontal, X, ChevronDown, Users, Sparkles } from "lucide-react";
 import { accent, gold, kenteStripe, mockProfiles } from "./rencontreData";
 
 const filterCategories = [

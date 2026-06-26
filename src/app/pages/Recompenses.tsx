@@ -1,22 +1,6 @@
 import React from "react";
 import { motion, AnimatePresence } from "../utils/motion-shim";
-import {
-  Gift,
-  Star,
-  TrendingUp,
-  CheckCircle,
-  Calendar,
-  ShoppingBag,
-  UserPlus,
-  Zap,
-  Award,
-  Sparkles,
-  X,
-  Crown,
-  Target,
-  Coins,
-  Trophy,
-} from "lucide-react";
+import { Gift, Sparkles, TrendingUp, CheckCircle, Calendar, ShoppingBag, UserPlus, Zap, Award, X, Crown, Target, Coins, Trophy } from "lucide-react";
 import { EditableSection } from "../components/cms/EditableSection";
 
 type RewardType = "welcome" | "first_purchase" | "daily" | "referral" | "milestone";

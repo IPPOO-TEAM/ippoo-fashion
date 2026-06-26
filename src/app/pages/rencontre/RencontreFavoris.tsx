@@ -2,7 +2,7 @@ import React from "react";
 import { useNavigate } from "react-router";
 import { motion } from "../../utils/motion-shim";
 import { ImageWithFallback } from "../../components/figma/ImageWithFallback";
-import { ArrowLeft, Heart, Star, MapPin, BadgeCheck, Bookmark, MessageCircle, CalendarHeart, X } from "lucide-react";
+import { ArrowLeft, Heart, Sparkles, MapPin, BadgeCheck, Bookmark, MessageCircle, CalendarHeart, X } from "lucide-react";
 import { accent, gold, kenteStripe, mockProfiles, mockEvents } from "./rencontreData";
 
 type Tab = "profils" | "conversations" | "evenements";

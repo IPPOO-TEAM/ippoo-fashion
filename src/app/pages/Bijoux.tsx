@@ -1,7 +1,7 @@
 import React from "react";
 import { Link } from "react-router";
 import { motion } from "../utils/motion-shim";
-import { ArrowRight, Clock, Gem, Crown, CircleDot, Star, Heart, Sparkles } from "lucide-react";
+import { ArrowRight, Clock, Gem, Crown, CircleDot, Sparkles, Heart } from "lucide-react";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 import { ShopCatalogSection } from "../components/ShopCatalogSection";
 import { BannerCTA, StripCTA } from "../components/CTASection";
@@ -18,7 +18,7 @@ const categories = [
   { icon: Crown, name: "Boucles d'oreilles", desc: "Créoles massives, pendantes en or, clous discrets. La pièce maîtresse qui encadre le visage et capte la lumière.", count: 48, color: "#C9A84C" },
   { icon: CircleDot, name: "Colliers & Chaînes", desc: "Ras-de-cou en perles, sautoirs dorés, colliers de perles traditionnels. Chaque longueur crée un effet différent.", count: 36, color: "#B86B5A" },
   { icon: Gem, name: "Bracelets & Manchettes", desc: "Joncs empilés, manchettes gravées, bracelets de cheville. L'accumulation maîtrisée comme signature.", count: 32, color: "#D4568A" },
-  { icon: Star, name: "Bagues & Chevalières", desc: "Bagues statement, chevalières ancestrales, alliance de matières brutes et travaillées.", count: 24, color: "#6B4A8A" },
+  { icon: Sparkles, name: "Bagues & Chevalières", desc: "Bagues statement, chevalières ancestrales, alliance de matières brutes et travaillées.", count: 24, color: "#6B4A8A" },
   { icon: Heart, name: "Bijoux de Corps", desc: "Chaînes de taille, bijoux de tête, parures de mariage. L'art de sublimer chaque partie du corps.", count: 18, color: "#1A1A1A" },
   { icon: Sparkles, name: "Bijoux Artisanaux", desc: "Pièces uniques en bronze, laiton, perles de verre. L'artisanat africain au sommet de son expression.", count: 42, color: "#8B6B4A" },
 ];

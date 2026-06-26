@@ -2,7 +2,7 @@ import React from "react";
 import { useNavigate } from "react-router";
 import { motion } from "../../utils/motion-shim";
 import { ImageWithFallback } from "../../components/figma/ImageWithFallback";
-import { ArrowLeft, Heart, BookOpen, MessageCircle, Users, Shield, Headphones, Video, ChevronRight, Star, Play, Clock, Lock } from "lucide-react";
+import { ArrowLeft, Heart, BookOpen, MessageCircle, Users, Shield, Headphones, Video, ChevronRight, Sparkles, Play, Clock, Lock } from "lucide-react";
 import { accent, gold, kenteStripe } from "./rencontreData";
 
 const womanImg = "https://images.unsplash.com/photo-1758874384969-30bc74c7661d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxCbGFjayUyMHdvbWFuJTIwc2VyZW5lJTIwcGhvbmUlMjBjb25maWRlbnQlMjBpbmRvb3J8ZW58MXx8fHwxNzc0MzE3NzMzfDA&ixlib=rb-4.1.0&q=80&w=1080";
@@ -14,7 +14,7 @@ const categories = [
   { icon: Users, title: "Différences & diversité", desc: "Transformez les différences culturelles, de tempérament et de vision en forces pour votre couple.", articles: 10, color: gold },
   { icon: Shield, title: "Équilibre affectif", desc: "Trouvez l'équilibre entre indépendance et intimité, entre donner et recevoir.", articles: 7, color: "#22C55E" },
   { icon: BookOpen, title: "Connaissance de soi", desc: "Explorez vos propres attentes, vos schémas relationnels et votre style d'attachement.", articles: 9, color: "#7C3AED" },
-  { icon: Star, title: "Construction d'un lien", desc: "Les clés pour construire une relation saine, durable et épanouissante.", articles: 6, color: "#EC4899" },
+  { icon: Sparkles, title: "Construction d'un lien", desc: "Les clés pour construire une relation saine, durable et épanouissante.", articles: 6, color: "#EC4899" },
 ];
 
 const articles = [

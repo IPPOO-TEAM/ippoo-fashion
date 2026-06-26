@@ -3,14 +3,7 @@ import { Link } from "react-router";
 import { motion } from "../utils/motion-shim";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 import { EditorialSection } from "../components/EditorialSection";
-import {
-  Recycle, Camera, Tag, ShieldCheck, Sparkles, Heart, ChevronDown,
-  CheckCircle, Upload, Star, ArrowRight, Search, SlidersHorizontal,
-  ShoppingBag, Bell, TrendingDown, BarChart3, History, BadgeCheck,
-  MessageSquare, RotateCcw, Eye, Users, BookOpen, Leaf, Globe,
-  Award, Package, Filter, Clock, MapPin, Palette, Gem, Crown,
-  ChevronRight, Quote, Shirt, Scissors
-} from "lucide-react";
+import { Recycle, Camera, Tag, ShieldCheck, Sparkles, Heart, ChevronDown, CheckCircle, Upload, ArrowRight, Search, SlidersHorizontal, ShoppingBag, Bell, TrendingDown, BarChart3, History, BadgeCheck, MessageSquare, RotateCcw, Eye, Users, BookOpen, Leaf, Globe, Award, Package, Filter, Clock, MapPin, Palette, Gem, Crown, ChevronRight, Quote, Shirt, Scissors } from "lucide-react";
 import { EditableSection } from "../components/cms/EditableSection";
 
 const accent = "#D4523A";
@@ -487,7 +480,7 @@ export function RepriseSecondeVie() {
                     <div className="flex items-center justify-between mt-4">
                       <div className="flex items-center gap-2">
                         <div className="rounded-full w-6 h-6 flex items-center justify-center" style={{ backgroundColor: `${gold}15` }}>
-                          <Star size={12} color={gold} />
+                          <Sparkles size={12} color={gold} />
                         </div>
                         <span style={{ fontSize: "11px", color: "#6B6355" }}>{p.vendeur} • {p.note}/5</span>
                       </div>

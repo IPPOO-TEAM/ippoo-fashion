@@ -2,9 +2,7 @@ import React from "react";
 import { Link } from "react-router";
 import { motion } from "../utils/motion-shim";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
-import {
-  ArrowRight, Clock, Crown, Gem, Sparkles, Eye, ShieldCheck, Heart, Star, Award,
-} from "lucide-react";
+import { ArrowRight, Clock, Crown, Gem, Sparkles, Eye, ShieldCheck, Heart, Award } from "lucide-react";
 import figTurquoise from "figma:asset/7e9d9331953ef3b392c1b8c7f94b8fab51e773e3.png";
 import figLuxuryBags from "figma:asset/c1dc9400f81183975c1e070d77f14e446e0d6207.png";
 import { ProductsSection } from "../components/ProductsSection";
@@ -519,7 +517,7 @@ export function Luxe() {
 
                     <div className="flex items-center gap-1 mb-2">
                       {Array.from({ length: 5 }, (_, j) => (
-                        <Star
+                        <Sparkles
                           key={j}
                           size={10}
                           className={j < Math.floor(p.rating) ? "fill-[#C9A84C] text-[#C9A84C]" : "text-[#E8DCCB]"}

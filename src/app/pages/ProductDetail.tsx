@@ -2,10 +2,7 @@ import React from "react";
 import { useParams, Link, useNavigate } from "react-router";
 import { motion, AnimatePresence } from "../utils/motion-shim";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
-import {
-  Star, Heart, ShoppingBag, Share2, Truck, Shield, RotateCcw,
-  ChevronRight, Minus, Plus, Check, ChevronLeft, ChevronDown, X,
-} from "lucide-react";
+import { Sparkles, Heart, ShoppingBag, Share2, Truck, Shield, RotateCcw, ChevronRight, Minus, Plus, Check, ChevronLeft, ChevronDown, X } from "lucide-react";
 import { ProductsSection, type Product } from "../components/ProductsSection";
 import { pickImage, pickGallery, type ImageCategory } from "../data/images";
 import { SEO, productJsonLd } from "../components/SEO";
@@ -506,7 +503,7 @@ export function ProductDetail() {
               <div className="flex items-center gap-3 mb-5">
                 <div className="flex items-center gap-0.5">
                   {Array.from({ length: 5 }, (_, i) => (
-                    <Star key={i} size={14} className={i < Math.floor(product.rating) ? "text-[#D4B68A] fill-[#D4B68A]" : "text-[#E8DCCB]"} />
+                    <Sparkles key={i} size={14} className={i < Math.floor(product.rating) ? "text-[#D4B68A] fill-[#D4B68A]" : "text-[#E8DCCB]"} />
                   ))}
                 </div>
                 <span className="text-[#1A1A1A]" style={{ fontSize: "13px", fontWeight: 700 }}>{product.rating}</span>
@@ -694,7 +691,7 @@ export function ProductDetail() {
                     </div>
                     <div className="flex items-center gap-0.5 ml-auto">
                       {Array.from({ length: 5 }, (_, j) => (
-                        <Star key={j} size={12} className={j < r.rating ? "text-[#D4B68A] fill-[#D4B68A]" : "text-[#E8DCCB]"} />
+                        <Sparkles key={j} size={12} className={j < r.rating ? "text-[#D4B68A] fill-[#D4B68A]" : "text-[#E8DCCB]"} />
                       ))}
                     </div>
                   </div>

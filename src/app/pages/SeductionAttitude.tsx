@@ -2,7 +2,7 @@ import React from "react";
 import { Link } from "react-router";
 import { motion } from "../utils/motion-shim";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
-import { Flame, Clock, Eye, Heart, Star, Sparkles, Shield, Zap, Target, Users } from "lucide-react";
+import { Flame, Clock, Eye, Heart, Sparkles, Shield, Zap, Target, Users } from "lucide-react";
 import { ProductsSection } from "../components/ProductsSection";
 import { EditableSection } from "../components/cms/EditableSection";
 
@@ -17,7 +17,7 @@ const piliers = [
   { icon: Zap, titre: "L'\u00e9nergie du mouvement", desc: "La mani\u00e8re de marcher, de s'asseoir, de tourner la t\u00eate. Chaque geste raconte quelque chose. Des mouvements fluides et d\u00e9lib\u00e9r\u00e9s cr\u00e9ent une pr\u00e9sence captivante.", color: "#10B981", exercice: "Marchez lentement, posez chaque pied avec intention. Ralentir les gestes augmente l'impact." },
   { icon: Shield, titre: "L'ancrage \u00e9motionnel", desc: "La s\u00e9duction n'est pas dans la perfection mais dans la pr\u00e9sence. \u00catre pleinement l\u00e0, sans se comparer, sans s'excuser d'exister.", color: "#0066FF", exercice: "Avant d'entrer dans une pi\u00e8ce, 3 respirations profondes. Sentir ses pieds au sol. Entrer avec calme." },
   { icon: Users, titre: "L'art de la conversation", desc: "Poser les bonnes questions, \u00e9couter vraiment, r\u00e9pondre avec sinc\u00e9rit\u00e9. La s\u00e9duction intellectuelle est la plus durable.", color: "#F97316", exercice: "R\u00e8gle des 70/30 : \u00e9coutez 70% du temps, parlez 30%. Posez des questions ouvertes." },
-  { icon: Star, titre: "La signature personnelle", desc: "Un geste, un rire, une fa\u00e7on de dire bonjour. Cultiver ce qui vous rend unique plut\u00f4t que de copier un mod\u00e8le.", color: "#B86B5A", exercice: "Identifiez 3 choses que les gens retiennent de vous. Cultivez-les d\u00e9lib\u00e9r\u00e9ment." },
+  { icon: Sparkles, titre: "La signature personnelle", desc: "Un geste, un rire, une fa\u00e7on de dire bonjour. Cultiver ce qui vous rend unique plut\u00f4t que de copier un mod\u00e8le.", color: "#B86B5A", exercice: "Identifiez 3 choses que les gens retiennent de vous. Cultivez-les d\u00e9lib\u00e9r\u00e9ment." },
 ];
 
 const rituels = [

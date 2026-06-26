@@ -3,7 +3,7 @@ import { Link } from "react-router";
 import { motion } from "../utils/motion-shim";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 import { ShopCatalogSection } from "../components/ShopCatalogSection";
-import { ArrowRight, Home, Palette, Lamp, Sofa, Frame, Flower2, Star, Clock, Eye, Lightbulb, ChevronRight } from "lucide-react";
+import { ArrowRight, Home, Palette, Lamp, Sofa, Frame, Flower2, Sparkles, Clock, Eye, Lightbulb, ChevronRight } from "lucide-react";
 import { EditableSection } from "../components/cms/EditableSection";
 
 const img = {

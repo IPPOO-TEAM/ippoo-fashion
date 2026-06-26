@@ -1,19 +1,6 @@
 import React from "react";
 import { motion, AnimatePresence } from "../utils/motion-shim";
-import {
-  X,
-  Gift,
-  Star,
-  Trophy,
-  ShoppingBag,
-  Zap,
-  Tag,
-  Heart,
-  CheckCircle,
-  AlertCircle,
-  Info,
-  Sparkles,
-} from "lucide-react";
+import { X, Gift, Sparkles, Trophy, ShoppingBag, Zap, Tag, Heart, CheckCircle, AlertCircle, Info } from "lucide-react";
 
 type NotificationType = "success" | "info" | "warning" | "reward" | "promo" | "game" | "gift";
 

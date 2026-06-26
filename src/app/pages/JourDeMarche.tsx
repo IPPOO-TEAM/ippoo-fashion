@@ -1,20 +1,6 @@
 import React from "react";
 import { motion } from "../utils/motion-shim";
-import {
-  Calendar,
-  Clock,
-  TrendingDown,
-  Zap,
-  Gift,
-  Star,
-  ShoppingBag,
-  Heart,
-  Tag,
-  Users,
-  MapPin,
-  Sparkles,
-  Timer,
-} from "lucide-react";
+import { Calendar, Clock, TrendingDown, Zap, Gift, Sparkles, ShoppingBag, Heart, Tag, Users, MapPin, Timer } from "lucide-react";
 import { Link } from "react-router";
 import { EditableSection } from "../components/cms/EditableSection";
 

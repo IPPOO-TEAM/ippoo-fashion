@@ -9,6 +9,7 @@ import { SiteContentProvider } from "./cms/SiteContentContext";
 import { MediaLibraryProvider } from "./cms/MediaLibraryContext";
 import { CartProvider } from "./components/CartContext";
 import { useWelcomeReward, WelcomeModal } from "./hooks/useWelcomeReward";
+import { InstallAppPrompt } from "./components/InstallAppPrompt";
 import { ErrorBoundary } from "./components/ErrorBoundary";
 import { SEO, organizationJsonLd } from "./components/SEO";
 import { initObservability } from "./utils/observability";
@@ -52,6 +53,7 @@ function AppContent() {
     <>
       <RouterProvider router={router} />
       <WelcomeModal show={showWelcomeModal} onClose={handleCloseWelcome} />
+      <InstallAppPrompt />
     </>
   );
 }

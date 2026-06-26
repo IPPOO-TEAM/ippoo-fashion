@@ -1,7 +1,7 @@
 import React from "react";
 import { useNavigate } from "react-router";
 import { motion } from "../../utils/motion-shim";
-import { ArrowLeft, Brain, Heart, MessageCircle, Users, Sparkles, ChevronRight, CheckCircle2, Star, Clock, Lock, Zap } from "lucide-react";
+import { ArrowLeft, Brain, Heart, MessageCircle, Users, Sparkles, ChevronRight, CheckCircle2, Clock, Lock, Zap } from "lucide-react";
 import { accent, gold, kenteStripe } from "./rencontreData";
 
 interface Quiz {
@@ -20,7 +20,7 @@ const quizzes: Quiz[] = [
   { id: 1, title: "Personnalité relationnelle", desc: "Découvrez votre style d'attachement et votre manière d'aimer.", icon: Heart, color: accent, questions: 15, duration: "8 min", completed: true, score: 87 },
   { id: 2, title: "Compatibilité amoureuse", desc: "Identifiez les traits qui comptent le plus dans votre vision du couple.", icon: Users, color: gold, questions: 12, duration: "6 min", completed: true, score: 92 },
   { id: 3, title: "Communication & écoute", desc: "Comprenez votre style de communication et vos besoins d'écoute.", icon: MessageCircle, color: "#3B82F6", questions: 10, duration: "5 min", completed: false },
-  { id: 4, title: "Valeurs & vision de vie", desc: "Explorez vos convictions profondes et votre vision du futur.", icon: Star, color: "#7C3AED", questions: 14, duration: "7 min", completed: false },
+  { id: 4, title: "Valeurs & vision de vie", desc: "Explorez vos convictions profondes et votre vision du futur.", icon: Sparkles, color: "#7C3AED", questions: 14, duration: "7 min", completed: false },
   { id: 5, title: "Sensibilité émotionnelle", desc: "Évaluez votre intelligence émotionnelle et votre empathie.", icon: Brain, color: "#EC4899", questions: 12, duration: "6 min", completed: false },
   { id: 6, title: "Centres d'intérêt partagés", desc: "Trouvez les passions et hobbies qui créent des liens.", icon: Sparkles, color: "#22C55E", questions: 8, duration: "4 min", completed: false },
 ];

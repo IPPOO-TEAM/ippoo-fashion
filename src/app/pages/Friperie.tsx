@@ -4,12 +4,7 @@ import { motion } from "../utils/motion-shim";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 import { EditorialSection } from "../components/EditorialSection";
 import { BannerCTA, StripCTA } from "../components/CTASection";
-import {
-  Clock, ArrowRight, Star, Heart, MapPin, Recycle, Tag, ShoppingBag,
-  ChevronRight, TrendingUp, Eye, Search, Filter,
-  ThumbsUp, Package, Shirt, X,
-  Baby, Footprints, Gem, Briefcase, Crown, Home,
-} from "lucide-react";
+import { Clock, ArrowRight, Sparkles, Heart, MapPin, Recycle, Tag, ShoppingBag, ChevronRight, TrendingUp, Eye, Search, Filter, ThumbsUp, Package, Shirt, X, Baby, Footprints, Gem, Briefcase, Crown, Home } from "lucide-react";
 import figBantuKnots from "figma:asset/02a8abb52805f17ffb4cccfde22b7012ab4fe08f.png";
 import figTwoWomen from "figma:asset/9191ce9de5efb1813bbc422666f3cba5208ad70f.png";
 import { loadAllProducts } from "../data/friperieProductsLazy";
@@ -619,7 +614,7 @@ export function Friperie() {
                         <div className="flex items-center gap-2 mb-2">
                           <div className="flex items-center gap-0.5">
                             {Array.from({ length: 5 }, (_, si) => (
-                              <Star key={si} size={10} className={si < Math.floor(product.rating) ? "text-[#D4B68A] fill-[#D4B68A]" : "text-[#E8DCCB]"} />
+                              <Sparkles key={si} size={10} className={si < Math.floor(product.rating) ? "text-[#D4B68A] fill-[#D4B68A]" : "text-[#E8DCCB]"} />
                             ))}
                           </div>
                           <span className="text-[#6B6355]" style={{ fontSize: "10px" }}>({product.reviews})</span>
@@ -797,7 +792,7 @@ export function Friperie() {
                     <div className="flex items-center gap-2 mb-3">
                       <div className="flex items-center gap-0.5">
                         {Array.from({ length: 5 }, (_, si) => (
-                          <Star
+                          <Sparkles
                             key={si}
                             size={11}
                             className={si < Math.floor(item.rating) ? "text-[#D4B68A] fill-[#D4B68A]" : "text-[#E8DCCB]"}
@@ -929,7 +924,7 @@ export function Friperie() {
                     <div className="flex items-center justify-between">
                       <div className="flex items-center gap-3">
                         <div className="flex items-center gap-1">
-                          <Star size={12} className="text-[#D4B68A] fill-[#D4B68A]" />
+                          <Sparkles size={12} className="text-[#D4B68A] fill-[#D4B68A]" />
                           <span style={{ fontSize: "12px", fontWeight: 700 }}>{frip.rating}</span>
                           <span className="text-[#6B6355]" style={{ fontSize: "10px" }}>({frip.reviews})</span>
                         </div>

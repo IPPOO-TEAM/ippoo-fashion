@@ -3,10 +3,7 @@ import { Link } from "react-router";
 import { motion } from "../utils/motion-shim";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 import { BannerCTA } from "../components/CTASection";
-import {
-  Clock, Star, Heart, ArrowRight, Sparkles, Eye, Bookmark,
-  Palette, Droplets, Sun, ChevronRight,
-} from "lucide-react";
+import { Clock, Sparkles, Heart, ArrowRight, Eye, Bookmark, Palette, Droplets, Sun, ChevronRight } from "lucide-react";
 import figHeadwrap from "figma:asset/ff5a361b0e2f19271dfb36ad6e6a0caada226bdf.png";
 import { EditableSection } from "../components/cms/EditableSection";
 
@@ -165,7 +162,7 @@ export function Maquillage() {
                   <h3 className="text-[#1A1A1A] m-0 mb-2 group-hover:text-[#E91E8C] transition-colors" style={{ fontFamily: "'Playfair Display', serif", fontSize: "14px", lineHeight: 1.3 }}>{p.name}</h3>
                   <div className="flex items-center gap-2 mb-2">
                     <div className="flex items-center gap-0.5">
-                      {Array.from({ length: 5 }, (_, i) => (<Star key={i} size={10} className={i < Math.floor(p.rating) ? "text-[#D4B68A] fill-[#D4B68A]" : "text-[#E8DCCB]"} />))}
+                      {Array.from({ length: 5 }, (_, i) => (<Sparkles key={i} size={10} className={i < Math.floor(p.rating) ? "text-[#D4B68A] fill-[#D4B68A]" : "text-[#E8DCCB]"} />))}
                     </div>
                     <span className="text-[#6B6355]" style={{ fontSize: "10px", fontWeight: 700 }}>{p.rating} ({p.reviews})</span>
                   </div>

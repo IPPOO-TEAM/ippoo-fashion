@@ -3,10 +3,7 @@ import { Link } from "react-router";
 import { motion } from "../utils/motion-shim";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 import { ShopCatalogSection } from "../components/ShopCatalogSection";
-import {
-  ArrowRight, Sparkles, Star, Clock, Eye, ChevronRight, Palette, Shirt,
-  Scissors, Users, CheckCircle, Heart, RefreshCw, BookOpen, Lightbulb, TrendingUp,
-} from "lucide-react";
+import { ArrowRight, Sparkles, Clock, Eye, ChevronRight, Palette, Shirt, Scissors, Users, CheckCircle, Heart, RefreshCw, BookOpen, Lightbulb, TrendingUp } from "lucide-react";
 import { EditableSection } from "../components/cms/EditableSection";
 
 const img = {
@@ -23,7 +20,7 @@ const services = [
   { icon: Scissors, title: "Personal Shopping", desc: "Accompagnement en boutique ou en ligne pour trouver les pièces qui manquent.", color: "#D4568A", prix: "55 000 FCFA" },
   { icon: Users, title: "Coaching Image", desc: "Travaillez votre posture, votre communication non-verbale et votre signature visuelle.", color: "#10B981", prix: "60 000 FCFA" },
   { icon: RefreshCw, title: "Relooking Complet", desc: "Transformation totale : style vestimentaire, coiffure, maquillage et accessoires.", color: "#F97316", prix: "120 000 FCFA" },
-  { icon: Star, title: "Relooking Événement", desc: "Mariage, gala, entretien : un look sur mesure pour vos occasions spéciales.", color: "#C9A84C", prix: "75 000 FCFA" },
+  { icon: Sparkles, title: "Relooking Événement", desc: "Mariage, gala, entretien : un look sur mesure pour vos occasions spéciales.", color: "#C9A84C", prix: "75 000 FCFA" },
 ];
 
 const temoignages = [
@@ -278,7 +275,7 @@ export function Relooking() {
                 <div className="p-5">
                   <div className="flex gap-0.5 mb-3">
                     {Array.from({ length: t.rating }).map((_, j) => (
-                      <Star key={j} size={14} className="text-[#C9A84C] fill-[#C9A84C]" />
+                      <Sparkles key={j} size={14} className="text-[#C9A84C] fill-[#C9A84C]" />
                     ))}
                   </div>
                   <p className="text-[#4A4A4A] m-0 mb-4" style={{ fontSize: "13px", lineHeight: 1.7, fontStyle: "italic" }}>"{t.text}"</p>

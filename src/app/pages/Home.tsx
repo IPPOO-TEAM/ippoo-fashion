@@ -1,28 +1,7 @@
 import React from "react";
 import { Link } from "react-router";
 import { useProgressivePhases } from "../hooks/useDeferredRender";
-import {
-  ArrowRight,
-  TrendingUp,
-  Clock,
-  Play,
-  ChevronRight,
-  ChevronLeft,
-  Star,
-  Sparkles,
-  Heart,
-  Bookmark,
-  Eye,
-  Palette,
-  Shirt,
-  Gem,
-  Users,
-  Feather,
-  Sun,
-  Recycle,
-  Flame,
-  GraduationCap, Music, Glasses, BookOpen, Scissors, Crown, Baby,
-} from "lucide-react";
+import { ArrowRight, TrendingUp, Clock, Play, ChevronRight, ChevronLeft, Sparkles, Heart, Bookmark, Eye, Palette, Shirt, Gem, Users, Feather, Sun, Recycle, Flame, GraduationCap, Music, Glasses, BookOpen, Scissors, Crown, Baby } from "lucide-react";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 import { VirtualizedStories } from "../components/VirtualizedStories";
 import { DeferredSection } from "../components/DeferredSection";

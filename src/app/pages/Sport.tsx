@@ -4,12 +4,7 @@ import { motion } from "../utils/motion-shim";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 import { ShopCatalogSection } from "../components/ShopCatalogSection";
 import { BannerCTA, StripCTA } from "../components/CTASection";
-import {
-  ArrowRight, ChevronRight, ChevronDown, Check, Star, Heart,
-  Lightbulb, Droplets, Sun, Shield, Shirt, Footprints,
-  Dumbbell, Timer, Sparkles, Eye, Paintbrush, Wind, Scissors,
-  ShoppingBag, Ruler, CircleDot, Package, Palette
-} from "lucide-react";
+import { ArrowRight, ChevronRight, ChevronDown, Check, Sparkles, Heart, Lightbulb, Droplets, Sun, Shield, Shirt, Footprints, Dumbbell, Timer, Eye, Paintbrush, Wind, Scissors, ShoppingBag, Ruler, CircleDot, Package, Palette } from "lucide-react";
 import { EditableSection } from "../components/cms/EditableSection";
 
 // ─── IMAGES ──────────────────────────────────────────────────
@@ -608,7 +603,7 @@ export function Sport() {
                     <span className="text-[#6B6355] uppercase tracking-[0.1em] block mb-1" style={{ fontSize: "9px" }}>{item.brand}</span>
                     <h3 className="text-[#1A1A1A] m-0 mb-2 group-hover:text-[#10B981] transition-colors" style={{ fontFamily: "'Playfair Display', serif", fontSize: "14px", lineHeight: 1.3 }}>{item.name}</h3>
                     <div className="flex items-center gap-1 mb-2">
-                      {Array.from({ length: 5 }, (_, si) => (<Star key={si} size={10} className={si < Math.floor(item.rating) ? "text-[#D4B68A] fill-[#D4B68A]" : "text-[#E8DCCB]"} />))}
+                      {Array.from({ length: 5 }, (_, si) => (<Sparkles key={si} size={10} className={si < Math.floor(item.rating) ? "text-[#D4B68A] fill-[#D4B68A]" : "text-[#E8DCCB]"} />))}
                       <span className="text-[#6B6355] ml-1" style={{ fontSize: "10px" }}>({item.reviews})</span>
                     </div>
                     <div className="flex items-center gap-2">

@@ -2,12 +2,7 @@ import React from "react";
 import { Link } from "react-router";
 import { motion } from "../utils/motion-shim";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
-import {
-  Shirt, Sparkles, Truck, Clock, Shield, CheckCircle, ChevronDown,
-  MapPin, Star, ArrowRight, Package, CalendarDays, Phone, Users,
-  Zap, Crown, Heart, ThumbsUp, Droplets, Wind, Scissors, Eye,
-  ShoppingCart, Plus, Minus, X, Timer, CircleDot, ChevronRight
-} from "lucide-react";
+import { Shirt, Sparkles, Truck, Clock, Shield, CheckCircle, ChevronDown, MapPin, ArrowRight, Package, CalendarDays, Phone, Users, Zap, Crown, Heart, ThumbsUp, Droplets, Wind, Scissors, Eye, ShoppingCart, Plus, Minus, X, Timer, CircleDot, ChevronRight } from "lucide-react";
 import { EditableSection } from "../components/cms/EditableSection";
 
 const accent = "#D4523A";
@@ -805,7 +800,7 @@ export function DaraDaraFo() {
                 className="rounded-2xl p-6" style={{ backgroundColor: "#FFFFFF", border: "1px solid #E8E2D8" }}>
                 <div className="flex gap-0.5 mb-3">
                   {Array.from({ length: t.stars }).map((_, si) => (
-                    <Star key={si} size={14} color={gold} fill={gold} />
+                    <Sparkles key={si} size={14} color={gold} fill={gold} />
                   ))}
                 </div>
                 <p className="mb-4" style={{ fontSize: "13px", color: "#6B6355", lineHeight: 1.65 }} dangerouslySetInnerHTML={{ __html: t.text }} />

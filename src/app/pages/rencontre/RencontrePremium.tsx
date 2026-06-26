@@ -1,7 +1,7 @@
 import React from "react";
 import { useNavigate } from "react-router";
 import { motion } from "../../utils/motion-shim";
-import { Crown, Heart, Eye, Star, Zap, MessageCircle, Video, Shield, Sparkles, CheckCircle, ArrowLeft } from "lucide-react";
+import { Crown, Heart, Eye, Sparkles, Zap, MessageCircle, Video, Shield, CheckCircle, ArrowLeft } from "lucide-react";
 import { accent, gold, kenteStripe } from "./rencontreData";
 import { EditableSection } from "../../components/cms/EditableSection";
 

@@ -3,7 +3,7 @@ import { Link } from "react-router";
 import { motion } from "../utils/motion-shim";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 import { ShopCatalogSection } from "../components/ShopCatalogSection";
-import { ArrowRight, Scissors, Ruler, Pin, Spline, Star, ShoppingBag, Package, Clock, Eye, Lightbulb, ChevronRight } from "lucide-react";
+import { ArrowRight, Scissors, Ruler, Pin, Spline, Sparkles, ShoppingBag, Package, Clock, Eye, Lightbulb, ChevronRight } from "lucide-react";
 import { EditableSection } from "../components/cms/EditableSection";
 
 const img = {
@@ -117,7 +117,7 @@ export function Mercerie() {
                 className="bg-white border border-black/5 p-4 hover:shadow-sm transition-all cursor-pointer">
                 <div className="flex items-center justify-between mb-2">
                   <span className="text-[#6B6355] uppercase tracking-[0.1em]" style={{ fontSize: "9px", fontWeight: 700 }}>{p.marque}</span>
-                  {p.bestseller && <Star size={14} className="text-[#C9A84C] fill-[#C9A84C]" />}
+                  {p.bestseller && <Sparkles size={14} className="text-[#C9A84C] fill-[#C9A84C]" />}
                 </div>
                 <h4 className="m-0 mb-3 text-[#1A1A1A]" style={{ fontSize: "14px", fontWeight: 700 }}>{p.name}</h4>
                 <span className="text-[#1A1A1A]" style={{ fontFamily: "'Playfair Display', serif", fontSize: "16px", fontWeight: 700 }}>{formatFCFA(p.prix)}</span>

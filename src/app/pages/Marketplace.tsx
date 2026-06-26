@@ -2,11 +2,7 @@ import React from "react";
 import { Link } from "react-router";
 import { motion } from "../utils/motion-shim";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
-import {
-  Search, Star, Heart, ShoppingBag, ChevronRight, ChevronDown,
-  Tag, Package, X, SlidersHorizontal, Sparkles,
-  Shirt, Gem, Footprints, Crown, Gift, Palette, ArrowRight, Store,
-} from "lucide-react";
+import { Search, Sparkles, Heart, ShoppingBag, ChevronRight, ChevronDown, Tag, Package, X, SlidersHorizontal, Shirt, Gem, Footprints, Crown, Gift, Palette, ArrowRight, Store } from "lucide-react";
 import { marketplaceCategories, getMarketplaceProductsByCategory, getAllMarketplaceProducts, type MarketplaceProd } from "../data/marketplaceProducts";
 import { getAfricanImage } from "../utils/africanImages";
 import { EditableSection } from "../components/cms/EditableSection";
@@ -276,7 +272,7 @@ export function Marketplace() {
                         </h3>
                         <div className="flex items-center gap-1 mb-1">
                           {Array.from({ length: 5 }, (_, si) => (
-                            <Star key={si} size={8} className={si < Math.floor(product.rating) ? "text-[#D4B68A] fill-[#D4B68A]" : "text-[#E8DCCB]"} />
+                            <Sparkles key={si} size={8} className={si < Math.floor(product.rating) ? "text-[#D4B68A] fill-[#D4B68A]" : "text-[#E8DCCB]"} />
                           ))}
                           <span className="text-[#6B6355] ml-0.5" style={{ fontSize: "9px" }}>({product.reviews})</span>
                         </div>

@@ -1,6 +1,6 @@
 import React from "react";
 import { motion, AnimatePresence } from "../utils/motion-shim";
-import { X, Gift, Star, Sparkles } from "lucide-react";
+import { X, Gift, Sparkles } from "lucide-react";
 
 interface RewardNotificationProps {
   show: boolean;
