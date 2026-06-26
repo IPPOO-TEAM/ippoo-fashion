@@ -4,15 +4,31 @@ import { motion } from "../utils/motion-shim";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 import { ArrowRight, Heart, MessageCircle, BookOpen, Shield, Sparkles, Users, Lock, Clock, Eye, Lightbulb, ChevronRight, ShoppingBag, Check, Gift, Minus, Plus, Flame, Droplets, Flower2, Moon, Wine, MapPin, Calendar, Coffee, Utensils, Handshake } from "lucide-react";
 import { EditableSection } from "../components/cms/EditableSection";
+import photo19 from "../../imports/photo_19_2026-06-26_13-08-28.jpg";
+import photo20 from "../../imports/photo_20_2026-06-26_13-08-28.jpg";
+import photo21 from "../../imports/photo_21_2026-06-26_13-08-28.jpg";
+import photo22 from "../../imports/photo_22_2026-06-26_13-08-28.jpg";
+import photo23 from "../../imports/photo_23_2026-06-26_13-08-28.jpg";
+import photo24 from "../../imports/photo_24_2026-06-26_13-08-28.jpg";
+import photo25 from "../../imports/photo_25_2026-06-26_13-08-28.jpg";
+import photo26 from "../../imports/photo_26_2026-06-26_13-08-28.jpg";
+import photo27 from "../../imports/photo_27_2026-06-26_13-08-28.jpg";
+import { INTIMATE_IMAGES } from "../data/intimateImages";
+
+// Pool unique de 19 images distinctes (10 intimes + 9 photos), sans doublon.
+const pool = [
+  ...INTIMATE_IMAGES,
+  photo19, photo20, photo21, photo22, photo23, photo24, photo25, photo26, photo27,
+];
 
 const img = {
-  hero: "https://images.unsplash.com/photo-1661332306744-70f9ed1a7f40?w=400&q=80",
-  couple: "https://images.unsplash.com/photo-1648328414427-fc902f51808c?w=400&q=80",
-  wellness: "https://images.unsplash.com/photo-1665888009346-94ed9eb36b9c?w=400&q=80",
-  massageOil: "https://images.unsplash.com/photo-1645396408010-a2920483c0a0?w=400&q=80",
-  lingerieSatin: "https://images.unsplash.com/photo-1778208006401-62726d39b4d7?w=400&q=80",
-  bathSpa: "https://images.unsplash.com/photo-1659714838890-43a3ef681277?w=400&q=80",
-  coupleCards: "https://images.unsplash.com/photo-1661256686873-2a7f70f5ea49?w=400&q=80",
+  hero: pool[0],
+  couple: pool[1],
+  wellness: pool[2],
+  massageOil: pool[3],
+  lingerieSatin: pool[4],
+  bathSpa: pool[5],
+  coupleCards: pool[6],
 };
 
 const rubriques = [
@@ -34,9 +50,9 @@ const articles = [
   { id: 1, cat: "Communication", title: "Communication dans le couple : oser dire ce que l'on aime", excerpt: "Les mots pour exprimer ses désirs sans maladresse, et les techniques d'écoute qui renforcent l'intimité.", image: img.couple, date: "16 Mars 2026", readTime: "7 min", views: 3420 },
   { id: 2, cat: "Santé", title: "Santé sexuelle : les dépistages essentiels à connaître", excerpt: "Quand se faire dépister, quels tests demander et comment interpréter les résultats.", image: img.hero, date: "14 Mars 2026", readTime: "5 min", views: 2890 },
   { id: 3, cat: "Éducation", title: "Le consentement : un guide complet et sans tabou", excerpt: "Comprendre, exprimer et respecter le consentement : le fondement de toute relation saine.", image: img.wellness, date: "12 Mars 2026", readTime: "8 min", views: 5120 },
-  { id: 4, cat: "Bien-\u00eatre", title: "Produits de soin intime : comment bien choisir", excerpt: "pH, ingr\u00e9dients, textures : le guide pour choisir des produits d'hygi\u00e8ne intime respectueux.", image: "https://images.unsplash.com/photo-1764272620010-64cb1f370d1b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx3b21hbiUyMHNlbGYlMjBjYXJlJTIwd2VsbG5lc3MlMjByZWxheGF0aW9uJTIwcGVhY2VmdWx8ZW58MXx8fHwxNzczNzk3NzI5fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral", date: "10 Mars 2026", readTime: "4 min", views: 1980 },
-  { id: 5, cat: "Couple", title: "Raviver la flamme : 10 gestes simples qui changent tout", excerpt: "Des petites attentions quotidiennes aux rituels de couple : recr\u00e9er la connexion intime.", image: "https://images.unsplash.com/photo-1746720681852-3ce8195200ff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjb3VwbGUlMjBob2xkaW5nJTIwaGFuZHMlMjByb21hbnRpYyUyMGFmcmljYW4lMjBsb3ZlfGVufDF8fHx8MTc3Mzc5NzcyOXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral", date: "8 Mars 2026", readTime: "6 min", views: 4560 },
-  { id: 6, cat: "T\u00e9moignages", title: "Mon corps, mes choix : t\u00e9moignages de femmes africaines", excerpt: "3 femmes partagent leur parcours vers une sexualit\u00e9 \u00e9panouie et assum\u00e9e.", image: "https://images.unsplash.com/photo-1645654731316-a350fdcf3bae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzaWxrJTIwc2F0aW4lMjByb2JlJTIwZmVtaW5pbmUlMjBlbGVnYW50JTIwYmVkcm9vbXxlbnwxfHx8fDE3NzM3OTc3MzF8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral", date: "6 Mars 2026", readTime: "9 min", views: 3200 },
+  { id: 4, cat: "Bien-\u00eatre", title: "Produits de soin intime : comment bien choisir", excerpt: "pH, ingr\u00e9dients, textures : le guide pour choisir des produits d'hygi\u00e8ne intime respectueux.", image: pool[7], date: "10 Mars 2026", readTime: "4 min", views: 1980 },
+  { id: 5, cat: "Couple", title: "Raviver la flamme : 10 gestes simples qui changent tout", excerpt: "Des petites attentions quotidiennes aux rituels de couple : recr\u00e9er la connexion intime.", image: pool[8], date: "8 Mars 2026", readTime: "6 min", views: 4560 },
+  { id: 6, cat: "T\u00e9moignages", title: "Mon corps, mes choix : t\u00e9moignages de femmes africaines", excerpt: "3 femmes partagent leur parcours vers une sexualit\u00e9 \u00e9panouie et assum\u00e9e.", image: pool[9], date: "6 Mars 2026", readTime: "9 min", views: 3200 },
 ];
 
 const astuces = [
@@ -57,28 +73,28 @@ const boutiqueLinesSexe = [
 ];
 
 const boutiqueSexeProducts = [
-  { id: 101, image: "https://images.unsplash.com/photo-1764694187667-f28a05a52c0e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxuYXR1cmFsJTIwbHVicmljYW50JTIwaW50aW1hdGUlMjBjYXJlJTIwcHJvZHVjdCUyMG1pbmltYWx8ZW58MXx8fHwxNzczNzk3NzUyfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral", name: "Gel lubrifiant douceur", desc: "Base aqueuse, sans parfum, compatible muqueuses sensibles. Formule hypoallerg\u00e9nique certifi\u00e9e.", price: 8500, category: "intimite", badge: "Essentiel", colors: ["#F5F0EB"], sizes: ["50ml", "100ml", "200ml"] },
+  { id: 101, image: pool[10], name: "Gel lubrifiant douceur", desc: "Base aqueuse, sans parfum, compatible muqueuses sensibles. Formule hypoallerg\u00e9nique certifi\u00e9e.", price: 8500, category: "intimite", badge: "Essentiel", colors: ["#F5F0EB"], sizes: ["50ml", "100ml", "200ml"] },
   { id: 102, image: img.bathSpa, name: "Nettoyant doux intime", desc: "pH adapt\u00e9 aux muqueuses, sans savon, enrichi en acide lactique et extrait d\u2019aloe vera.", price: 6500, category: "intimite", colors: ["#10B981"], sizes: ["150ml", "250ml"] },
-  { id: 103, image: "https://images.unsplash.com/photo-1649434258453-efc78b6505d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxoZXJiYWwlMjB0ZWElMjByZWxheGF0aW9uJTIwc2xlZXAlMjB3ZWxsbmVzcyUyMG5hdHVyYWx8ZW58MXx8fHwxNzczNzk3NzMxfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral", name: "Baume apaisant externe", desc: "Beurre de karit\u00e9 et calendula, formule douce pour soulager les irritations l\u00e9g\u00e8res.", price: 7200, category: "intimite", colors: ["#D4B68A"], sizes: ["30ml"] },
+  { id: 103, image: pool[11], name: "Baume apaisant externe", desc: "Beurre de karit\u00e9 et calendula, formule douce pour soulager les irritations l\u00e9g\u00e8res.", price: 7200, category: "intimite", colors: ["#D4B68A"], sizes: ["30ml"] },
   { id: 104, image: img.massageOil, name: "Huile de massage sensuelle", desc: "Huiles d\u2019amande douce, jojoba et ylang-ylang. Texture soyeuse, parfum d\u00e9licat et enveloppant.", price: 14500, oldPrice: 18500, category: "rituel", badge: "Best-seller", colors: ["#D4B68A", "#D4568A"], sizes: ["100ml", "200ml"] },
-  { id: 105, image: "https://images.unsplash.com/photo-1607713109008-d00372938c2d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjBzY2VudGVkJTIwY2FuZGxlJTIwbWFzc2FnZSUyMHdheCUyMGRhcmslMjBtb29keXxlbnwxfHx8fDE3NzM3OTc3NTN8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral", name: "Bougie de massage", desc: "Cire de soja fondant en huile ti\u00e8de. Parfum vanille-frangipane. 40 heures de combustion.", price: 19500, category: "rituel", badge: "Premium", colors: ["#1A1A1A", "#D4568A", "#F5F0EB"], sizes: ["180g", "350g"] },
-  { id: 106, image: img.wellness, name: "Brume de linge \u00ab Nuit Douce \u00bb", desc: "Spray parfum\u00e9 lavande, n\u00e9roli et musc blanc pour draps et oreillers. Favorise la d\u00e9tente.", price: 9800, category: "rituel", colors: ["#6B4A8A", "#F5F0EB"], sizes: ["100ml"] },
-  { id: 107, image: "https://images.unsplash.com/photo-1663181766879-431c2f4c2ca5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxiYXRoJTIwc2FsdHMlMjByb3NlJTIwcGV0YWxzJTIwcm9tYW50aWMlMjBzcGElMjBzZXQlMjBnaWZ0fGVufDF8fHx8MTc3Mzc5Nzc1NHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral", name: "Set de bain romantique", desc: "Sels de bain, p\u00e9tales s\u00e9ch\u00e9s, bougie flottante et huile essentielle. Coffret pr\u00eat \u00e0 offrir.", price: 24500, oldPrice: 32000, category: "rituel", badge: "Coffret", colors: ["#D4568A", "#C9A84C"], sizes: ["Unique"] },
+  { id: 105, image: pool[12], name: "Bougie de massage", desc: "Cire de soja fondant en huile ti\u00e8de. Parfum vanille-frangipane. 40 heures de combustion.", price: 19500, category: "rituel", badge: "Premium", colors: ["#1A1A1A", "#D4568A", "#F5F0EB"], sizes: ["180g", "350g"] },
+  { id: 106, image: pool[13], name: "Brume de linge \u00ab Nuit Douce \u00bb", desc: "Spray parfum\u00e9 lavande, n\u00e9roli et musc blanc pour draps et oreillers. Favorise la d\u00e9tente.", price: 9800, category: "rituel", colors: ["#6B4A8A", "#F5F0EB"], sizes: ["100ml"] },
+  { id: 107, image: pool[14], name: "Set de bain romantique", desc: "Sels de bain, p\u00e9tales s\u00e9ch\u00e9s, bougie flottante et huile essentielle. Coffret pr\u00eat \u00e0 offrir.", price: 24500, oldPrice: 32000, category: "rituel", badge: "Coffret", colors: ["#D4568A", "#C9A84C"], sizes: ["Unique"] },
   { id: 108, image: img.lingerieSatin, name: "Body seconde peau", desc: "Microfibre stretch ultra-douce, coutures plates invisibles. Confort absolu sous les v\u00eatements.", price: 18500, category: "lingerie", colors: ["#1A1A1A", "#F5F0EB", "#D4568A", "#6B4A8A"], sizes: ["XS", "S", "M", "L", "XL"] },
-  { id: 109, image: "https://images.unsplash.com/photo-1645654731316-a350fdcf3bae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzaWxrJTIwc2F0aW4lMjByb2JlJTIwZmVtaW5pbmUlMjBlbGVnYW50JTIwYmVkcm9vbXxlbnwxfHx8fDE3NzM3OTc3MzF8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral", name: "Nuisette \u00e9l\u00e9gante satin", desc: "Satin de soie m\u00fbrier, bretelles r\u00e9glables, finitions dentelle. Tombe avec gr\u00e2ce.", price: 32500, oldPrice: 42000, category: "lingerie", badge: "Nouveau", colors: ["#1A1A1A", "#8B2252", "#D4B68A"], sizes: ["S", "M", "L"] },
-  { id: 110, image: "https://images.unsplash.com/photo-1673855946021-41263edd904f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzYXRpbiUyMGtpbW9ubyUyMHJvYmUlMjBlbGVnYW50JTIwd29tYW4lMjBkcmVzc2luZ3xlbnwxfHx8fDE3NzM3OTc3NTV8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral", name: "Kimono peignoir satin", desc: "Satin fluide, ceinture \u00e0 nouer, coupe ample. Port\u00e9 en tenue d\u00e9int\u00e9rieur ou en d\u00e9shabill\u00e9.", price: 28500, category: "lingerie", colors: ["#1A1A1A", "#D4B68A", "#2F4F4F", "#D4568A"], sizes: ["S/M", "L/XL"] },
-  { id: 111, image: "https://images.unsplash.com/photo-1716972065552-e8ed1216ce98?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx3ZWxsbmVzcyUyMGdpZnQlMjBib3glMjBlc3NlbnRpYWwlMjBvaWxzJTIwcmVsYXhhdGlvbiUyMHNldHxlbnwxfHx8fDE3NzM3OTc3NTV8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral", name: "Coffret relaxation bien-\u00eatre", desc: "Huile essentielle, roll-on tempes, tisane sommeil et spray oreiller. Pour retrouver un repos profond.", price: 27500, category: "bienetre", badge: "Bio", colors: ["#10B981"], sizes: ["Unique"] },
-  { id: 112, image: "https://images.unsplash.com/photo-1713470599399-aa0d2b068eae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxlYm9vayUyMHRhYmxldCUyMHJlYWRpbmclMjBjb3VwbGUlMjBqb3VybmFsJTIwbm90ZWJvb2t8ZW58MXx8fHwxNzczNzk3NzU2fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral", name: "Guide \u00ab Charge mentale & D\u00e9sir \u00bb", desc: "E-book IPPOO : comprendre l\u2019impact du stress sur le d\u00e9sir et retrouver une sexualit\u00e9 apais\u00e9e.", price: 4500, category: "bienetre", colors: ["#D4568A"], sizes: ["PDF"] },
-  { id: 113, image: "https://images.unsplash.com/photo-1616424548599-2f08a5d926a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjb252ZXJzYXRpb24lMjBjYXJkcyUyMGdhbWUlMjBjb3VwbGVzJTIwcmVsYXRpb25zaGlwJTIwZnVufGVufDF8fHx8MTc3Mzc5Nzc1Nnww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral", name: "Jeu de cartes \u00ab Connexion \u00bb", desc: "52 questions pour couples : d\u00e9sir, limites, r\u00eaves, souvenirs. Ouvrir le dialogue avec douceur.", price: 12500, category: "couple", badge: "Best-seller", colors: ["#D4568A", "#C9A84C"], sizes: ["Unique"] },
+  { id: 109, image: pool[15], name: "Nuisette \u00e9l\u00e9gante satin", desc: "Satin de soie m\u00fbrier, bretelles r\u00e9glables, finitions dentelle. Tombe avec gr\u00e2ce.", price: 32500, oldPrice: 42000, category: "lingerie", badge: "Nouveau", colors: ["#1A1A1A", "#8B2252", "#D4B68A"], sizes: ["S", "M", "L"] },
+  { id: 110, image: pool[16], name: "Kimono peignoir satin", desc: "Satin fluide, ceinture \u00e0 nouer, coupe ample. Port\u00e9 en tenue d\u00e9int\u00e9rieur ou en d\u00e9shabill\u00e9.", price: 28500, category: "lingerie", colors: ["#1A1A1A", "#D4B68A", "#2F4F4F", "#D4568A"], sizes: ["S/M", "L/XL"] },
+  { id: 111, image: pool[17], name: "Coffret relaxation bien-\u00eatre", desc: "Huile essentielle, roll-on tempes, tisane sommeil et spray oreiller. Pour retrouver un repos profond.", price: 27500, category: "bienetre", badge: "Bio", colors: ["#10B981"], sizes: ["Unique"] },
+  { id: 112, image: pool[18], name: "Guide \u00ab Charge mentale & D\u00e9sir \u00bb", desc: "E-book IPPOO : comprendre l\u2019impact du stress sur le d\u00e9sir et retrouver une sexualit\u00e9 apais\u00e9e.", price: 4500, category: "bienetre", colors: ["#D4568A"], sizes: ["PDF"] },
+  { id: 113, image: pool[7], name: "Jeu de cartes \u00ab Connexion \u00bb", desc: "52 questions pour couples : d\u00e9sir, limites, r\u00eaves, souvenirs. Ouvrir le dialogue avec douceur.", price: 12500, category: "couple", badge: "Best-seller", colors: ["#D4568A", "#C9A84C"], sizes: ["Unique"] },
   { id: 114, image: img.coupleCards, name: "Carnet de d\u00e9sir partag\u00e9", desc: "Carnet \u00e0 remplir \u00e0 deux : envies, limites, exp\u00e9riences, gratitude. Couverture personnalisable.", price: 8500, category: "couple", colors: ["#1A1A1A", "#D4568A"], sizes: ["A5"] },
-  { id: 115, image: img.coupleCards, name: "Guide \u00ab Parler d\u2019Intimit\u00e9 \u00bb", desc: "PDF t\u00e9l\u00e9chargeable : 30 pages de techniques de communication, exercices et scripts de conversation.", price: 3500, category: "couple", colors: ["#0066FF"], sizes: ["PDF"] },
+  { id: 115, image: pool[8], name: "Guide \u00ab Parler d\u2019Intimit\u00e9 \u00bb", desc: "PDF t\u00e9l\u00e9chargeable : 30 pages de techniques de communication, exercices et scripts de conversation.", price: 3500, category: "couple", colors: ["#0066FF"], sizes: ["PDF"] },
 ];
 
 // ─── Rencontres & Connexion ────────────────────────────────────
 const rencontreImagesSexe = {
-  couple: "https://images.unsplash.com/photo-1649700732460-2e2672d8ef82?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxhZnJpY2FuJTIwY291cGxlJTIwYmVhY2glMjBzdW5zZXQlMjByb21hbnRpYyUyMGxvdmUlMjBlbWJyYWNlfGVufDF8fHx8MTc3MzgyNzY3Nnww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
-  cooking: "https://images.unsplash.com/photo-1683619871228-9e5babf14e91?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxhZnJpY2FuJTIwY291cGxlJTIwY29va2luZyUyMHRvZ2V0aGVyJTIwa2l0Y2hlbiUyMGhvbWUlMjBsb3ZlfGVufDF8fHx8MTc3MzgyNzY4MXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
-  dance: "https://images.unsplash.com/photo-1660528682209-cf7d403c2613?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxhZnJpY2FuJTIwY291cGxlJTIwZGFuY2luZyUyMHBhcnR5JTIwY2VsZWJyYXRpb24lMjBqb3klMjBjb25uZWN0aW9ufGVufDF8fHx8MTc3MzgyNzY4MHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+  couple: pool[1],
+  cooking: pool[14],
+  dance: pool[16],
 };
 
 const rencontreConseils = [

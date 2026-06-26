@@ -5,6 +5,15 @@ import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 import { ArrowRight, Clock, Crown, Gem, Sparkles, Eye, ShieldCheck, Heart, Award } from "lucide-react";
 import figTurquoise from "figma:asset/7e9d9331953ef3b392c1b8c7f94b8fab51e773e3.png";
 import figLuxuryBags from "figma:asset/c1dc9400f81183975c1e070d77f14e446e0d6207.png";
+import photo19 from "../../imports/photo_19_2026-06-26_13-08-28.jpg";
+import photo20 from "../../imports/photo_20_2026-06-26_13-08-28.jpg";
+import photo21 from "../../imports/photo_21_2026-06-26_13-08-28.jpg";
+import photo22 from "../../imports/photo_22_2026-06-26_13-08-28.jpg";
+import photo23 from "../../imports/photo_23_2026-06-26_13-08-28.jpg";
+import photo24 from "../../imports/photo_24_2026-06-26_13-08-28.jpg";
+import photo25 from "../../imports/photo_25_2026-06-26_13-08-28.jpg";
+import photo26 from "../../imports/photo_26_2026-06-26_13-08-28.jpg";
+import photo27 from "../../imports/photo_27_2026-06-26_13-08-28.jpg";
 import { ProductsSection } from "../components/ProductsSection";
 import { DualCTA } from "../components/CTASection";
 import { EditableSection } from "../components/cms/EditableSection";
@@ -13,16 +22,16 @@ const ACCENT = "#C9A84C";
 const ACCENT_DARK = "#1A1A1A";
 
 const img = {
-  hero: "https://images.unsplash.com/photo-1712196053033-d35490ace1f4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxhZnJpY2FuJTIwd29tYW4lMjBlbGVnYW50JTIwbHV4dXJ5JTIwZXZlbmluZyUyMGdvd258ZW58MXx8fHwxNzczNjEyNzE4fDA&ixlib=rb-4.1.0&q=80&w=1080",
-  jewelry: "https://images.unsplash.com/photo-1673710672680-944563ff9cce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjBmYXNoaW9uJTIwZ29sZCUyMGpld2VscnklMjBlZGl0b3JpYWx8ZW58MXx8fHwxNzczNjEyNzE2fDA&ixlib=rb-4.1.0&q=80&w=1080",
-  handbag: "https://images.unsplash.com/photo-1760624294582-5341f33f9fa4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjBkZXNpZ25lciUyMGhhbmRiYWclMjBsZWF0aGVyJTIwcHJlbWl1bXxlbnwxfHx8fDE3NzM2MTI3MTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
-  runway: "https://images.unsplash.com/photo-1760893107459-083fc58dee41?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjBmYXNoaW9uJTIwcnVud2F5JTIwaGF1dGUlMjBjb3V0dXJlJTIwZWxlZ2FudHxlbnwxfHx8fDE3NzM2MTI3MTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
-  perfume: "https://images.unsplash.com/photo-1663274424477-57f1e62ecc12?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjBwZXJmdW1lJTIwYm90dGxlcyUyMGdvbGQlMjBwcmVtaXVtJTIwY29zbWV0aWNzfGVufDF8fHx8MTc3MzYxMjcxOHww&ixlib=rb-4.1.0&q=80&w=1080",
-  watch: "https://images.unsplash.com/photo-1636289026470-cb40ece1ebc3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjB3YXRjaCUyMGRpYW1vbmQlMjBhY2Nlc3NvcmllcyUyMGNsb3NlJTIwdXB8ZW58MXx8fHwxNzczNjEyNzE5fDA&ixlib=rb-4.1.0&q=80&w=1080",
-  silk: "https://images.unsplash.com/photo-1630961680574-158007a1fb73?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjBzaWxrJTIwZmFicmljJTIwdGV4dGlsZSUyMGRyYXBpbmclMjBnb2xkfGVufDF8fHx8MTc3MzYxMjcxOXww&ixlib=rb-4.1.0&q=80&w=1080",
-  atelier: "https://images.unsplash.com/photo-1637997840847-5e385c00a1a4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxhZnJpY2FuJTIwZmFzaGlvbiUyMGRlc2lnbmVyJTIwYXRlbGllciUyMHNld2luZyUyMGx1eHVyeXxlbnwxfHx8fDE3NzM2MTI3MjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
-  shoes: "https://images.unsplash.com/photo-1673377441728-23e984e70521?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjBzaG9lcyUyMGhlZWxzJTIwc3RpbGV0dG8lMjBjb2xsZWN0aW9uJTIwZWxlZ2FudHxlbnwxfHx8fDE3NzM2MTI3MjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
-  boutique: "https://images.unsplash.com/photo-1755514838747-adfd34197d39?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjBib3V0aXF1ZSUyMGludGVyaW9uJTIwZWxlZ2FudCUyMHNob3dyb29tJTIwZmFzaGlvbnxlbnwxfHx8fDE3NzM2MTI3MjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  hero: photo19,
+  jewelry: photo20,
+  handbag: photo21,
+  runway: photo22,
+  perfume: photo23,
+  watch: photo24,
+  silk: photo25,
+  atelier: photo26,
+  shoes: photo27,
+  boutique: photo19,
 };
 
 // Luxury universe categories

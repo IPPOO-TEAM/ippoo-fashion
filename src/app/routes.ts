@@ -156,6 +156,17 @@ const FemmesMamansLazy = withRetry(() => import("./pages/FemmesMamans").then(m =
 const ZenLazy = withRetry(() => import("./pages/Zen").then(m => ({ Component: m.Zen })));
 const MarquesLazy = withRetry(() => import("./pages/Marques").then(m => ({ Component: m.Marques })));
 const BlogLazy = withRetry(() => import("./pages/Blog").then(m => ({ Component: m.Blog })));
+// Rubriques lifestyle communautaires
+const DitesVotreVeriteLazy = withRetry(() => import("./pages/DitesVotreVerite").then(m => ({ Component: m.DitesVotreVerite })));
+const HistoiresReellesLazy = withRetry(() => import("./pages/HistoiresReelles").then(m => ({ Component: m.HistoiresReelles })));
+const LireEcouterLazy = withRetry(() => import("./pages/LireEcouter").then(m => ({ Component: m.LireEcouter })));
+const PublicitesSpotsLazy = withRetry(() => import("./pages/PublicitesSpots").then(m => ({ Component: m.PublicitesSpots })));
+const AccompagnementEmotionnelLazy = withRetry(() => import("./pages/AccompagnementEmotionnel").then(m => ({ Component: m.AccompagnementEmotionnel })));
+const UniversMariageLazy = withRetry(() => import("./pages/UniversMariage").then(m => ({ Component: m.UniversMariage })));
+const VieFutureExemplesLazy = withRetry(() => import("./pages/VieFutureExemples").then(m => ({ Component: m.VieFutureExemples })));
+const RelationsAmourLazy = withRetry(() => import("./pages/RelationsAmour").then(m => ({ Component: m.RelationsAmour })));
+const AssuranceProtectionLazy = withRetry(() => import("./pages/AssuranceProtection").then(m => ({ Component: m.AssuranceProtection })));
+const CoteJubilatoireLazy = withRetry(() => import("./pages/CoteJubilatoire").then(m => ({ Component: m.CoteJubilatoire })));
 const PodcastLazy = withRetry(() => import("./pages/Podcast").then(m => ({ Component: m.Podcast })));
 const TissusLazy = withRetry(() => import("./pages/Tissus").then(m => ({ Component: m.Tissus })));
 const MotifsLazy = withRetry(() => import("./pages/Motifs").then(m => ({ Component: m.Motifs })));
@@ -272,6 +283,16 @@ export const router = createBrowserRouter([
       { path: "zen", lazy: ZenLazy },
       { path: "marques", lazy: MarquesLazy },
       { path: "blog", lazy: BlogLazy },
+      { path: "dites-votre-verite", lazy: DitesVotreVeriteLazy },
+      { path: "histoires-inspirees", lazy: HistoiresReellesLazy },
+      { path: "lire-ecouter", lazy: LireEcouterLazy },
+      { path: "publicites-spots", lazy: PublicitesSpotsLazy },
+      { path: "accompagnement-emotionnel", lazy: AccompagnementEmotionnelLazy },
+      { path: "univers-mariage", lazy: UniversMariageLazy },
+      { path: "vie-future-exemples", lazy: VieFutureExemplesLazy },
+      { path: "relations-amour", lazy: RelationsAmourLazy },
+      { path: "assurance-protection", lazy: AssuranceProtectionLazy },
+      { path: "cote-jubilatoire", lazy: CoteJubilatoireLazy },
       { path: "podcast", lazy: PodcastLazy },
       { path: "tissus", lazy: TissusLazy },
       { path: "motifs", lazy: MotifsLazy },

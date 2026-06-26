@@ -55,6 +55,15 @@ export const megaMenuConfig: MegaMenuCategory[] = [
           { to: "/coffrets-chapeaux", label: "Coiffes & Chapeaux" },
         ],
       },
+      {
+        title: "Offres & Marché",
+        items: [
+          { to: "/promotions", label: "Promotions", badge: "HOT" },
+          { to: "/nouveautes", label: "Nouveautés" },
+          { to: "/cartes-cadeaux", label: "Cartes cadeaux" },
+          { to: "/jour-de-marche", label: "Jour de marché" },
+        ],
+      },
     ],
   },
   {
@@ -207,6 +216,39 @@ export const megaMenuConfig: MegaMenuCategory[] = [
     ],
   },
   {
+    id: "communaute",
+    label: "Communauté",
+    columns: [
+      {
+        title: "Voix & Témoignages",
+        items: [
+          { to: "/dites-votre-verite", label: "Dites-nous votre vérité", badge: "NEW" },
+          { to: "/histoires-inspirees", label: "Histoires inspirées du réel" },
+          { to: "/vie-future-exemples", label: "Votre vie future par des exemples" },
+          { to: "/cote-jubilatoire", label: "Côté jubilatoire" },
+        ],
+      },
+      {
+        title: "Couple & Mariage",
+        items: [
+          { to: "/univers-mariage", label: "L'univers du mariage" },
+          { to: "/relations-amour", label: "Relations & vie amoureuse" },
+          { to: "/accompagnement-emotionnel", label: "Accompagnement émotionnel" },
+          { to: "/mariages", label: "Mariages" },
+        ],
+      },
+      {
+        title: "Contenu & Services",
+        items: [
+          { to: "/lire-ecouter", label: "Lire ou écouter" },
+          { to: "/publicites-spots", label: "Publicités & spots" },
+          { to: "/blog", label: "Blog & actualités" },
+          { to: "/assurance-protection", label: "Assurance & Protection" },
+        ],
+      },
+    ],
+  },
+  {
     id: "plus",
     label: "Plus",
     columns: [
@@ -215,6 +257,9 @@ export const megaMenuConfig: MegaMenuCategory[] = [
         items: [
           { to: "/rencontre", label: "Rencontre" },
           { to: "/club-ippoo", label: "Club IPPOO" },
+          { to: "/communautes", label: "Communautés" },
+          { to: "/recompenses", label: "Récompenses" },
+          { to: "/jeux", label: "Jeux & Concours" },
           { to: "/mouvements", label: "Mouvements" },
         ],
       },

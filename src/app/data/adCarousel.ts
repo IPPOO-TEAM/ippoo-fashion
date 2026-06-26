@@ -44,13 +44,13 @@ export const AD_CAROUSEL_CHANGED = "ippoo:adcarousel:changed";
 
 /** Emplacements proposés dans l'admin (le champ reste libre). */
 export const AD_PLACEMENTS: { value: string; label: string }[] = [
-  { value: "home-hero", label: "Accueil — sous la hero" },
-  { value: "home-mid", label: "Accueil — milieu de page" },
-  { value: "marketplace-top", label: "Marketplace — haut" },
-  { value: "catalogue-top", label: "Catalogue — haut" },
-  { value: "boutiques-top", label: "Boutiques — haut" },
-  { value: "friperie-top", label: "Friperie — haut" },
-  { value: "blog-top", label: "Blog — haut" },
+  { value: "home-hero", label: "Accueil - sous la hero" },
+  { value: "home-mid", label: "Accueil - milieu de page" },
+  { value: "marketplace-top", label: "Marketplace - haut" },
+  { value: "catalogue-top", label: "Catalogue - haut" },
+  { value: "boutiques-top", label: "Boutiques - haut" },
+  { value: "friperie-top", label: "Friperie - haut" },
+  { value: "blog-top", label: "Blog - haut" },
 ];
 
 const DEFAULT_SETTINGS: AdCarouselSettings = { autoPlayMs: 5000, fit: "cover" };
@@ -193,7 +193,7 @@ export function saveAdState(state: AdCarouselState) {
     window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
     emitChanged();
   } catch {
-    /* quota — ignore */
+    /* quota - ignore */
   }
 }
 

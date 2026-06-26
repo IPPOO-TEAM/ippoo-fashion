@@ -8,6 +8,7 @@ const seductionIconMap: Record<string, React.ElementType> = {
   style: Shirt, beaute: Palette, attitude: Sparkles, parfum: Flower2, soins: Droplets,
 };
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
+import { intimateImage } from "../data/intimateImages";
 
 // ─── Images ────────────────────────────────────────────────────
 const images = {
@@ -30,12 +31,12 @@ const images = {
   seduction9: "figma:asset/b5c923ad7301de510d9b329dc087926da74ccbf7.png",
   seduction10: "figma:asset/9979b0d873ec9bb0ad1d007d72456de45e12b29a.png",
   // Boutique
-  lingerie: "https://images.unsplash.com/photo-1732807340820-fd8f85fe6173?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzaWxrJTIwbGluZ2VyaWUlMjBlbGVnYW50JTIwbGFjZSUyMGdpZnR8ZW58MXx8fHwxNzczNzg1OTY5fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+  lingerie: intimateImage("seduction-lingerie"),
   candle: "https://images.unsplash.com/photo-1768413292047-116be08f120c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjBjYW5kbGUlMjByb21hbnRpYyUyMGF0bW9zcGhlcmV8ZW58MXx8fHwxNzczNzg1OTY5fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
   jewelry: "https://images.unsplash.com/photo-1764348115339-fc6bcb600463?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxnb2xkJTIwYm9keSUyMGpld2VscnklMjBjaGFpbiUyMG5lY2tsYWNlfGVufDF8fHx8MTc3Mzc4NTk3MXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
   lipstickProduct: "https://images.unsplash.com/photo-1770981667014-677a0bf91663?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxyZWQlMjBsaXBzdGljayUyMGNvc21ldGljcyUyMGx1eHVyeSUyMHR1YmV8ZW58MXx8fHwxNzczNzg1OTcxfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
-  robe: "https://images.unsplash.com/photo-1683285422759-bc3454ad273f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzaWxrJTIwcm9iZSUyMHNhdGluJTIwZWxlZ2FudCUyMGJlZHJvb218ZW58MXx8fHwxNzczNzg1OTcxfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
-  oil: "https://images.unsplash.com/photo-1672015521020-ab4f86d5cc00?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxlc3NlbnRpYWwlMjBvaWwlMjBtYXNzYWdlJTIwc2VsZiUyMGNhcmV8ZW58MXx8fHwxNzczNzg1OTcxfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+  robe: intimateImage("seduction-robe"),
+  oil: intimateImage("seduction-oil"),
   // Blog extra
   mirror: "https://images.unsplash.com/photo-1662479065066-830eb3f4b1e4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxhZnJpY2FuJTIwd29tYW4lMjBuYXR1cmFsJTIwaGFpciUyMHNlbGYlMjBsb3ZlJTIwbWlycm9yfGVufDF8fHx8MTc3Mzc4NTk3Mnww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
   dateNight: "https://images.unsplash.com/photo-1653152987833-1c1aa09ab3dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx3b21hbiUyMGRhdGUlMjBuaWdodCUyMG91dGZpdCUyMGVsZWdhbnQlMjBkaW5uZXJ8ZW58MXx8fHwxNzczNzg1OTcyfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",

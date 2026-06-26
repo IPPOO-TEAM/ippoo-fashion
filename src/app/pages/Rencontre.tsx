@@ -5,8 +5,18 @@ import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 import { EditorialSection } from "../components/EditorialSection";
 import { Heart, Shield, Search, Sparkles, Users, MessageCircle, Eye, CalendarHeart, Lock, Compass, UserCheck, ChevronRight, ArrowRight, Quote, CheckCircle, MapPin, Wine, Palette, BookHeart, ChevronDown, Mail, Phone, KeyRound, Fingerprint, BadgeCheck, Camera, Image, Mic, Video, SlidersHorizontal, Target, Zap, Crown, Gem, Bell, BarChart3, History, Settings, ShieldCheck, Ban, Flag, EyeOff, Headphones, BookOpen, Ticket, CreditCard, Rocket, MonitorSmartphone, Globe, MessageSquare, ThumbsUp, HeartHandshake, Smile, UserPlus, Gauge, FileCheck, RefreshCw } from "lucide-react";
 import { EditableSection } from "../components/cms/EditableSection";
+import photo19 from "../../imports/photo_19_2026-06-26_13-08-28.jpg";
+import photo20 from "../../imports/photo_20_2026-06-26_13-08-28.jpg";
+import photo21 from "../../imports/photo_21_2026-06-26_13-08-28.jpg";
+import photo22 from "../../imports/photo_22_2026-06-26_13-08-28.jpg";
+import photo23 from "../../imports/photo_23_2026-06-26_13-08-28.jpg";
+import photo24 from "../../imports/photo_24_2026-06-26_13-08-28.jpg";
+import photo25 from "../../imports/photo_25_2026-06-26_13-08-28.jpg";
+import photo26 from "../../imports/photo_26_2026-06-26_13-08-28.jpg";
+import photo27 from "../../imports/photo_27_2026-06-26_13-08-28.jpg";
 
-const heroImg = "https://images.unsplash.com/photo-1661332306744-70f9ed1a7f40?w=400&q=80";
+const altImgs = [photo19, photo20, photo21, photo22, photo23, photo24, photo25, photo26, photo27];
+const heroImg = photo19;
 
 const accent = "#D4523A";
 const gold = "#E8A830";
@@ -20,27 +30,27 @@ const kenteStripe = "repeating-linear-gradient(90deg, #D4523A 0px, #D4523A 3px, 
 /* ─── Profile Gallery images ─── */
 const profileGallery = [
   {
-    image: "https://images.unsplash.com/photo-1779357807535-15e61ed322ff?w=400&q=80",
+    image: altImgs[0],
     name: "Aminata", age: 27, city: "Bamako", style: "Tresses, wax moderne", compat: 91,
   },
   {
-    image: "https://images.unsplash.com/photo-1661256686873-2a7f70f5ea49?w=400&q=80",
+    image: altImgs[1],
     name: "Kwame", age: 33, city: "Accra", style: "Chemise africaine, look chic", compat: 88,
   },
   {
-    image: "https://images.unsplash.com/photo-1648328414427-fc902f51808c?w=400&q=80",
+    image: altImgs[2],
     name: "Aissatou", age: 25, city: "Conakry", style: "Afro naturel", compat: 95,
   },
   {
-    image: "https://images.unsplash.com/photo-1648328168368-3a25f2152802?w=400&q=80",
+    image: altImgs[3],
     name: "Ibrahim", age: 30, city: "Dakar", style: "Boubou minimaliste", compat: 86,
   },
   {
-    image: "https://images.unsplash.com/photo-1661332517932-2d441bfb2994?w=400&q=80",
+    image: altImgs[4],
     name: "Nadia", age: 29, city: "Abidjan", style: "Coiffure naturelle", compat: 92,
   },
   {
-    image: "https://images.unsplash.com/photo-1659714838890-43a3ef681277?w=400&q=80",
+    image: altImgs[5],
     name: "Moussa", age: 32, city: "Ouagadougou", style: "Dreadlocks, artistique", compat: 89,
   },
 ];
@@ -483,7 +493,7 @@ const testimonials = [
     name: "Ama K.",
     age: 31,
     city: "Abidjan",
-    image: "https://images.unsplash.com/photo-1665888009346-94ed9eb36b9c?w=400&q=80",
+    image: altImgs[6],
     text: "J'ai toujours eu du mal avec les applications de rencontre classiques. Ici, j'ai eu le sentiment d'être traitée comme une personne à part entière. Les questionnaires de compatibilité m'ont aidée à mieux comprendre ce que je cherchais réellement.",
     match: "Compatible à 94%",
   },
@@ -491,7 +501,7 @@ const testimonials = [
     name: "Kofi M.",
     age: 35,
     city: "Douala",
-    image: "https://images.unsplash.com/photo-1726833648461-d3c9775c51db?w=400&q=80",
+    image: altImgs[7],
     text: "Ce qui m'a convaincu, c'est la vérification des profils et la qualité des échanges. J'ai rencontré ma compagne après trois mois. Nous avons d'abord construit une vraie conversation avant de nous voir. Cette approche progressive a tout changé.",
     match: "Ensemble depuis 8 mois",
   },
@@ -499,7 +509,7 @@ const testimonials = [
     name: "Fatou D.",
     age: 28,
     city: "Dakar",
-    image: "https://images.unsplash.com/photo-1642808637173-070a839ddae2?w=400&q=80",
+    image: altImgs[8],
     text: "La dimension culturelle d'IPPOO FASHION m'a tout de suite parlé. On peut exprimer ses affinités avec la mode, l'art, la musique. Les événements thématiques permettent de rencontrer des gens dans un contexte plus naturel.",
     match: "3 événements assistés",
   },
@@ -511,21 +521,21 @@ const thematicSpaces = [
     icon: Wine,
     title: "Rencontres Élégantes",
     desc: "Soirées raffinées dans des lieux soigneusement sélectionnés. Cocktails, dîners, expositions : rencontrez dans un cadre à la hauteur de vos attentes.",
-    image: "https://images.unsplash.com/photo-1546813808-e3edc459f8b6?w=400&q=80",
+    image: altImgs[0],
     color: accent,
   },
   {
     icon: Palette,
     title: "Rencontres Culturelles",
     desc: "Autour de la mode, de l'art, de la musique ou du cinéma africain. Partagez vos passions et découvrez des personnes qui vibrent aux mêmes fréquences.",
-    image: "https://images.unsplash.com/photo-1778208006401-62726d39b4d7?w=400&q=80",
+    image: altImgs[1],
     color: gold,
   },
   {
     icon: BookHeart,
     title: "Coaching Relationnel",
     desc: "Ateliers de communication, découverte de soi, gestion des émotions. Nos spécialistes vous accompagnent pour mieux vivre chaque étape de la relation.",
-    image: "https://images.unsplash.com/photo-1648329933601-01d1875f0b7e?w=400&q=80",
+    image: altImgs[2],
     color: accent,
   },
 ];
@@ -934,7 +944,7 @@ export function Rencontre() {
 
       {/* ── COUPLE IMAGE BANNER ── */}
       <section className="relative overflow-hidden" style={{ minHeight: "320px" }}>
-        <ImageWithFallback src="https://images.unsplash.com/photo-1665944017732-278d6811da07?w=400&q=80" alt="" className="absolute inset-0 w-full h-full object-cover" />
+        <ImageWithFallback src={altImgs[3]} alt="" className="absolute inset-0 w-full h-full object-cover" />
         <div className="absolute inset-0" style={{ background: "linear-gradient(135deg, rgba(212,82,58,0.55) 0%, rgba(26,26,26,0.7) 50%, rgba(232,168,48,0.4) 100%)" }} />
         <div className="relative z-10 max-w-[1400px] mx-auto px-4 lg:px-8 py-16 lg:py-24 flex flex-col items-center text-center">
           <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
@@ -958,12 +968,12 @@ export function Rencontre() {
         tag="Éditorial"
         title="Plus qu'un site de rencontre."
         titleAccent="Un espace de confiance."
-        heroImage="https://images.unsplash.com/photo-1645396408010-a2920483c0a0?w=400&q=80"
+        heroImage={altImgs[4]}
         subtitle="La rencontre mérite un cadre à la hauteur de vos attentes. Un espace où vous pouvez être vous-même, sans pression, sans jugement."
         blocks={[
           {
             type: "image-text",
-            image: "https://images.unsplash.com/photo-1742445972540-2f64de4eb4f3?w=400&q=80",
+            image: altImgs[5],
             text: "Vous vous êtes déjà inscrit(e) sur une plateforme de rencontre et vous avez ressenti cette frustration : des profils vides, des conversations qui s'essoufflent au bout de trois messages, des intentions floues. Sur IPPOO FASHION, nous avons voulu changer cela. Votre profil devient un véritable espace de présentation personnelle. Vous pouvez y partager vos valeurs, votre vision du couple, votre sensibilité, vos habitudes de vie et l'énergie relationnelle que vous souhaitez construire.",
           },
           {
@@ -973,17 +983,17 @@ export function Rencontre() {
           },
           {
             type: "full-image",
-            image: "https://images.unsplash.com/photo-1645396483235-ab6ed0fe3f8a?w=400&q=80",
+            image: altImgs[6],
             text: "Apprendre à se connaître, à son rythme, dans un espace qui respecte le temps nécessaire à toute relation sincère.",
           },
           {
             type: "text-image",
-            image: "https://images.unsplash.com/photo-1589199051916-92cd36b97ffa?w=400&q=80",
+            image: altImgs[7],
             text: "La manière dont vous vous présentez, dont vous vous habillez, dont vous vous exprimez fait partie de l'expérience relationnelle. Sur IPPOO FASHION, nous créons des passerelles entre votre identité personnelle, vos goûts, vos préférences esthétiques et les liens que vous souhaitez développer.",
           },
           {
             type: "image-text",
-            image: "https://images.unsplash.com/photo-1651616058247-68a3b8779cc2?w=400&q=80",
+            image: altImgs[8],
             text: "La rencontre ne se limite pas au face-à-face. Nous proposons aussi des événements thématiques, des espaces communautaires, des rencontres autour de la culture, de la mode, du lifestyle et du développement personnel. Ces contextes plus naturels favorisent des connexions plus spontanées et plus variées.",
           },
           {
@@ -1020,7 +1030,7 @@ export function Rencontre() {
           className="mt-12 rounded-3xl overflow-hidden" style={{ border: "1px solid #E8E2D8" }}>
           <div className="grid grid-cols-1 lg:grid-cols-2">
             <div className="relative" style={{ minHeight: "320px" }}>
-              <ImageWithFallback src="https://images.unsplash.com/photo-1763346757081-6db3e7f324cb?w=400&q=80" alt="" className="absolute inset-0 w-full h-full object-cover" />
+              <ImageWithFallback src={altImgs[0]} alt="" className="absolute inset-0 w-full h-full object-cover" />
             </div>
             <div className="p-8 lg:p-12 flex flex-col justify-center" style={{ backgroundColor: "#FFFFFF" }}>
               <span className="inline-block rounded-full px-3 py-1 mb-4 self-start" style={{ backgroundColor: `${accent}12`, color: accent, fontSize: "10px", fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase" as const }} dangerouslySetInnerHTML={{ __html: "Expérience mobile" }} />
@@ -1149,7 +1159,7 @@ export function Rencontre() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
             <motion.div initial={{ opacity: 0, x: -20 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ duration: 0.5 }} className="rounded-3xl overflow-hidden" style={{ border: "1px solid #E8E2D8" }}>
               <div className="relative" style={{ height: "360px" }}>
-                <ImageWithFallback src="https://images.unsplash.com/photo-1648329008114-bce0ec0b5950?w=400&q=80" alt="" className="absolute inset-0 w-full h-full object-cover" />
+                <ImageWithFallback src={altImgs[1]} alt="" className="absolute inset-0 w-full h-full object-cover" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent" />
               </div>
             </motion.div>
@@ -1201,7 +1211,7 @@ export function Rencontre() {
               className="mx-auto w-full max-w-sm">
               <div className="rounded-3xl overflow-hidden relative" style={{ border: "2px solid #E8E2D8", boxShadow: "0 20px 60px rgba(0,0,0,0.12)" }}>
                 <div className="relative" style={{ height: "400px" }}>
-                  <ImageWithFallback src="https://images.unsplash.com/photo-1687952622898-4e9514a710d5?w=400&q=80" alt="" className="absolute inset-0 w-full h-full object-cover" />
+                  <ImageWithFallback src={altImgs[2]} alt="" className="absolute inset-0 w-full h-full object-cover" />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent" />
                   <div className="absolute top-4 right-4 rounded-full px-3 py-1.5" style={{ backgroundColor: "rgba(45,95,58,0.9)", fontSize: "11px", fontWeight: 700, color: "#FFFFFF" }}>
                     <span dangerouslySetInnerHTML={{ __html: "96% compatible" }} />
@@ -1291,7 +1301,7 @@ export function Rencontre() {
               <div className="flex items-center gap-3 p-4" style={{ backgroundColor: "#FFFFFF", borderBottom: "1px solid #E8E2D8" }}>
                 <div className="relative">
                   <div className="rounded-full w-10 h-10 overflow-hidden">
-                    <ImageWithFallback src="https://images.unsplash.com/photo-1727963559999-c91a51f084c5?w=400&q=80" alt="" className="w-full h-full object-cover" />
+                    <ImageWithFallback src={altImgs[3]} alt="" className="w-full h-full object-cover" />
                   </div>
                   <div className="absolute -bottom-0.5 -right-0.5 w-3 h-3 rounded-full border-2 border-white" style={{ backgroundColor: "#22C55E" }} />
                 </div>
@@ -1402,7 +1412,7 @@ export function Rencontre() {
             <h3 className="mb-4" style={{ fontSize: "14px", color: "#1A1A1A" }} dangerouslySetInnerHTML={{ __html: "Stories 24h" }} />
             <div className="flex gap-4 overflow-x-auto pb-2 no-scrollbar">
               {[
-                { name: "Votre story", img: "https://images.unsplash.com/photo-1731595759055-2c2ecd282d74?w=400&q=80", isYou: true },
+                { name: "Votre story", img: altImgs[4], isYou: true },
                 ...profileGallery.slice(0, 5).map(p => ({ name: p.name, img: p.image, isYou: false })),
               ].map((s, i) => (
                 <div key={i} className="flex flex-col items-center gap-1.5 flex-shrink-0">
@@ -1423,19 +1433,19 @@ export function Rencontre() {
                 icon: Eye,
                 title: "Stories 24h",
                 desc: "Partagez vos meilleurs moments en mode public, privé ou premium. Vos stories disparaissent après 24h pour une spontanéité totale.",
-                image: "https://images.unsplash.com/photo-1763823132521-72f373850de2?w=400&q=80",
+                image: altImgs[5],
               },
               {
                 icon: Users,
                 title: "Clubs &amp; Groupes",
                 desc: "Rejoignez des clubs thématiques : musique, sport, cuisine, art, voyages. Participez aux discussions et élargissez votre réseau.",
-                image: "https://images.unsplash.com/photo-1776880470556-21bd84d081e1?w=400&q=80",
+                image: altImgs[6],
               },
               {
                 icon: CalendarHeart,
                 title: "Événements &amp; Sorties",
                 desc: "Soirées célibataires, speed dating en ligne, voyages célibataires, ateliers, webinaires. Rencontrez dans un contexte plus naturel.",
-                image: "https://images.unsplash.com/photo-1763823132521-72f373850de2?w=400&q=80",
+                image: altImgs[7],
               },
             ].map((item, i) => (
               <motion.div key={i} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.45, delay: i * 0.1 }}
@@ -1515,7 +1525,7 @@ export function Rencontre() {
             className="mt-10 rounded-3xl overflow-hidden" style={{ border: "1px solid #E8E2D8" }}>
             <div className="grid grid-cols-1 lg:grid-cols-2">
               <div className="relative" style={{ minHeight: "280px" }}>
-                <ImageWithFallback src="https://images.unsplash.com/photo-1731595759055-2c2ecd282d74?w=400&q=80" alt="" className="absolute inset-0 w-full h-full object-cover" />
+                <ImageWithFallback src={altImgs[8]} alt="" className="absolute inset-0 w-full h-full object-cover" />
               </div>
               <div className="p-8 lg:p-10 flex flex-col justify-center" style={{ backgroundColor: "#FFFFFF" }}>
                 <span className="inline-block rounded-full px-3 py-1 mb-4 self-start" style={{ backgroundColor: `${gold}15`, color: gold, fontSize: "10px", fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase" as const }} dangerouslySetInnerHTML={{ __html: "Coaching VIP" }} />
@@ -1633,7 +1643,7 @@ export function Rencontre() {
 
       {/* ── TRUST BANNER ── */}
       <section className="relative overflow-hidden" style={{ minHeight: "280px" }}>
-        <ImageWithFallback src="https://images.unsplash.com/photo-1656413089283-f4fe0eb2147a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxBZnJpY2FuJTIwY291cGxlJTIwd2VkZGluZyUyMHRyYWRpdGlvbmFsJTIwY2VyZW1vbnl8ZW58MXx8fHwxNzc0MzA5NjUxfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" alt="" className="absolute inset-0 w-full h-full object-cover" />
+        <ImageWithFallback src={altImgs[0]} alt="" className="absolute inset-0 w-full h-full object-cover" />
         <div className="absolute inset-0 bg-black/60" />
         <div className="relative z-10 max-w-[1400px] mx-auto px-4 lg:px-8 py-16 lg:py-20 flex flex-col items-center text-center">
           <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
