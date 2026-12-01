@@ -235,7 +235,7 @@ const editoPillars = [
     icon: Sparkles,
     title: "Nouveautés",
     subtitle: "Dernières sorties",
-    desc: "Les toutes dernières tendances, collections et coups de cŸur de la rédaction.",
+    desc: "Les toutes dernières tendances, collections et coups de cœur de la rédaction.",
     to: "/nouveautes",
     color: "#E8A830",
     image: img.runway,
@@ -399,7 +399,7 @@ const heroSlides = [
   },
 ];
 
-// ─── Section Header ───────────��───────────────────────────────────
+// ─── Section Header ───────────────────────────────────────────────
 function SectionHeader({
   tag,
   title,
