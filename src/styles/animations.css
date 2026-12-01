@@ -63,3 +63,13 @@ img {
 .blur-sm {
   filter: blur(4px);
 }
+
+/* Barre de progression des notifications (NotificationCard) */
+@keyframes ippooNotifProgress {
+  from {
+    transform: scaleX(1);
+  }
+  to {
+    transform: scaleX(0);
+  }
+}

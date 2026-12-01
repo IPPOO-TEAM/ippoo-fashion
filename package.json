@@ -3,15 +3,20 @@
   "private": true,
   "version": "0.0.1",
   "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "build": "vite build",
     "dev": "vite",
+    "preview": "vite preview",
     "typecheck": "tsc --noEmit",
     "test": "NODE_ENV=development vitest run",
     "test:watch": "NODE_ENV=development vitest",
     "test:e2e": "playwright test",
     "test:e2e:ui": "playwright test --ui",
-    "test:e2e:headed": "playwright test --headed"
+    "test:e2e:headed": "playwright test --headed",
+    "deploy:cloudflare": "pnpm run build && npx wrangler@4 deploy"
   },
   "dependencies": {
     "@emotion/babel-plugin": "^11.13.5",
