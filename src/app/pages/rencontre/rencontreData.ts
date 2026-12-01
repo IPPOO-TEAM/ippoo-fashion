@@ -83,7 +83,7 @@ export const mockProfiles: Profile[] = [
     id: 4, name: "Ibrahim", age: 30, city: "Dakar", country: "Sénégal",
     image: altImgs[0],
     style: "Boubou minimaliste", compat: 86, verified: true, online: true,
-    bio: "Médecin à Dakar, passionné de littérature et de cuisine sénégalaise. Cherche une âme sŸur avec des valeurs fortes.",
+    bio: "Médecin à Dakar, passionné de littérature et de cuisine sénégalaise. Cherche une âme sœur avec des valeurs fortes.",
     interests: ["Littérature", "Cuisine", "Yoga", "Cinéma"],
     profession: "Médecin", lookingFor: "Relation sérieuse",
     photos: [
@@ -181,7 +181,7 @@ export const mockProfiles: Profile[] = [
     id: 12, name: "Abdoulaye", age: 31, city: "Cotonou", country: "Bénin",
     image: altImgs[6],
     style: "Streetwear africain", compat: 79, verified: false, online: true,
-    bio: "Développeur web freelance. Passionné de jeux vidéo et de nouvelles technologies. Âme geek avec un cŸur tendre.",
+    bio: "Développeur web freelance. Passionné de jeux vidéo et de nouvelles technologies. Âme geek avec un cœur tendre.",
     interests: ["Tech", "Gaming", "Manga", "Café"],
     profession: "Développeur web", lookingFor: "Découvrir",
     photos: [

@@ -18,7 +18,7 @@ export interface ImportResult {
 export interface ImportOptions {
   delimiter?: string; // Pour CSV (par défaut: ";" ou ",")
   hasHeader?: boolean; // Première ligne = en-têtes
-  encoding?: string; // Encodage (par défaut: UTF-8)
+  encoding?: string; // Encodage (par défaut: détection auto UTF-8 → repli Windows-1252)
   skipEmptyLines?: boolean;
   trimValues?: boolean;
 }
@@ -28,6 +28,7 @@ export async function parseCSV(file: File, options: ImportOptions = {}): Promise
   const {
     delimiter = ";",
     hasHeader = true,
+    encoding,
     skipEmptyLines = true,
     trimValues = true,
   } = options;
@@ -45,8 +46,9 @@ export async function parseCSV(file: File, options: ImportOptions = {}): Promise
   };
 
   try {
-    const text = await readFileAsText(file);
-    const lines = text.split("\n");
+    const text = await readFileAsText(file, encoding);
+    // Gérer les fins de ligne Windows (CRLF), Unix (LF) et Mac classique (CR)
+    const lines = text.split(/\r\n|\r|\n/);
 
     if (lines.length === 0) {
       result.errors.push("Le fichier est vide");
@@ -227,19 +229,58 @@ export async function parseJSON(file: File): Promise<ImportResult> {
   }
 }
 
-// Lire un fichier comme texte
-function readFileAsText(file: File): Promise<string> {
+// Lire un fichier comme texte avec gestion robuste de l'encodage.
+// - Si un encodage est imposé (ex. "windows-1252"), il est utilisé tel quel.
+// - Sinon : décodage UTF-8 strict ; si le fichier n'est pas de l'UTF-8 valide
+//   (cas typique d'un CSV enregistré par Excel FR sous Windows), repli
+//   automatique sur Windows-1252 pour éviter les caractères de
+//   remplacement (U+FFFD) à la place des accents.
+async function readFileAsText(file: File, encoding?: string): Promise<string> {
+  let buffer: ArrayBuffer;
+  try {
+    buffer = await readFileAsArrayBuffer(file);
+  } catch {
+    throw new Error("Erreur de lecture du fichier");
+  }
+
+  const bytes = new Uint8Array(buffer);
+  const forced = encoding?.trim().toLowerCase();
+
+  if (forced && forced !== "utf-8" && forced !== "utf8") {
+    try {
+      return new TextDecoder(forced).decode(bytes);
+    } catch {
+      throw new Error(`Encodage non supporté : ${encoding}`);
+    }
+  }
+
+  try {
+    // fatal: true → lève une erreur sur toute séquence UTF-8 invalide.
+    // Le BOM UTF-8 éventuel est retiré automatiquement par TextDecoder.
+    return new TextDecoder("utf-8", { fatal: true }).decode(bytes);
+  } catch {
+    if (forced) {
+      throw new Error("Le fichier n'est pas encodé en UTF-8 valide");
+    }
+    return new TextDecoder("windows-1252").decode(bytes);
+  }
+}
+
+function readFileAsArrayBuffer(file: File): Promise<ArrayBuffer> {
+  if (typeof file.arrayBuffer === "function") {
+    return file.arrayBuffer();
+  }
   return new Promise((resolve, reject) => {
     const reader = new FileReader();
-    reader.onload = (e) => {
-      if (e.target?.result) {
-        resolve(e.target.result as string);
+    reader.onload = () => {
+      if (reader.result instanceof ArrayBuffer) {
+        resolve(reader.result);
       } else {
         reject(new Error("Impossible de lire le fichier"));
       }
     };
     reader.onerror = () => reject(new Error("Erreur de lecture du fichier"));
-    reader.readAsText(file, "UTF-8");
+    reader.readAsArrayBuffer(file);
   });
 }
 
@@ -394,7 +435,7 @@ export function generateCSVTemplate(type: "produits" | "commandes" | "clients" |
   }
 
   // Construire le CSV avec BOM UTF-8
-  return "﻿" + headers.join(";") + "\n" + exampleRow.join(";");
+  return "\uFEFF" + headers.join(";") + "\n" + exampleRow.join(";");
 }
 
 // Télécharger un template
