@@ -136,7 +136,7 @@ const featuredItems = [
   { id: 106, name: "Foulard en Soie Imprimé Africain", price: 3500, rating: 4.8, reviews: 89, image: img.flea, badge: "Populaire", badgeColor: "#10B981", condition: "Excellent", size: "Unique", era: "Années 70" },
 ];
 
-// ��─ Articles/guides ──
+// ── Articles/guides ──
 const articles = [
   { id: 1, cat: "Guide", title: "Comment chiner comme une pro : 10 astuces pour d\u00e9nicher les meilleures pi\u00e8ces", excerpt: "Les secrets des chineuses expertes pour rep\u00e9rer les tr\u00e9sors cach\u00e9s dans les friperies africaines.", image: "https://images.unsplash.com/photo-1675345555585-e3448d825b12?w=400&q=80", date: "16 Mars 2026", readTime: "8 min", views: 5670 },
   { id: 2, cat: "Tendance", title: "La friperie luxe : quand la seconde main devient premium", excerpt: "Comment les friperies haut de gamme red\u00e9finissent le march\u00e9 du vintage en Afrique.", image: "https://images.unsplash.com/photo-1687052093309-7a14efa58ecb?w=400&q=80", date: "14 Mars 2026", readTime: "6 min", views: 4320 },
