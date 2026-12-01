@@ -62,7 +62,7 @@ const formations: Formation[] = [
       { title: "Audit & Diagnostic dressing", details: "Méthode de tri en 4 catégories, identification des pièces fortes et des lacunes, cartographie du vestiaire actuel." },
       { title: "Les basiques incontournables", details: "Liste des fondamentaux par saison, critères de qualité, marques recommandées par budget." },
       { title: "Formules de silhouettes", details: "12 formules d'ensembles faciles à reproduire, de l'ultra-casual au semi-formel." },
-      { title: "Proportions & superpositions", details: "��quilibrer haut et bas, jouer les longueurs, maîtriser le layering." },
+      { title: "Proportions & superpositions", details: "Équilibrer haut et bas, jouer les longueurs, maîtriser le layering." },
       { title: "Harmonies couleurs & matières", details: "Créer une cohérence chromatique dans le dressing, associer textures et finitions." },
       { title: "L'accessoire multiplicateur", details: "Comment 5 accessoires bien choisis transforment 10 tenues en 30." },
       { title: "Capsule wardrobe saisonnière", details: "Construire une capsule printemps/été et automne/hiver, exemples complets." },
