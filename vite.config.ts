@@ -7,6 +7,23 @@ import tailwindcss from '@tailwindcss/vite'
 import react from '@vitejs/plugin-react'
 
 /**
+ * Les exports Figma Make transforment parfois les fichiers Cloudflare sans
+ * extension (`_headers`, `_redirects`) en dossiers contenant `main.tsx`.
+ * Wrangler et Cloudflare Pages attendent des fichiers : un dossier à ces
+ * emplacements fait échouer le déploiement avec `EISDIR`.
+ */
+const CLOUDFLARE_RESERVED_FILES = ['_headers', '_redirects']
+
+function removeInvalidCloudflareDirectories(baseDirectory: string) {
+  for (const name of CLOUDFLARE_RESERVED_FILES) {
+    const target = path.resolve(baseDirectory, name)
+    if (fs.existsSync(target) && fs.statSync(target).isDirectory()) {
+      fs.rmSync(target, { recursive: true, force: true })
+    }
+  }
+}
+
+/**
  * Résolution des imports `figma:asset/<fichier>` hors de Figma Make
  * (build Cloudflare, développement local).
  *
@@ -62,16 +79,10 @@ export default defineConfig({
       name: 'cloudflare-headers',
       apply: 'build',
       config() {
-        // Some Figma Make exports turn `public/_headers` into a directory
-        // containing `main.tsx`. Remove that invalid export before Vite copies
-        // public assets so the generated Cloudflare `_headers` file can exist.
-        const invalidHeadersDirectory = path.resolve(__dirname, 'public/_headers')
-        if (
-          fs.existsSync(invalidHeadersDirectory) &&
-          fs.statSync(invalidHeadersDirectory).isDirectory()
-        ) {
-          fs.rmSync(invalidHeadersDirectory, { recursive: true, force: true })
-        }
+        // Nettoyage avant la copie de `public/` vers `dist/`.
+        // Le routage SPA est assuré par `wrangler.jsonc`
+        // (`not_found_handling: single-page-application`) : aucun `_redirects` n'est nécessaire.
+        removeInvalidCloudflareDirectories(path.resolve(__dirname, 'public'))
       },
       generateBundle() {
         // Keep the source as .txt so Make exports don't turn _headers into a directory.
@@ -80,6 +91,10 @@ export default defineConfig({
           fileName: '_headers',
           source: fs.readFileSync(path.resolve(__dirname, 'cloudflare-headers.txt'), 'utf8'),
         })
+      },
+      closeBundle() {
+        // Filet de sécurité : aucun dossier ne doit subsister à ces emplacements dans `dist/`.
+        removeInvalidCloudflareDirectories(path.resolve(__dirname, 'dist'))
       },
     },
     // The React and Tailwind plugins are both required for Make, even if
