@@ -515,7 +515,7 @@ const testimonials = [
   },
 ];
 
-/* ─── Thematic spaces ──�� */
+/* ─── Thematic spaces ─── */
 const thematicSpaces = [
   {
     icon: Wine,
@@ -1048,7 +1048,7 @@ export function Rencontre() {
 
       {/* ══════════════════════════════════════════════════════════
          ── ALL 11 FEATURE CATEGORIES (accordion) ──
-         ════════════════════════════════════════���═════════════════ */}
+         ══════════════════════════════════════════════════════════ */}
       <section style={{ backgroundColor: "#FFFFFF" }}>
         <div className="max-w-[1400px] mx-auto px-4 lg:px-8 py-16 lg:py-24">
           <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.5 }} className="text-center mb-6">
@@ -1255,7 +1255,7 @@ export function Rencontre() {
             <motion.div initial={{ opacity: 0, x: 20 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ duration: 0.5 }}>
               <div className="space-y-5">
                 {[
-                  { icon: Heart, title: "Like &amp; Super Like", desc: "Exprimez votre intérêt d'un simple geste. Le Super Like signale un coup de cŸur et double vos chances d'être remarqué(e).", color: accent },
+                  { icon: Heart, title: "Like &amp; Super Like", desc: "Exprimez votre intérêt d'un simple geste. Le Super Like signale un coup de cœur et double vos chances d'être remarqué(e).", color: accent },
                   { icon: Target, title: "Score de compatibilité", desc: "Calculé en temps réel à partir de vos valeurs, habitudes, tempérament, centres d'intérêt et vision relationnelle.", color: gold },
                   { icon: Compass, title: "Matching culturel", desc: "Affinités culturelles, linguistiques, religieuses. Trouvez des personnes qui partagent votre vision du monde.", color: accent },
                   { icon: RefreshCw, title: "Rewind Premium", desc: "Vous avez passé trop vite ? Le Rewind permet de revenir au profil précédent. Réservé aux membres Premium et VIP.", color: gold },
@@ -1561,10 +1561,10 @@ export function Rencontre() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
             {[
-              { icon: Gem, title: "Cadeaux virtuels", price: "500", desc: "Envoyez des cadeaux élégants à vos matchs. Roses, étoiles, cŸurs dorés.", color: accent },
+              { icon: Gem, title: "Cadeaux virtuels", price: "500", desc: "Envoyez des cadeaux élégants à vos matchs. Roses, étoiles, cœurs dorés.", color: accent },
               { icon: Rocket, title: "Boost de visibilité", price: "1 500", desc: "Votre profil en priorité pendant 30 minutes. Multipliez vos vues par 10.", color: gold },
               { icon: Crown, title: "Mise en avant", price: "2 500", desc: "Profil affiché en tête des suggestions pendant 24h.", color: accent },
-              { icon: Zap, title: "Pack Super Like", price: "3 000", desc: "10 Super Likes pour signaler un vrai coup de cŸur. +300% de chances de match.", color: gold },
+              { icon: Zap, title: "Pack Super Like", price: "3 000", desc: "10 Super Likes pour signaler un vrai coup de cœur. +300% de chances de match.", color: gold },
             ].map((item, i) => (
               <motion.div key={i} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.4, delay: i * 0.08 }}
                 className="rounded-2xl p-6 text-center" style={{ backgroundColor: "#FFFFFF", border: "1px solid #E8E2D8" }}>
