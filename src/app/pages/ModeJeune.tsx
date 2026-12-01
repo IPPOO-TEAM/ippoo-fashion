@@ -156,7 +156,7 @@ const usages = [
   { icon: Heart, label: "Rencontres", desc: "Look confiant et bien pensé", image: IMG.date },
 ];
 
-// ─── Avantages ───────────────────────────────────────────��─────────
+// ─── Avantages ─────────────────────────────────────────────────────
 
 const avantages = [
   { icon: Package, title: "Packs prêts à porter", desc: "Des ensembles composés pour éviter la prise de tête et les achats isolés non coordonnés." },
