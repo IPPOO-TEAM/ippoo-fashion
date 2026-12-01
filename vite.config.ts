@@ -61,6 +61,18 @@ export default defineConfig({
     {
       name: 'cloudflare-headers',
       apply: 'build',
+      config() {
+        // Some Figma Make exports turn `public/_headers` into a directory
+        // containing `main.tsx`. Remove that invalid export before Vite copies
+        // public assets so the generated Cloudflare `_headers` file can exist.
+        const invalidHeadersDirectory = path.resolve(__dirname, 'public/_headers')
+        if (
+          fs.existsSync(invalidHeadersDirectory) &&
+          fs.statSync(invalidHeadersDirectory).isDirectory()
+        ) {
+          fs.rmSync(invalidHeadersDirectory, { recursive: true, force: true })
+        }
+      },
       generateBundle() {
         // Keep the source as .txt so Make exports don't turn _headers into a directory.
         this.emitFile({
