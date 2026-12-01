@@ -1,0 +1,13 @@
+{
+  // Configuration Cloudflare Workers (Static Assets) — application monopage Vite.
+  // Build : `pnpm run build` → dossier `dist`, puis `npx wrangler deploy`.
+  // Si vous utilisez plutôt Cloudflare Pages, ce fichier est ignoré
+  // (Pages ne lit que les configs contenant `pages_build_output_dir`).
+  "name": "ippoo-fashion",
+  "compatibility_date": "2025-06-01",
+  "assets": {
+    "directory": "./dist",
+    // Toute URL inconnue renvoie index.html : le routage est géré par React Router
+    "not_found_handling": "single-page-application"
+  }
+}
