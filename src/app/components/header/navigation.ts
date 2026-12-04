@@ -1,30 +1,33 @@
-import React from "react";
-import { Link } from "react-router";
-import { motion, AnimatePresence } from "../utils/motion-shim";
-import { ChevronDown } from "lucide-react";
+import { pickImage, type ImageCategory } from "../../data/images";
+import { ACCENT } from "./palette";
 
-type MegaMenuItem = {
-  to: string;
-  label: string;
-  badge?: string;
-};
-
-type MegaMenuColumn = {
-  title: string;
-  items: MegaMenuItem[];
-};
-
-type MegaMenuCategory = {
+export type NavLink = { to: string; label: string; badge?: string };
+export type NavColumn = { title: string; items: NavLink[] };
+export type NavItem = {
   id: string;
   label: string;
-  columns: MegaMenuColumn[];
+  /** Page d'entrée de la rubrique. */
+  path: string;
+  accent: string;
+  intro: string;
+  feature: { title: string; image: string };
+  columns: NavColumn[];
 };
 
-// Configuration du mega menu
-export const megaMenuConfig: MegaMenuCategory[] = [
+/** Image du registre central, allégée pour les vignettes du menu. */
+const feature = (category: ImageCategory, title: string) => ({
+  title,
+  image: pickImage(category, `header-${category}`).replace("w=1080", "w=720"),
+});
+
+export const NAV_ITEMS: NavItem[] = [
   {
     id: "shop",
     label: "Shop",
+    path: "/marketplace",
+    accent: ACCENT.terracotta,
+    intro: "La marketplace de la mode africaine, du créateur à la seconde main.",
+    feature: feature("marketShops", "Boutiques, créateurs et jours de marché"),
     columns: [
       {
         title: "E-Commerce",
@@ -58,7 +61,7 @@ export const megaMenuConfig: MegaMenuCategory[] = [
       {
         title: "Offres & Marché",
         items: [
-          { to: "/promotions", label: "Promotions", badge: "HOT" },
+          { to: "/promotions", label: "Promotions", badge: "Hot" },
           { to: "/nouveautes", label: "Nouveautés" },
           { to: "/cartes-cadeaux", label: "Cartes cadeaux" },
           { to: "/jour-de-marche", label: "Jour de marché" },
@@ -69,11 +72,15 @@ export const megaMenuConfig: MegaMenuCategory[] = [
   {
     id: "mode",
     label: "Mode",
+    path: "/mode",
+    accent: ACCENT.charbon,
+    intro: "Tendances, styles et créateurs qui font la mode d'aujourd'hui.",
+    feature: feature("womenFashion", "Le cahier des tendances de la saison"),
     columns: [
       {
         title: "Tendances",
         items: [
-          { to: "/nouveautes", label: "Nouveautés", badge: "NEW" },
+          { to: "/nouveautes", label: "Nouveautés", badge: "New" },
           { to: "/tendances", label: "Tendances" },
           { to: "/style", label: "Style" },
           { to: "/luxe", label: "Luxe" },
@@ -102,6 +109,10 @@ export const megaMenuConfig: MegaMenuCategory[] = [
   {
     id: "beaute",
     label: "Beauté",
+    path: "/beaute",
+    accent: ACCENT.bordeaux,
+    intro: "Soins, maquillage et coiffures pensés pour toutes les carnations.",
+    feature: feature("beauty", "Rituels beauté et bien-être"),
     columns: [
       {
         title: "Cosmétique & Soins",
@@ -133,6 +144,10 @@ export const megaMenuConfig: MegaMenuCategory[] = [
   {
     id: "textile",
     label: "Textile",
+    path: "/textile",
+    accent: ACCENT.indigo,
+    intro: "Tissus, motifs et savoir-faire : la matière avant la création.",
+    feature: feature("textiles", "Wax, bogolan, kente : l'art des imprimés"),
     columns: [
       {
         title: "Matières",
@@ -162,6 +177,10 @@ export const megaMenuConfig: MegaMenuCategory[] = [
   {
     id: "culture",
     label: "Culture",
+    path: "/cultures",
+    accent: ACCENT.ocre,
+    intro: "Héritages, cérémonies et générations qui façonnent le style.",
+    feature: feature("weddings", "Mariages et traditions : la dot en héritage"),
     columns: [
       {
         title: "Générations",
@@ -196,6 +215,10 @@ export const megaMenuConfig: MegaMenuCategory[] = [
   {
     id: "services",
     label: "Services",
+    path: "/espace-vendeur",
+    accent: ACCENT.olive,
+    intro: "Vendre, apprendre, être accompagné : des services pour chaque projet.",
+    feature: feature("tailoring", "Ouvrez votre boutique sur IPPOO"),
     columns: [
       {
         title: "Professionnels",
@@ -218,11 +241,15 @@ export const megaMenuConfig: MegaMenuCategory[] = [
   {
     id: "communaute",
     label: "Communauté",
+    path: "/dites-votre-verite",
+    accent: ACCENT.orange,
+    intro: "Vos voix, vos histoires, vos relations : la parole est à vous.",
+    feature: feature("couples", "Dites-nous votre vérité"),
     columns: [
       {
         title: "Voix & Témoignages",
         items: [
-          { to: "/dites-votre-verite", label: "Dites-nous votre vérité", badge: "NEW" },
+          { to: "/dites-votre-verite", label: "Dites-nous votre vérité", badge: "New" },
           { to: "/histoires-inspirees", label: "Histoires inspirées du réel" },
           { to: "/vie-future-exemples", label: "Votre vie future par des exemples" },
           { to: "/cote-jubilatoire", label: "Côté jubilatoire" },
@@ -251,6 +278,10 @@ export const megaMenuConfig: MegaMenuCategory[] = [
   {
     id: "plus",
     label: "Plus",
+    path: "/club-ippoo",
+    accent: ACCENT.teal,
+    intro: "Rencontres, magazines, podcast et art de vivre.",
+    feature: feature("magazines", "Le Club IPPOO, ses jeux et ses récompenses"),
     columns: [
       {
         title: "Communauté",
@@ -274,105 +305,15 @@ export const megaMenuConfig: MegaMenuCategory[] = [
       },
       {
         title: "Lifestyle",
-        items: [
-          { to: "/lifestyle", label: "Lifestyle" },
-        ],
+        items: [{ to: "/lifestyle", label: "Lifestyle" }],
       },
     ],
   },
 ];
 
-type MegaMenuProps = {
-  category: MegaMenuCategory;
-  isActive: boolean;
-  onMouseEnter: () => void;
-  onMouseLeave: () => void;
-  alignRight?: boolean; // Pour aligner à droite si débordement
-};
-
-export function MegaMenuDropdown({ category, isActive, onMouseEnter, onMouseLeave, alignRight = false }: MegaMenuProps) {
-  return (
-    <div
-      className="relative"
-      onMouseEnter={onMouseEnter}
-      onMouseLeave={onMouseLeave}
-    >
-      {/* Trigger */}
-      <button
-        className="flex items-center gap-1 px-4 py-5 uppercase tracking-[0.1em] transition-colors hover:text-[#D4523A]"
-        style={{
-          fontSize: "11px",
-          fontWeight: 600,
-          color: isActive ? "#D4523A" : "#1A1A1A",
-        }}
-      >
-        <span dangerouslySetInnerHTML={{ __html: category.label }} />
-        <ChevronDown
-          size={14}
-          style={{
-            transform: isActive ? "rotate(180deg)" : "rotate(0deg)",
-            transition: "transform 0.2s ease",
-          }}
-        />
-      </button>
-
-      {/* Dropdown */}
-      <AnimatePresence>
-        {isActive && (
-          <motion.div
-            initial={{ opacity: 0, y: -10 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -10 }}
-            transition={{ duration: 0.2 }}
-            className={`absolute ${alignRight ? 'right-0' : 'left-0'} top-full pt-2 z-50`}
-            style={{ minWidth: "700px" }}
-          >
-            <div
-              className="bg-white shadow-2xl border border-black/5"
-              style={{
-                borderRadius: "0",
-              }}
-            >
-              <div className="grid gap-8 p-8" style={{ gridTemplateColumns: `repeat(${category.columns.length}, 1fr)` }}>
-                {category.columns.map((column, idx) => (
-                  <div key={idx}>
-                    <h3
-                      className="uppercase tracking-[0.12em] mb-4 pb-2 border-b border-[#D4523A]/20"
-                      style={{
-                        fontSize: "10px",
-                        fontWeight: 700,
-                        color: "#D4523A",
-                      }}
-                      dangerouslySetInnerHTML={{ __html: column.title }}
-                    />
-                    <ul className="space-y-2">
-                      {column.items.map((item) => (
-                        <li key={item.to}>
-                          <Link
-                            to={item.to}
-                            className="flex items-center justify-between group hover:text-[#D4523A] transition-colors"
-                            style={{ fontSize: "13px" }}
-                          >
-                            <span dangerouslySetInnerHTML={{ __html: item.label }} />
-                            {item.badge && (
-                              <span
-                                className="bg-[#D4523A] text-white px-2 py-0.5 uppercase tracking-wider"
-                                style={{ fontSize: "8px", fontWeight: 700 }}
-                              >
-                                {item.badge}
-                              </span>
-                            )}
-                          </Link>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </motion.div>
-        )}
-      </AnimatePresence>
-    </div>
-  );
-}
+export const UTILITY_LINKS = [
+  { label: "Magazines", path: "/magazines" },
+  { label: "Podcast", path: "/podcast" },
+  { label: "Blog", path: "/blog" },
+  { label: "Partenaires", path: "/partenaires" },
+];

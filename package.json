@@ -7,16 +7,17 @@
     "node": ">=20"
   },
   "scripts": {
-    "build": "vite build",
-    "dev": "vite",
-    "preview": "vite preview",
+    "build": "vite build --config vite.figma.config.ts",
+    "dev": "vite --config vite.figma.config.ts",
+    "preview": "vite preview --config vite.figma.config.ts",
     "typecheck": "tsc --noEmit",
     "test": "NODE_ENV=development vitest run",
     "test:watch": "NODE_ENV=development vitest",
     "test:e2e": "playwright test",
     "test:e2e:ui": "playwright test --ui",
     "test:e2e:headed": "playwright test --headed",
-    "deploy:cloudflare": "pnpm run build && npx wrangler@4 deploy"
+    "deploy:cloudflare": "pnpm run build && npx wrangler@4 deploy",
+    "format": "oxfmt"
   },
   "dependencies": {
     "@emotion/babel-plugin": "^11.13.5",
@@ -85,7 +86,9 @@
     "tailwind-merge": "3.2.0",
     "tw-animate-css": "1.3.8",
     "vaul": "1.1.2",
-    "zod": "^4.4.3"
+    "zod": "^4.4.3",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
   },
   "devDependencies": {
     "@playwright/test": "^1.60.0",
@@ -100,10 +103,11 @@
     "playwright": "^1.60.0",
     "tailwindcss": "4.1.12",
     "typescript": "^6.0.3",
-    "vite": "6.3.5",
+    "vite": "6.4.6",
     "vite-plugin-pwa": "^1.3.0",
     "vitest": "^4.1.7",
-    "workbox-window": "^7.4.1"
+    "workbox-window": "^7.4.1",
+    "oxfmt": "^0.2.0"
   },
   "peerDependencies": {
     "react": "18.3.1",
@@ -119,7 +123,7 @@
   },
   "pnpm": {
     "overrides": {
-      "vite": "6.3.5"
+      "vite": "6.4.6"
     }
   }
 }

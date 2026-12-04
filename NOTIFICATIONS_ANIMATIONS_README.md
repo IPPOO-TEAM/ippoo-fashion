@@ -8,6 +8,10 @@ Système complet de notifications natives type app mobile avec animations fluide
 
 ## 📱 Système de Notifications
 
+> **Design unifié** : toutes les notifications (push, toasts admin) utilisent `components/notifications/NotificationCard.tsx`
+> et la palette de `notificationTones.ts`, issue de la charte IPPOO. Carte blanche à angles droits, étiquette en capitales,
+> titre Playfair, barre de progression fine (pause au survol), balayage latéral pour fermer, 3 notifications visibles maximum.
+
 ### NotificationContext
 
 Context React global pour gérer toutes les notifications de l'application.
@@ -55,7 +59,7 @@ function MyComponent() {
 ### Types de Notifications
 
 #### 1. **Récompense** (`showReward`)
-- Couleur: Violet/Rose
+- Ton: Or (#C9A84C) · étiquette « Récompense »
 - Icône: Trophy
 - Durée: 7 secondes
 - Usage: Gains, points bonus, récompenses
@@ -72,7 +76,7 @@ showReward(
 ```
 
 #### 2. **Promotion** (`showPromo`)
-- Couleur: Orange/Rouge
+- Ton: Terracotta (#D4523A) · étiquette « Offre »
 - Icône: Tag
 - Durée: 6 secondes
 - Usage: Ventes flash, réductions, offres
@@ -89,7 +93,7 @@ showPromo(
 ```
 
 #### 3. **Jeu** (`showGame`)
-- Couleur: Bleu/Cyan
+- Ton: Encre (#1A1A1A) sur sable · étiquette « Jeu »
 - Icône: Zap
 - Durée: 6 secondes
 - Usage: Roue de la fortune, concours, jeux
@@ -106,7 +110,7 @@ showGame(
 ```
 
 #### 4. **Cadeau** (`showGift`)
-- Couleur: Jaune/Orange
+- Ton: Rose (#D4568A) · étiquette « Cadeau »
 - Icône: Gift
 - Durée: 7 secondes
 - Usage: Cadeaux, bonus, offres spéciales
@@ -123,7 +127,7 @@ showGift(
 ```
 
 #### 5. **Succès** (`showSuccess`)
-- Couleur: Vert
+- Ton: Sauge (#5A8F7B) · étiquette « Confirmé »
 - Icône: CheckCircle
 - Durée: 4 secondes
 - Usage: Confirmation d'action, succès
@@ -136,7 +140,7 @@ showSuccess(
 ```
 
 #### 6. **Info** (`showInfo`)
-- Couleur: Bleu
+- Ton: Taupe (#6B6355) · étiquette « Information »
 - Icône: Info
 - Durée: 4 secondes
 - Usage: Informations générales
@@ -149,7 +153,7 @@ showInfo(
 ```
 
 #### 7. **Avertissement** (`showWarning`)
-- Couleur: Jaune
+- Ton: Ambre (#E8A830) · étiquette « Attention »
 - Icône: AlertCircle
 - Durée: 5 secondes
 - Usage: Avertissements, actions à faire

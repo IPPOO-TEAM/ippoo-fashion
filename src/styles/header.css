@@ -1,0 +1,89 @@
+/* Header éditorial IPPOO FASHION : tokens et composants partagés. */
+
+:root {
+  --ff-display: 'Playfair Display', Georgia, serif;
+  --ff-body: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+
+  --surface-creme: #F5F0EB;
+  --surface-lin: #EEDDC8;
+
+  --ippoo-charbon: #1A1A1A;
+  --ippoo-terracotta: #D4523A;
+  --ippoo-ocre: #E8A830;
+  --ippoo-taupe: #6B6355;
+  --ease-cos: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@theme inline {
+  --color-creme: var(--surface-creme);
+  --color-lin: var(--surface-lin);
+}
+
+@layer components {
+  .eyebrow {
+    font-family: var(--ff-body);
+    font-size: 0.6875rem;
+    font-weight: 500;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    line-height: 1.4;
+    color: var(--ippoo-taupe);
+  }
+
+  .btn-cos {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    min-height: 3rem;
+    padding: 0 1.75rem;
+    font-family: var(--ff-body);
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    line-height: 1;
+    white-space: nowrap;
+    border: 1px solid transparent;
+    transition: background-color 0.35s var(--ease-cos), color 0.35s var(--ease-cos), border-color 0.35s var(--ease-cos);
+  }
+  .btn-cos svg { width: 0.95rem; height: 0.95rem; transition: transform 0.35s var(--ease-cos); }
+  .btn-cos:hover svg.btn-cos-arrow { transform: translateX(3px); }
+  .btn-cos:focus-visible { outline: 1px solid currentColor; outline-offset: 3px; }
+
+  .btn-cos-dark { background: var(--ippoo-charbon); color: #FFFFFF; border-color: var(--ippoo-charbon); }
+  .btn-cos-dark:hover { background: var(--ippoo-terracotta); border-color: var(--ippoo-terracotta); }
+
+  .btn-cos-outline { background: transparent; color: var(--ippoo-charbon); border-color: var(--ippoo-charbon); }
+  .btn-cos-outline:hover { background: var(--ippoo-charbon); color: #FFFFFF; }
+
+  .btn-cos-ocre { background: var(--ippoo-ocre); color: var(--ippoo-charbon); border-color: var(--ippoo-ocre); }
+  .btn-cos-ocre:hover { background: var(--ippoo-charbon); color: #FFFFFF; border-color: var(--ippoo-charbon); }
+
+  .link-cos {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding-bottom: 0.35rem;
+    font-family: var(--ff-body);
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    background-image: linear-gradient(currentColor, currentColor);
+    background-repeat: no-repeat;
+    background-position: 0 100%;
+    background-size: 100% 1px;
+    transition: background-size 0.45s var(--ease-cos), color 0.3s ease;
+  }
+  .link-cos:hover { background-size: 0% 1px; background-position: 100% 100%; }
+  .link-cos svg { width: 0.9rem; height: 0.9rem; }
+
+  .img-zoom { transition: transform 1.4s var(--ease-cos); }
+  .group:hover .img-zoom { transform: scale(1.045); }
+
+  @media (prefers-reduced-motion: reduce) {
+    .img-zoom, .btn-cos, .btn-cos svg, .link-cos { transition: none; }
+    .group:hover .img-zoom { transform: none; }
+  }
+}

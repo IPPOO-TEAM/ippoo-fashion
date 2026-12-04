@@ -3,9 +3,11 @@ node_modules/
 .pnpm-store/
 dist/
 dist-ssr/
+build/
 .vite/
 .cache/
 *.tsbuildinfo
+vite.config.*.timestamp-*
 
 # Tests et journaux
 coverage/
@@ -13,13 +15,14 @@ playwright-report/
 playwright/.cache/
 playwright/.auth/
 test-results/
+logs/
 *.log
+*-debug.log*
 
 # Variables locales, secrets et clés privées
-.env
-.env.*
-!.env.example
-!.env.local.example
+# Les exceptions (!) doivent rester après `.env*` pour être prises en compte.
+.env*
+*.local
 .dev.vars
 .dev.vars.*
 config.dev.txt
@@ -27,17 +30,34 @@ config.local.txt
 env.dev.local
 .netrc
 .git-credentials
+.npmrc.local
 *.pem
 *.key
 *.p12
 *.pfx
 id_rsa
 id_ed25519
+!.env.example
+!.env.local.example
 
-# Outils et fichiers locaux
+# Cloudflare / hébergement
 .wrangler/
 .vercel/
+
+# Éditeurs et systèmes
 .DS_Store
 Thumbs.db
 .idea/
 .vscode/
+
+# Fichiers temporaires des outils (Figma Make, agents)
+.tmp/
+.tmp-*
+.claude-replay.*
+/.figma/design-context/
+# Platform-managed agentplat state, not project source. In the
+# client-initiated single-repo workspace layout (make's `Path: "."` spec) the
+# repo root IS the workspace root, so these land inside this repo rather than
+# beside it.
+/.plugins/
+/.opencode-skills/

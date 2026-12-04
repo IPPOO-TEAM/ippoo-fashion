@@ -1,0 +1,10 @@
+{
+  "description": "This platform enables users to create and manage projects efficiently, offering tools for collaboration, organization, and streamlined workflows.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

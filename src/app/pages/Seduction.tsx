@@ -158,7 +158,7 @@ const themes = [
   { icon: Sparkles, title: "Toutes les Facettes", subtitle: "Minimaliste, glamour, mystérieuse, solaire", desc: "Chaque femme explore ce qui la rend unique et crée sa propre signature de charme naturel et de sophistication.", image: images.lipstick, color: "#1A1A1A", slug: "/seduction/facettes" },
 ];
 
-// ─��─ Boutique Séduction - Produits personnalisables ────────────
+// ─── Boutique Séduction - Produits personnalisables ────────────
 type BoutiqueProduct = {
   id: number;
   image: string;
@@ -236,7 +236,7 @@ const occasions = [
   { label: "Reprise en main", icon: Sparkles, desc: "Se reconnecter à sa féminité après une période de transition, retrouver son éclat" },
 ];
 
-// ─── Rencontres ��───────────────────────────────────────────────
+// ─── Rencontres ────────────────────────────────────────────────
 const rencontreImages = {
   dinner: "https://images.unsplash.com/photo-1731156668887-55909f832904?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxhZnJpY2FuJTIwY291cGxlJTIwcm9tYW50aWMlMjBkaW5uZXIlMjBkYXRlJTIwcmVzdGF1cmFudCUyMGVsZWdhbnR8ZW58MXx8fHwxNzczODI3Njc1fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
   walk: "https://images.unsplash.com/photo-1705686568593-e2493c288a49?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxhZnJpY2FuJTIwY291cGxlJTIwd2Fsa2luZyUyMGNpdHklMjBzdW5zZXQlMjByb21hbnRpYyUyMHN0cm9sbHxlbnwxfHx8fDE3NzM4Mjc2NzV8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
@@ -272,7 +272,7 @@ const quickTips = [
   { Icon: Flame, text: "L'équilibre ajusté/fluide est la clé d'une silhouette sensuelle et raffinée" },
 ];
 
-// ═════════════════════════════════════════════════════��═════════
+// ═══════════════════════════════════════════════════════════════
 export function Seduction() {
   const [activeTheme, setActiveTheme] = React.useState(0);
   // Boutique
@@ -312,7 +312,7 @@ export function Seduction() {
   return (
     <div className="min-h-screen bg-white">
       <EditableSection pageId="seduction" slotId="hero" />
-      {/* ═══ Hero ═══════════════���═══════════════════════════════ */}
+      {/* ═══ Hero ═══════════════════════════════════════════════ */}
       <section className="relative overflow-hidden" style={{ minHeight: "70vh" }}>
         <div className="absolute inset-0">
           <ImageWithFallback src={images.hero} alt="Séduction IPPOO FASHION" className="w-full h-full object-cover" />
@@ -349,7 +349,7 @@ export function Seduction() {
         </div>
       </section>
 
-      {/* ═══ Introduction ═════════════════════��════════════════ */}
+      {/* ═══ Introduction ══════════════════════════════════════ */}
       <section className="py-16 lg:py-24 bg-[#FAF8F5]">
         <div className="max-w-[900px] mx-auto px-5 lg:px-8 text-center">
           <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
@@ -422,7 +422,7 @@ export function Seduction() {
         </div>
       </section>
 
-      {/* ═══════════════════════��═══════════════════════════════
+      {/* ═══════════════════════════════════════════════════════
            BOUTIQUE SÉDUCTION · Articles personnalisés
          ═══════════════════════════════════════════════════════ */}
       <section id="boutique" className="py-16 lg:py-24 bg-[#FAF8F5]">
@@ -938,7 +938,7 @@ export function Seduction() {
         </div>
       </section>
 
-      {/* ═══ ART DE VIVRE LA SÉDUCTION ═══════════��══════════════ */}
+      {/* ═══ ART DE VIVRE LA SÉDUCTION ══════════════════════════ */}
       <section className="py-16 lg:py-24 bg-[#FAF8F5]">
         <div className="max-w-[1400px] mx-auto px-5 lg:px-8">
           <div className="text-center mb-14">
